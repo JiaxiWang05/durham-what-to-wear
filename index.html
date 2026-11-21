@@ -117,7 +117,7 @@ const T = {
     wash: "待洗", unwash: "洗好了，放回", inWash: "🧺 待洗中", wornTag: "本轮已穿",
     warmth: "保暖", waterproof: "防水", del: "删除", delQ: "删除这件衣服？", namePh: "名字（可选）",
     cats: { outer: "外套", top: "上衣", dress: "连衣裙", bottom: "下装", legs: "袜子/打底", shoes: "鞋", acc: "配饰" },
-    roles: { outer: "外套", mid: "中层", top: "上衣", dress: "连衣裙", base: "内搭" },
+    roles: { outer: "外套", mid: "外层", top: "上衣", dress: "连衣裙", base: "内搭" },
     styles: { cute: "可爱", sport: "运动", formal: "正式", casual: "日常" },
     warm: ["", "1 很薄", "2 薄", "3 中等", "4 厚", "5 很厚"],
     none: c => "没有" + c,
@@ -147,7 +147,7 @@ const T = {
     wash: "To wash", unwash: "Washed, put back", inWash: "🧺 In the wash", wornTag: "Worn this round",
     warmth: "Warmth", waterproof: "Waterproof", del: "Delete", delQ: "Delete this item?", namePh: "Name (optional)",
     cats: { outer: "coat", top: "top", dress: "dress", bottom: "bottoms", legs: "tights", shoes: "shoes", acc: "accessories" },
-    roles: { outer: "Coat", mid: "Mid", top: "Top", dress: "Dress", base: "Under" },
+    roles: { outer: "Coat", mid: "Over", top: "Top", dress: "Dress", base: "Under" },
     styles: { cute: "cute", sport: "sporty", formal: "smart", casual: "casual" },
     warm: ["", "1 very light", "2 light", "3 medium", "4 warm", "5 very warm"],
     none: c => "No " + c,
@@ -432,8 +432,8 @@ function recommend() {
   const wet = weather.rain >= 40 || ctx.rain;
   // a temperature typed in the occasion box is the temperature you'll be in, so it decides the coat too
   const tCoat = ctx.tempGiven ? tIn : tOut;
-  let outerT = ctx.home ? null : outerWarmth(tCoat);
-  if (outerT == null && wet && !ctx.home) outerT = 1;
+  // coats and shoes aren't shown (only two of each); the weather still says whether a coat is needed, for the tips
+  const needCoat = !ctx.home && (outerWarmth(tCoat) != null || wet);
   const tops = topRange(tIn);
   // sport bottoms (leggings, joggers) are fine across the range; otherwise legs follow the bottom range
   const bottoms = style === "sport" ? [1, 3] : bottomRange(tIn);
@@ -449,23 +449,17 @@ function recommend() {
   look.acc = !ctx.home && style !== "sport" && accCold
     ? ["hat", "scarf", "gloves"].map(k => choose(poolOf(i => i.cat === "acc" && (i.kind || "scarf") === k), () => 0, false)).filter(Boolean)
     : [];
-  // cute outfits prefer a cute coat when one is warm enough
-  look.outer = outerT != null ? pick("outer", outerT, wet, null,
-    style === "cute" ? i => hasStyle(i, "cute") && Math.abs(i.warmth - outerT) <= 1 : null) : null;
   look.top = dressDay ? pick("dress", bottoms, false, style) : pick("top", tops, false, style);
-  // bottoms share a style with the top and never add a second pattern; shoes match the top/dress and the bottoms
+  // bottoms share a style with the top and never add a second pattern
   look.bottom = dressDay ? null : pick("bottom", bottoms, false, style, i => goesWith(look.top, i));
-  look.shoes = pick("shoes", style === "cute" || style === "formal" ? 2 : 3, wet, style,
-                    i => goesWith(look.top, i) && goesWith(look.bottom, i));
   // tights only go under skirts and dresses, not trousers
   const skirt = dressDay || /裙|skirt/i.test((look.bottom?.name || "") + (look.bottom?.name_en || ""));
   // tights are a styling choice, not a default: only in cute outfits with a skirt/dress, about half the time
   look.legs = skirt && style === "cute" && tOut < 15 && !ctx.home && rand(2) === 0 ? pick("legs", 3) : null;
 
-  // layering, never with a dress: a knit/hoodie under the puffer when it's freezing, and a T-shirt under a
-  // sweatshirt when the inside layers need warmth. Only items tagged layer "base" (tees) go under a sweatshirt;
-  // long-sleeves are loose like the sweatshirts, so they're never paired.
-  look.mid = !dressDay && tOut < 0 && look.outer?.warmth >= 4 ? pickLayer("mid", [look.outer], null) : null;
+  // layering, never with a dress: on cooler days, about half the time, a zip knit/hoodie over the top; and a
+  // T-shirt under a sweatshirt when it's cold. Only T-shirts go under a sweatshirt (long-sleeves are loose too).
+  look.mid = !dressDay && !ctx.home && tCoat < 12 && rand(2) === 0 ? pickLayer("mid", [], null, i => goesWith(look.top, i)) : null;
   const t0 = look.top;
   const sweatCold = !dressDay && t0 && t0.warmth >= 3 && tIn < 6;
   look.base = sweatCold ? pickLayer("base", [t0], null, i => !(i.pattern && (t0.pattern || look.bottom?.pattern))) : null;
@@ -477,7 +471,6 @@ function recommend() {
   const layered = !!(look.mid || look.base);
   const R = L().roles, C = L().cats;
   const cells = [
-    look.outer && slot(look.outer, "outer", layered && R.outer, C.outer),
     look.mid && slot(look.mid, "mid", R.mid, C.outer),
     slot(look.top, "top", layered && (dressDay ? R.dress : R.top), dressDay ? C.dress : C.top),
     look.base && slot(look.base, "base", R.base, C.top)
@@ -485,7 +478,7 @@ function recommend() {
   fig.innerHTML = (look.acc.length ? `<div class="accs">${look.acc.map(a => slot(a, "acc", "", C.acc)).join("")}</div>` : "") +
     `<div class="upper">${cells.join("")}</div>` +
     (dressDay ? "" : slot(look.bottom, "bottom", "", C.bottom)) +
-    (look.legs ? slot(look.legs, "legs", "", C.legs) : "") + slot(look.shoes, "shoes", "", C.shoes);
+    (look.legs ? slot(look.legs, "legs", "", C.legs) : "");
   lastLook = Object.values(look).flat().filter(Boolean);
 
   // what the occasion box understood
@@ -498,12 +491,12 @@ function recommend() {
   } else info.textContent = "";
 
   const P = L().tips, tips = [];
-  if (ctx.goout) tips.push(P.goout(!!look.outer));
+  if (ctx.goout) tips.push(P.goout(needCoat));
   else if (ctx.home) tips.push(P.home);
-  else if (ctx.inTemp != null) tips.push(P.inside(ctx.inTemp, !!look.outer));
+  else if (ctx.inTemp != null) tips.push(P.inside(ctx.inTemp, needCoat));
   if (ctx.outdoor) tips.push(P.outdoor);
   if (layered) tips.push(P.layer + [look.mid, look.base].filter(Boolean).map(nm).join(" + ") + (lang === "en" ? "." : "。"));
-  if (ctx.tempGiven && !look.outer && tOut < 12) tips.push(P.outside(Math.round(tAvg)));
+  if (ctx.tempGiven && !needCoat && tOut < 12) tips.push(P.outside(Math.round(tAvg)));
   if (!items.length) tips.push(P.empty);
   tips.push(P.avg(Math.round(tAvg)));
   if (look.acc.length) tips.push(P.cold);
