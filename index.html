@@ -5,51 +5,56 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>杜伦穿搭 · Durham What to Wear</title>
 <style>
-  :root { --bg:#f6f5f2; --card:#fff; --ink:#222; --muted:#777; --line:#e3e1dc; --accent:#2f6f5e; }
+  :root { --bg:#fbf6f4; --card:#fff; --ink:#3a2f33; --muted:#8a7a80; --line:#efe2e2; --accent:#d4708f; --soft:#fdeef2; }
   @media (prefers-color-scheme: dark) {
-    :root { --bg:#17181a; --card:#222427; --ink:#eee; --muted:#9a9a9a; --line:#33363a; --accent:#6cc3a8; }
+    :root { --bg:#1b1719; --card:#262023; --ink:#f1e6ea; --muted:#a8979d; --line:#3a3034; --accent:#f39bb6; --soft:#33262b; }
   }
   * { box-sizing: border-box; }
   body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.5 -apple-system, "PingFang SC", system-ui, sans-serif; }
   main { max-width: 760px; margin: 0 auto; padding: 16px; }
   h1 { font-size: 22px; margin: 4px 0 12px; }
   h2 { font-size: 16px; margin: 0 0 10px; }
-  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px; margin-bottom:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px; margin-bottom:14px; }
   .muted { color:var(--muted); font-size:13px; }
   button, select, input { font: inherit; }
-  button { background:var(--accent); color:#fff; border:0; border-radius:8px; padding:8px 14px; cursor:pointer; }
+  button { background:var(--accent); color:#fff; border:0; border-radius:999px; padding:8px 14px; cursor:pointer; }
   button.ghost { background:transparent; color:var(--accent); border:1px solid var(--accent); }
   button.ghost.on { background:var(--accent); color:#fff; }
   .row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
   #weather b { font-size: 26px; }
-  /* occasion box */
   .occ { display:flex; gap:6px; margin-top:10px; }
-  .occ input { flex:1; min-width:0; padding:8px 10px; border:1px solid var(--line); border-radius:8px; background:var(--bg); color:var(--ink); }
+  .occ input { flex:1; min-width:0; padding:8px 12px; border:1px solid var(--line); border-radius:999px; background:var(--bg); color:var(--ink); }
   .chips { margin-top:6px; gap:6px; }
-  .chips button { padding:3px 10px; font-size:12px; border-radius:999px; background:var(--bg); color:var(--ink); border:1px solid var(--line); }
+  .chips button { padding:3px 10px; font-size:12px; background:var(--bg); color:var(--ink); border:1px solid var(--line); }
   #occInfo { margin-top:6px; }
-  /* head-to-toe outfit: accessories, layers (coat · mid · top · base), bottoms, legwear, shoes */
+  .lookname { text-align:center; margin:12px 0 0; font-size:18px; font-weight:600; }
+  .lookname small { display:block; font-size:12px; font-weight:400; color:var(--muted); }
+  /* head-to-toe outfit */
   .figure { margin: 10px auto 0; width: min(520px, 100%); display:grid; gap:6px; }
-  /* every upper-body layer side by side in one row, outermost on the left */
   .upper { display:flex; gap:6px; justify-content:center; }
   .upper .slot { flex:1 1 0; max-width:170px; height:170px; }
-  .slot { background:var(--bg); border:1px dashed var(--line); border-radius:10px; min-height:90px;
+  .slot { background:var(--bg); border:1px dashed var(--line); border-radius:12px; min-height:90px;
           display:flex; align-items:center; justify-content:center; overflow:hidden; position:relative; }
   .slot img { position:absolute; inset:0; width:100%; height:100%; object-fit:contain; display:block; }
   .slot span { position:absolute; bottom:2px; left:6px; right:6px; font-size:11px; color:var(--muted); background:var(--card); padding:0 4px; border-radius:4px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
   .slot .role { position:absolute; top:4px; left:4px; font-size:10px; font-weight:600; color:#fff; background:var(--accent); padding:0 5px; border-radius:4px; }
-  .accs { display:flex; gap:6px; justify-content:center; }
-  .slot.acc { height:80px; min-height:0; flex:0 1 110px; }
+  .smalls { display:flex; gap:6px; justify-content:center; flex-wrap:wrap; }
+  .slot.acc, .slot.shoes { height:80px; min-height:0; flex:0 1 120px; }
   .slot.bottom { height:180px; width:min(220px, 70%); justify-self:center; }
   .slot.legs { height:110px; width:min(150px, 50%); justify-self:center; }
-  .slot.shoes { height:80px; min-height:0; width:min(190px, 60%); justify-self:center; }
+  .slot.want { background:var(--soft); border-color:var(--accent); }
+  .slot.want em { font-style:normal; font-size:12px; color:var(--accent); text-align:center; padding:0 8px 14px; }
   .tag { font-size:11px; color:var(--muted); }
   #tips { margin-top:10px; }
+  .wish { display:grid; gap:8px; margin:8px 0 0; padding:0; list-style:none; }
+  .wish li { background:var(--soft); border-radius:10px; padding:8px 10px; }
+  .wish b { display:block; }
   .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(140px,1fr)); gap:10px; }
-  .item { border:1px solid var(--line); border-radius:10px; overflow:hidden; background:var(--bg); }
+  .item { border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--bg); }
   .item img { width:100%; aspect-ratio:1; object-fit:cover; display:block; }
   .item .meta { padding:6px; font-size:12px; display:grid; gap:4px; }
   .item select, .item input[type=text] { width:100%; padding:3px; border:1px solid var(--line); border-radius:6px; background:var(--card); color:var(--ink); }
+  .item .stys { display:flex; flex-wrap:wrap; gap:2px 8px; }
   .item .del { background:transparent; color:#c44; padding:0; font-size:12px; text-align:left; }
   .item.off img { opacity:.35; filter: grayscale(1); }
   .item .wash { padding:3px 6px; font-size:12px; }
@@ -57,7 +62,6 @@
   .item:not(.off) .wash { background:transparent; color:var(--accent); border:1px solid var(--accent); }
   .badge { font-size:11px; color:var(--accent); }
   #wearMsg { margin-left:8px; }
-  label.up { display:inline-block; }
   label.up input { display:none; }
 </style>
 </head>
@@ -76,8 +80,11 @@
       <button class="ghost" id="shuffle" data-t="shuffle"></button>
     </div>
     <div class="row mode" style="margin-top:8px">
+      <button class="ghost" data-mode="sweet" data-t="sweet"></button>
+      <button class="ghost" data-mode="creative" data-t="creative"></button>
       <button class="ghost" data-mode="daily" data-t="daily"></button>
       <button class="ghost" data-mode="goout" data-t="goout"></button>
+      <button class="ghost" id="heated" data-t="heated"></button>
     </div>
     <form class="occ" id="occForm">
       <input id="occ" type="text" autocomplete="off">
@@ -85,12 +92,19 @@
     </form>
     <div class="row chips" id="examples"></div>
     <div id="occInfo" class="muted"></div>
+    <div id="lookName" class="lookname"></div>
     <div class="figure" id="figure"></div>
     <div class="row" style="justify-content:center; margin-top:10px">
       <button id="wear" data-t="wear"></button>
       <button class="ghost" id="nope" data-t="nope"></button><span id="wearMsg" class="muted"></span>
     </div>
     <div id="tips" class="muted"></div>
+  </section>
+
+  <section class="card" id="wishCard">
+    <h2 data-t="wishTitle"></h2>
+    <p class="muted" data-t="wishNote"></p>
+    <ul class="wish" id="wish"></ul>
   </section>
 
   <section class="card">
@@ -107,76 +121,82 @@
 // ---------- text in both languages ----------
 const T = {
   zh: {
-    title: "杜伦今天穿什么", rec: "今日推荐", shuffle: "换一套", daily: "日常", goout: "Go out ✨",
+    title: "杜伦今天穿什么", rec: "今日穿搭", shuffle: "换一套", sweet: "日系甜妹", creative: "创意叠穿", creativeTag: "随机创意叠穿", daily: "日常", goout: "Go out", heated: "室内有暖气",
     occPh: "穿去哪？比如：周六约会，室内大概 20 度", occGo: "推荐",
-    examples: ["约会 室内20度", "去健身房", "上课", "面试", "圣诞市场 户外", "在家"],
-    wear: "今天就穿这套 ✓", nope: "不喜欢这套 👎", noped: "记住了，这几件不会再这样配。", worn: "已记下 ✓", reset: c => ` ${c}全部穿过一轮，重新开始。`, sep: "、",
-    wardrobe: "我的衣服库", add: "+ 添加照片",
-    note: "仓库里的衣服来自 GitHub 的 clothes.json（公开）。这里新加的照片只存在这个浏览器里。",
+    examples: ["约会 室内20度", "上课", "图书馆", "去健身房", "面试", "圣诞市场 户外", "在家"],
+    wear: "今天就穿这套", nope: "不喜欢这套", noped: "记住了，这几件不会再这样配。", worn: "已记下", reset: c => ` ${c}全部穿过一轮，重新开始。`, sep: "、",
+    wardrobe: "我的衣服库", add: "+ 添加新衣服",
+    note: "仓库里的衣服来自 clothes.json。这里上传的照片只存在这个浏览器里；把照片发给 Claude 就能正式加进衣服库和甜妹搭配。没有照片的衣服先用色块显示。",
     count: (n, off) => `(${n} 件${off ? `，${off} 件待洗` : ""})`,
-    wash: "待洗", unwash: "洗好了，放回", inWash: "🧺 待洗中", wornTag: "本轮已穿",
-    warmth: "保暖", waterproof: "防水", del: "删除", delQ: "删除这件衣服？", namePh: "名字（可选）",
+    wash: "待洗", unwash: "洗好了，放回", inWash: "待洗中", wornTag: "本轮已穿",
+    warmth: "保暖", waterproof: "防水", pattern: "有花纹", del: "删除", delQ: "删除这件衣服？", namePh: "名字（可选）",
     cats: { outer: "外套", top: "上衣", dress: "连衣裙", bottom: "下装", legs: "袜子/打底", shoes: "鞋", acc: "配饰" },
     roles: { outer: "外套", mid: "外层", top: "上衣", dress: "连衣裙", base: "内搭" },
-    styles: { cute: "可爱", sport: "运动", formal: "正式", casual: "日常" },
+    styles: { sweet: "甜美", cute: "可爱", sport: "运动", formal: "正式", casual: "日常" },
     warm: ["", "1 很薄", "2 薄", "3 中等", "4 厚", "5 很厚"],
-    none: c => "没有" + c,
+    none: c => "没有" + c, want: "想添置：", designed: "Claude 设计", auto: "自动搭配",
     loading: "正在获取杜伦天气…", wxFail: "天气获取失败，先按 8°C 推荐。",
     wx: w => `<div><b>${w.now}°C</b> <span class="muted">体感 ${w.feelNow}°C · 风 ${w.wind} km/h</span></div>
               <div class="muted">白天体感 ${w.feelMin}~${w.feelMax}°C · 降水概率 ${w.rain}%</div>`,
     heard: "识别到：", notHeard: "没认出场合，先按日常推荐。可以写：约会、健身、上课、面试、户外、室内 20 度…",
-    tags: { cute: "出去玩/约会", sport: "运动", formal: "正式场合", casual: "日常舒服", home: "在家",
+    tags: { sweet: "日系甜美", cute: "出去玩/约会", sport: "运动", formal: "正式场合", casual: "日常舒服", home: "在家",
             outdoor: "户外久待", rain: "下雨", warmer: "怕冷", indoor: t => `室内 ${t}°C` },
+    wishTitle: "萌妹衣橱还缺什么", wishNote: "按现在的衣服库挑的。买了之后拍照发给 Claude，就会加进搭配里。",
     tips: {
       goout: o => "Go out：里面按室内 15–22°C 搭配，外面" + (o ? "穿上外套。" : "不用外套。"),
+      heated: o => "室内有暖气：里面按 21°C 穿薄一点" + (o ? "，出门套外套，进门就脱。" : "。"),
       inside: (t, o) => `里面按室内 ${t}°C 搭配` + (o ? "，路上穿外套。" : "。"),
       outdoor: "户外待得久，外套按更冷来选。", home: "在家不用外套。",
       layer: "叠穿：", outside: t => `外面现在体感约 ${t}°C，路上冷的话带件外套。`, empty: "先在下面上传你的衣服照片。",
       avg: t => `白天平均体感约 ${t}°C。`, cold: "很冷，记得围巾手套。",
-      rain: r => `降水概率 ${r}%，穿防水外套/鞋或带伞。`, swing: "早晚温差大，选能脱的外套。"
+      rain: r => `降水概率 ${r}%，穿防水外套/鞋或带伞。`, swing: "早晚温差大，选能脱的外套。",
+      coat: c => `外面冷，出门加上${c}。`, sweetAuto: "甜妹小技巧：白色短袜 + 玛丽珍鞋，头发扎双马尾或丸子头更减龄。"
     }
   },
   en: {
-    title: "Durham: what to wear today", rec: "Today's outfit", shuffle: "Shuffle", daily: "Everyday", goout: "Go out ✨",
+    title: "Durham: what to wear today", rec: "Today's outfit", shuffle: "Shuffle", sweet: "Japanese sweet", creative: "Creative layers", creativeTag: "Random creative layering", daily: "Everyday", goout: "Go out", heated: "Heated indoors",
     occPh: "Where are you going? e.g. Saturday date, about 20°C inside", occGo: "Suggest",
-    examples: ["date, 20°C inside", "gym", "lecture", "interview", "Christmas market, outdoors", "staying in"],
-    wear: "Wearing this today ✓", nope: "Not this one 👎", noped: "Got it, these won't be paired again.", worn: "Saved ✓", reset: c => ` Every ${c} has been worn once, starting a new round.`, sep: ", ",
-    wardrobe: "My wardrobe", add: "+ Add photos",
-    note: "Clothes from the repo come from clothes.json on GitHub (public). Photos you add here stay in this browser only.",
+    examples: ["date, 20°C inside", "lecture", "library", "gym", "interview", "Christmas market, outdoors", "staying in"],
+    wear: "Wearing this today", nope: "Not this one", noped: "Got it, these won't be paired again.", worn: "Saved", reset: c => ` Every ${c} has been worn once, starting a new round.`, sep: ", ",
+    wardrobe: "My wardrobe", add: "+ Add new clothes",
+    note: "Repo clothes come from clothes.json. Photos you add here stay in this browser; send them to Claude to add them to the wardrobe and the sweet looks properly. Pieces without a photo show as a colour tile.",
     count: (n, off) => `(${n} items${off ? `, ${off} in the wash` : ""})`,
-    wash: "To wash", unwash: "Washed, put back", inWash: "🧺 In the wash", wornTag: "Worn this round",
-    warmth: "Warmth", waterproof: "Waterproof", del: "Delete", delQ: "Delete this item?", namePh: "Name (optional)",
-    cats: { outer: "coat", top: "top", dress: "dress", bottom: "bottoms", legs: "tights", shoes: "shoes", acc: "accessories" },
+    wash: "To wash", unwash: "Washed, put back", inWash: "In the wash", wornTag: "Worn this round",
+    warmth: "Warmth", waterproof: "Waterproof", pattern: "Patterned", del: "Delete", delQ: "Delete this item?", namePh: "Name (optional)",
+    cats: { outer: "coat", top: "top", dress: "dress", bottom: "bottoms", legs: "socks/tights", shoes: "shoes", acc: "accessories" },
     roles: { outer: "Coat", mid: "Over", top: "Top", dress: "Dress", base: "Under" },
-    styles: { cute: "cute", sport: "sporty", formal: "smart", casual: "casual" },
+    styles: { sweet: "sweet", cute: "cute", sport: "sporty", formal: "smart", casual: "casual" },
     warm: ["", "1 very light", "2 light", "3 medium", "4 warm", "5 very warm"],
-    none: c => "No " + c,
+    none: c => "No " + c, want: "Wishlist: ", designed: "Designed by Claude", auto: "Auto-matched",
     loading: "Getting Durham weather…", wxFail: "Couldn't get the weather; using 8°C for now.",
     wx: w => `<div><b>${w.now}°C</b> <span class="muted">feels ${w.feelNow}°C · wind ${w.wind} km/h</span></div>
               <div class="muted">Daytime feels ${w.feelMin}–${w.feelMax}°C · rain ${w.rain}%</div>`,
     heard: "Picked up: ", notHeard: "Didn't recognise the occasion, so this is an everyday outfit. Try: date, gym, lecture, interview, outdoors, 20°C inside…",
-    tags: { cute: "going out / date", sport: "sport", formal: "smart occasion", casual: "comfy everyday", home: "staying in",
+    tags: { sweet: "Japanese sweet", cute: "going out / date", sport: "sport", formal: "smart occasion", casual: "comfy everyday", home: "staying in",
             outdoor: "outdoors for a while", rain: "rain", warmer: "feel the cold", indoor: t => `${t}°C inside` },
+    wishTitle: "What the sweet wardrobe still needs", wishNote: "Picked for the wardrobe you have now. Once you buy one, send Claude a photo and it goes into the looks.",
     tips: {
       goout: o => "Go out: dressed for a 15–22°C venue" + (o ? "; wear the coat outside." : "; no coat needed."),
+      heated: o => "Heated indoors: dressed light for about 21°C" + (o ? "; coat on for the journey, off once you're in." : "."),
       inside: (t, o) => `Dressed for ${t}°C inside` + (o ? "; wear the coat on the way." : "."),
       outdoor: "Outdoors for a while, so the coat is picked for colder weather.", home: "Staying in, so no coat.",
       layer: "Layered: ", outside: t => `It feels about ${t}°C outside, so take a coat for the journey if needed.`, empty: "Add photos of your clothes below to start.",
       avg: t => `Average daytime feels-like about ${t}°C.`, cold: "Very cold: scarf and gloves.",
-      rain: r => `${r}% chance of rain: waterproof coat/shoes or an umbrella.`, swing: "Big temperature swing today: pick a coat you can take off."
+      rain: r => `${r}% chance of rain: waterproof coat/shoes or an umbrella.`, swing: "Big temperature swing today: pick a coat you can take off.",
+      coat: c => `It's cold out: add the ${c} for the journey.`, sweetAuto: "Sweet tip: white socks with Mary Janes, and twin tails or a bun for a younger look."
     }
   }
 };
 let lang = "zh";
 try { lang = localStorage.getItem("lang") === "en" ? "en" : "zh"; } catch {}
-// ?lang=en or ?lang=zh in the link picks the language directly
 const qLang = new URLSearchParams(location.search).get("lang");
 if (qLang === "en" || qLang === "zh") lang = qLang;
 const L = () => T[lang];
-const nm = it => (lang === "en" ? it.name_en || it.name : it.name || it.name_en) || L().cats[it.cat];
+const tr = (o, k) => lang === "en" ? o[k + "_en"] || o[k] : o[k] || o[k + "_en"];
+const nm = it => tr(it, "name") || L().cats[it.cat];
 const hasStyle = (it, s) => (it.styles || []).includes(s);
 
-let items = [], weather = null, seed = 0;
+let items = [], weather = null, seed = 0, looks = [], wishlist = [];
 
 // ---------- storage (IndexedDB, falls back to memory) ----------
 let db = null;
@@ -198,27 +218,27 @@ function loadAll() {
     catch { res([]); }
   });
 }
+function esc(s) { return String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
 // colored tile for catalog items that have no photo yet
 function swatch(color, name) {
   const light = /^#?(f|e|d)/i.test(color.replace("#", ""));
   const lines = name.match(/.{1,6}/g) || [""];
   const text = lines.slice(0, 3).map((l, i) => `<tspan x="100" dy="${i ? 30 : 0}">${esc(l)}</tspan>`).join("");
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" rx="18" fill="${color}"/>` +
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" rx="18" fill="${color}" stroke="#ddd"/>` +
     `<text x="100" y="${100 - (Math.min(lines.length, 3) - 1) * 15}" text-anchor="middle" dominant-baseline="middle" font-size="24" font-family="sans-serif" fill="${light ? "#333" : "#fff"}">${text}</text></svg>`;
   return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
 }
+async function getJSON(f, fallback) {
+  try { const r = await fetch(f, { cache: "no-cache" }); return r.ok ? await r.json() : fallback; } catch { return fallback; }
+}
 async function loadRepo() {
-  try {
-    const r = await fetch("clothes.json", { cache: "no-cache" });
-    if (!r.ok) return [];
-    return (await r.json()).map(c => ({ ...c, id: "repo:" + (c.file || c.name),
-      img: c.file ? "photos/" + c.file : swatch(c.color || "#999", c.name || ""), repo: true }));
-  } catch { return []; }
+  return (await getJSON("clothes.json", [])).map(c => ({ ...c, id: "repo:" + (c.key || c.file || c.name),
+    img: c.file ? "photos/" + c.file : swatch(c.color || "#999", c.name || ""), repo: true }));
 }
 function save(it) { if (it.repo) return; try { db && tx("readwrite").put(it); } catch {} }
 function remove(id) { try { db && tx("readwrite").delete(id); } catch {} }
 
-// ---------- photo upload (downscaled to keep storage small) ----------
+// ---------- adding new clothes (photo downscaled to keep storage small) ----------
 function shrink(file) {
   return new Promise(res => {
     const img = new Image();
@@ -236,14 +256,12 @@ function shrink(file) {
 document.getElementById("file").onchange = async e => {
   for (const f of e.target.files) {
     const it = { id: Date.now() + Math.random().toString(36).slice(2), img: await shrink(f),
-                 cat: "top", warmth: 3, waterproof: false, name: "" };
-    items.push(it); save(it);
+                 cat: "top", warmth: 2, waterproof: false, styles: ["sweet", "cute"], pattern: false, name: "" };
+    items.unshift(it); save(it);
   }
   e.target.value = "";
   renderItems(); recommend();
 };
-
-function esc(s) { return String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
 
 // ---------- laundry + wear rotation (kept in this browser) ----------
 function loadSet(k) { try { return new Set(JSON.parse(localStorage.getItem(k) || "[]")); } catch { return new Set(); } }
@@ -265,7 +283,6 @@ function renderItems() {
   document.getElementById("count").textContent = L().count(items.length, off);
   const box = document.getElementById("items");
   box.innerHTML = "";
-  // clothes in the wash go to the end of the list
   const sorted = [...items].sort((a, b) => laundry.has(a.id) - laundry.has(b.id));
   for (const it of sorted) {
     const d = document.createElement("div");
@@ -279,11 +296,14 @@ function renderItems() {
       washButton(d, it);
       box.appendChild(d); continue;
     }
+    const st = it.styles || [];
     d.innerHTML = `<img src="${it.img}" alt="">
       <div class="meta">
         <input type="text" placeholder="${L().namePh}" value="${esc(it.name || "")}">
         <select class="cat">${Object.entries(L().cats).map(([k, v]) => `<option value="${k}" ${k === it.cat ? "selected" : ""}>${v}</option>`).join("")}</select>
         <select class="warm">${[1,2,3,4,5].map(w => `<option value="${w}" ${w == it.warmth ? "selected" : ""}>${L().warmth} ${L().warm[w]}</option>`).join("")}</select>
+        <div class="stys">${Object.entries(L().styles).map(([k, v]) => `<label><input type="checkbox" value="${k}" ${st.includes(k) ? "checked" : ""}> ${v}</label>`).join("")}</div>
+        <label><input type="checkbox" class="pat" ${it.pattern ? "checked" : ""}> ${L().pattern}</label>
         <label><input type="checkbox" class="wp" ${it.waterproof ? "checked" : ""}> ${L().waterproof}</label>
         <button class="del">${L().del}</button>
       </div>`;
@@ -291,6 +311,10 @@ function renderItems() {
     d.querySelector("input[type=text]").onchange = e => { it.name = e.target.value; upd(); };
     d.querySelector(".cat").onchange = e => { it.cat = e.target.value; upd(); };
     d.querySelector(".warm").onchange = e => { it.warmth = +e.target.value; upd(); };
+    d.querySelectorAll(".stys input").forEach(c => c.onchange = () => {
+      it.styles = [...d.querySelectorAll(".stys input:checked")].map(x => x.value); upd();
+    });
+    d.querySelector(".pat").onchange = e => { it.pattern = e.target.checked; upd(); };
     d.querySelector(".wp").onchange = e => { it.waterproof = e.target.checked; upd(); };
     d.querySelector(".del").onclick = () => {
       if (!confirm(L().delQ)) return;
@@ -300,6 +324,11 @@ function renderItems() {
     washButton(d, it);
     box.appendChild(d);
   }
+}
+function renderWish() {
+  document.getElementById("wish").innerHTML = wishlist.map(w =>
+    `<li><b>${esc(tr(w, "name"))}</b><span class="muted">${esc(tr(w, "why"))}</span></li>`).join("");
+  document.getElementById("wishCard").style.display = wishlist.length ? "" : "none";
 }
 
 // ---------- Durham weather (Open-Meteo, no key) ----------
@@ -332,6 +361,7 @@ async function getWeather() {
 
 // ---------- occasion text → context (keyword rules, English + Chinese) ----------
 const RULES = [
+  { tag: "sweet", set: { style: "sweet" }, re: /甜|萌|日系|清纯|减龄|学院|少女|kawaii|sweet|girly|japanese/i },
   { tag: "cute", set: { style: "cute" }, re: /约会|date|派对|party|酒吧|\bbars?\b|\bpub|club|蹦迪|聚会|晚餐|晚饭|dinner|brunch|拍照|photo|逛街|shopping|咖啡|caf[eé]|night out|go(ing)? out|演唱会|concert|gig|可爱|好看|漂亮|cute|pretty/i },
   { tag: "sport", set: { style: "sport" }, re: /健身|gym|跑步|\brun(ning)?\b|瑜伽|yoga|普拉提|pilates|运动|sport|workout|exercise|徒步|hik(e|ing)|爬山|骑车|cycling|网球|tennis|羽毛球|badminton/i },
   { tag: "formal", set: { style: "formal" }, re: /面试|interview|presentation|答辩|viva|开会|meeting|正式|formal|smart|conference|会议|seminar|ceremony|典礼|毕业|graduation|见家长|parents|church|教堂|office|上班|work\b/i },
@@ -340,12 +370,15 @@ const RULES = [
   { tag: "outdoor", set: { outdoor: true }, re: /户外|outdoors?|outside|走路|walk|散步|看球|football|match|市场|market|排队|queue|烟花|fireworks|野餐|picnic/i },
   { tag: "rain", set: { rain: true }, re: /雨|rain/i },
   { tag: "warmer", set: { warmer: true }, re: /怕冷|保暖|暖和|feel the cold|get cold|warm(er)?\b/i },
-  { tag: null, set: { indoor: true }, re: /室内|indoors?|inside|餐厅|restaurant|电影|cinema|movie|商场|mall|museum|博物馆/i }
+  { tag: null, set: { indoor: true }, re: /室内|暖气|indoors?|inside|heated|heating|餐厅|restaurant|电影|cinema|movie|商场|mall|museum|博物馆/i }
 ];
 function parseOccasion(text) {
   const c = { style: null, inTemp: null, outdoor: false, rain: false, home: false, warmer: false, indoor: false, tags: [] };
-  for (const r of RULES) if (r.re.test(text)) { Object.assign(c, r.set); if (r.tag && !c.tags.includes(r.tag)) c.tags.push(r.tag); }
-  // a number with a degree marker is read as the indoor temperature, e.g. "20度", "20°C", "20 degrees"
+  for (const r of RULES) if (r.re.test(text)) {
+    // the first style mentioned wins (e.g. "日系 约会" stays sweet)
+    const s = c.style; Object.assign(c, r.set); if (s && r.set.style && !r.set.home) c.style = s;
+    if (r.tag && !c.tags.includes(r.tag)) c.tags.push(r.tag);
+  }
   const m = text.match(/(-?\d{1,2})\s*(?:度|°\s*c?|℃|c\b|degrees?|deg\b)/i);
   if (m) { c.inTemp = +m[1]; c.tempGiven = true; }
   else if (c.indoor && c.inTemp == null) c.inTemp = 20;
@@ -353,8 +386,7 @@ function parseOccasion(text) {
   return c;
 }
 
-// ---------- rule-based recommendation ----------
-// `seed` counts shuffles; `rs` is the picker's own RNG state, re-derived from it on every recommend()
+// ---------- picking ----------
 let rs = 0;
 function rand(n) {
   rs = (rs + 0x6D2B79F5) | 0;
@@ -362,22 +394,22 @@ function rand(n) {
   x ^= x + Math.imul(x ^ (x >>> 7), 61 | x);
   return Math.floor((((x ^ (x >>> 14)) >>> 0) / 4294967296) * n);
 }
-let mode = "daily", occText = "";
-try { mode = localStorage.getItem("mode") === "goout" ? "goout" : "daily"; } catch {}
+let mode = "sweet", occText = "", heated = false;
+try { const m = localStorage.getItem("mode"); if (["sweet", "creative", "daily", "goout"].includes(m)) mode = m; heated = localStorage.getItem("heated") === "1"; } catch {}
 
 function currentCtx() {
-  if (occText.trim()) return { ...parseOccasion(occText), fromText: true };
-  if (mode === "goout") return { style: "cute", inTemp: 18.5, goout: true, tags: [] };
-  return { style: null, inTemp: null, tags: [] };
+  let c;
+  if (occText.trim()) c = { ...parseOccasion(occText), fromText: true };
+  else if (mode === "goout") c = { style: "cute", inTemp: 18.5, goout: true, tags: [] };
+  else c = { style: mode === "sweet" ? "sweet" : null, inTemp: null, tags: [] };
+  // heated indoors: the layers are for ~21°C inside; the coat is still for the weather outside
+  if (heated && !c.home && !c.tempGiven && !c.goout) { c.inTemp = 21; c.heated = true; }
+  return c;
 }
-// warmth level (1–5) wanted for the coat and for the layers underneath, at a feels-like temperature
 const outerWarmth = t => t < 3 ? 5 : t < 6 ? 4 : t < 12 ? 3 : t < 17 ? 2 : null;
-// The weather mostly decides the coat. Under a coat, anything goes (a thin top under a down coat is fine),
-// so tops and bottoms take any warmth; only on warm days are the warm pieces left out.
 const topRange    = t => t < 20 ? [1, 4] : [1, 2];
 const bottomRange = t => t < 20 ? [1, 4] : [1, 2];
 
-// candidates of a category, not in the wash; a style narrows the pool only when the wardrobe has that style
 function poolOf(filter, style) {
   let pool = items.filter(i => filter(i) && !laundry.has(i.id));
   if (style && pool.some(i => hasStyle(i, style))) pool = pool.filter(i => hasStyle(i, style));
@@ -386,40 +418,159 @@ function poolOf(filter, style) {
 function choose(pool, score, rotate, tol = 0.5) {
   if (!pool.length) return null;
   const best = Math.min(...pool.map(score));
-  // rotation: pieces not yet worn this cycle go first, as long as they still suit the weather
   const fresh = rotate ? pool.filter(i => !worn.has(i.id) && score(i) <= best) : [];
   let cand = fresh.length ? fresh : pool;
-  // after a shuffle, avoid pieces from the last few outfits so it doesn't show the same look again
   if (rotate) { const r = cand.filter(i => !recentIds.has(i.id) && score(i) <= best); if (r.length) cand = r; }
   const best2 = Math.min(...cand.map(score));
   const close = cand.filter(i => score(i) <= best2 + tol);
   return close[rand(close.length)];
 }
-// `ok` narrows the pool further (style match, pattern clash, disliked pairs) when anything is left after it
 function pick(cat, target, preferWP, style, ok) {
-  // target is a warmth level or a [lo, hi] range (anything inside the range scores 0)
   const [lo, hi] = Array.isArray(target) ? target : [target, target];
   const score = i => (i.warmth < lo ? lo - i.warmth : i.warmth > hi ? i.warmth - hi : 0) + (preferWP && !i.waterproof ? 1.5 : 0);
   let pool = poolOf(i => i.cat === cat, style);
   if (ok) {
-    // keep the matching rules even if that means leaving the requested style; break them only as a last resort
     const f = pool.filter(ok), any = poolOf(i => i.cat === cat).filter(ok);
     if (f.length) pool = f; else if (any.length) pool = any;
   }
-  // coats aren't in the wear rotation, but any coat within one warmth level can come up, so it isn't always the same one
   return choose(pool, score, cat !== "outer", cat === "outer" ? 1 : 0.5);
 }
-// ---------- what goes with what ----------
 const shareStyle = (a, b) => !a || !b || (a.styles || []).some(s => (b.styles || []).includes(s));
 const pairKey = (a, b) => [a.id, b.id].sort().join("|");
-let disliked = loadSet("disliked");   // pairs the 👎 button ruled out
+let disliked = loadSet("disliked");
 const goesWith = (a, b) => !a || !b || (shareStyle(a, b) && !(a.pattern && b.pattern) && !disliked.has(pairKey(a, b)));
-// `layer` may be one role or a list: "mid" (under a puffer), "base" (under a sweatshirt), "dress" (under a dress)
 function pickLayer(role, exclude, style, ok) {
-  // every T-shirt (kind "tee") can go under a sweatshirt
   let pool = poolOf(i => ([].concat(i.layer || []).includes(role) || (role === "base" && i.kind === "tee")) && !exclude.includes(i), style);
-  if (ok) pool = pool.filter(ok);   // layers are optional, so if nothing fits the rules, skip the layer
+  if (ok) pool = pool.filter(ok);
   return choose(pool, () => 0, true);
+}
+const isSkirt = it => !!it && (it.cat === "dress" || /裙|skirt/i.test((it.name || "") + (it.name_en || "")));
+
+// one of Claude's designed looks (looks.json), resolved against the wardrobe; null if a piece is missing or in the wash
+function designedLook(l) {
+  const out = [];
+  for (const e of l.items) {
+    const k = typeof e === "string" ? e : e.file;
+    const it = items.find(i => i.file === k || i.key === k);
+    if (!it || laundry.has(it.id)) return null;
+    out.push({ it, role: typeof e === "string" ? null : e.role });
+  }
+  return out;
+}
+
+// ---------- creative layering: a colour idea + a layering structure, picked at random ----------
+function hsl(hex) {
+  const n = parseInt((hex || "#999").slice(1), 16), r = (n >> 16 & 255) / 255, g = (n >> 8 & 255) / 255, b = (n & 255) / 255;
+  const mx = Math.max(r, g, b), mn = Math.min(r, g, b), l = (mx + mn) / 2, d = mx - mn;
+  if (!d) return { h: 0, s: 0, l };
+  const s = d / (1 - Math.abs(2 * l - 1));
+  let h = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4;
+  return { h: (h * 60 + 360) % 360, s, l };
+}
+const isGrey = it => { const c = hsl(it.color); return c.s < 0.12 || c.l < 0.14; };
+const isLight = it => { const c = hsl(it.color); return c.l > 0.8; };
+// hue family: pink, brown, yellow, green, blue (navy counts as blue)
+function fam(it) {
+  const c = hsl(it.color);
+  if (c.s < 0.12) return "grey";
+  if (c.l > 0.85 && c.s < 0.6) return "cream";
+  const h = c.h;
+  return h >= 330 || h < 15 ? "pink" : h < 45 ? "brown" : h < 70 ? "yellow" : h < 175 ? "green" : h < 270 ? "blue" : "pink";
+}
+const FAM = { zh: { pink: "粉红", brown: "奶咖棕", yellow: "奶黄", green: "抹茶绿", blue: "蓝", grey: "灰", cream: "奶油白" },
+              en: { pink: "pink", brown: "mocha brown", yellow: "butter yellow", green: "matcha green", blue: "blue", grey: "grey", cream: "cream" } };
+// colour ideas: each says whether a piece fits, given the anchor piece
+const PALETTES = [
+  { id: "tonal", w: 3, ok: (a, b) => fam(b) === fam(a) || isLight(b), anchor: it => !["grey", "cream"].includes(fam(it)) },
+  { id: "cream", w: 2, ok: (a, b) => isLight(b), anchor: isLight },
+  { id: "accent", w: 2, ok: (a, b) => isLight(b) || isGrey(b), anchor: it => !["grey", "cream"].includes(fam(it)) },
+  { id: "grey", w: 1, ok: (a, b) => isGrey(b) || isLight(b), anchor: it => fam(it) === "grey" }
+];
+// weighted: grey has the most pieces, so it gets picked least often
+const PAL_BAG = PALETTES.flatMap(p => Array(p.w).fill(p));
+const lay = (it, r) => (it.lay || []).includes(r);
+// layering structures, outermost first; each slot names what can fill it
+const STRUCTS = [
+  { id: "camiShirt", slots: [["over", i => i.cat === "top" && lay(i, "over")], ["under", i => lay(i, "under")], ["bottom", i => i.cat === "bottom"]] },
+  { id: "dressShirt", slots: [["dress", i => i.cat === "dress" && lay(i, "overdress")], ["under", i => lay(i, "under")]] },
+  { id: "knitDress", slots: [["mid", i => lay(i, "knit")], ["dress", i => i.cat === "dress"]] },
+  { id: "knitCollar", slots: [["top", i => lay(i, "knit")], ["under", i => lay(i, "under") && /衬衫|shirt|blouse/i.test(i.name_en + i.name)], ["bottom", i => i.cat === "bottom"]] },
+  { id: "cardiTop", slots: [["mid", i => [].concat(i.layer || []).includes("mid")], ["top", i => i.cat === "top" && !lay(i, "knit")], ["bottom", i => i.cat === "bottom"]] },
+  { id: "triple", slots: [["mid", i => [].concat(i.layer || []).includes("mid")], ["over", i => i.cat === "top" && lay(i, "over")], ["under", i => lay(i, "under")], ["bottom", i => i.cat === "bottom"]] }
+];
+const HOW = {
+  zh: { camiShirt: "吊带 / 背心叠在衬衫外面，袖子和领子露出来。", dressShirt: "衬衫 / T 恤穿在无袖连衣裙里面，日系经典叠穿。",
+        knitDress: "毛衣套在连衣裙外面，下摆露出裙子，像一件新的半裙。", knitCollar: "衬衫穿在毛衣里面，领子和袖口翻出来。",
+        cardiTop: "开衫敞开或拉一半，露出里面的上衣。", triple: "三层叠穿：衬衫 → 吊带 → 开衫，越往外越松。",
+        tonal: f => `同色系：${f}色一身，深浅叠起来更高级。`, cream: "奶油白一身，最清纯。", grey: "灰色系 + 白，温柔的雾感。", accent: f => `一件${f}色做亮点，其他都是白和灰。` },
+  en: { camiShirt: "Cami/vest over a shirt with the sleeves and collar showing.", dressShirt: "Shirt or tee under the sleeveless dress, a classic Japanese layer.",
+        knitDress: "Knit over the dress so the hem peeks out like a new skirt.", knitCollar: "Shirt under the knit with the collar and cuffs flipped out.",
+        cardiTop: "Cardigan open or half-zipped over the top.", triple: "Three layers: shirt, then cami, then cardigan, each looser than the last.",
+        tonal: f => `Tonal: all ${f}, light and dark shades together.`, cream: "All cream: the most innocent look.", grey: "Greys with white: soft and misty.", accent: f => `One ${f} piece as the pop, everything else white and grey.` }
+};
+function creativeLook(ctx) {
+  const style = ctx.style, styles = style === "sweet" ? ["sweet", "cute"] : null;
+  // everything not in the wash, minus pieces that are only sporty; sweet mode keeps to sweet/cute pieces
+  const base = items.filter(i => !laundry.has(i.id) && !hasStyle(i, "sport") &&
+                                 (!styles || styles.some(s => hasStyle(i, s))));
+  for (let tries = 0; tries < 30; tries++) {
+    const st = STRUCTS[rand(STRUCTS.length)], pal = PAL_BAG[rand(PAL_BAG.length)];
+    // the anchor is the first slot's piece; the rest must fit the colour idea and the pattern rule
+    const used = [];
+    let ok = true;
+    for (const [role, can] of st.slots) {
+      let cand = base.filter(i => can(i) && !used.includes(i));
+      if (!used.length && pal.anchor) cand = cand.filter(pal.anchor);
+      if (used.length) cand = cand.filter(i => pal.ok(used[0], i) && !(i.pattern && used.some(u => u.pattern)) &&
+                                                 used.every(u => !disliked.has(pairKey(u, i))));
+      const fresh = cand.filter(i => !recentIds.has(i.id));
+      if (fresh.length) cand = fresh;
+      if (!cand.length) { ok = false; break; }
+      const it = cand[rand(cand.length)]; it._role = role; used.push(it);
+    }
+    if (!ok) continue;
+    // "tonal" only counts if at least two pieces really share a colour family
+    if (pal.id === "tonal" && used.filter(u => fam(u) === fam(used[0])).length < 2) continue;
+    const parts = used.map(it => ({ it, role: it._role === "under" ? "under" : it._role === "mid" ? "mid" : null }));
+    // sweet finish: Mary Janes with skirts and dresses
+    if ((style === "sweet" || style === "cute") && used.some(isSkirt)) {
+      const sh = poolOf(i => i.cat === "shoes" && hasStyle(i, "sweet"))[0]; if (sh) parts.push({ it: sh });
+    }
+    const H = HOW[lang], f = FAM[lang][fam(used[0])];
+    return { parts, tip: (typeof H[pal.id] === "function" ? H[pal.id](f) : H[pal.id]) + " " + H[st.id] };
+  }
+  return null;
+}
+
+// weather-based look from the style pools (the original recommender)
+function autoLook(ctx, tOut, tIn, tCoat) {
+  const style = ctx.style;
+  const tops = topRange(tIn);
+  const bottoms = style === "sport" ? [1, 3] : bottomRange(tIn);
+  const hasDress = poolOf(i => i.cat === "dress", style).length > 0, hasBottom = poolOf(i => i.cat === "bottom").length > 0;
+  const sweetish = style === "cute" || style === "sweet";
+  const dressDay = hasDress && style !== "sport" && !ctx.home &&
+    (!hasBottom || (sweetish ? seed % 3 !== 0 : seed % 2 === 1));
+  const parts = [];
+  const accCold = (ctx.outdoor ? tOut < 3 : tOut < 0) && !ctx.tempGiven && !ctx.goout && !ctx.heated && rand(2) === 0;
+  const acc = !ctx.home && style !== "sport" && accCold
+    ? ["hat", "scarf", "gloves"].map(k => choose(poolOf(i => i.cat === "acc" && (i.kind || "scarf") === k), () => 0, false)).filter(Boolean) : [];
+  const top = dressDay ? pick("dress", bottoms, false, style) : pick("top", tops, false, style);
+  const bottom = dressDay ? null : pick("bottom", bottoms, false, style, i => goesWith(top, i));
+  const skirt = dressDay || isSkirt(bottom);
+  const legs = skirt && sweetish && tOut < 15 && !ctx.home && rand(2) === 0
+    ? pick("legs", 3, false, null, i => style !== "sweet" || !/网|fishnet/i.test(i.name + i.name_en)) : null;
+  const mid = !dressDay && !ctx.home && tCoat < 12 && rand(2) === 0 ? pickLayer("mid", [], null, i => goesWith(top, i)) : null;
+  const base = !dressDay && top && top.warmth >= 3 && tIn < 6 && !/露肩|off-shoulder/i.test(top.name + top.name_en) ? pickLayer("base", [top], null, i => !(i.pattern && (top.pattern || bottom?.pattern))) : null;
+  if (mid) parts.push({ it: mid, role: "mid" });
+  if (top) parts.push({ it: top, role: dressDay ? "dress" : "top" });
+  if (base) parts.push({ it: base, role: "under" });
+  if (bottom) parts.push({ it: bottom });
+  if (legs) parts.push({ it: legs });
+  // sweet looks with a skirt get the Mary Janes
+  if (sweetish && skirt && !ctx.home) { const sh = pick("shoes", 2, false, style); if (sh && hasStyle(sh, style)) parts.push({ it: sh }); }
+  acc.forEach(a => parts.push({ it: a }));
+  return parts;
 }
 
 function recommend() {
@@ -430,90 +581,80 @@ function recommend() {
   const tOut = tAvg - (ctx.outdoor ? 2 : 0) - (ctx.warmer ? 2 : 0);
   const tIn = ctx.inTemp != null ? ctx.inTemp - (ctx.warmer ? 2 : 0) : tOut;
   const wet = weather.rain >= 40 || ctx.rain;
-  // a temperature typed in the occasion box is the temperature you'll be in, so it decides the coat too
   const tCoat = ctx.tempGiven ? tIn : tOut;
-  // coats and shoes aren't shown (only two of each); the weather still says whether a coat is needed, for the tips
   const needCoat = !ctx.home && (outerWarmth(tCoat) != null || wet);
-  const tops = topRange(tIn);
-  // sport bottoms (leggings, joggers) are fine across the range; otherwise legs follow the bottom range
-  const bottoms = style === "sport" ? [1, 3] : bottomRange(tIn);
 
-  // dress day: every other shuffle (2 in 3 for cute), never for sport or at home, always if there are no bottoms
-  const hasDress = poolOf(i => i.cat === "dress", style).length > 0, hasBottom = poolOf(i => i.cat === "bottom").length > 0;
-  const dressDay = hasDress && style !== "sport" && !ctx.home &&
-    (!hasBottom || (style === "cute" ? seed % 3 !== 0 : seed % 2 === 1));
-  const look = {};
-  // scarf/gloves/hat only when it's properly cold: below 0°C feels-like, or below 3°C if outdoors for a while;
-  // never for staying in or sport
-  // ... and even then only about half the time, and not when you've said you'll be indoors or going out
-  const accCold = (ctx.outdoor ? tOut < 3 : tOut < 0) && !ctx.tempGiven && !ctx.goout && rand(2) === 0;
-  look.acc = !ctx.home && style !== "sport" && accCold
-    ? ["hat", "scarf", "gloves"].map(k => choose(poolOf(i => i.cat === "acc" && (i.kind || "scarf") === k), () => 0, false)).filter(Boolean)
-    : [];
-  look.top = dressDay ? pick("dress", bottoms, false, style) : pick("top", tops, false, style);
-  // bottoms share a style with the top and never add a second pattern
-  look.bottom = dressDay ? null : pick("bottom", bottoms, false, style, i => goesWith(look.top, i));
-  // tights only go under skirts and dresses, not trousers
-  const skirt = dressDay || /裙|skirt/i.test((look.bottom?.name || "") + (look.bottom?.name_en || ""));
-  // tights are a styling choice, not a default: only in cute outfits with a skirt/dress, about half the time
-  look.legs = skirt && style === "cute" && tOut < 15 && !ctx.home && rand(2) === 0 ? pick("legs", 3) : null;
+  let parts, title = "", tip = "", adds = [];
+  // sweet mode alternates Claude's designed looks (shuffled order) with creative layered looks;
+  // creative mode is always a creative look; the other modes use the weather recommender
+  const ready = style === "sweet" && !ctx.fromText ? looks.map(l => ({ l, p: designedLook(l) })).filter(x => x.p) : [];
+  const cre = (mode === "creative" && !ctx.fromText) || (style === "sweet" && (!ready.length || seed % 2 === 1)) ? creativeLook(ctx) : null;
+  if (cre) {
+    parts = cre.parts; tip = cre.tip; title = `<small>${L().creativeTag}</small>`;
+  } else if (ready.length) {
+    const order = ready.map((_, i) => i);
+    const r0 = rs; rs = 12345; for (let i = order.length - 1; i > 0; i--) { const j = rand(i + 1); [order[i], order[j]] = [order[j], order[i]]; } rs = r0;
+    const x = ready[order[Math.floor(seed / 2) % ready.length]];
+    parts = x.p; title = `${esc(tr(x.l, "name"))}<small>${L().designed}</small>`; tip = tr(x.l, "tip");
+    adds = (x.l.add || []).map(id => wishlist.find(w => w.id === id)).filter(Boolean);
+  } else {
+    parts = autoLook(ctx, tOut, tIn, tCoat);
+    if (style === "sweet") { title = `<small>${L().auto}</small>`; tip = L().tips.sweetAuto; }
+  }
+  document.getElementById("lookName").innerHTML = title;
 
-  // layering, never with a dress: on cooler days, about half the time, a zip knit/hoodie over the top; and a
-  // T-shirt under a sweatshirt when it's cold. Only T-shirts go under a sweatshirt (long-sleeves are loose too).
-  look.mid = !dressDay && !ctx.home && tCoat < 12 && rand(2) === 0 ? pickLayer("mid", [], null, i => goesWith(look.top, i)) : null;
-  const t0 = look.top;
-  const sweatCold = !dressDay && t0 && t0.warmth >= 3 && tIn < 6;
-  look.base = sweatCold ? pickLayer("base", [t0], null, i => !(i.pattern && (t0.pattern || look.bottom?.pattern))) : null;
-
-  const fig = document.getElementById("figure");
+  const R = L().roles, C = L().cats;
   const slot = (it, cls, role, label) =>
     `<div class="slot ${cls}">${it ? `<img src="${it.img}" alt="">` : ""}${role ? `<b class="role">${role}</b>` : ""}` +
     `<span>${it ? esc(nm(it)) : L().none(label)}</span></div>`;
-  const layered = !!(look.mid || look.base);
-  const R = L().roles, C = L().cats;
-  const cells = [
-    look.mid && slot(look.mid, "mid", R.mid, C.outer),
-    slot(look.top, "top", layered && (dressDay ? R.dress : R.top), dressDay ? C.dress : C.top),
-    look.base && slot(look.base, "base", R.base, C.top)
-  ].filter(Boolean);
-  fig.innerHTML = (look.acc.length ? `<div class="accs">${look.acc.map(a => slot(a, "acc", "", C.acc)).join("")}</div>` : "") +
-    `<div class="upper">${cells.join("")}</div>` +
-    (dressDay ? "" : slot(look.bottom, "bottom", "", C.bottom)) +
-    (look.legs ? slot(look.legs, "legs", "", C.legs) : "");
-  lastLook = Object.values(look).flat().filter(Boolean);
+  const upper = parts.filter(p => ["outer", "top", "dress"].includes(p.it.cat) || p.role === "mid" || p.role === "under");
+  const layered = upper.length > 1;
+  const roleOf = p => p.role === "under" ? R.base : p.role === "mid" ? R.mid : R[p.it.cat];
+  const by = cat => parts.filter(p => p.it.cat === cat && !upper.includes(p));
+  const smalls = [...by("shoes"), ...by("acc")].map(p => slot(p.it, p.it.cat, "", C[p.it.cat]))
+    .concat(adds.map(w => `<div class="slot acc want"><em>${L().want}<br>${esc(tr(w, "name"))}</em></div>`));
+  document.getElementById("figure").innerHTML =
+    `<div class="upper">${upper.length ? upper.map(p => slot(p.it, "", layered ? roleOf(p) : "", C.top)).join("") : slot(null, "", "", C.top)}</div>` +
+    by("bottom").map(p => slot(p.it, "bottom", "", C.bottom)).join("") +
+    by("legs").map(p => slot(p.it, "legs", "", C.legs)).join("") +
+    (smalls.length ? `<div class="smalls">${smalls.join("")}</div>` : "");
+  lastLook = parts.map(p => p.it);
 
-  // what the occasion box understood
   const info = document.getElementById("occInfo");
   if (ctx.fromText) {
     const tg = L().tags;
-    info.textContent = ctx.tags.length
-      ? L().heard + ctx.tags.map(k => k === "indoor" ? tg.indoor(ctx.inTemp) : tg[k]).join(" · ")
-      : L().notHeard;
+    info.textContent = ctx.tags.length ? L().heard + ctx.tags.map(k => k === "indoor" ? tg.indoor(ctx.inTemp) : tg[k]).join(" · ") : L().notHeard;
   } else info.textContent = "";
 
   const P = L().tips, tips = [];
+  if (tip) tips.push(tip);
   if (ctx.goout) tips.push(P.goout(needCoat));
   else if (ctx.home) tips.push(P.home);
+  else if (ctx.heated) tips.push(P.heated(needCoat));
   else if (ctx.inTemp != null) tips.push(P.inside(ctx.inTemp, needCoat));
   if (ctx.outdoor) tips.push(P.outdoor);
-  if (layered) tips.push(P.layer + [look.mid, look.base].filter(Boolean).map(nm).join(" + ") + (lang === "en" ? "." : "。"));
+  if (!tip && upper.length > 1) tips.push(P.layer + upper.map(p => nm(p.it)).join(" + ") + (lang === "en" ? "." : "。"));
+  // a look with no coat in it on a cold day: name a coat to throw on for the journey
+  if (needCoat && !parts.some(p => p.it.cat === "outer" && !p.it.layer) && !ctx.goout) {
+    const coat = pick("outer", outerWarmth(tCoat) || 3, wet, null, i => !i.layer);
+    if (coat) tips.push(P.coat(nm(coat)));
+  }
   if (ctx.tempGiven && !needCoat && tOut < 12) tips.push(P.outside(Math.round(tAvg)));
   if (!items.length) tips.push(P.empty);
   tips.push(P.avg(Math.round(tAvg)));
-  if (look.acc.length) tips.push(P.cold);
+  if (parts.some(p => p.it.cat === "acc" && ["scarf", "gloves", "hat"].includes(p.it.kind)) && !tip) tips.push(P.cold);
   if (wet) tips.push(P.rain(weather.rain));
   if (weather.feelMax - weather.feelMin > 6 && !ctx.home) tips.push(P.swing);
   document.getElementById("tips").textContent = tips.join(" ");
 }
 
 // ---------- controls ----------
-let recent = [], recentIds = new Set();   // pieces from the last 3 outfits shown before a shuffle
+let recent = [], recentIds = new Set();
 document.getElementById("shuffle").onclick = () => {
   recent.push(lastLook.map(i => i.id)); recent = recent.slice(-3);
   recentIds = new Set(recent.flat());
-  seed++; recommend();
+  seed++; recommend(); document.getElementById("wearMsg").textContent = "";
 };
-// 👎: remember every pairing among the main pieces of this outfit so they aren't put together again
 document.getElementById("nope").onclick = () => {
   const main = lastLook.filter(i => ["top", "dress", "bottom", "shoes"].includes(i.cat));
   for (let a = 0; a < main.length; a++) for (let b = a + 1; b < main.length; b++) disliked.add(pairKey(main[a], main[b]));
@@ -524,7 +665,6 @@ document.getElementById("nope").onclick = () => {
 document.getElementById("wear").onclick = () => {
   const ids = lastLook.map(i => i.id);
   ids.forEach(id => worn.add(id));
-  // once every available piece in a category has been worn, that category starts a new cycle
   const reset = [];
   for (const cat of Object.keys(T.zh.cats)) {
     const avail = items.filter(i => i.cat === cat && !laundry.has(i.id));
@@ -538,7 +678,8 @@ document.getElementById("wear").onclick = () => {
   renderItems();
 };
 function paintModes() {
-  document.querySelectorAll(".mode button").forEach(b => b.classList.toggle("on", !occText.trim() && b.dataset.mode === mode));
+  document.querySelectorAll(".mode button[data-mode]").forEach(b => b.classList.toggle("on", !occText.trim() && b.dataset.mode === mode));
+  document.getElementById("heated").classList.toggle("on", heated);
 }
 function setMode(m) {
   mode = m; occText = "";
@@ -546,7 +687,12 @@ function setMode(m) {
   try { localStorage.setItem("mode", m); } catch {}
   paintModes(); recommend();
 }
-document.querySelectorAll(".mode button").forEach(b => b.onclick = () => setMode(b.dataset.mode));
+document.querySelectorAll(".mode button[data-mode]").forEach(b => b.onclick = () => setMode(b.dataset.mode));
+document.getElementById("heated").onclick = () => {
+  heated = !heated;
+  try { localStorage.setItem("heated", heated ? "1" : "0"); } catch {}
+  paintModes(); recommend();
+};
 document.getElementById("occForm").onsubmit = e => {
   e.preventDefault();
   occText = document.getElementById("occ").value;
@@ -568,7 +714,7 @@ function applyLang() {
     ex.appendChild(b);
   }
   document.getElementById("wearMsg").textContent = "";
-  renderWeather(); renderItems(); recommend();
+  renderWeather(); renderWish(); renderItems(); recommend();
 }
 document.getElementById("lang").onclick = () => {
   lang = lang === "en" ? "zh" : "en";
@@ -577,7 +723,14 @@ document.getElementById("lang").onclick = () => {
 };
 
 paintModes(); applyLang();
-(async () => { await openDB(); items = [...await loadRepo(), ...await loadAll()]; seed = new Date().getDate(); renderItems(); getWeather(); })();
+(async () => {
+  await openDB();
+  const lk = await getJSON("looks.json", {});
+  looks = lk.looks || []; wishlist = lk.wishlist || [];
+  items = [...await loadRepo(), ...await loadAll()];
+  seed = new Date().getDate();
+  renderWish(); renderItems(); getWeather();
+})();
 </script>
 </body>
 </html>
