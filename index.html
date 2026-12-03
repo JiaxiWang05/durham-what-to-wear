@@ -42,13 +42,8 @@
   .slot.acc, .slot.shoes { height:80px; min-height:0; flex:0 1 120px; }
   .slot.bottom { height:180px; width:min(220px, 70%); justify-self:center; }
   .slot.legs { height:110px; width:min(150px, 50%); justify-self:center; }
-  .slot.want { background:var(--soft); border-color:var(--accent); }
-  .slot.want em { font-style:normal; font-size:12px; color:var(--accent); text-align:center; padding:0 8px 14px; }
   .tag { font-size:11px; color:var(--muted); }
   #tips { margin-top:10px; }
-  .wish { display:grid; gap:8px; margin:8px 0 0; padding:0; list-style:none; }
-  .wish li { background:var(--soft); border-radius:10px; padding:8px 10px; }
-  .wish b { display:block; }
   .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(140px,1fr)); gap:10px; }
   .item { border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--bg); }
   .item img { width:100%; aspect-ratio:1; object-fit:cover; display:block; }
@@ -101,12 +96,6 @@
     <div id="tips" class="muted"></div>
   </section>
 
-  <section class="card" id="wishCard">
-    <h2 data-t="wishTitle"></h2>
-    <p class="muted" data-t="wishNote"></p>
-    <ul class="wish" id="wish"></ul>
-  </section>
-
   <section class="card">
     <div class="row" style="justify-content:space-between">
       <h2><span data-t="wardrobe"></span> <span class="muted" id="count"></span></h2>
@@ -126,7 +115,7 @@ const T = {
     examples: ["约会 室内20度", "上课", "图书馆", "去健身房", "面试", "圣诞市场 户外", "在家"],
     wear: "今天就穿这套", nope: "不喜欢这套", noped: "记住了，这几件不会再这样配。", worn: "已记下", reset: c => ` ${c}全部穿过一轮，重新开始。`, sep: "、",
     wardrobe: "我的衣服库", add: "+ 添加新衣服",
-    note: "仓库里的衣服来自 clothes.json。这里上传的照片只存在这个浏览器里；把照片发给 Claude 就能正式加进衣服库和甜妹搭配。没有照片的衣服先用色块显示。",
+    note: "仓库里的衣服来自 clothes.json。这里上传的照片只存在这个浏览器里；把照片发给 Claude 就能正式加进衣服库和甜妹搭配。",
     count: (n, off) => `(${n} 件${off ? `，${off} 件待洗` : ""})`,
     wash: "待洗", unwash: "洗好了，放回", inWash: "待洗中", wornTag: "本轮已穿",
     warmth: "保暖", waterproof: "防水", pattern: "有花纹", del: "删除", delQ: "删除这件衣服？", namePh: "名字（可选）",
@@ -134,14 +123,13 @@ const T = {
     roles: { outer: "外套", mid: "外层", top: "上衣", dress: "连衣裙", base: "内搭" },
     styles: { sweet: "甜美", cute: "可爱", sport: "运动", formal: "正式", casual: "日常" },
     warm: ["", "1 很薄", "2 薄", "3 中等", "4 厚", "5 很厚"],
-    none: c => "没有" + c, want: "想添置：", designed: "Claude 设计", auto: "自动搭配",
+    none: c => "没有" + c, designed: "Claude 设计", auto: "自动搭配",
     loading: "正在获取杜伦天气…", wxFail: "天气获取失败，先按 8°C 推荐。",
     wx: w => `<div><b>${w.now}°C</b> <span class="muted">体感 ${w.feelNow}°C · 风 ${w.wind} km/h</span></div>
               <div class="muted">白天体感 ${w.feelMin}~${w.feelMax}°C · 降水概率 ${w.rain}%</div>`,
     heard: "识别到：", notHeard: "没认出场合，先按日常推荐。可以写：约会、健身、上课、面试、户外、室内 20 度…",
     tags: { sweet: "日系甜美", cute: "出去玩/约会", sport: "运动", formal: "正式场合", casual: "日常舒服", home: "在家",
             outdoor: "户外久待", rain: "下雨", warmer: "怕冷", indoor: t => `室内 ${t}°C` },
-    wishTitle: "萌妹衣橱还缺什么", wishNote: "按现在的衣服库挑的。买了之后拍照发给 Claude，就会加进搭配里。",
     tips: {
       goout: o => "Go out：里面按室内 15–22°C 搭配，外面" + (o ? "穿上外套。" : "不用外套。"),
       heated: o => "室内有暖气：里面按 21°C 穿薄一点" + (o ? "，出门套外套，进门就脱。" : "。"),
@@ -150,7 +138,7 @@ const T = {
       layer: "叠穿：", outside: t => `外面现在体感约 ${t}°C，路上冷的话带件外套。`, empty: "先在下面上传你的衣服照片。",
       avg: t => `白天平均体感约 ${t}°C。`, cold: "很冷，记得围巾手套。",
       rain: r => `降水概率 ${r}%，穿防水外套/鞋或带伞。`, swing: "早晚温差大，选能脱的外套。",
-      coat: c => `外面冷，出门加上${c}。`, sweetAuto: "甜妹小技巧：白色短袜 + 玛丽珍鞋，头发扎双马尾或丸子头更减龄。"
+      coat: c => `外面冷，出门加上${c}。`, sweetAuto: "甜妹小技巧：配银色玛丽珍鞋，头发扎双马尾或丸子头更减龄。"
     }
   },
   en: {
@@ -159,7 +147,7 @@ const T = {
     examples: ["date, 20°C inside", "lecture", "library", "gym", "interview", "Christmas market, outdoors", "staying in"],
     wear: "Wearing this today", nope: "Not this one", noped: "Got it, these won't be paired again.", worn: "Saved", reset: c => ` Every ${c} has been worn once, starting a new round.`, sep: ", ",
     wardrobe: "My wardrobe", add: "+ Add new clothes",
-    note: "Repo clothes come from clothes.json. Photos you add here stay in this browser; send them to Claude to add them to the wardrobe and the sweet looks properly. Pieces without a photo show as a colour tile.",
+    note: "Repo clothes come from clothes.json. Photos you add here stay in this browser; send them to Claude to add them to the wardrobe and the sweet looks properly.",
     count: (n, off) => `(${n} items${off ? `, ${off} in the wash` : ""})`,
     wash: "To wash", unwash: "Washed, put back", inWash: "In the wash", wornTag: "Worn this round",
     warmth: "Warmth", waterproof: "Waterproof", pattern: "Patterned", del: "Delete", delQ: "Delete this item?", namePh: "Name (optional)",
@@ -167,14 +155,13 @@ const T = {
     roles: { outer: "Coat", mid: "Over", top: "Top", dress: "Dress", base: "Under" },
     styles: { sweet: "sweet", cute: "cute", sport: "sporty", formal: "smart", casual: "casual" },
     warm: ["", "1 very light", "2 light", "3 medium", "4 warm", "5 very warm"],
-    none: c => "No " + c, want: "Wishlist: ", designed: "Designed by Claude", auto: "Auto-matched",
+    none: c => "No " + c, designed: "Designed by Claude", auto: "Auto-matched",
     loading: "Getting Durham weather…", wxFail: "Couldn't get the weather; using 8°C for now.",
     wx: w => `<div><b>${w.now}°C</b> <span class="muted">feels ${w.feelNow}°C · wind ${w.wind} km/h</span></div>
               <div class="muted">Daytime feels ${w.feelMin}–${w.feelMax}°C · rain ${w.rain}%</div>`,
     heard: "Picked up: ", notHeard: "Didn't recognise the occasion, so this is an everyday outfit. Try: date, gym, lecture, interview, outdoors, 20°C inside…",
     tags: { sweet: "Japanese sweet", cute: "going out / date", sport: "sport", formal: "smart occasion", casual: "comfy everyday", home: "staying in",
             outdoor: "outdoors for a while", rain: "rain", warmer: "feel the cold", indoor: t => `${t}°C inside` },
-    wishTitle: "What the sweet wardrobe still needs", wishNote: "Picked for the wardrobe you have now. Once you buy one, send Claude a photo and it goes into the looks.",
     tips: {
       goout: o => "Go out: dressed for a 15–22°C venue" + (o ? "; wear the coat outside." : "; no coat needed."),
       heated: o => "Heated indoors: dressed light for about 21°C" + (o ? "; coat on for the journey, off once you're in." : "."),
@@ -183,7 +170,7 @@ const T = {
       layer: "Layered: ", outside: t => `It feels about ${t}°C outside, so take a coat for the journey if needed.`, empty: "Add photos of your clothes below to start.",
       avg: t => `Average daytime feels-like about ${t}°C.`, cold: "Very cold: scarf and gloves.",
       rain: r => `${r}% chance of rain: waterproof coat/shoes or an umbrella.`, swing: "Big temperature swing today: pick a coat you can take off.",
-      coat: c => `It's cold out: add the ${c} for the journey.`, sweetAuto: "Sweet tip: white socks with Mary Janes, and twin tails or a bun for a younger look."
+      coat: c => `It's cold out: add the ${c} for the journey.`, sweetAuto: "Sweet tip: the silver Mary Janes, and twin tails or a bun for a younger look."
     }
   }
 };
@@ -196,7 +183,7 @@ const tr = (o, k) => lang === "en" ? o[k + "_en"] || o[k] : o[k] || o[k + "_en"]
 const nm = it => tr(it, "name") || L().cats[it.cat];
 const hasStyle = (it, s) => (it.styles || []).includes(s);
 
-let items = [], weather = null, seed = 0, looks = [], wishlist = [];
+let items = [], weather = null, seed = 0, looks = [];
 
 // ---------- storage (IndexedDB, falls back to memory) ----------
 let db = null;
@@ -324,11 +311,6 @@ function renderItems() {
     washButton(d, it);
     box.appendChild(d);
   }
-}
-function renderWish() {
-  document.getElementById("wish").innerHTML = wishlist.map(w =>
-    `<li><b>${esc(tr(w, "name"))}</b><span class="muted">${esc(tr(w, "why"))}</span></li>`).join("");
-  document.getElementById("wishCard").style.display = wishlist.length ? "" : "none";
 }
 
 // ---------- Durham weather (Open-Meteo, no key) ----------
@@ -584,7 +566,7 @@ function recommend() {
   const tCoat = ctx.tempGiven ? tIn : tOut;
   const needCoat = !ctx.home && (outerWarmth(tCoat) != null || wet);
 
-  let parts, title = "", tip = "", adds = [];
+  let parts, title = "", tip = "";
   // sweet mode alternates Claude's designed looks (shuffled order) with creative layered looks;
   // creative mode is always a creative look; the other modes use the weather recommender
   const ready = style === "sweet" && !ctx.fromText ? looks.map(l => ({ l, p: designedLook(l) })).filter(x => x.p) : [];
@@ -596,7 +578,6 @@ function recommend() {
     const r0 = rs; rs = 12345; for (let i = order.length - 1; i > 0; i--) { const j = rand(i + 1); [order[i], order[j]] = [order[j], order[i]]; } rs = r0;
     const x = ready[order[Math.floor(seed / 2) % ready.length]];
     parts = x.p; title = `${esc(tr(x.l, "name"))}<small>${L().designed}</small>`; tip = tr(x.l, "tip");
-    adds = (x.l.add || []).map(id => wishlist.find(w => w.id === id)).filter(Boolean);
   } else {
     parts = autoLook(ctx, tOut, tIn, tCoat);
     if (style === "sweet") { title = `<small>${L().auto}</small>`; tip = L().tips.sweetAuto; }
@@ -611,8 +592,7 @@ function recommend() {
   const layered = upper.length > 1;
   const roleOf = p => p.role === "under" ? R.base : p.role === "mid" ? R.mid : R[p.it.cat];
   const by = cat => parts.filter(p => p.it.cat === cat && !upper.includes(p));
-  const smalls = [...by("shoes"), ...by("acc")].map(p => slot(p.it, p.it.cat, "", C[p.it.cat]))
-    .concat(adds.map(w => `<div class="slot acc want"><em>${L().want}<br>${esc(tr(w, "name"))}</em></div>`));
+  const smalls = [...by("shoes"), ...by("acc")].map(p => slot(p.it, p.it.cat, "", C[p.it.cat]));
   document.getElementById("figure").innerHTML =
     `<div class="upper">${upper.length ? upper.map(p => slot(p.it, "", layered ? roleOf(p) : "", C.top)).join("") : slot(null, "", "", C.top)}</div>` +
     by("bottom").map(p => slot(p.it, "bottom", "", C.bottom)).join("") +
@@ -714,7 +694,7 @@ function applyLang() {
     ex.appendChild(b);
   }
   document.getElementById("wearMsg").textContent = "";
-  renderWeather(); renderWish(); renderItems(); recommend();
+  renderWeather(); renderItems(); recommend();
 }
 document.getElementById("lang").onclick = () => {
   lang = lang === "en" ? "zh" : "en";
@@ -726,10 +706,10 @@ paintModes(); applyLang();
 (async () => {
   await openDB();
   const lk = await getJSON("looks.json", {});
-  looks = lk.looks || []; wishlist = lk.wishlist || [];
+  looks = lk.looks || [];
   items = [...await loadRepo(), ...await loadAll()];
   seed = new Date().getDate();
-  renderWish(); renderItems(); getWeather();
+  renderItems(); getWeather();
 })();
 </script>
 </body>

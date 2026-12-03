@@ -1,69 +1,4 @@
 {
- "wishlist": [
-  {
-   "id": "socks",
-   "name": "白色蕾丝花边短袜",
-   "name_en": "White lace-trim ankle socks",
-   "why": "配玛丽珍鞋最减龄，几乎每套甜妹搭配都用得上",
-   "why_en": "The easiest sweet touch with Mary Janes; goes with almost every look"
-  },
-  {
-   "id": "collar",
-   "name": "彼得潘圆领白衬衫",
-   "name_en": "White Peter Pan collar blouse",
-   "why": "娃娃领条纹裙已经有圆领了，再来一件白衬衫就能叠在所有毛衣和吊带里面",
-   "why_en": "The stripe dress has the collar look; a white blouse version layers under every knit and cami"
-  },
-  {
-   "id": "pleats",
-   "name": "奶白 / 浅粉百褶短裙",
-   "name_en": "Cream or pale pink pleated skirt",
-   "why": "上衣已经很多（25 件左右），下装是短板：一条浅色百褶裙能配大部分新上衣",
-   "why_en": "You have about 25 tops but few bottoms; a light pleated skirt goes with most of the new tops"
-  },
-  {
-   "id": "cardi",
-   "name": "奶白毛绒短款开衫",
-   "name_en": "Cream fluffy cropped cardigan",
-   "why": "比灰色拉链开衫更软更甜，冬天叠在泡泡袖上衣外面",
-   "why_en": "Softer and sweeter than the grey zip knit; layer it over puff-sleeve tops"
-  },
-  {
-   "id": "jsk",
-   "name": "背带裙 / 背心裙（格子或灯芯绒）",
-   "name_en": "Pinafore / jumper skirt (plaid or corduroy)",
-   "why": "日系萌妹经典单品，里面配衬衫或针织都可爱",
-   "why_en": "A classic Japanese sweet piece; wear a blouse or knit underneath"
-  },
-  {
-   "id": "bow",
-   "name": "蝴蝶结发夹 / 发箍",
-   "name_en": "Bow hair clip / headband",
-   "why": "配双马尾、丸子头或低马尾，最便宜的减龄方式",
-   "why_en": "With twin tails, a bun or a low ponytail; the cheapest way to look younger and sweeter"
-  },
-  {
-   "id": "flats",
-   "name": "圆头低跟玛丽珍（黑 / 奶白）",
-   "name_en": "Round-toe flat Mary Janes (black / cream)",
-   "why": "银色那双偏亮偏高，日常上课走路需要一双平底的",
-   "why_en": "The silver pair is shiny and heeled; a flat pair works for everyday walking"
-  },
-  {
-   "id": "beret",
-   "name": "毛呢贝雷帽 / 针织毛线帽",
-   "name_en": "Wool beret or knit bobble hat",
-   "why": "冬天甜妹必备，配白色羽绒服像雪团子",
-   "why_en": "A winter must; with the white puffer it looks like a little snowball"
-  },
-  {
-   "id": "bag",
-   "name": "小号斜挎包 / 毛绒包",
-   "name_en": "Small crossbody or fluffy bag",
-   "why": "大包会显成熟，小包更可爱",
-   "why_en": "Big bags look grown-up; a small one keeps it cute"
-  }
- ],
  "looks": [
   {
    "name": "奶油学院风",
@@ -73,12 +8,8 @@
     "brown-plaid-skirt.jpg",
     "silver-mary-janes.jpg"
    ],
-   "add": [
-    "socks",
-    "bow"
-   ],
-   "tip": "上衣塞进裙腰，白色短袜翻边，低双马尾或公主头，小皮包斜挎。",
-   "tip_en": "Tuck the blouse in, fold the white socks over, low twin tails or a half-up bow, small crossbody bag."
+   "tip": "上衣塞进裙腰，头发扎低双马尾或公主头。",
+   "tip_en": "Tuck the blouse in; low twin tails or half-up hair."
   },
   {
    "name": "草莓牛奶",
@@ -88,12 +19,8 @@
     "pink-pace-rival-skirt.jpg",
     "silver-mary-janes.jpg"
    ],
-   "add": [
-    "socks",
-    "bow"
-   ],
-   "tip": "同色系粉粉一身，泡泡袖拉高到肩，粉色蝴蝶结发夹点题。",
-   "tip_en": "Head-to-toe soft pink, push the puff sleeves up, a pink bow clip ties it together."
+   "tip": "同色系粉粉一身，泡泡袖拉高到肩。",
+   "tip_en": "Head-to-toe soft pink; push the puff sleeves up."
   },
   {
    "name": "小狗日记",
@@ -107,10 +34,7 @@
     "navy-tennis-skirt.jpg",
     "silver-mary-janes.jpg"
    ],
-   "add": [
-    "socks"
-   ],
-   "tip": "白衬衫穿在卫衣里面，只露领子和袖口；卫衣下摆微微塞进百褶裙。丸子头最搭。",
+   "tip": "白衬衫穿在卫衣里面，只露领子和袖口；卫衣下摆微微塞进网球裙。丸子头最搭。",
    "tip_en": "White shirt under the sweatshirt with just the collar and cuffs showing; half-tuck into the skirt. A top bun suits it best."
   },
   {
@@ -124,12 +48,8 @@
     "burgundy-plaid-dress.jpg",
     "silver-mary-janes.jpg"
    ],
-   "add": [
-    "socks",
-    "beret"
-   ],
-   "tip": "白衬衫领子翻出格子裙外，冬天加浅蓝围巾。黑色贝雷帽会更像日剧女主。",
-   "tip_en": "Flip the white collar out over the plaid dress; add the pale blue scarf in winter. A beret makes it very J-drama."
+   "tip": "白衬衫领子翻出格子裙外，冬天加浅蓝围巾。",
+   "tip_en": "Flip the white collar out over the plaid dress; add the pale blue scarf in winter."
   },
   {
    "name": "抹茶拿铁",
@@ -142,11 +62,8 @@
     "matcha-slip-dress.jpg",
     "silver-mary-janes.jpg"
    ],
-   "add": [
-    "socks"
-   ],
    "tip": "荷叶边上衣穿在吊带裙里面，露出领口和袖子的花边，清纯不露肩。",
-   "tip_en": "Wear the ruffle blouse under the slip dress so the lace collar and sleeves show: sweet and covered up."
+   "tip_en": "Ruffle blouse under the slip dress so the lace collar and sleeves show: sweet and covered up."
   },
   {
    "name": "雪团子",
@@ -158,12 +75,8 @@
     "silver-mary-janes.jpg",
     "mulberry-blue-scarf.jpg"
    ],
-   "add": [
-    "beret",
-    "socks"
-   ],
    "tip": "白色短款羽绒服 + 浅蓝围巾围高一点遮住下巴，冬天杜伦也能甜。",
-   "tip_en": "White cropped puffer plus the pale blue scarf wrapped up high to your chin: sweet even in a Durham winter."
+   "tip_en": "White cropped puffer plus the pale blue scarf wrapped up to your chin: sweet even in a Durham winter."
   },
   {
    "name": "薄荷少女",
@@ -174,11 +87,8 @@
     "white-linen-pants.jpg",
     "silver-mary-janes.jpg"
    ],
-   "add": [
-    "cardi"
-   ],
-   "tip": "开衫拉链拉一半，只露出领口的蕾丝和泡泡袖，更清纯。换成奶白毛绒开衫会更甜。",
-   "tip_en": "Zip the cardigan halfway so only the lace neckline and puff sleeves show. A cream fluffy cardigan would be even sweeter."
+   "tip": "开衫拉链拉一半，只露出领口的蕾丝和泡泡袖，更清纯。",
+   "tip_en": "Zip the cardigan halfway so only the lace neckline and puff sleeves show."
   },
   {
    "name": "森系小花",
@@ -188,12 +98,8 @@
     "white-linen-pants.jpg",
     "silver-mary-janes.jpg"
    ],
-   "add": [
-    "pleats",
-    "bow"
-   ],
-   "tip": "碎花配全白下装最干净。有了浅色百褶裙就换成裙子，更萌。",
-   "tip_en": "Florals with all-white bottoms look the cleanest. Swap in a light pleated skirt once you have one for extra cute."
+   "tip": "碎花配全白下装最干净，头发编松松的麻花辫。",
+   "tip_en": "Florals with all-white bottoms look cleanest; loose braids."
   },
   {
    "name": "栗子蛋糕",
@@ -203,12 +109,8 @@
     "white-linen-pants.jpg",
     "silver-mary-janes.jpg"
    ],
-   "add": [
-    "jsk",
-    "bag"
-   ],
    "tip": "奶咖色系，温柔又减龄。头发编两条松松的麻花辫。",
-   "tip_en": "Milky coffee tones, soft and young. Wear your hair in two loose braids."
+   "tip_en": "Milky coffee tones, soft and young. Two loose braids."
   },
   {
    "name": "玫瑰公主",
@@ -218,11 +120,8 @@
     "rose-chiffon-maxi-dress.png",
     "silver-mary-janes.jpg"
    ],
-   "add": [
-    "bow"
-   ],
-   "tip": "长裙配短款外套比例最好，头发半扎配大蝴蝶结。",
-   "tip_en": "A long dress with a cropped jacket balances best; half-up hair with a big bow."
+   "tip": "长裙配短款外套比例最好，头发半扎。",
+   "tip_en": "A long dress with a cropped jacket balances best; half-up hair."
   },
   {
    "name": "文静书卷",
@@ -232,12 +131,8 @@
     "navy-midi-dress.jpg",
     "silver-mary-janes.jpg"
    ],
-   "add": [
-    "collar",
-    "socks"
-   ],
-   "tip": "去图书馆的乖乖女：针织开衫 + 藏青连衣裙，里面有圆领白衬衫就把领子翻出来。",
-   "tip_en": "Library good-girl: knit cardigan over the navy dress; once you have a Peter Pan collar blouse, flip the collar out."
+   "tip": "去图书馆的乖乖女：针织开衫 + 藏青连衣裙，里面加白衬衫把领子翻出来。",
+   "tip_en": "Library good-girl: knit cardigan over the navy dress, white shirt underneath with the collar flipped out."
   },
   {
    "name": "白月光",
@@ -247,12 +142,8 @@
     "white-embroidered-dress",
     "silver-mary-janes.jpg"
    ],
-   "add": [
-    "socks",
-    "bow"
-   ],
-   "tip": "奶白 V 领针织套在白色系带裙外面，只露出刺绣领口下面的裙摆。全身奶油白，最清纯。",
-   "tip_en": "Cream V-neck knit over the white lace-up dress so just the skirt shows below. All cream, the most innocent look."
+   "tip": "奶白 V 领针织套在白色系带裙外面，只露出下面的裙摆。全身奶油白，最清纯。",
+   "tip_en": "Cream V-neck knit over the white lace-up dress so just the skirt shows. All cream, the most innocent look."
   },
   {
    "name": "苏打汽水",
@@ -265,11 +156,8 @@
     "blue-stripe-collar-dress",
     "silver-mary-janes.jpg"
    ],
-   "add": [
-    "socks"
-   ],
-   "tip": "同色系叠穿：蓝条纹木耳边衬衫穿在蓝条纹娃娃领裙里面，泡泡袖从肩膀露出来。条纹同色同粗细才不乱。",
-   "tip_en": "Tonal layering: the blue stripe ruffle shirt under the blue stripe collar dress, puff sleeves showing at the shoulders. Same colour, same stripe, so it doesn't clash."
+   "tip": "同色系叠穿：蓝条纹木耳边衬衫穿在蓝条纹娃娃领裙里面，泡泡袖从肩膀露出来。同色同粗细的条纹不会乱。",
+   "tip_en": "Tonal layering: blue stripe ruffle shirt under the blue stripe collar dress, puff sleeves at the shoulders. Same colour, same stripe, no clash."
   },
   {
    "name": "粉丝带少女",
@@ -284,11 +172,8 @@
     "pink-pace-rival-skirt.jpg",
     "silver-mary-janes.jpg"
    ],
-   "add": [
-    "bow"
-   ],
    "tip": "三层叠穿：白衬衫 → 粉丝带吊带 → 灰开衫。吊带的粉丝带和粉色长裙呼应。",
-   "tip_en": "Three layers: white shirt, pink-ribbon cami, grey cardigan. The cami's pink ribbon echoes the long pink skirt."
+   "tip_en": "Three layers: white shirt, pink-ribbon cami, grey cardigan. The pink ribbon echoes the long pink skirt."
   },
   {
    "name": "蕾丝小洋装",
@@ -302,11 +187,8 @@
     "brown-plaid-skirt.jpg",
     "silver-mary-janes.jpg"
    ],
-   "add": [
-    "socks"
-   ],
-   "tip": "透明蕾丝吊带一定要叠：里面穿奶油荷叶边上衣，奶油叠奶油；黑丝带配棕格子裙更复古。",
-   "tip_en": "The sheer lace cami needs a layer: the cream ruffle blouse underneath, cream on cream; the black ribbon makes the brown plaid skirt look vintage."
+   "tip": "透明蕾丝吊带叠在奶油荷叶边上衣外面，奶油叠奶油；黑丝带配棕格子裙更复古。",
+   "tip_en": "Sheer lace cami over the cream ruffle blouse, cream on cream; the black ribbon makes the brown plaid skirt look vintage."
   },
   {
    "name": "雾灰兔子",
@@ -319,12 +201,8 @@
     },
     "grey-wide-jeans.jpg"
    ],
-   "add": [
-    "beret",
-    "flats"
-   ],
    "tip": "灰色系一身：围巾领毛衣 + 灰牛仔裤，白衬衫领口从里面翻出来提亮。",
-   "tip_en": "All grey: scarf-neck sweater and grey jeans, with the white shirt collar flipped out to lift it."
+   "tip_en": "All grey: scarf-neck sweater and grey jeans, white shirt collar flipped out to lift it."
   },
   {
    "name": "灰色毛绒套装",
@@ -335,11 +213,8 @@
     "grey-knit-shorts",
     "silver-mary-janes.jpg"
    ],
-   "add": [
-    "socks"
-   ],
-   "tip": "套装同色系最省心。冬天里面加肤色或灰色打底袜，配白色短款羽绒服。",
-   "tip_en": "A matching set is the easiest tonal look. In winter add skin-tone or grey tights and the white cropped puffer."
+   "tip": "套装同色系最省心，外面配白色短款羽绒服，适合去有暖气的地方。",
+   "tip_en": "A matching set is the easiest tonal look; white cropped puffer on top, for somewhere heated."
   },
   {
    "name": "柠檬学妹",
@@ -349,11 +224,64 @@
     "white-linen-pants.jpg",
     "silver-mary-janes.jpg"
    ],
-   "add": [
-    "bag"
-   ],
    "tip": "格子衬衫在腰前打结，配全白下装。暖气房里穿，出门套白色羽绒服。",
-   "tip_en": "Knot the plaid shirt at the waist over all-white trousers. Wear it somewhere heated, with the white puffer outside."
+   "tip_en": "Knot the plaid shirt at the waist over all-white trousers. Wear it somewhere heated, white puffer outside."
+  },
+  {
+   "name": "奶油叠蓝",
+   "name_en": "Cream over blue",
+   "items": [
+    "cream-v-knit",
+    {
+     "file": "blue-stripe-ruffle-shirt",
+     "role": "under"
+    },
+    "white-linen-pants.jpg",
+    "silver-mary-janes.jpg"
+   ],
+   "tip": "V 领针织里面穿蓝条纹衬衫，领子和木耳边从 V 领露出来，奶油配浅蓝很干净。",
+   "tip_en": "Blue stripe shirt under the V-neck knit so the collar and ruffle show; cream with pale blue looks fresh."
+  },
+  {
+   "name": "粉蓝撞色",
+   "name_en": "Pink meets blue",
+   "items": [
+    "pink-ribbon-cami",
+    {
+     "file": "blue-stripe-ruffle-shirt",
+     "role": "under"
+    },
+    "pink-pace-rival-skirt.jpg",
+    "silver-mary-janes.jpg"
+   ],
+   "tip": "吊带叠在蓝条纹衬衫外，下面粉色长裙：粉和蓝都是浅色，撞色也温柔。",
+   "tip_en": "Cami over the blue stripe shirt with the long pink skirt: both pastel, so the contrast stays soft."
+  },
+  {
+   "name": "灰调学院",
+   "name_en": "Grey campus",
+   "items": [
+    "grey-scarf-sweater",
+    "navy-tennis-skirt.jpg",
+    "silver-mary-janes.jpg",
+    "mulberry-blue-scarf.jpg"
+   ],
+   "tip": "灰毛衣配藏青网球裙，浅蓝围巾当亮点。",
+   "tip_en": "Grey sweater with the navy tennis skirt, pale blue scarf as the pop."
+  },
+  {
+   "name": "白裙叠衬衫",
+   "name_en": "White dress, shirt under",
+   "items": [
+    {
+     "file": "pink-striped-shirt.jpg",
+     "role": "under"
+    },
+    "white-embroidered-dress",
+    "silver-mary-janes.jpg"
+   ],
+   "tip": "粉条纹泡泡袖衬衫穿在白色无袖裙里面，袖子露出来，白里透粉。",
+   "tip_en": "Pink striped puff-sleeve shirt under the sleeveless white dress, sleeves showing: white with a hint of pink."
   }
  ]
 }
