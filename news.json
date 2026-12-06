@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:35+00:00",
+ "updated": "2026-12-06T17:36+00:00",
  "top": [
   {
    "title": "Chuck Schumer to retire from US Senate in 2029",
@@ -9,9 +9,8 @@
    "region": "德国",
    "field": "国际",
    "date": "2026-12-06T17:21+00:00",
-   "nSources": 9,
+   "nSources": 8,
    "regions": [
-    "以色列",
     "卡塔尔",
     "德国",
     "澳大利亚",
@@ -19,14 +18,8 @@
     "英国",
     "香港"
    ],
-   "score": 19.5,
+   "score": 17.0,
    "coverage": [
-    {
-     "title": "Schumer to announce he’ll retire in 2028: ‘It’s time to pass the torch’",
-     "link": "https://www.timesofisrael.com/schumer-to-announce-hell-retire-in-2028-its-time-to-pass-the-torch/",
-     "source": "Times of Israel",
-     "region": "以色列"
-    },
     {
      "title": "Top Democratic senator Chuck Schumer announces 2028 retirement",
      "link": "https://www.abc.net.au/news/2026-12-07/us-senate-chuck-schumer-announces-2028-retirement/107468156",
@@ -290,49 +283,6 @@
    ]
   },
   {
-   "title": "Iran says women can have motorbike licences, must wear hijabs",
-   "summary": "The change comes after licences were previously only available to men, leaving women in a legal grey area where they were often held responsible for accidents even when not at fault.",
-   "link": "https://www.channelnewsasia.com/world/iran-women-motorbike-licence-hijab-legal-6608001",
-   "source": "CNA",
-   "region": "新加坡",
-   "field": "国际",
-   "date": "2026-12-06T16:45+00:00",
-   "nSources": 4,
-   "regions": [
-    "以色列",
-    "印度",
-    "新加坡",
-    "英国"
-   ],
-   "score": 10.0,
-   "coverage": [
-    {
-     "title": "Iran says women can have motorbike licences, must wear hijabs",
-     "link": "https://www.thehindu.com/news/international/iran-says-women-can-have-motorbike-licences-must-wear-hijabs/article71784199.ece",
-     "source": "The Hindu",
-     "region": "印度"
-    },
-    {
-     "title": "Iran says women can have motorbike licences, must wear hijabs",
-     "link": "https://www.channelnewsasia.com/world/iran-women-motorbike-licence-hijab-legal-6608001",
-     "source": "CNA",
-     "region": "新加坡"
-    },
-    {
-     "title": "Iran says women can finally obtain motorcycle licenses, must wear hijabs while riding",
-     "link": "https://www.timesofisrael.com/iran-says-women-can-finally-obtain-motorcycle-licenses-must-wear-hijabs-while-riding/",
-     "source": "Times of Israel",
-     "region": "以色列"
-    },
-    {
-     "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
-     "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "region": "英国"
-    }
-   ]
-  },
-  {
    "title": "One year on from Bondi Beach shooting, Australia remembers",
    "summary": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
    "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
@@ -487,6 +437,42 @@
      "link": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
      "source": "NPR",
      "region": "美国"
+    }
+   ]
+  },
+  {
+   "title": "Iran says women can have motorbike licences, must wear hijabs",
+   "summary": "The change comes after licences were previously only available to men, leaving women in a legal grey area where they were often held responsible for accidents even when not at fault.",
+   "link": "https://www.channelnewsasia.com/world/iran-women-motorbike-licence-hijab-legal-6608001",
+   "source": "CNA",
+   "region": "新加坡",
+   "field": "国际",
+   "date": "2026-12-06T16:45+00:00",
+   "nSources": 3,
+   "regions": [
+    "印度",
+    "新加坡",
+    "英国"
+   ],
+   "score": 7.5,
+   "coverage": [
+    {
+     "title": "Iran says women can have motorbike licences, must wear hijabs",
+     "link": "https://www.thehindu.com/news/international/iran-says-women-can-have-motorbike-licences-must-wear-hijabs/article71784199.ece",
+     "source": "The Hindu",
+     "region": "印度"
+    },
+    {
+     "title": "Iran says women can have motorbike licences, must wear hijabs",
+     "link": "https://www.channelnewsasia.com/world/iran-women-motorbike-licence-hijab-legal-6608001",
+     "source": "CNA",
+     "region": "新加坡"
+    },
+    {
+     "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+     "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "region": "英国"
     }
    ]
   },
@@ -2039,28 +2025,6 @@
     ]
    },
    {
-    "title": "‘Molecular switch’ helps octopuses preserve memories – study",
-    "summary": "Researchers discover that the 8-legged creatures evolved to learn and remember through a very specific molecular process",
-    "link": "https://www.timesofisrael.com/molecular-switch-helps-octopuses-preserve-memories-study/",
-    "source": "Times of Israel",
-    "region": "以色列",
-    "field": "科学",
-    "date": "2026-12-06T12:37+00:00",
-    "nSources": 1,
-    "regions": [
-     "以色列"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "‘Molecular switch’ helps octopuses preserve memories – study",
-      "link": "https://www.timesofisrael.com/molecular-switch-helps-octopuses-preserve-memories-study/",
-      "source": "Times of Israel",
-      "region": "以色列"
-     }
-    ]
-   },
-   {
     "title": "One in five cancers may share the same hidden weakness",
     "summary": "Researchers have uncovered a previously hidden mechanism behind genetic mutations found in roughly one in five human cancers. These mutations allow a protein to reorganize the physical structure of DNA, altering gene activity in ways that accelerate cancer cell growth. Removing t",
     "link": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm",
@@ -2189,6 +2153,28 @@
       "link": "https://www.bbc.com/zhongwen/articles/cr5y14z96pgeo/trad?at_medium=RSS&at_campaign=rss",
       "source": "BBC 中文",
       "region": "中文"
+     }
+    ]
+   },
+   {
+    "title": "Just 20 minutes of exercise may match a key brain benefit of sleep",
+    "summary": "A short workout may be just as effective as a 90-minute nap at protecting memory after a sleepless night. Researchers found that both strategies improved memory performance by about 22%, despite working in remarkably different ways in the brain.",
+    "link": "https://www.sciencedaily.com/releases/2026/11/261129061059.htm",
+    "source": "ScienceDaily",
+    "region": "科学期刊",
+    "field": "科学",
+    "date": "2026-12-06T04:19+00:00",
+    "nSources": 1,
+    "regions": [
+     "科学期刊"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Just 20 minutes of exercise may match a key brain benefit of sleep",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261129061059.htm",
+      "source": "ScienceDaily",
+      "region": "科学期刊"
      }
     ]
    }
@@ -2428,28 +2414,6 @@
    ]
   },
   {
-   "title": "No win in 2026, but Piastri ends the season on a high",
-   "summary": "",
-   "link": "https://www.channelnewsasia.com/sport/no-win-in-2026-piastri-ends-season-high-6608076",
-   "source": "CNA",
-   "region": "新加坡",
-   "field": "国际",
-   "date": "2026-12-06T17:28+00:00",
-   "nSources": 1,
-   "regions": [
-    "新加坡"
-   ],
-   "score": 2.5,
-   "coverage": [
-    {
-     "title": "No win in 2026, but Piastri ends the season on a high",
-     "link": "https://www.channelnewsasia.com/sport/no-win-in-2026-piastri-ends-season-high-6608076",
-     "source": "CNA",
-     "region": "新加坡"
-    }
-   ]
-  },
-  {
    "title": "823 migrants arrive in UK on small boats in 2026 daily record: official data",
    "summary": "Arrivals remain down by more than a third from 2025, with 25,109 people having completed the fraught crossing so far in 2026.",
    "link": "https://www.channelnewsasia.com/world/uk-migration-small-boats-record-6608031",
@@ -2468,6 +2432,28 @@
      "link": "https://www.channelnewsasia.com/world/uk-migration-small-boats-record-6608031",
      "source": "CNA",
      "region": "新加坡"
+    }
+   ]
+  },
+  {
+   "title": "Zelensky arrives in UK for surprise visit, teases 'important joint decisions' with London",
+   "summary": "The president's unannounced visit comes ahead of the fifth parliamentary summit of the Crimea Platform, which will be held in London on Dec. 7.",
+   "link": "https://kyivindependent.com/zelensky-arrives-in-uk-for-surprise-visit-teases-important-joint-decisions-with-london/",
+   "source": "Kyiv Independent",
+   "region": "乌克兰",
+   "field": "国际",
+   "date": "2026-12-06T17:01+00:00",
+   "nSources": 1,
+   "regions": [
+    "乌克兰"
+   ],
+   "score": 2.5,
+   "coverage": [
+    {
+     "title": "Zelensky arrives in UK for surprise visit, teases 'important joint decisions' with London",
+     "link": "https://kyivindependent.com/zelensky-arrives-in-uk-for-surprise-visit-teases-important-joint-decisions-with-london/",
+     "source": "Kyiv Independent",
+     "region": "乌克兰"
     }
    ]
   }
@@ -2829,8 +2815,10 @@
   }
  ],
  "counts": {
-  "headlines": 495,
-  "stories": 370
+  "headlines": 484,
+  "stories": 361
  },
- "errors": []
+ "errors": [
+  "Times of Israel: HTTPError"
+ ]
 }
