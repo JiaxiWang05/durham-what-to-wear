@@ -282,6 +282,17 @@
    ],
    "tip": "粉条纹泡泡袖衬衫穿在白色无袖裙里面，袖子露出来，白里透粉。",
    "tip_en": "Pink striped puff-sleeve shirt under the sleeveless white dress, sleeves showing: white with a hint of pink."
+  },
+  {
+   "name": "奶油粉丝带",
+   "name_en": "Cream & pink ribbon",
+   "items": [
+    "pink-ribbon-cami",
+    "white-linen-pants.jpg",
+    "silver-mary-janes.jpg"
+   ],
+   "tip": "蕾丝飞袖吊带单穿，配白色亚麻阔腿裤，奶油白一身很干净；粉丝带系成小蝴蝶结，头发半扎同样绑一根粉丝带。出门外面套白色羽绒服。",
+   "tip_en": "Wear the lace flutter-sleeve cami on its own with the white linen wide-legs for a clean all-cream look; tie the pink ribbon in a small bow and repeat it in half-up hair. White puffer on top outside."
   }
  ]
 }
