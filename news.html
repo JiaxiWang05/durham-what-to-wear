@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日世界 · World Today</title>
+<style>
+  :root { --bg:#fbf6f4; --card:#fff; --ink:#3a2f33; --muted:#8a7a80; --line:#efe2e2; --accent:#d4708f; --soft:#fdeef2; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#1b1719; --card:#262023; --ink:#f1e6ea; --muted:#a8979d; --line:#3a3034; --accent:#f39bb6; --soft:#33262b; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.55 -apple-system, "PingFang SC", system-ui, sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 16px; }
+  a { color: var(--accent); }
+  h1 { font-size: 22px; margin: 4px 0 2px; }
+  h2 { font-size: 16px; margin: 0 0 4px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px; margin-bottom:14px; }
+  .muted { color:var(--muted); font-size:13px; }
+  .row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  .nav a { text-decoration:none; font-size:14px; border:1px solid var(--accent); border-radius:999px; padding:6px 14px; }
+  .story { padding: 12px 0; border-top: 1px solid var(--line); }
+  .story:first-of-type { border-top: 0; }
+  .story .t { font-size: 16px; font-weight: 600; line-height: 1.4; color: inherit; text-decoration: none; }
+  .story .t:hover { color: var(--accent); }
+  .story .sum { margin: 4px 0; font-size: 14px; }
+  .meta { font-size: 12px; color: var(--muted); }
+  .meta a { margin-left: 8px; }
+  .pill { display:inline-block; font-size:11px; font-weight:600; color:#fff; background:var(--accent); padding:1px 7px; border-radius:4px; margin-right:6px; vertical-align: 2px; }
+  .pill.soft { background: var(--soft); color: var(--ink); font-weight: 400; }
+  details { margin-top: 6px; }
+  summary { cursor: pointer; font-size: 13px; color: var(--accent); }
+  .cov { margin: 6px 0 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+  .cov li { font-size: 13px; padding-left: 10px; border-left: 2px solid var(--line); }
+  .cov b { font-weight: 600; }
+  .fields { display:grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+  .field { border:1px solid var(--line); border-radius:12px; padding:12px; background: var(--bg); }
+  .field h3 { margin: 0 0 6px; font-size: 15px; }
+  .field ol { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+  .field li { font-size: 13px; line-height: 1.4; }
+  .field li a { color: inherit; text-decoration: none; }
+  .field li a:hover { color: var(--accent); }
+  .src { font-size: 11px; color: var(--muted); }
+  .why { background: var(--soft); border-radius: 12px; padding: 10px 12px; font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="row" style="justify-content:space-between">
+    <div>
+      <h1>今日世界 World Today</h1>
+      <div class="muted" id="updated">正在读取…</div>
+    </div>
+    <div class="row nav"><a href="./">今日穿搭</a><a href="runway.html">秀场灵感</a></div>
+  </div>
+
+  <section class="card" style="margin-top:14px">
+    <div class="why">打破信息茧房：新闻来自英国、美国、欧洲、中东、非洲、南美、印度、东亚、澳洲、中国官方媒体、中文媒体和联合国的 30 多个来源。同一件事被越多国家的媒体报道，排得越靠前。点「各方怎么报」可以对比不同国家媒体的标题，看看它们各自强调什么。英文报道可以点「翻译」看中文。</div>
+  </section>
+
+  <section class="card">
+    <h2>今日重大新闻</h2>
+    <p class="muted" style="margin:0 0 6px">多个国家的媒体同时在报道的事</p>
+    <div id="top"></div>
+  </section>
+
+  <section class="card">
+    <h2>各个领域</h2>
+    <p class="muted" style="margin:0 0 10px">每个领域都看一眼，包括你平时不会点开的</p>
+    <div class="fields" id="fields"></div>
+  </section>
+
+  <section class="card">
+    <h2>你平时可能看不到的地方</h2>
+    <p class="muted" style="margin:0 0 6px">来自非洲、南美、中东、南亚、东南亚和澳洲媒体的头条</p>
+    <div id="elsewhere"></div>
+  </section>
+
+  <section class="card">
+    <h2>中文媒体在报什么</h2>
+    <p class="muted" style="margin:0 0 6px">BBC 中文、RFI 中文</p>
+    <div id="chinese"></div>
+  </section>
+
+  <section class="card">
+    <h2>新闻来源</h2>
+    <div id="sources" class="muted"></div>
+    <p class="muted">每 3 小时自动更新，只显示最近 30 小时内的新闻。分组和排序是程序按标题用词自动做的，偶尔会把不相关的新闻放进同一组。</p>
+  </section>
+</main>
+
+<script>
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const tr = u => "https://translate.google.com/translate?sl=auto&tl=zh-CN&u=" + encodeURIComponent(u);
+const isZh = s => /[一-鿿]/.test(s);
+const FIELD_ORDER = ["国际", "经济", "科技", "科学", "健康", "气候环境", "文化", "体育"];
+const FIELD_EN = { 国际: "World", 经济: "Business", 科技: "Tech", 科学: "Science", 健康: "Health", 气候环境: "Climate", 文化: "Culture", 体育: "Sport" };
+
+function ago(iso) {
+  const h = (Date.now() - new Date(iso)) / 36e5;
+  return h < 1 ? "刚刚" : h < 24 ? `${Math.floor(h)} 小时前` : `${Math.floor(h / 24)} 天前`;
+}
+function links(s) {
+  return `<a href="${esc(s.link)}" target="_blank" rel="noopener">原文</a>${isZh(s.title) ? "" : `<a href="${tr(s.link)}" target="_blank" rel="noopener">翻译</a>`}`;
+}
+function storyHtml(s, rich) {
+  const cov = rich && s.coverage.length > 1 ? `<details><summary>各方怎么报（${s.coverage.length} 家媒体，${s.regions.length} 个国家/地区）</summary><ul class="cov">${
+    s.coverage.map(c => `<li><b>${esc(c.source)}</b> <span class="src">${esc(c.region)}</span><br><a href="${esc(c.link)}" target="_blank" rel="noopener" style="color:inherit">${esc(c.title)}</a></li>`).join("")}</ul></details>` : "";
+  return `<div class="story">
+    <div><span class="pill">${esc(s.field)}</span>${rich && s.nSources > 1 ? `<span class="pill soft">${s.nSources} 家媒体</span>` : ""}
+    <a class="t" href="${esc(s.link)}" target="_blank" rel="noopener">${esc(s.title)}</a></div>
+    ${s.summary ? `<div class="sum">${esc(s.summary)}</div>` : ""}
+    <div class="meta">${esc(s.source)} · ${esc(s.region)} · ${ago(s.date)} ${links(s)}</div>${cov}</div>`;
+}
+
+fetch("news.json?" + Date.now()).then(r => r.json()).then(d => {
+  const u = new Date(d.updated);
+  document.getElementById("updated").textContent =
+    `${u.toLocaleString("zh-CN", { month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" })} 更新 · ${d.counts.headlines} 条标题，归成 ${d.counts.stories} 件事`;
+  document.getElementById("top").innerHTML = d.top.map(s => storyHtml(s, true)).join("") || `<p class="muted">暂时没有多家媒体同时报道的新闻。</p>`;
+  document.getElementById("fields").innerHTML = FIELD_ORDER.filter(f => d.fields[f]?.length).map(f => `<div class="field">
+    <h3>${f} <span class="muted">${FIELD_EN[f]}</span></h3>
+    <ol>${d.fields[f].slice(0, 6).map(s => `<li><a href="${esc(s.link)}" target="_blank" rel="noopener">${esc(s.title)}</a><br><span class="src">${esc(s.source)} · ${esc(s.region)}${isZh(s.title) ? "" : ` · <a href="${tr(s.link)}" target="_blank" rel="noopener">翻译</a>`}</span></li>`).join("")}</ol></div>`).join("");
+  document.getElementById("elsewhere").innerHTML = d.elsewhere.map(s => storyHtml(s, false)).join("");
+  document.getElementById("chinese").innerHTML = d.chinese.map(s => storyHtml(s, false)).join("");
+  const byRegion = {};
+  d.sources.forEach(s => (byRegion[s.region] ||= []).push(s.name));
+  document.getElementById("sources").innerHTML = Object.entries(byRegion).map(([r, n]) => `<div><b>${esc(r)}</b>：${n.map(esc).join("、")}</div>`).join("");
+}).catch(() => { document.getElementById("updated").textContent = "新闻还没准备好，稍后再来。"; });
+</script>
+</body>
+</html>
