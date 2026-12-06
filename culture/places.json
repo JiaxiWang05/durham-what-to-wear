@@ -1,0 +1,242 @@
+[
+ {
+  "t": "京都",
+  "en": "Kyoto",
+  "where": "日本",
+  "wiki": "Kyoto",
+  "note": "做了一千多年日本首都，有 1600 多座寺庙和 400 多座神社。伏见稻荷大社 Fushimi Inari 上千座朱红鸟居 torii，清水寺的木造舞台，金阁寺倒映在镜湖池。去岚山竹林要趁清晨。",
+  "culture": "祇园 Gion 的花街可以偶遇艺妓 geiko 和舞妓 maiko，但不要追着拍照。京都料理讲究“旬”shun（应季），可以试一次怀石料理 kaiseki。7 月的祇园祭 Gion Matsuri 已有一千多年历史。"
+ },
+ {
+  "t": "苏州园林",
+  "en": "Classical Gardens of Suzhou",
+  "where": "中国 · 江苏",
+  "wiki": "Classical Gardens of Suzhou",
+  "note": "拙政园、留园、网师园……这些私家园林在很小的空间里造出山水，是“咫尺之内再造乾坤”。用的手法叫借景 borrowed scenery、框景（透过花窗看一幅画）、移步换景。1997 年列入世界遗产。",
+  "culture": "听一段苏州评弹（用吴语说唱，配三弦和琵琶），吃一碗苏式汤面或松鼠鳜鱼。昆曲 Kunqu 就发源于苏州附近的昆山，网师园晚上有时会有园林实景演出。"
+ },
+ {
+  "t": "敦煌莫高窟",
+  "en": "Mogao Caves, Dunhuang",
+  "where": "中国 · 甘肃",
+  "wiki": "Mogao Caves",
+  "note": "丝绸之路上的佛教艺术宝库，从 4 世纪到 14 世纪开凿了 700 多个洞窟，有 4.5 万平方米壁画。飞天 apsaras 的飘带，从北魏的粗犷到唐代的华丽，能看到一千年的审美变化。1900 年发现的藏经洞 Library Cave 文书散落世界各地。",
+  "culture": "敦煌是东西方交汇的地方：印度佛教、波斯纹样、汉地画法都在这里融合。附近鸣沙山和月牙泉可以骑骆驼看日落。尝尝驴肉黄面和杏皮水。"
+ },
+ {
+  "t": "黄山",
+  "en": "Huangshan (Yellow Mountain)",
+  "where": "中国 · 安徽",
+  "wiki": "Huangshan",
+  "note": "奇松、怪石、云海、温泉被称为“四绝”。迎客松长在悬崖上已经超过 800 年。云海从山谷升起时，山峰像浮在海上的岛，这就是中国山水画的原型——很多画家来这里写生。",
+  "culture": "山下是徽州：宏村、西递的白墙黑瓦马头墙，徽派建筑 Huizhou architecture 的天井 tianjing 让“四水归堂”。徽商曾经富甲天下，尝尝臭鳜鱼和毛豆腐。"
+ },
+ {
+  "t": "杭州西湖",
+  "en": "West Lake, Hangzhou",
+  "where": "中国 · 浙江",
+  "wiki": "West Lake",
+  "note": "“欲把西湖比西子，淡妆浓抹总相宜”（苏轼）。苏堤春晓、断桥残雪、三潭印月……西湖十景每一个都是一首诗。苏轼和白居易都在这里当过官，修了苏堤和白堤。西湖影响了整个东亚的园林设计。",
+  "culture": "龙井村喝明前龙井茶 Longjing tea，看炒茶师傅手工炒茶。断桥是《白蛇传》里许仙和白娘子相遇的地方。尝尝东坡肉（据说是苏轼发明的）和西湖醋鱼。"
+ },
+ {
+  "t": "吴哥窟",
+  "en": "Angkor Wat",
+  "where": "柬埔寨",
+  "wiki": "Angkor Wat",
+  "note": "12 世纪高棉帝国建造的世界上最大的宗教建筑群，最初供奉印度教毗湿奴，后来变成佛寺。回廊的浮雕长达 800 米，讲述《摩诃婆罗多》和“搅拌乳海”的神话。日出时五座塔的剪影倒映在莲花池里。附近塔普伦寺 Ta Prohm 被大树的根吞噬。",
+  "culture": "柬埔寨国旗上就有吴哥窟。看一场 Apsara dance（仙女舞），舞者的手指能向后弯成弧形。尝尝 fish amok（椰浆鱼）。进寺庙要遮住肩膀和膝盖。"
+ },
+ {
+  "t": "泰姬陵",
+  "en": "Taj Mahal",
+  "where": "印度 · 阿格拉",
+  "wiki": "Taj Mahal",
+  "note": "莫卧儿皇帝沙贾汗为纪念去世的妻子 Mumtaz Mahal 而建，花了约 20 年。白色大理石上镶嵌着宝石组成的花朵 pietra dura。完美对称，只有沙贾汗自己的棺椁打破了对称——他后来被儿子囚禁，只能从远处的阿格拉堡望着它。泰戈尔称它为“时间脸颊上的一滴泪”。",
+  "culture": "泰姬陵在日出、正午、月光下颜色都不同。阿格拉的莫卧儿料理 Mughlai cuisine：biryani、kebab。附近的法塔赫布尔西格里 Fatehpur Sikri 是一座被废弃的红砂岩古城。"
+ },
+ {
+  "t": "瓦拉纳西",
+  "en": "Varanasi",
+  "where": "印度 · 恒河",
+  "wiki": "Varanasi",
+  "note": "世界上持续有人居住的最古老城市之一，印度教最神圣的城市。恒河边有 80 多个 ghat（河阶），人们在这里沐浴、祈祷，也在火葬河阶 Manikarnika 举行露天火葬。生与死在同一条河边同时发生。",
+  "culture": "每晚的 Ganga Aarti 恒河夜祭：祭司举着火盏，伴着钟声和诵经。清晨坐小船看日出。这里也是印度古典音乐和丝绸的重镇（Banarasi 纱丽）。拍照尤其是火葬场要尊重当地人。"
+ },
+ {
+  "t": "伊斯坦布尔",
+  "en": "Istanbul",
+  "where": "土耳其",
+  "wiki": "Istanbul",
+  "note": "横跨欧亚两洲，做过拜占庭和奥斯曼两个帝国的首都。圣索菲亚 Hagia Sophia 先是教堂、后是清真寺、再是博物馆、又是清真寺，一座建筑就是一部历史。蓝色清真寺、托普卡帕宫、大巴扎，坐渡轮在博斯普鲁斯海峡看两岸。",
+  "culture": "喝土耳其红茶 çay 和土耳其咖啡（喝完可以看杯底咖啡渣算命）。去一次 hammam 土耳其浴。帕慕克的《伊斯坦布尔：一座城市的记忆》写这座城市的 hüzün（呼愁，一种集体的忧伤）。"
+ },
+ {
+  "t": "伊斯法罕",
+  "en": "Isfahan",
+  "where": "伊朗",
+  "wiki": "Isfahan",
+  "note": "“伊斯法罕半天下”（Isfahan is half the world）。萨法维王朝阿拔斯大帝的首都，伊玛目广场 Naqsh-e Jahan 是世界上最大的广场之一，四周是蓝色瓷砖的清真寺、宫殿和集市。谢赫·洛特夫拉清真寺穹顶内部的光像孔雀尾巴。",
+  "culture": "伊朗人以热情好客著名，会有 taarof（客气礼仪）：别人说“不用付钱”时通常是客套。逛集市看手工地毯和细密画。晚上去三十三孔桥 Si-o-se-pol 下，当地人会在桥洞里唱歌。"
+ },
+ {
+  "t": "佩特拉",
+  "en": "Petra",
+  "where": "约旦",
+  "wiki": "Petra",
+  "note": "公元前纳巴泰人在玫瑰色砂岩上雕出的城市。穿过一条 1.2 公里长、两侧岩壁高耸的峡谷 Siq，突然看见卡兹尼神殿 Al-Khazneh（宝库），这个 reveal 是旅行中最震撼的时刻之一。《夺宝奇兵》在这里拍过。",
+  "culture": "贝都因人 Bedouin 至今在附近生活，会请你喝加鼠尾草的甜茶。晚上有 Petra by Night，峡谷点满蜡烛。附近的瓦迪拉姆沙漠 Wadi Rum 像火星。"
+ },
+ {
+  "t": "马拉喀什与非斯老城",
+  "en": "Marrakech & Fes Medina",
+  "where": "摩洛哥",
+  "wiki": "Fes el Bali",
+  "note": "非斯老城 Fes el-Bali 是世界上最大的无车城区之一，有 9000 多条小巷，像迷宫。古老的皮革染坊 Chouara 里，一个个石池装满不同颜色的染料。马拉喀什的德吉玛广场 Jemaa el-Fnaa 晚上满是说书人、耍蛇人和小吃摊。",
+  "culture": "喝薄荷茶 Moroccan mint tea，倒茶要从高处倒出泡沫。吃塔吉锅 tagine 和蒸粗麦粉 couscous（周五家庭吃）。集市讲价是一种社交。马约尔花园 Majorelle Garden 的“马约尔蓝”非常出片。"
+ },
+ {
+  "t": "拉利贝拉岩石教堂",
+  "en": "Rock-Hewn Churches of Lalibela",
+  "where": "埃塞俄比亚",
+  "wiki": "Rock-Hewn Churches, Lalibela",
+  "note": "12–13 世纪，11 座教堂从一整块岩石里向下“挖”出来，而不是一块块砌起来。圣乔治教堂是一个十字形，从地面往下看像一个巨大的印章。被称为“非洲的耶路撒冷”，至今仍是活着的朝圣地。",
+  "culture": "埃塞俄比亚正教有自己的历法（比公历晚 7–8 年）和节日。1 月的 Timkat 主显节，穿白衣的朝圣者涌来。埃塞俄比亚是咖啡的故乡，试一次咖啡仪式 coffee ceremony，吃 injera 酸面饼。"
+ },
+ {
+  "t": "桑给巴尔石头城",
+  "en": "Stone Town, Zanzibar",
+  "where": "坦桑尼亚",
+  "wiki": "Stone Town",
+  "note": "印度洋上的斯瓦希里海岸贸易城，阿拉伯、波斯、印度、欧洲和非洲文化交融。最有名的是雕花木门 Zanzibar doors，有的带铜钉。也有沉重的历史：这里曾是东非最大的奴隶市场，原址现在是纪念馆和教堂。",
+  "culture": "斯瓦希里语 Swahili 就是在这种海岸贸易中形成的。去香料农场看丁香、肉豆蔻。晚上 Forodhani 花园夜市吃“桑给巴尔披萨”。Freddie Mercury 出生在这里。"
+ },
+ {
+  "t": "开普敦与桌山",
+  "en": "Cape Town & Table Mountain",
+  "where": "南非",
+  "wiki": "Table Mountain",
+  "note": "平顶的桌山俯瞰城市和大西洋，山顶常盖着一层“桌布”云。去好望角看两大洋的交汇（其实真正的交汇点在厄加勒斯角）。Boulders Beach 有野生非洲企鹅。",
+  "culture": "去罗本岛 Robben Island，曼德拉在这里被关了 18 年，导游是当年的政治犯。Bo-Kaap 街区彩色的房子是开普马来人 Cape Malay 的社区，尝尝咖喱饭 bobotie。了解 apartheid（种族隔离）历史可以去第六区博物馆 District Six Museum。"
+ },
+ {
+  "t": "马丘比丘",
+  "en": "Machu Picchu",
+  "where": "秘鲁",
+  "wiki": "Machu Picchu",
+  "note": "15 世纪印加帝国建在海拔 2430 米山脊上的城市，西班牙殖民者从未找到它，直到 1911 年才被外界广泛知晓。石墙不用灰浆，石块严丝合缝，连刀片都插不进去，能抗地震。可以徒步四天的 Inca Trail 印加古道到达。",
+  "culture": "在库斯科适应高原时喝 coca tea 古柯叶茶。克丘亚语 Quechua 至今仍被几百万人使用。6 月 24 日的太阳节 Inti Raymi 重现印加祭祀。秘鲁菜很强：ceviche 酸橘汁腌鱼、紫玉米饮料 chicha morada。"
+ },
+ {
+  "t": "乌尤尼盐沼",
+  "en": "Salar de Uyuni",
+  "where": "玻利维亚",
+  "wiki": "Salar de Uyuni",
+  "note": "世界上最大的盐沼，超过 1 万平方公里，几乎完全平坦。雨季积一层薄水时，天空倒映在地面上，变成“天空之镜”。旱季则是六边形的白色盐壳，可以拍各种借位照片。附近有火烈鸟湖和间歇泉。",
+  "culture": "住一次盐砖做的盐酒店。玻利维亚是南美原住民人口比例最高的国家之一，看 cholita 女性的圆顶礼帽和蓬裙。乌尤尼附近有 19 世纪的火车坟场。"
+ },
+ {
+  "t": "瓦哈卡",
+  "en": "Oaxaca",
+  "where": "墨西哥",
+  "wiki": "Oaxaca City",
+  "note": "殖民时期的彩色老城和附近的萨波特克古城阿尔班山 Monte Albán。Hierve el Agua 的“石化瀑布”和天然泉池可以俯瞰山谷。",
+  "culture": "11 月初的亡灵节 Día de Muertos：家家户户摆祭坛 ofrenda，用万寿菊、蜡烛、照片和逝者生前爱吃的东西迎接他们回家，墓地彻夜点灯。这是“死亡不是终点”的庆祝。吃七种 mole 酱，喝 mezcal 龙舌兰。皮克斯的《寻梦环游记》Coco 就是以此为灵感。"
+ },
+ {
+  "t": "哈瓦那",
+  "en": "Havana",
+  "where": "古巴",
+  "wiki": "Old Havana",
+  "note": "老哈瓦那 La Habana Vieja 的西班牙殖民建筑色彩斑驳，街上跑着 1950 年代的美国老爷车。傍晚沿着 Malecón 海滨大道散步，海浪打在堤坝上。",
+  "culture": "晚上去听 son 和 salsa，很多酒吧有现场乐队（想想今天的“名曲”Chan Chan）。海明威住过这里，La Bodeguita 的 mojito 和 El Floridita 的 daiquiri 因他出名。雪茄工厂的工人会听“朗读者”lector 读小说。"
+ },
+ {
+  "t": "巴塔哥尼亚",
+  "en": "Patagonia",
+  "where": "智利 / 阿根廷",
+  "wiki": "Torres del Paine National Park",
+  "note": "南美洲最南端的荒野。百内国家公园 Torres del Paine 的三座花岗岩塔，阿根廷的莫雷诺冰川 Perito Moreno 每隔一会儿就有冰块轰然崩落入湖。风很大，天气一天四季。",
+  "culture": "高乔人 gaucho 牧场文化：烤全羊 cordero al palo、喝马黛茶 mate（大家用同一根吸管轮流喝，代表友谊）。世界尽头的城市乌斯怀亚 Ushuaia 是去南极的出发地。Bruce Chatwin 的游记《巴塔哥尼亚高原上》很经典。"
+ },
+ {
+  "t": "乌鲁鲁",
+  "en": "Uluru",
+  "where": "澳大利亚",
+  "wiki": "Uluru",
+  "note": "澳洲中部红色沙漠中一块巨大的砂岩独石，高 348 米，在日出日落时从橙色变成深红再变成紫色。附近的卡塔丘塔 Kata Tjuta 有 36 个圆顶岩石。",
+  "culture": "它是原住民 Anangu 人的圣地，承载着 Tjukurpa（梦创时代 Dreaming）的故事。2019 年起禁止攀登，以示尊重。跟随原住民向导走环线，看岩洞壁画，了解他们如何在沙漠中生存了数万年。"
+ },
+ {
+  "t": "米尔福德峡湾",
+  "en": "Milford Sound / Piopiotahi",
+  "where": "新西兰",
+  "wiki": "Milford Sound",
+  "note": "冰川切割出的峡湾，悬崖直插入海，雨天时几百条临时瀑布从山上倾泻而下——所以下雨天反而最美。Rudyard Kipling 称它为“世界第八大奇迹”。可以坐船或划皮划艇，常见海豹和海豚。",
+  "culture": "毛利语名字 Piopiotahi 的意思和一只神话中的鸟有关。新西兰的毛利文化 Māori：碰鼻礼 hongi、战舞 haka、雕刻和纹面 tā moko。吃一次 hāngī（地坑烤肉）。很多地名同时有英语和毛利语名。"
+ },
+ {
+  "t": "蒲甘",
+  "en": "Bagan",
+  "where": "缅甸",
+  "wiki": "Bagan",
+  "note": "11–13 世纪，蒲甘王朝在伊洛瓦底江边的平原上建了一万多座佛塔，现在仍有 2000 多座。清晨热气球飞过雾中的塔林，是东南亚最梦幻的景象之一。2019 年列入世界遗产。",
+  "culture": "缅甸人涂在脸上的黄色 thanaka 木粉是防晒也是装饰。进佛塔必须赤脚。缅甸的漆器 lacquerware 是蒲甘的传统手工艺。（出行前请查看最新的安全信息。）"
+ },
+ {
+  "t": "琅勃拉邦",
+  "en": "Luang Prabang",
+  "where": "老挝",
+  "wiki": "Luang Prabang",
+  "note": "湄公河和南康河交汇处的小城，有 30 多座佛寺和法式殖民建筑。节奏很慢。附近光西瀑布 Kuang Si 的水是牛奶般的蓝绿色，一层层流下。",
+  "culture": "每天清晨的布施 Tak Bat：几百位僧侣穿着橙色袈裟赤脚走过，信众跪着给他们糯米饭。游客如果参与要安静、保持距离，不要用闪光灯。晚上逛苗族夜市，吃老挝糯米饭 sticky rice 和凉拌青木瓜。"
+ },
+ {
+  "t": "巴厘岛乌布",
+  "en": "Ubud, Bali",
+  "where": "印度尼西亚",
+  "wiki": "Ubud",
+  "note": "巴厘岛中部的文化中心，周围是层层叠叠的德格拉朗梯田 Tegallalang，灌溉系统 subak 已有上千年历史，是世界遗产。圣猴森林和圣泉寺 Tirta Empul 的净身池。",
+  "culture": "巴厘岛人大多信奉巴厘印度教，每天早上门口会放 canang sari（棕榈叶盛着的花和供品），走路小心别踩到。看 Kecak 猴子舞和 Legong 舞，配甘美兰 gamelan 音乐。Nyepi 静居日全岛关灯、不能出门，连机场都关闭。"
+ },
+ {
+  "t": "下龙湾",
+  "en": "Hạ Long Bay",
+  "where": "越南",
+  "wiki": "Hạ Long Bay",
+  "note": "近 2000 座石灰岩岛屿和石柱从翡翠色的海面升起，这是 karst（喀斯特）地貌。越南语“下龙”的意思是“龙降落的地方”：传说龙从天而降，吐出的珠子变成了岛屿，保护这里免受侵略。可以住一晚游船，划皮划艇钻进岩洞。",
+  "culture": "附近还有水上渔村。越南菜清新：河粉 phở、法棍 bánh mì、春卷，配大量香草。越南咖啡加炼乳，河内还有鸡蛋咖啡 cà phê trứng。"
+ },
+ {
+  "t": "庆州",
+  "en": "Gyeongju",
+  "where": "韩国",
+  "wiki": "Gyeongju",
+  "note": "新罗王朝近千年的都城，被称为“没有围墙的博物馆”。大陵苑像绿色小山丘一样的古墓，佛国寺和石窟庵的石佛（世界遗产），瞻星台是东亚现存最古老的天文台之一。",
+  "culture": "可以穿韩服 hanbok 在古墓公园散步。尝尝庆州面包（红豆馅）和韩定食。晚上东宫与月池 Donggung Palace and Wolji Pond 的倒影很美。"
+ },
+ {
+  "t": "佛罗伦萨",
+  "en": "Florence",
+  "where": "意大利",
+  "wiki": "Florence",
+  "note": "文艺复兴的摇篮。布鲁内莱斯基的大教堂穹顶 Duomo 是当时世界上最大的穹顶，没用脚手架就建成了。乌菲兹美术馆有今天推荐过的《维纳斯的诞生》，学院美术馆有米开朗基罗的《大卫》。傍晚去米开朗基罗广场看整座城变成金色。",
+  "culture": "美第奇家族 Medici 的赞助造就了这座城。尝尝佛罗伦萨牛排 bistecca alla fiorentina 和牛肚包。老桥 Ponte Vecchio 上是金匠铺。意大利人的 aperitivo（餐前酒时间）是傍晚的社交仪式。"
+ },
+ {
+  "t": "布拉格",
+  "en": "Prague",
+  "where": "捷克",
+  "wiki": "Prague",
+  "note": "“百塔之城”，二战中几乎没有被炸毁，保留了从罗马式到新艺术风格 Art Nouveau 的建筑。查理大桥、布拉格城堡、老城广场的天文钟（每小时有耶稣门徒玩偶出来报时）。",
+  "culture": "卡夫卡出生在这里（今天推荐过《变形记》）。德沃夏克和斯美塔那的音乐：伏尔塔瓦河 Vltava 本身就有一首交响诗。捷克人的啤酒消费量世界第一，试试 Pilsner。1989 年“天鹅绒革命”Velvet Revolution 和平结束了共产统治。"
+ },
+ {
+  "t": "斯凯岛与爱丁堡",
+  "en": "Isle of Skye & Edinburgh",
+  "where": "英国 · 苏格兰",
+  "wiki": "Isle of Skye",
+  "note": "从杜伦坐火车 2 小时就到爱丁堡：中世纪的老城和乔治时代的新城都是世界遗产，爬上亚瑟王座 Arthur's Seat 能看到整座城和大海。再往西北到斯凯岛，Old Man of Storr 的岩柱、仙女池 Fairy Pools，荒凉又神秘。",
+  "culture": "8 月的爱丁堡艺术节 Edinburgh Festival Fringe 是世界最大的艺术节。听风笛 bagpipes，吃 haggis（羊杂布丁）。苏格兰盖尔语 Gaelic 在斯凯岛仍有人说。苏格兰格纹 tartan 每个家族都有自己的花样——想想西太后的格纹。"
+ }
+]

@@ -1,0 +1,482 @@
+[
+ {
+  "t": "清明上河图",
+  "en": "Along the River During the Qingming Festival",
+  "by": "张择端 Zhang Zeduan",
+  "year": "约 1085–1145",
+  "where": "中国 · 北宋",
+  "at": "北京故宫博物院 The Palace Museum",
+  "wiki": "Along the River During the Qingming Festival",
+  "note": "一幅 5 米多长的 handscroll（手卷），要从右往左一段一段展开看，像在看一部慢镜头的 movie。画里有 800 多个人物：船夫、商贩、轿夫、算命先生。最精彩的是虹桥一段，大船正要穿桥，桥上桥下的人都在喊，tension 一下子出来了。这是一幅关于普通人 everyday life 的画，而不是帝王将相。",
+  "look": [
+   "从右往左看：郊外 → 汴河 → 虹桥 → 城门，节奏由慢到快",
+   "找虹桥下那条正在放倒桅杆的大船",
+   "注意 linear perspective 并不是西方的单点透视，而是“散点透视”，边走边看"
+  ]
+ },
+ {
+  "t": "神奈川冲浪里",
+  "en": "The Great Wave off Kanagawa",
+  "by": "葛饰北斋 Katsushika Hokusai",
+  "year": "约 1831",
+  "where": "日本 · 江户",
+  "at": "多家博物馆藏有印本，如 The Met、大英博物馆",
+  "wiki": "The Great Wave off Kanagawa",
+  "note": "这是一张 woodblock print（木版画），属于 ukiyo-e（浮世绘）系列《富岳三十六景》。巨浪像一只张开的爪子，三条小船几乎要被吞没，而远处的富士山却小小的、很安静。Big vs small、动 vs 静的对比就是它的力量。画里用的 Prussian blue（普鲁士蓝）是当时从欧洲进口的新颜料。",
+  "look": [
+   "浪尖碎成一个个小“爪子”",
+   "把富士山和浪尖对比：山像是浪里的另一朵浪",
+   "船上的人全部低头伏身"
+  ]
+ },
+ {
+  "t": "星月夜",
+  "en": "The Starry Night",
+  "by": "梵高 Vincent van Gogh",
+  "year": "1889",
+  "where": "荷兰 / 法国",
+  "at": "纽约 MoMA",
+  "wiki": "The Starry Night",
+  "note": "梵高在圣雷米精神病院的窗前画了这幅画，但画面不完全是写实，村庄是凭记忆加进去的。天空的 swirls（漩涡）用厚厚的 impasto（厚涂）一笔笔堆出来，像能量在流动。左边的柏树 cypress 像火焰一样往上烧，连接了大地和天空。这是 Post-Impressionism（后印象派）把“感觉”画出来，而不是把“看见的”画出来。",
+  "look": [
+   "凑近看笔触的方向，每一笔都在转",
+   "柏树和教堂尖顶都指向天空",
+   "村庄的灯是唯一安静的地方"
+  ]
+ },
+ {
+  "t": "戴珍珠耳环的少女",
+  "en": "Girl with a Pearl Earring",
+  "by": "维米尔 Johannes Vermeer",
+  "year": "约 1665",
+  "where": "荷兰 · 黄金时代",
+  "at": "海牙 Mauritshuis",
+  "wiki": "Girl with a Pearl Earring",
+  "note": "这不是肖像画，而是 tronie（荷兰的一种“人物习作”），画的是一个想象中的、戴异国头巾的女孩。她回头、嘴唇微张，好像刚想说话，这个 moment 被永远定格。珍珠其实只有两笔：一个高光、一个反光，Vermeer 对光 light 的理解就在这里。深色背景让她像从黑暗里走出来。",
+  "look": [
+   "珍珠只有两笔高光",
+   "头巾的群青 ultramarine 来自昂贵的青金石",
+   "眼睛和嘴唇上的小高光"
+  ]
+ },
+ {
+  "t": "维纳斯的诞生",
+  "en": "The Birth of Venus",
+  "by": "波提切利 Sandro Botticelli",
+  "year": "约 1484–1486",
+  "where": "意大利 · 文艺复兴",
+  "at": "佛罗伦萨 Uffizi 美术馆",
+  "wiki": "The Birth of Venus",
+  "note": "爱与美之神维纳斯从海中诞生，站在贝壳上被风神吹向岸边。Botticelli 不追求解剖准确：她的脖子太长、肩膀倾斜，但整体的线条 line 极其优雅。这是文艺复兴把古希腊罗马神话 classical mythology 带回绘画的代表作，也是“理想美”的象征。",
+  "look": [
+   "头发和衣带的曲线",
+   "她的站姿是 contrapposto（对立平衡）",
+   "左边风神吹出的玫瑰花瓣"
+  ]
+ },
+ {
+  "t": "宫娥",
+  "en": "Las Meninas",
+  "by": "委拉斯开兹 Diego Velázquez",
+  "year": "1656",
+  "where": "西班牙 · 黄金时代",
+  "at": "马德里 Prado 博物馆",
+  "wiki": "Las Meninas",
+  "note": "一幅关于“看与被看”的画。中间是小公主和宫女，左边是画家本人正在画一张巨大的画布，后墙镜子里却出现了国王和王后。所以——他到底在画谁？我们站的位置，正是国王王后站的位置。它被称为西方绘画里最被分析的作品之一，像一道关于 perspective 和 reality 的谜题。",
+  "look": [
+   "后墙的镜子里是谁",
+   "画家胸前的红十字",
+   "门口逆光站着的男人"
+  ]
+ },
+ {
+  "t": "日出·印象",
+  "en": "Impression, Sunrise",
+  "by": "莫奈 Claude Monet",
+  "year": "1872",
+  "where": "法国",
+  "at": "巴黎 Musée Marmottan Monet",
+  "wiki": "Impression, Sunrise",
+  "note": "Impressionism（印象派）这个名字就是从这幅画来的，一位评论家嘲笑它“只是个印象”。勒阿弗尔港口的晨雾里，一个橙红色的太阳和它在水里的倒影。有趣的是，太阳和周围灰蓝色的天空亮度 luminance 几乎一样，黑白照片里太阳会消失——所以它看起来在“闪”。",
+  "look": [
+   "太阳的倒影只用几笔短促的橙色",
+   "小船只是几块深色",
+   "整幅画像是 15 分钟内画完的"
+  ]
+ },
+ {
+  "t": "吻",
+  "en": "The Kiss",
+  "by": "克林姆特 Gustav Klimt",
+  "year": "1907–1908",
+  "where": "奥地利 · 维也纳分离派",
+  "at": "维也纳 Belvedere 美术馆",
+  "wiki": "The Kiss (Klimt)",
+  "note": "Klimt 的 Golden Period（黄金时期）巅峰。两个人被包裹在一件金色的大衣里：男人的部分是黑白的长方形，女人的部分是彩色的圆形花朵，男性与女性用 pattern 来区分。真正的金箔 gold leaf 让它像拜占庭的马赛克圣像。她跪在花丛边缘，脚下就是悬崖，甜蜜里带着一点不安。",
+  "look": [
+   "方形 vs 圆形图案",
+   "女人脚趾紧扣花丛边缘",
+   "金箔在不同角度的光下会变"
+  ]
+ },
+ {
+  "t": "自由引导人民",
+  "en": "Liberty Leading the People",
+  "by": "德拉克洛瓦 Eugène Delacroix",
+  "year": "1830",
+  "where": "法国 · 浪漫主义",
+  "at": "巴黎 Louvre 卢浮宫",
+  "wiki": "Liberty Leading the People",
+  "note": "纪念 1830 年七月革命。Liberty（自由）被画成一个举着三色旗、赤脚向前的女人，既是寓言 allegory 又真实地站在硝烟和尸体之上。身边有戴高帽的资产者、工人和举枪的少年。Romanticism（浪漫主义）重情感和动势，整幅画是一个往上冲的金字塔构图。",
+  "look": [
+   "三角形构图，顶点是旗帜",
+   "画面前景的尸体",
+   "远处若隐若现的巴黎圣母院"
+  ]
+ },
+ {
+  "t": "雾海上的旅人",
+  "en": "Wanderer above the Sea of Fog",
+  "by": "弗里德里希 Caspar David Friedrich",
+  "year": "约 1818",
+  "where": "德国 · 浪漫主义",
+  "at": "汉堡 Kunsthalle",
+  "wiki": "Wanderer above the Sea of Fog",
+  "note": "一个背对我们的男人站在山顶，面前是翻滚的云海。这个 Rückenfigur（背影人物）让我们站在他的位置去看，感受 sublime（崇高）：面对大自然时的渺小、敬畏和孤独。它常被用来代表 19 世纪浪漫主义和“个人面对世界”的姿态。",
+  "look": [
+   "人物正好在画面中心",
+   "雾海里露出的山石像海浪",
+   "看不到他的脸，所以他可以是任何人"
+  ]
+ },
+ {
+  "t": "夜巡",
+  "en": "The Night Watch",
+  "by": "伦勃朗 Rembrandt van Rijn",
+  "year": "1642",
+  "where": "荷兰 · 黄金时代",
+  "at": "阿姆斯特丹 Rijksmuseum",
+  "wiki": "The Night Watch",
+  "note": "其实是白天的场景，只是旧清漆变暗才被叫作“夜巡”。这是一幅民兵队的集体肖像 group portrait，但 Rembrandt 没有让大家排排坐，而是画成队伍正要出发的瞬间，充满 movement。光 chiaroscuro（明暗对照）打在队长和一个神秘的金衣小女孩身上。",
+  "look": [
+   "金衣小女孩腰间挂着一只鸡爪（民兵队的标志）",
+   "队长伸出的手的影子落在副官衣服上",
+   "画面左边被裁掉过一条"
+  ]
+ },
+ {
+  "t": "富春山居图",
+  "en": "Dwelling in the Fuchun Mountains",
+  "by": "黄公望 Huang Gongwang",
+  "year": "1350",
+  "where": "中国 · 元代",
+  "at": "前段《剩山图》在浙江省博物馆，后段《无用师卷》在台北故宫",
+  "wiki": "Dwelling in the Fuchun Mountains",
+  "note": "黄公望近 80 岁时花了几年画完的长卷。后来收藏者临终想用它殉葬，投入火中，被侄子抢出时已烧成两段，从此“分隔两岸”。画法上是文人画 literati painting 的典范：用干笔 dry brush 和披麻皴画出江南山丘的柔和质感，没有颜色，只有墨的浓淡层次。看它不是看“像不像”，而是看笔墨的节奏 rhythm。",
+  "look": [
+   "山石的“披麻皴”像一束束麻线",
+   "留白就是江水和天空",
+   "两段之间被火烧过的接缝"
+  ]
+ },
+ {
+  "t": "溪山行旅图",
+  "en": "Travelers among Mountains and Streams",
+  "by": "范宽 Fan Kuan",
+  "year": "约 1000",
+  "where": "中国 · 北宋",
+  "at": "台北故宫博物院",
+  "wiki": "Fan Kuan",
+  "note": "一座巨大的主峰几乎占满画面上半部，正面压过来，这叫 monumental landscape（巨碑式山水）。山下一条小路上，一队驮着货物的驴子和旅人小得像蚂蚁。人与自然的 scale（比例）就是这幅画要说的事。画家的签名藏在树叶里，直到 1958 年才被发现。",
+  "look": [
+   "主峰中间一道细细的瀑布",
+   "右下角的驴队",
+   "雨点皴：像雨点一样密集的短笔触"
+  ]
+ },
+ {
+  "t": "千里江山图",
+  "en": "A Thousand Li of Rivers and Mountains",
+  "by": "王希孟 Wang Ximeng",
+  "year": "1113",
+  "where": "中国 · 北宋",
+  "at": "北京故宫博物院",
+  "wiki": "A Thousand Li of Rivers and Mountains",
+  "note": "作者画这幅近 12 米长卷时只有 18 岁，据说是宋徽宗亲自指点的学生，此后再无作品传世。它是青绿山水 blue-green landscape 的巅峰：用石青、石绿这些矿物颜料 mineral pigments 层层叠染，近千年后颜色依然鲜亮。和水墨文人画相反，它是华丽、明亮、充满理想化的。",
+  "look": [
+   "石青石绿的层次：山顶最浓",
+   "山间的村落、桥、渔船",
+   "整卷像一首起伏的长诗"
+  ]
+ },
+ {
+  "t": "梦游桃源图",
+  "en": "Dream Journey to the Peach Blossom Land",
+  "by": "安坚 An Gyeon",
+  "year": "1447",
+  "where": "韩国 · 朝鲜王朝",
+  "at": "日本天理大学图书馆",
+  "wiki": "Mongyudowondo",
+  "note": "安平大君梦见自己去了陶渊明笔下的桃花源，醒来让画家安坚在三天内画出来。画面从左下的现实山路，一路向右上进入云雾中的桃花源，和中国手卷从右往左的方向正好相反。这是朝鲜早期山水画最重要的作品，把中国的 literary theme 转化成了韩国自己的梦。",
+  "look": [
+   "从左往右看：现实 → 山洞 → 桃源",
+   "桃花源里没有人，只有花",
+   "后面附有 20 多位文人的题诗"
+  ]
+ },
+ {
+  "t": "大桥安宅骤雨",
+  "en": "Sudden Shower over Shin-Ōhashi Bridge and Atake",
+  "by": "歌川广重 Utagawa Hiroshige",
+  "year": "1857",
+  "where": "日本 · 江户",
+  "at": "多家博物馆藏印本",
+  "wiki": "Sudden Shower over Shin-Ōhashi bridge and Atake",
+  "note": "《名所江户百景》之一。突然来的大雨被刻成一根根细密的斜线，桥上的人缩着身子奔跑。梵高非常喜欢这张画，还用油画临摹过一版（Bridge in the Rain）。这张画影响了 Japonisme（日本主义）在欧洲的流行：大胆的斜角构图、扁平色块、从高处俯看的视角。",
+  "look": [
+   "雨线有两种角度叠在一起",
+   "桥是一条斜线切过画面",
+   "远处河对岸只剩剪影"
+  ]
+ },
+ {
+  "t": "凯尤玛尔斯的宫廷",
+  "en": "The Court of Gayumars",
+  "by": "苏丹·穆罕默德 Sultan Muhammad",
+  "year": "约 1522–1525",
+  "where": "伊朗 · 萨法维王朝",
+  "at": "多伦多 Aga Khan 博物馆",
+  "wiki": "Sultan Mohammed",
+  "note": "来自波斯史诗《列王纪》Shahnameh 的豪华抄本插图。传说中的第一位国王 Gayumars 和臣民在山中生活，穿着豹皮。Persian miniature（波斯细密画）没有单一透视，而是把山石、树木、人物一层层往上叠，颜色像宝石一样。据说后来的画家都说“看不透它”，细节多到要用放大镜看。",
+  "look": [
+   "山石里藏着人脸和动物",
+   "高饱和的宝石色：青金石蓝、金色",
+   "每个人物的表情都不同"
+  ]
+ },
+ {
+  "t": "贾汉吉尔宁取苏菲长老",
+  "en": "Jahangir Preferring a Sufi Shaikh to Kings",
+  "by": "比奇特尔 Bichitr",
+  "year": "约 1615–1618",
+  "where": "印度 · 莫卧儿帝国",
+  "at": "华盛顿 Freer Gallery",
+  "wiki": "Jahangir Preferring a Sufi Shaikh to Kings",
+  "note": "莫卧儿皇帝贾汉吉尔坐在一个巨大的光环 halo 上（太阳和月亮叠在一起），把书递给苏菲长老，而不是旁边的奥斯曼苏丹和英国国王詹姆斯一世。这是一幅 political allegory（政治寓言）：皇帝重视精神而不是世俗权力。左下角画家本人也出现了，拿着自己的画。",
+  "look": [
+   "光环是太阳加新月",
+   "左下角的英国国王是照着欧洲肖像画的",
+   "沙漏上的小天使写着“愿你活千年”"
+  ]
+ },
+ {
+  "t": "三个女孩",
+  "en": "Three Girls",
+  "by": "阿姆丽塔·谢尔-吉尔 Amrita Sher-Gil",
+  "year": "1935",
+  "where": "印度 · 现代",
+  "at": "新德里 National Gallery of Modern Art",
+  "wiki": "Three Girls (painting)",
+  "note": "Sher-Gil 被称为印度的 Frida Kahlo，在巴黎学画后回到印度，用西方现代绘画语言去画印度女性。三个穿着红、绿、白纱丽的女孩坐在一起，表情沉静甚至忧郁，好像在等待某种命运（婚姻）。浓烈的色彩 vs 沉默的表情，是这幅画的张力。",
+  "look": [
+   "三种颜色的纱丽",
+   "没有人在看对方",
+   "简化、平面化的人体"
+  ]
+ },
+ {
+  "t": "墨西哥谷",
+  "en": "The Valley of Mexico",
+  "by": "何塞·玛丽亚·贝拉斯科 José María Velasco",
+  "year": "1875",
+  "where": "墨西哥",
+  "at": "墨西哥城 Museo Nacional de Arte",
+  "wiki": "José María Velasco Gómez",
+  "note": "Velasco 是 19 世纪墨西哥最重要的风景画家，学过植物学和地质学，所以他画的山谷极其精确。辽阔的墨西哥谷、远处的火山和湖泊，光线清澈透明。这些画在墨西哥独立后帮助塑造了“国家风景” national landscape 的形象——就像美国的 Hudson River School。",
+  "look": [
+   "天空占了画面一半",
+   "远处的火山 Popocatépetl",
+   "前景的仙人掌和岩石像科学插图"
+  ]
+ },
+ {
+  "t": "贝宁青铜器",
+  "en": "Benin Bronzes",
+  "by": "贝宁王国宫廷工匠 Benin court artists",
+  "year": "13–19 世纪",
+  "where": "尼日利亚 · 贝宁王国",
+  "at": "现分散在大英博物馆等地，部分已归还尼日利亚",
+  "wiki": "Benin Bronzes",
+  "note": "这不是画，而是几千件黄铜铸造的浮雕牌匾和头像，用 lost-wax casting（失蜡法）制成，记录宫廷历史、国王 Oba 和仪式。1897 年英军攻占贝宁城时大量掠走，今天是关于 restitution（文物归还）最重要的讨论对象。看它，也是在看一段殖民历史。",
+  "look": [
+   "牌匾上人物的大小代表地位",
+   "葡萄牙商人也出现在浮雕里",
+   "铸造的细节：鳞片、珠串、纹身"
+  ]
+ },
+ {
+  "t": "内巴蒙墓室壁画",
+  "en": "Tomb-chapel of Nebamun",
+  "by": "古埃及画工 Ancient Egyptian painters",
+  "year": "约公元前 1350",
+  "where": "埃及 · 新王国",
+  "at": "伦敦大英博物馆",
+  "wiki": "Nebamun",
+  "note": "一位书吏的墓室壁画，画他在沼泽打猎、举行宴会，是对来世 afterlife 的祝愿。埃及画法有固定的规则：脸是侧面，眼睛是正面，肩膀也是正面——这叫 composite view（复合视角），为了展示每一部分“最完整”的样子。宴会场景里乐师的脚底板朝外，是少见的“打破规则”。",
+  "look": [
+   "猫在芦苇丛中抓鸟",
+   "鱼和鸟都画得像图鉴",
+   "人物大小代表地位而不是远近"
+  ]
+ },
+ {
+  "t": "大碗岛的星期天下午",
+  "en": "A Sunday Afternoon on the Island of La Grande Jatte",
+  "by": "修拉 Georges Seurat",
+  "year": "1884–1886",
+  "where": "法国 · 新印象派",
+  "at": "芝加哥艺术学院 Art Institute of Chicago",
+  "wiki": "A Sunday Afternoon on the Island of La Grande Jatte",
+  "note": "画面全部由小色点组成，这叫 Pointillism（点彩派）：不在调色盘上混色，而是让颜色在观者眼睛里 optical mixing（视觉混合）。巴黎人周末在塞纳河岛上休闲，但每个人都僵直、安静，像雕塑。这种奇怪的静止感让它既是城市生活，又像一场梦。",
+  "look": [
+   "凑近看全是点，退后才成形",
+   "牵着猴子的女士",
+   "画框边缘也画了一圈色点"
+  ]
+ },
+ {
+  "t": "被拖去解体的战舰无畏号",
+  "en": "The Fighting Temeraire",
+  "by": "透纳 J. M. W. Turner",
+  "year": "1839",
+  "where": "英国 · 浪漫主义",
+  "at": "伦敦 National Gallery",
+  "wiki": "The Fighting Temeraire",
+  "note": "一艘参加过特拉法加海战的帆船战舰，被一艘黑色的蒸汽拖船拖去拆解。苍白如幽灵的旧战舰 vs 冒黑烟的新时代，背后是燃烧般的夕阳——一个时代的落幕。Turner 是“光与色的画家”，夕阳几乎是用颜料直接“抹”出来的。2020 年它被印在 £20 英镑纸币上。",
+  "look": [
+   "战舰是淡金色，拖船是黑色",
+   "右边落日，左边升起的月亮",
+   "水面的倒影"
+  ]
+ },
+ {
+  "t": "呐喊",
+  "en": "The Scream",
+  "by": "蒙克 Edvard Munch",
+  "year": "1893",
+  "where": "挪威 · 表现主义",
+  "at": "奥斯陆国家美术馆和蒙克博物馆",
+  "wiki": "The Scream",
+  "note": "Munch 写道，他在峡湾边散步时，天空突然变成血红色，他感到“一声穿越自然的无尽尖叫”。所以尖叫的其实是自然，人只是捂住耳朵。扭曲的线条把内心的 anxiety（焦虑）画成了风景，这是 Expressionism（表现主义）的开端，也成了现代人焦虑的符号。",
+  "look": [
+   "人物像一个骷髅，没有性别",
+   "桥的直线 vs 天空的曲线",
+   "后面两个人完全没有反应"
+  ]
+ },
+ {
+  "t": "雪中猎人",
+  "en": "The Hunters in the Snow",
+  "by": "老彼得·勃鲁盖尔 Pieter Bruegel the Elder",
+  "year": "1565",
+  "where": "佛兰德斯",
+  "at": "维也纳 Kunsthistorisches Museum",
+  "wiki": "The Hunters in the Snow",
+  "note": "一组描绘一年四季的画之一。疲惫的猎人带着瘦狗从山坡回到村庄，只打到一只狐狸。下方冰面上，村民在滑冰、玩耍。从高处往下看的视角 bird's-eye view 让我们看到整个冬天的世界。没有英雄、没有神话，只有普通人的季节生活。",
+  "look": [
+   "猎人背影和狗都低着头",
+   "远处冰面上的小人",
+   "树上的乌鸦和飞过的鸟"
+  ]
+ },
+ {
+  "t": "人间乐园",
+  "en": "The Garden of Earthly Delights",
+  "by": "博斯 Hieronymus Bosch",
+  "year": "约 1490–1510",
+  "where": "荷兰",
+  "at": "马德里 Prado 博物馆",
+  "wiki": "The Garden of Earthly Delights",
+  "note": "一幅三联画 triptych：左边伊甸园，中间是裸体人群沉溺在巨大的水果、鸟和奇怪建筑中，右边是地狱，乐器变成刑具。至今没人能完全解释它，是道德警示还是幻想乐园？Bosch 的想象力在 500 年后影响了 Surrealism（超现实主义）。",
+  "look": [
+   "中间画面巨大的草莓和鸟",
+   "右边地狱里被做成乐器的人",
+   "合上外板是创世时的灰色地球"
+  ]
+ },
+ {
+  "t": "圣马太蒙召",
+  "en": "The Calling of Saint Matthew",
+  "by": "卡拉瓦乔 Caravaggio",
+  "year": "1599–1600",
+  "where": "意大利 · 巴洛克",
+  "at": "罗马 San Luigi dei Francesi 教堂",
+  "wiki": "The Calling of Saint Matthew",
+  "note": "耶稣走进一间昏暗的税务所，伸手指向税吏马太。Caravaggio 把圣经故事放进当时罗马的酒馆场景，人物穿着 17 世纪的衣服。一束光从右上斜射进来，跟着耶稣的手指——这就是 tenebrism（暗色调主义）：强烈的明暗把戏剧性推到极致。",
+  "look": [
+   "耶稣的手势模仿米开朗基罗《创造亚当》",
+   "马太到底是哪一个？学者仍在争论",
+   "光线的方向"
+  ]
+ },
+ {
+  "t": "伏尔加河上的纤夫",
+  "en": "Barge Haulers on the Volga",
+  "by": "列宾 Ilya Repin",
+  "year": "1870–1873",
+  "where": "俄罗斯 · 现实主义",
+  "at": "圣彼得堡 State Russian Museum",
+  "wiki": "Barge Haulers on the Volga",
+  "note": "十一个衣衫褴褛的纤夫拉着一艘船在河滩上艰难前行。Repin 在伏尔加河边住了几个夏天，给每个纤夫画了速写，所以每张脸都是一个真实的人。中间一个年轻人抬起头、拉着纤绳，好像不甘心——这是 Realism（现实主义）对社会不公的直视。",
+  "look": [
+   "中间那个抬头的年轻纤夫",
+   "最前面领头的老人像一个哲学家",
+   "远处冒烟的蒸汽船"
+  ]
+ },
+ {
+  "t": "构成第七号",
+  "en": "Composition VII",
+  "by": "康定斯基 Wassily Kandinsky",
+  "year": "1913",
+  "where": "俄罗斯 / 德国 · 抽象艺术",
+  "at": "莫斯科 Tretyakov Gallery",
+  "wiki": "Composition VII",
+  "note": "Kandinsky 被认为是 abstract art（抽象艺术）的先驱之一。他相信颜色和形状像音乐一样能直接打动灵魂，所以把画叫作 Composition（作曲）。这幅画看起来是混乱的色彩爆炸，但他画了 30 多张草图准备，据说主题和末日、复活有关。看它时不要找“画的是什么”，而是像听交响乐一样感受。",
+  "look": [
+   "中心偏左的黑色圈和紫色块",
+   "颜色之间的“声音”：黄色尖锐、蓝色深沉",
+   "没有上下左右之分"
+  ]
+ },
+ {
+  "t": "捣练图",
+  "en": "Court Ladies Preparing Newly Woven Silk",
+  "by": "张萱（宋徽宗摹本）Zhang Xuan, copy attributed to Emperor Huizong",
+  "year": "8 世纪原作，12 世纪摹本",
+  "where": "中国 · 唐代 / 北宋",
+  "at": "波士顿美术馆 Museum of Fine Arts, Boston",
+  "wiki": "Court Ladies Preparing Newly Woven Silk",
+  "note": "唐代宫廷仕女捣练、络线、熨烫新织的丝绢。人物丰腴、衣裙颜色鲜艳，这是唐代 aesthetic（审美）的样子。线条用的是“铁线描”，均匀流畅。一个小女孩钻到绢下面偷看，一个扇炉火的女孩转过头去怕热，小细节让整幅画活了起来。",
+  "look": [
+   "钻到绢下的小女孩",
+   "四人一起拉绢的动势",
+   "衣裙上的花纹"
+  ]
+ },
+ {
+  "t": "源氏物语绘卷",
+  "en": "The Tale of Genji Scroll",
+  "by": "传 藤原隆能 attributed to Fujiwara no Takayoshi",
+  "year": "12 世纪",
+  "where": "日本 · 平安时代",
+  "at": "名古屋德川美术馆、东京五岛美术馆",
+  "wiki": "Genji Monogatari Emaki",
+  "note": "现存最古老的日本 emaki（绘卷）之一，描绘《源氏物语》。最特别的两种画法：fukinuki yatai（吹拔屋台），把屋顶“吹掉”从上往下看室内；hikime kagibana（引目钩鼻），人物的眼睛是一条线、鼻子是一个钩，没有表情。情绪不在脸上，而在构图和颜色里——非常含蓄的日本美学 mono no aware（物哀）。",
+  "look": [
+   "没有屋顶的房间",
+   "斜线把空间切开，暗示人物的心理",
+   "一条线的眼睛"
+  ]
+ }
+]

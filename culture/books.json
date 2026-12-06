@@ -1,0 +1,312 @@
+[
+ {
+  "t": "红楼梦",
+  "en": "Dream of the Red Chamber",
+  "by": "曹雪芹 Cao Xueqin",
+  "year": "18 世纪中",
+  "where": "中国 · 清代",
+  "wiki": "Dream of the Red Chamber",
+  "note": "贾府由盛到衰的故事，也是贾宝玉、林黛玉、薛宝钗之间的情感悲剧。书里有 400 多个人物，每个丫鬟都有自己的性格。它是一部关于 impermanence（无常）的书：“好便是了，了便是好”。也像一部清代贵族生活的百科全书：诗词、园林、饮食、服饰都写得极细。",
+  "start": "可以先读第 1–5 回（太虚幻境里的判词预告了所有人的命运），再读黛玉进府（第 3 回）。英文推荐 David Hawkes 译本 The Story of the Stone。"
+ },
+ {
+  "t": "呐喊",
+  "en": "Call to Arms",
+  "by": "鲁迅 Lu Xun",
+  "year": "1923",
+  "where": "中国 · 现代",
+  "wiki": "Call to Arms",
+  "note": "中国现代小说的起点。《狂人日记》用一个“疯子”的日记揭露“吃人”的礼教；《孔乙己》《故乡》《阿Q正传》写的是麻木、可怜又可笑的普通人。鲁迅的笔像手术刀 scalpel，冷峻、讽刺，但底下是很深的悲悯。",
+  "start": "先读《孔乙己》（很短），再读《故乡》和《阿Q正传》。"
+ },
+ {
+  "t": "活着",
+  "en": "To Live",
+  "by": "余华 Yu Hua",
+  "year": "1993",
+  "where": "中国 · 当代",
+  "wiki": "To Live (novel)",
+  "note": "地主少爷福贵输光家产后，经历内战、大跃进、文革，亲人一个个离去，最后只剩他和一头老牛。余华的语言极其平静、克制 understated，越平静越让人心痛。这本书的问题是：当一切都失去时，人为什么还要活着？答案就是“活着”本身。",
+  "start": "一个下午就能读完。可以之后看张艺谋 1994 年的同名电影比较。"
+ },
+ {
+  "t": "边城",
+  "en": "Border Town",
+  "by": "沈从文 Shen Congwen",
+  "year": "1934",
+  "where": "中国 · 现代",
+  "wiki": "The Border Town",
+  "note": "湘西茶峒的渡口，老船夫和孙女翠翠，一段朦胧的爱情。沈从文写的是一个纯净、近乎田园 pastoral 的世界，人性美好，但每个人都因为不说出口而错过。结尾那句“这个人也许永远不回来了，也许‘明天’回来”，是中国现代文学最美的留白之一。",
+  "start": "中篇，很短。读的时候留意河水、白塔、端午的描写。"
+ },
+ {
+  "t": "源氏物语",
+  "en": "The Tale of Genji",
+  "by": "紫式部 Murasaki Shikibu",
+  "year": "约 1008",
+  "where": "日本 · 平安时代",
+  "wiki": "The Tale of Genji",
+  "note": "常被称为世界上第一部长篇小说 novel，作者是宫廷女官。“光源氏”一生的爱情与政治，写尽平安贵族的优雅与哀愁。核心美学是 mono no aware（物哀）：对美好事物终将消逝的敏感和感伤。樱花之所以美，是因为它会落。",
+  "start": "很长，可以先读 Royall Tyler 英译本的前几帖，或丰子恺 / 林文月中译本。"
+ },
+ {
+  "t": "雪国",
+  "en": "Snow Country",
+  "by": "川端康成 Yasunari Kawabata",
+  "year": "1935–1948",
+  "where": "日本",
+  "wiki": "Snow Country",
+  "note": "开头一句“穿过县界长长的隧道，便是雪国”是日本文学最著名的开头之一。东京的有闲男人岛村和温泉艺伎驹子之间若即若离的关系。川端的文字像俳句一样，用意象 imagery 而不是情节说话：火车玻璃上映出的女人的脸、雪、银河。1968 年他获得诺贝尔文学奖。",
+  "start": "注意第一章火车窗上的倒影那段。"
+ },
+ {
+  "t": "素食者",
+  "en": "The Vegetarian",
+  "by": "韩江 Han Kang",
+  "year": "2007",
+  "where": "韩国",
+  "wiki": "The Vegetarian",
+  "note": "一个普通的家庭主妇在做了一个梦之后决定不再吃肉，家人从困惑到暴力。小说分三部分，从丈夫、姐夫、姐姐的视角看她，而她本人几乎不发声。它讲身体、自由和对暴力的拒绝。韩江 2024 年获得诺贝尔文学奖，是第一位获奖的亚洲女作家。",
+  "start": "Deborah Smith 的英译本 2016 年获 International Booker。"
+ },
+ {
+  "t": "百年孤独",
+  "en": "One Hundred Years of Solitude",
+  "by": "加西亚·马尔克斯 Gabriel García Márquez",
+  "year": "1967",
+  "where": "哥伦比亚",
+  "wiki": "One Hundred Years of Solitude",
+  "note": "布恩迪亚家族七代人在虚构小镇马孔多的兴衰。下黄蝴蝶的雨、升天的美人、连下四年的雨，这些神奇的事被写得像日常一样平静——这就是 magical realism（魔幻现实主义）。名字一再重复，历史也一再重复，每个人都被困在自己的孤独里。",
+  "start": "准备一张家谱图，名字很容易混。开头第一句值得反复读。"
+ },
+ {
+  "t": "瓦解",
+  "en": "Things Fall Apart",
+  "by": "钦努阿·阿契贝 Chinua Achebe",
+  "year": "1958",
+  "where": "尼日利亚",
+  "wiki": "Things Fall Apart",
+  "note": "伊博族的勇士 Okonkwo 一生害怕被看作软弱，最终在殖民者和传教士到来后走向毁灭。Achebe 写这本书是为了反驳西方小说里“没有历史、没有文化”的非洲形象，从内部讲述一个完整、复杂的社会。它被称为 modern African literature（现代非洲文学）的奠基之作。书名来自叶芝的诗。",
+  "start": "不长。注意书里的谚语 proverbs，Achebe 说“谚语是吃话语的棕榈油”。"
+ },
+ {
+  "t": "傲慢与偏见",
+  "en": "Pride and Prejudice",
+  "by": "简·奥斯汀 Jane Austen",
+  "year": "1813",
+  "where": "英国",
+  "wiki": "Pride and Prejudice",
+  "note": "Elizabeth Bennet 和 Darcy 先生互相误解、彼此看不上，最后才看清对方和自己。表面是爱情喜剧，底下是对婚姻、金钱和阶级的锐利观察。Austen 最厉害的是 irony（反讽）和 free indirect discourse（自由间接引语）：叙述者一边讲，一边悄悄地笑。",
+  "start": "开头第一句是英语文学里最著名的反讽之一。也可以看 1995 年 BBC 剧版。"
+ },
+ {
+  "t": "简·爱",
+  "en": "Jane Eyre",
+  "by": "夏洛蒂·勃朗特 Charlotte Brontë",
+  "year": "1847",
+  "where": "英国",
+  "wiki": "Jane Eyre",
+  "note": "一个孤女长大后当了家庭教师，爱上了雇主 Rochester，却发现阁楼里藏着秘密。Jane 那句“你以为我穷、低微、不美、矮小，就没有灵魂没有心吗？”至今仍有力量。它是第一人称的成长小说 Bildungsroman，也带着 Gothic（哥特）的阴森气氛。",
+  "start": "之后可以读 Jean Rhys 的《藻海无边》Wide Sargasso Sea，从“阁楼里的女人”视角重写这个故事。"
+ },
+ {
+  "t": "罪与罚",
+  "en": "Crime and Punishment",
+  "by": "陀思妥耶夫斯基 Fyodor Dostoevsky",
+  "year": "1866",
+  "where": "俄罗斯",
+  "wiki": "Crime and Punishment",
+  "note": "穷大学生 Raskolnikov 相信“非凡的人”有权越过道德，于是杀了一个放高利贷的老太婆。小说几乎全部发生在他杀人之后：内疚、发烧、自我辩解、被侦探步步逼近。这是一部 psychological novel（心理小说），也是关于良心和救赎的哲学辩论。",
+  "start": "推荐 Pevear & Volokhonsky 英译本。留意 Sonya 这个人物。"
+ },
+ {
+  "t": "安娜·卡列尼娜",
+  "en": "Anna Karenina",
+  "by": "列夫·托尔斯泰 Leo Tolstoy",
+  "year": "1878",
+  "where": "俄罗斯",
+  "wiki": "Anna Karenina",
+  "note": "“幸福的家庭都是相似的，不幸的家庭各有各的不幸。”安娜爱上军官渥伦斯基，离开婚姻，被上流社会抛弃；另一条线是列文在乡村寻找生命的意义。两条线一暗一明，Tolstoy 让我们同时看到激情和平凡生活。",
+  "start": "别跳过列文的章节，那是托尔斯泰自己的影子。"
+ },
+ {
+  "t": "悲惨世界",
+  "en": "Les Misérables",
+  "by": "雨果 Victor Hugo",
+  "year": "1862",
+  "where": "法国",
+  "wiki": "Les Misérables",
+  "note": "因偷一块面包坐了 19 年牢的冉阿让，被主教的宽恕改变，一生行善，却一直被警长沙威追捕。小说横跨滑铁卢、巴黎下水道和 1832 年街垒起义，Hugo 在故事中插入大量历史和社会评论。核心问题：法律 law 与恩典 grace，哪个更正义？",
+  "start": "完整版很长，可以先读冉阿让和主教的那一章（第一部第二卷）。"
+ },
+ {
+  "t": "小王子",
+  "en": "The Little Prince",
+  "by": "圣埃克苏佩里 Antoine de Saint-Exupéry",
+  "year": "1943",
+  "where": "法国",
+  "wiki": "The Little Prince",
+  "note": "飞行员在撒哈拉沙漠遇到一个从小行星来的小王子。表面是童话，其实写给大人：“重要的东西用眼睛是看不见的，要用心去看。”狐狸关于“驯服”tame 的那段，解释了爱和责任。作者本人是飞行员，一年后在二战中执行任务时失踪。",
+  "start": "一个小时可以读完，原文法语很简单，适合当法语入门。"
+ },
+ {
+  "t": "局外人",
+  "en": "The Stranger",
+  "by": "加缪 Albert Camus",
+  "year": "1942",
+  "where": "法国 / 阿尔及利亚",
+  "wiki": "The Stranger (Camus novel)",
+  "note": "“今天，妈妈死了。也许是昨天，我不知道。”主人公 Meursault 在母亲葬礼上没有哭，后来在阿尔及尔的海滩上开枪杀了一个人。审判他的与其说是杀人，不如说是他“不按社会期待去感受”。这是 Camus 的 absurdism（荒诞哲学）：世界本无意义，人要诚实地面对它。",
+  "start": "之后可以读 Kamel Daoud 的《默尔索案调查》，从被杀的阿拉伯人一方重讲这个故事。"
+ },
+ {
+  "t": "一千零一夜",
+  "en": "One Thousand and One Nights",
+  "by": "阿拉伯、波斯、印度民间故事集 Anonymous",
+  "year": "8–14 世纪逐渐成书",
+  "where": "中东 / 南亚",
+  "wiki": "One Thousand and One Nights",
+  "note": "国王每晚娶一个新娘，第二天杀掉。山鲁佐德 Scheherazade 每晚讲一个故事，在最精彩处停下，让国王为了听结局而不杀她。这种 frame story（框架故事）里套着故事，故事里又套故事。阿拉丁、阿里巴巴、辛巴达都是后来加进来的。讲故事 = 活下去。",
+  "start": "挑几篇读：渔夫与魔鬼、辛巴达航海、驼背的故事。"
+ },
+ {
+  "t": "微物之神",
+  "en": "The God of Small Things",
+  "by": "阿兰达蒂·洛伊 Arundhati Roy",
+  "year": "1997",
+  "where": "印度",
+  "wiki": "The God of Small Things",
+  "note": "印度喀拉拉邦一对异卵双胞胎的童年，和一场打破种姓 caste 禁忌的爱情带来的悲剧。叙事在 1969 年和 1993 年之间来回跳，语言充满儿童视角的文字游戏和自创词。获 1997 年布克奖。“小事物”里藏着历史的大暴力。",
+  "start": "开头几页的雨季描写会告诉你这本书的语言有多特别。"
+ },
+ {
+  "t": "向北迁徙的季节",
+  "en": "Season of Migration to the North",
+  "by": "塔伊卜·萨利赫 Tayeb Salih",
+  "year": "1966",
+  "where": "苏丹",
+  "wiki": "Season of Migration to the North",
+  "note": "一个留学英国回到苏丹尼罗河边村庄的叙述者，遇到一个神秘的男人 Mustafa Sa'eed，他曾在伦敦过着充满欲望和毁灭的生活。这是对 colonialism（殖民主义）和东西方关系的深刻回应，有时被看作《黑暗之心》的“反写”。常被评为 20 世纪最重要的阿拉伯小说之一。",
+  "start": "不长。注意尼罗河在书里的象征。"
+ },
+ {
+  "t": "宫间街",
+  "en": "Palace Walk",
+  "by": "纳吉布·马哈福兹 Naguib Mahfouz",
+  "year": "1956",
+  "where": "埃及",
+  "wiki": "Palace Walk",
+  "note": "《开罗三部曲》第一部。一个开罗中产家庭，家里极其威严的父亲，在外面却过着风流生活；母亲几十年没出过家门。故事发生在 1919 年埃及反英革命前后，家庭的变化映照着国家的变化。Mahfouz 是第一位获得诺贝尔文学奖的阿拉伯作家（1988）。",
+  "start": "可以只读第一部，家庭剧很好看。"
+ },
+ {
+  "t": "我的名字叫红",
+  "en": "My Name Is Red",
+  "by": "奥尔罕·帕慕克 Orhan Pamuk",
+  "year": "1998",
+  "where": "土耳其",
+  "wiki": "My Name Is Red",
+  "note": "16 世纪伊斯坦布尔，宫廷细密画家之间发生了谋杀。每一章由不同的叙述者讲：画家、凶手、尸体、一枚金币，甚至“红色”本身。表面是推理小说，其实是关于东方和西方两种“看”的方式：细密画画的是“真主眼中的世界”，威尼斯肖像画画的是“个人”。",
+  "start": "和今天推荐的波斯细密画一起看会更有意思。"
+ },
+ {
+  "t": "虚构集",
+  "en": "Ficciones",
+  "by": "博尔赫斯 Jorge Luis Borges",
+  "year": "1944",
+  "where": "阿根廷",
+  "wiki": "Ficciones",
+  "note": "短篇小说集，每篇都像一个哲学迷宫：一座包含所有可能书籍的无限图书馆（《巴别图书馆》），一个记得一切所以无法思考的人（《博闻强记的富内斯》），一本分叉成所有可能未来的小说（《小径分岔的花园》）。Borges 把 time、infinity 和 mirror 写成了文学。",
+  "start": "先读《巴别图书馆》和《小径分岔的花园》，都只有十几页。"
+ },
+ {
+  "t": "佩德罗·巴拉莫",
+  "en": "Pedro Páramo",
+  "by": "胡安·鲁尔福 Juan Rulfo",
+  "year": "1955",
+  "where": "墨西哥",
+  "wiki": "Pedro Páramo",
+  "note": "Juan Preciado 答应垂死的母亲，去科马拉村找他从未见过的父亲 Pedro Páramo。到了才发现村里的人全是鬼魂，充满低语和回声。不到 150 页，却打碎了时间顺序，深刻影响了马尔克斯（他说自己能背下整本书）。",
+  "start": "读不懂没关系，第二遍会豁然开朗。"
+ },
+ {
+  "t": "了不起的盖茨比",
+  "en": "The Great Gatsby",
+  "by": "菲茨杰拉德 F. Scott Fitzgerald",
+  "year": "1925",
+  "where": "美国",
+  "wiki": "The Great Gatsby",
+  "note": "爵士时代的纽约长岛，神秘富豪盖茨比夜夜举办奢华派对，只为让对岸的旧爱黛西看见。海湾对面那盏绿灯 green light 是他永远够不到的梦。这本书是对 American Dream（美国梦）最美也最冷的批判。语言非常华丽，最后一段值得背下来。",
+  "start": "很薄。读完可以看 1974 或 2013 年的电影版。"
+ },
+ {
+  "t": "宠儿",
+  "en": "Beloved",
+  "by": "托尼·莫里森 Toni Morrison",
+  "year": "1987",
+  "where": "美国",
+  "wiki": "Beloved (novel)",
+  "note": "逃出奴隶制的母亲 Sethe，为了不让女儿被抓回去当奴隶而亲手杀死了她。多年后，一个叫 Beloved 的年轻女子出现在家门口。小说讲的是 trauma（创伤）和“不能被说出的记忆”。Morrison 1993 年获诺贝尔文学奖，这本书获普利策奖。",
+  "start": "开头会让人迷惑，因为记忆本身就是碎的，坚持读下去。"
+ },
+ {
+  "t": "变形记",
+  "en": "The Metamorphosis",
+  "by": "卡夫卡 Franz Kafka",
+  "year": "1915",
+  "where": "奥匈帝国 · 布拉格",
+  "wiki": "The Metamorphosis",
+  "note": "“一天早晨，格里高尔·萨姆莎从不安的睡梦中醒来，发现自己变成了一只巨大的甲虫。”他第一个担心的竟然是上班会迟到。家人从震惊到嫌弃，最后松了一口气。Kafkaesque（卡夫卡式的）这个词就是形容这种荒诞、压抑、被异化 alienation 的处境。",
+  "start": "中篇，一小时读完。"
+ },
+ {
+  "t": "达洛维夫人",
+  "en": "Mrs Dalloway",
+  "by": "弗吉尼亚·伍尔夫 Virginia Woolf",
+  "year": "1925",
+  "where": "英国",
+  "wiki": "Mrs Dalloway",
+  "note": "整本书只写伦敦一天：Clarissa Dalloway 为晚上的派对去买花，同时城市另一边一个从一战回来的士兵 Septimus 在崩溃。Woolf 用 stream of consciousness（意识流）在不同人的脑海里滑来滑去，大本钟的钟声把它们连在一起。",
+  "start": "开头第一句“Mrs Dalloway said she would buy the flowers herself.”很好读，之后放慢速度。"
+ },
+ {
+  "t": "论语",
+  "en": "The Analects",
+  "by": "孔子及其弟子 Confucius and disciples",
+  "year": "约公元前 5 世纪",
+  "where": "中国 · 春秋战国",
+  "wiki": "Analects",
+  "note": "孔子和学生的对话录，短句很多，像语录。核心概念：仁 ren（人与人之间的善意）、礼 li（仪式与规范）、君子 junzi（有德行的人）。“学而时习之，不亦说乎”“己所不欲，勿施于人”，两千多年来塑造了东亚人怎么做人、怎么相处。",
+  "start": "不用从头读，可以挑《学而》《为政》《里仁》几篇。英文推荐 Edward Slingerland 译本，带注释。"
+ },
+ {
+  "t": "沉思录",
+  "en": "Meditations",
+  "by": "马可·奥勒留 Marcus Aurelius",
+  "year": "约 170–180",
+  "where": "罗马帝国",
+  "wiki": "Meditations",
+  "note": "罗马皇帝在军营里写给自己的私人笔记，从未打算出版。斯多葛哲学 Stoicism 的核心：区分你能控制的和不能控制的，只关心前者；每天都可能是最后一天；别人的恶行伤害不了你，除非你允许。今天很多人把它当作减压手册。",
+  "start": "每天读一两段就好。Gregory Hays 的英译本最易读。"
+ },
+ {
+  "t": "三体",
+  "en": "The Three-Body Problem",
+  "by": "刘慈欣 Liu Cixin",
+  "year": "2006",
+  "where": "中国",
+  "wiki": "The Three-Body Problem (novel)",
+  "note": "从文革开始，一个天体物理学家向宇宙发出了信号，收到了来自三体星系的回应。三部曲越往后越宏大，提出“黑暗森林”dark forest 理论：宇宙中的文明都是带枪的猎人。它让中国科幻走向世界，2015 年获雨果奖。",
+  "start": "第一部开头有点慢，读到“三体”游戏部分就停不下来了。"
+ },
+ {
+  "t": "半轮黄日",
+  "en": "Half of a Yellow Sun",
+  "by": "奇玛曼达·恩戈兹·阿迪契 Chimamanda Ngozi Adichie",
+  "year": "2006",
+  "where": "尼日利亚",
+  "wiki": "Half of a Yellow Sun",
+  "note": "1960 年代尼日利亚比夫拉战争 Biafran War，从一个男仆、一位教授的情人、一位英国作家三人的视角讲述。爱情、背叛和战争中的饥饿。书名是比夫拉旗帜上的图案。Adichie 的 TED 演讲《单一故事的危险》也很值得看——这正是“打破信息茧房”。",
+  "start": "可以先看她的 TED 演讲 The Danger of a Single Story。"
+ }
+]

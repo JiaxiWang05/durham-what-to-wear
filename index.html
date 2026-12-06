@@ -65,7 +65,7 @@
 <main>
   <div class="row" style="justify-content:space-between">
     <h1 data-t="title"></h1>
-    <div class="row"><a class="runway" href="news.html" data-t="news"></a><a class="runway" href="runway.html" data-t="runway"></a><button class="ghost" id="lang"></button></div>
+    <div class="row"><a class="runway" href="culture.html" data-t="arts"></a><a class="runway" href="news.html" data-t="news"></a><a class="runway" href="runway.html" data-t="runway"></a><button class="ghost" id="lang"></button></div>
   </div>
 
   <section class="card" id="weather"></section>
@@ -111,7 +111,7 @@
 // ---------- text in both languages ----------
 const T = {
   zh: {
-    title: "杜伦今天穿什么", runway: "秀场灵感", news: "今日世界", rec: "今日穿搭", shuffle: "换一套", sweet: "日系甜妹", creative: "创意叠穿", creativeTag: "随机创意叠穿", daily: "日常", goout: "Go out", heated: "室内有暖气",
+    title: "杜伦今天穿什么", runway: "秀场灵感", news: "今日世界", arts: "每日艺文", rec: "今日穿搭", shuffle: "换一套", sweet: "日系甜妹", creative: "创意叠穿", creativeTag: "随机创意叠穿", daily: "日常", goout: "Go out", heated: "室内有暖气",
     occPh: "穿去哪？比如：周六约会，室内大概 20 度", occGo: "推荐",
     examples: ["约会 室内20度", "上课", "图书馆", "去健身房", "面试", "圣诞市场 户外", "在家"],
     wear: "今天就穿这套", nope: "不喜欢这套", noped: "记住了，这几件不会再这样配。", worn: "已记下", reset: c => ` ${c}全部穿过一轮，重新开始。`, sep: "、",
@@ -143,7 +143,7 @@ const T = {
     }
   },
   en: {
-    title: "Durham: what to wear today", runway: "Runway notes", news: "World today", rec: "Today's outfit", shuffle: "Shuffle", sweet: "Japanese sweet", creative: "Creative layers", creativeTag: "Random creative layering", daily: "Everyday", goout: "Go out", heated: "Heated indoors",
+    title: "Durham: what to wear today", runway: "Runway notes", news: "World today", arts: "Daily arts", rec: "Today's outfit", shuffle: "Shuffle", sweet: "Japanese sweet", creative: "Creative layers", creativeTag: "Random creative layering", daily: "Everyday", goout: "Go out", heated: "Heated indoors",
     occPh: "Where are you going? e.g. Saturday date, about 20°C inside", occGo: "Suggest",
     examples: ["date, 20°C inside", "lecture", "library", "gym", "interview", "Christmas market, outdoors", "staying in"],
     wear: "Wearing this today", nope: "Not this one", noped: "Got it, these won't be paired again.", worn: "Saved", reset: c => ` Every ${c} has been worn once, starting a new round.`, sep: ", ",

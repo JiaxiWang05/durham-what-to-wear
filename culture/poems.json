@@ -1,0 +1,272 @@
+[
+ {
+  "t": "静夜思",
+  "by": "李白 Li Bai",
+  "year": "726",
+  "where": "中国 · 唐",
+  "text": "床前明月光，\n疑是地上霜。\n举头望明月，\n低头思故乡。",
+  "tr": "Before my bed, the bright moonlight —\nI wonder if it is frost on the ground.\nI raise my head to gaze at the moon,\nI lower my head and think of home.",
+  "note": "二十个字，没有一个难字，却是中国人最早会背的诗。妙在动作：“举头”和“低头”之间，思乡之情就出来了。月光 → 霜 → 冷 → 孤独，是一连串 association（联想）。英文里 Ezra Pound 等人翻译唐诗，影响了 Imagism（意象派）。"
+ },
+ {
+  "t": "春望",
+  "by": "杜甫 Du Fu",
+  "year": "757",
+  "where": "中国 · 唐",
+  "text": "国破山河在，城春草木深。\n感时花溅泪，恨别鸟惊心。\n烽火连三月，家书抵万金。\n白头搔更短，浑欲不胜簪。",
+  "tr": "The nation is broken, but hills and rivers remain;\nspring in the city, grass and trees grow deep.\nGrieving the times, flowers splash tears;\nhating separation, birds startle the heart.\nBeacon fires have burned for three months;\na letter from home is worth ten thousand in gold.\nI scratch my white hair, it grows ever thinner —\nsoon it will not even hold a hairpin.",
+  "note": "安史之乱中，杜甫被困在沦陷的长安。“国破”和“山河在”放在一起，人间的崩塌 vs 自然的永恒，这是 contrast（对比）。“花溅泪”到底是花在哭还是人看花而哭？中文的模糊性让两种读法都成立。杜甫被称为“诗史”，用诗记录历史。"
+ },
+ {
+  "t": "登鹳雀楼",
+  "by": "王之涣 Wang Zhihuan",
+  "year": "8 世纪",
+  "where": "中国 · 唐",
+  "text": "白日依山尽，\n黄河入海流。\n欲穷千里目，\n更上一层楼。",
+  "tr": "The white sun sinks behind the mountains,\nthe Yellow River flows into the sea.\nTo see a thousand miles further,\nclimb one more storey.",
+  "note": "前两句是巨大的景，一个看山，一个看水；后两句突然变成一个人生道理。整首诗是两组 parallel couplets（对仗）：白日对黄河，依山对入海。“更上一层楼”今天成了日常用语，意思是再进一步。"
+ },
+ {
+  "t": "水调歌头 · 明月几时有（节选）",
+  "by": "苏轼 Su Shi",
+  "year": "1076",
+  "where": "中国 · 宋",
+  "text": "人有悲欢离合，月有阴晴圆缺，\n此事古难全。\n但愿人长久，千里共婵娟。",
+  "tr": "People have sorrow and joy, parting and reunion;\nthe moon is dim or bright, round or waning —\nthis has never been perfect since ancient times.\nI only wish we may live long,\nand share this moonlight a thousand miles apart.",
+  "note": "中秋夜，苏轼喝醉了，想念七年没见的弟弟苏辙。这是一首“词”ci，按曲调填写，句子长短不齐。从“我欲乘风归去”的出世幻想，回到人间的豁达：分离是常态，但我们看着同一个月亮。这是中国人对 acceptance（接纳）最美的表达，后来被邓丽君和王菲唱成了歌。"
+ },
+ {
+  "t": "声声慢（节选）",
+  "by": "李清照 Li Qingzhao",
+  "year": "约 1130s",
+  "where": "中国 · 宋",
+  "text": "寻寻觅觅，冷冷清清，凄凄惨惨戚戚。\n乍暖还寒时候，最难将息。",
+  "tr": "Searching, seeking, cold and clear, bleak and sad and grieving.\nIn this season of sudden warmth and lingering cold,\nit is hardest to find rest.",
+  "note": "开头 14 个字用了 7 组叠字 reduplication，声音本身就是哭泣和叹息，是中文诗歌声音美的极致。李清照经历了国破、丈夫去世、文物散失，晚年流落江南。她是中国最伟大的女词人，“婉约派”的代表。"
+ },
+ {
+  "t": "鹿柴",
+  "by": "王维 Wang Wei",
+  "year": "8 世纪",
+  "where": "中国 · 唐",
+  "text": "空山不见人，\n但闻人语响。\n返景入深林，\n复照青苔上。",
+  "tr": "Empty mountain, no one to be seen,\nonly the echo of voices heard.\nReturning light enters the deep forest\nand shines again upon the green moss.",
+  "note": "王维是诗人也是画家，被称为“诗中有画”。这首诗只有声音和光：听见人声却看不见人，让山显得更空；一缕夕阳照到青苔上，时间仿佛停住了。这是 Zen（禅）的意境。美国学者写过一本书，比较这首诗的 19 种翻译。"
+ },
+ {
+  "t": "关雎",
+  "by": "《诗经》The Book of Songs",
+  "year": "约公元前 10–7 世纪",
+  "where": "中国 · 周",
+  "text": "关关雎鸠，在河之洲。\n窈窕淑女，君子好逑。",
+  "tr": "Guan guan cry the ospreys\non the islet in the river.\nThe modest, lovely maiden —\na fine match for the gentleman.",
+  "note": "中国现存最早诗歌总集的第一首。先写水鸟的叫声，再写对女子的思慕，这叫“兴”xing：用自然景物引出情感，是中国诗的一种基本手法。“关关”是拟声词 onomatopoeia。"
+ },
+ {
+  "t": "锦瑟（节选）",
+  "by": "李商隐 Li Shangyin",
+  "year": "9 世纪",
+  "where": "中国 · 晚唐",
+  "text": "锦瑟无端五十弦，一弦一柱思华年。\n……\n此情可待成追忆，只是当时已惘然。",
+  "tr": "The ornate zither, for no reason, has fifty strings;\neach string, each bridge, recalls the flowering years.\n…\nThis feeling could have become a memory to cherish,\nbut even then, I was already lost.",
+  "note": "李商隐的诗以难懂著名，用典密集、意象朦胧。这首到底写的是爱情、亡妻还是自己的一生，一千年来没有定论。但最后两句人人都懂：有些感情，当时就已经怅然若失，不必等到回忆。这是 ambiguity（多义性）之美。"
+ },
+ {
+  "t": "饮酒 · 其五（节选）",
+  "by": "陶渊明 Tao Yuanming",
+  "year": "约 417",
+  "where": "中国 · 东晋",
+  "text": "结庐在人境，而无车马喧。\n问君何能尔？心远地自偏。\n采菊东篱下，悠然见南山。",
+  "tr": "I built my hut among people,\nyet hear no noise of carts and horses.\nYou ask how this can be?\nWhen the heart is far, the place becomes remote.\nPicking chrysanthemums by the eastern fence,\nleisurely I see the southern mountain.",
+  "note": "陶渊明辞官回乡种田，是中国“隐逸”recluse 文化的源头。重点不是住在深山，而是“心远”。“悠然见南山”的“见”字是不经意抬头看到，而不是刻意去“望”，这种 effortless（不刻意）就是他的境界。"
+ },
+ {
+  "t": "再别康桥（节选）",
+  "by": "徐志摩 Xu Zhimo",
+  "year": "1928",
+  "where": "中国 · 现代 / 英国剑桥",
+  "text": "轻轻的我走了，\n正如我轻轻的来；\n我轻轻的招手，\n作别西天的云彩。",
+  "tr": "Softly I am leaving,\njust as softly as I came;\nsoftly I wave my hand,\nbidding farewell to the clouds in the western sky.",
+  "note": "徐志摩重访剑桥大学后写下。新诗 modern vernacular poetry 摆脱了古诗的格律，但仍然讲究音乐性：“轻轻”三次重复，最后一节“悄悄”呼应，首尾回环。今天剑桥国王学院里有一块刻着这首诗的石头。离杜伦不远，可以去看看。"
+ },
+ {
+  "t": "雨巷（节选）",
+  "by": "戴望舒 Dai Wangshu",
+  "year": "1927",
+  "where": "中国 · 现代",
+  "text": "撑着油纸伞，独自\n彷徨在悠长、悠长\n又寂寥的雨巷，\n我希望逢着\n一个丁香一样地\n结着愁怨的姑娘。",
+  "tr": "Holding an oil-paper umbrella, alone\nI wander the long, long\nand lonely lane in the rain,\nhoping to meet\na girl like a lilac,\nknotted with sorrow.",
+  "note": "戴望舒因此诗被称为“雨巷诗人”。“丁香”来自古诗中“丁香空结雨中愁”的意象，他把古典意象放进现代诗的长句和重复里，形成一种梦游般的音乐感。受法国 Symbolism（象征主义）影响。"
+ },
+ {
+  "t": "古池",
+  "by": "松尾芭蕉 Matsuo Bashō",
+  "year": "1686",
+  "where": "日本 · 江户",
+  "text": "古池や\n蛙飛び込む\n水の音",
+  "tr": "The old pond —\na frog jumps in,\nthe sound of water.",
+  "note": "世界上最有名的 haiku（俳句）。5-7-5 个音节，必须有季语 kigo（蛙代表春天）和切字 kireji（这里的“や”，像一个停顿）。静—动—静：古池的寂静被一声水响打破，又回到更深的寂静。有人说整首诗就是一个“顿悟”的瞬间。"
+ },
+ {
+  "t": "露水的世界",
+  "by": "小林一茶 Kobayashi Issa",
+  "year": "1819",
+  "where": "日本 · 江户",
+  "text": "露の世は\n露の世ながら\nさりながら",
+  "tr": "This world of dew\nis a world of dew,\nand yet, and yet…",
+  "note": "一茶写这首俳句时，他刚出生不久的女儿去世了。佛教说世界如露水般短暂，他知道这个道理——“可是，可是……”。最后一句没有说完，所有的悲伤都在这个未完成里。这是俳句 understatement（含蓄）的力量。"
+ },
+ {
+  "t": "鲁拜集（第十二首）",
+  "by": "欧玛尔·海亚姆 Omar Khayyam（Edward FitzGerald 英译，1859）",
+  "year": "11–12 世纪",
+  "where": "波斯 / 伊朗",
+  "text": "A Book of Verses underneath the Bough,\nA Jug of Wine, a Loaf of Bread — and Thou\nBeside me singing in the Wilderness —\nOh, Wilderness were Paradise enow!",
+  "tr": "树荫下一卷诗，\n一壶酒，一块面包，还有你\n在荒野中我身旁歌唱——\n啊，荒野便已是天堂！",
+  "note": "Khayyam 本人是数学家和天文学家，他的四行诗 rubāʿī 充满对生命短暂的思考：既然明天不可知，就享受此刻。FitzGerald 的英译相当自由，几乎是再创作，却成了维多利亚时代最流行的诗之一。翻译本身也是一种艺术。"
+ },
+ {
+  "t": "吉檀迦利 · 第 35 首",
+  "by": "泰戈尔 Rabindranath Tagore（作者自译英文，1912）",
+  "year": "1910 / 1912",
+  "where": "印度 · 孟加拉",
+  "text": "Where the mind is without fear and the head is held high;\nWhere knowledge is free;\nWhere the world has not been broken up into fragments\nBy narrow domestic walls;\n…\nInto that heaven of freedom, my Father, let my country awake.",
+  "tr": "在那里，心是无畏的，头也抬得高昂；\n在那里，知识是自由的；\n在那里，世界还没有被狭小的家园的墙\n隔成碎片；\n……\n进入那自由的天国，我的父啊，让我的国家觉醒吧。",
+  "note": "Tagore 1913 年成为第一位获得诺贝尔文学奖的亚洲人。这首诗写于印度殖民时期，是对一个理想国家的祈祷：没有恐惧、知识自由、不被偏见分割。“世界没有被狭小的墙隔成碎片”——几乎就是“打破信息茧房”的诗。"
+ },
+ {
+  "t": "十四行诗第 18 首",
+  "by": "莎士比亚 William Shakespeare",
+  "year": "1609",
+  "where": "英国",
+  "text": "Shall I compare thee to a summer's day?\nThou art more lovely and more temperate:\n…\nSo long as men can breathe or eyes can see,\nSo long lives this, and this gives life to thee.",
+  "tr": "我能否把你比作夏日？\n你比夏日更可爱也更温和：\n……\n只要人类还在呼吸，眼睛还能看，\n这首诗就活着，并赋予你生命。",
+  "note": "Sonnet（十四行诗）有严格的格律：iambic pentameter（五步抑扬格），ABAB 押韵。诗人先说夏天会消逝，但“你”不会，因为你活在这首诗里。最后的 couplet（对句）是诗人对自己作品永恒的自信——400 年后我们还在读，他说对了。"
+ },
+ {
+  "t": "我孤独地漫游，像一朵云",
+  "by": "威廉·华兹华斯 William Wordsworth",
+  "year": "1807",
+  "where": "英国 · 湖区",
+  "text": "I wandered lonely as a cloud\nThat floats on high o'er vales and hills,\nWhen all at once I saw a crowd,\nA host, of golden daffodils;",
+  "tr": "我孤独地漫游，像一朵云\n高高飘过山谷和丘陵，\n忽然间我看见一群，\n一大片金色的水仙；",
+  "note": "英国 Romanticism（浪漫主义）的代表。诗人和妹妹 Dorothy 在湖区 Ullswater 湖边看到一大片水仙。最后一节说，多年后躺在沙发上，那片水仙仍会在“孤独的福祉”中闪现。诗的意义在于：美的记忆可以随身携带。湖区离杜伦不远，春天可以去看。"
+ },
+ {
+  "t": "秋颂（第一节节选）",
+  "by": "约翰·济慈 John Keats",
+  "year": "1819",
+  "where": "英国",
+  "text": "Season of mists and mellow fruitfulness,\nClose bosom-friend of the maturing sun;",
+  "tr": "雾气与成熟丰饶的季节，\n催熟万物的太阳的知心好友；",
+  "note": "Keats 写这首诗时 23 岁，两年后死于肺结核。全诗三节，从秋天的丰收、到秋天被拟人化成一个在谷仓打盹的人、再到秋天的声音。他没有哀叹秋天的结束，而是说“春天的歌在哪里？别想它了，你也有你的音乐”。充满感官 sensory 细节。"
+ },
+ {
+  "t": "天真的预示（开头）",
+  "by": "威廉·布莱克 William Blake",
+  "year": "约 1803",
+  "where": "英国",
+  "text": "To see a World in a Grain of Sand\nAnd a Heaven in a Wild Flower,\nHold Infinity in the palm of your hand\nAnd Eternity in an hour.",
+  "tr": "一粒沙里看世界，\n一朵野花里见天堂，\n把无限握在你的手掌，\n让永恒在一个钟头里收藏。",
+  "note": "Blake 既是诗人也是版画家，生前几乎无人理解他。这四行讲的是 microcosm（小宇宙）：最小的事物里包含整个宇宙。这和佛教“一花一世界”的观念惊人地相似，东西方在这里相遇。"
+ },
+ {
+  "t": "希望是长着羽毛的东西",
+  "by": "艾米莉·狄金森 Emily Dickinson",
+  "year": "约 1861",
+  "where": "美国",
+  "text": "\"Hope\" is the thing with feathers —\nThat perches in the soul —\nAnd sings the tune without the words —\nAnd never stops — at all —",
+  "tr": "“希望”是长着羽毛的东西——\n栖息在灵魂里——\n唱着没有歌词的曲子——\n从不停止——永远——",
+  "note": "Dickinson 一生几乎足不出户，写了近 1800 首诗，生前只发表了十首左右。她的标志是破折号 dash 和不规则的大写。把抽象的“希望”变成一只小鸟，这叫 extended metaphor（延伸隐喻）。最后说，它从不向我索取一点面包屑。"
+ },
+ {
+  "t": "当你老了",
+  "by": "叶芝 W. B. Yeats",
+  "year": "1893",
+  "where": "爱尔兰",
+  "text": "When you are old and grey and full of sleep,\nAnd nodding by the fire, take down this book,\nAnd slowly read, and dream of the soft look\nYour eyes had once, and of their shadows deep;",
+  "tr": "当你老了，头发灰白，睡意昏沉，\n在炉火旁打盹，请取下这本书，\n慢慢读，回想你过去眼神的柔和，\n回想它们昔日浓重的阴影；",
+  "note": "写给他追求了一生却始终拒绝他的爱尔兰革命家 Maud Gonne。“多少人爱你青春欢畅的时辰……但唯有一人爱你朝圣者的灵魂”。这首诗在中国很有名，被改编成歌曲。Yeats 1923 年获诺贝尔文学奖。"
+ },
+ {
+  "t": "秋日",
+  "by": "里尔克 Rainer Maria Rilke",
+  "year": "1902",
+  "where": "奥地利 / 德语",
+  "text": "Herr: es ist Zeit. Der Sommer war sehr groß.\n…\nWer jetzt kein Haus hat, baut sich keines mehr.\nWer jetzt allein ist, wird es lange bleiben,",
+  "tr": "主啊，是时候了。夏日曾经很盛大。\n……\n谁此时没有房屋，就不必再建造。\n谁此时孤独，就会长久地孤独，",
+  "note": "Rilke 在巴黎写下这首诗。前两节是向上帝祈求让果实成熟，最后一节突然转向人：没有家的人、孤独的人，会在落叶中不安地徘徊。季节的完成 vs 人的未完成。北岛和冯至都翻译过它，是中国读者最熟悉的德语诗之一。"
+ },
+ {
+  "t": "浪游者的夜歌",
+  "by": "歌德 Johann Wolfgang von Goethe",
+  "year": "1780",
+  "where": "德国",
+  "text": "Über allen Gipfeln\nIst Ruh,\nIn allen Wipfeln\nSpürest du\nKaum einen Hauch;\nDie Vögelein schweigen im Walde.\nWarte nur, balde\nRuhest du auch.",
+  "tr": "一切的峰顶\n沉静，\n一切的树梢\n你几乎感不到\n一丝微风；\n林中的小鸟都已沉默。\n等着吧，很快\n你也将安息。",
+  "note": "Goethe 31 岁时在图林根山上的一间小木屋墙上用铅笔写下这首诗，82 岁时重访，读着它流下了眼泪。从山峰到树梢到鸟到“你”，越来越近；“安息”既是睡眠也是死亡。被 Schubert 谱成了歌曲。德语原文的音韵非常美，值得听人朗读。"
+ },
+ {
+  "t": "邀游（节选）",
+  "by": "波德莱尔 Charles Baudelaire",
+  "year": "1857",
+  "where": "法国",
+  "text": "Là, tout n'est qu'ordre et beauté,\nLuxe, calme et volupté.",
+  "tr": "在那里，一切只有秩序与美，\n奢华、宁静与欢愉。",
+  "note": "来自《恶之花》Les Fleurs du mal。诗人邀请爱人去一个想象中的国度（很像荷兰），那里的一切都“像你”。这两句是反复出现的 refrain（叠句）。马蒂斯后来用它的第二行作为一幅画的名字《奢华、宁静与欢愉》。"
+ },
+ {
+  "t": "我曾经爱过你",
+  "by": "普希金 Alexander Pushkin",
+  "year": "1829",
+  "where": "俄罗斯",
+  "text": "Я вас любил: любовь ещё, быть может,\nВ душе моей угасла не совсем;\n…\nКак дай вам бог любимой быть другим.",
+  "tr": "我曾经爱过你：爱情，也许\n在我心灵里还没有完全消亡；\n……\n愿上帝保佑你，另一个人也会像我一样爱你。",
+  "note": "八行诗，没有一个华丽的比喻，却是俄语最美的爱情诗之一。真正打动人的是最后一句：放手，并祝福她被别人同样深情地爱着。这是一种克制而无私的爱。Pushkin 被称为“俄罗斯文学之父”。"
+ },
+ {
+  "t": "韵诗第 21 首",
+  "by": "古斯塔沃·阿道弗·贝克尔 Gustavo Adolfo Bécquer",
+  "year": "1871",
+  "where": "西班牙",
+  "text": "¿Qué es poesía?, dices mientras clavas\nen mi pupila tu pupila azul.\n¿Qué es poesía? ¿Y tú me lo preguntas?\nPoesía... eres tú.",
+  "tr": "什么是诗？你说着，\n把你蓝色的眼眸凝视着我的眼眸。\n什么是诗？你竟然问我？\n诗……就是你。",
+  "note": "西班牙浪漫主义晚期诗人 Bécquer 最有名的四行。几乎每个西班牙语学生都会背。简单、直接，像一个微笑。这就是 lyric poetry（抒情诗）最纯粹的样子。"
+ },
+ {
+  "t": "萨福 · 片段 31（节选）",
+  "by": "萨福 Sappho",
+  "year": "约公元前 600",
+  "where": "古希腊 · 莱斯博斯岛",
+  "text": "…my tongue breaks, and thin\nfire is racing under my skin,\nand in my eyes no sight…",
+  "tr": "……我的舌头断了，一缕细细的\n火焰在我皮肤下奔跑，\n眼睛什么也看不见……",
+  "note": "柏拉图称萨福为“第十位缪斯”。她的诗大多只剩残片 fragments，有些写在木乃伊的包裹纸上才被发现。这首描述看到心爱的人与别人说话时的身体反应：心跳、发烧、失明、耳鸣——2600 年前对 desire（欲望）最精确的描写。"
+ },
+ {
+  "t": "马、夜与沙漠",
+  "by": "穆太奈比 Al-Mutanabbi",
+  "year": "10 世纪",
+  "where": "阿拉伯 · 阿拔斯王朝",
+  "text": "الخيل والليل والبيداء تعرفني\nوالسيف والرمح والقرطاس والقلم",
+  "tr": "骏马、黑夜和沙漠都认识我，\n还有刀剑、长矛、纸张与笔。",
+  "note": "Al-Mutanabbi 被许多人视为阿拉伯语最伟大的诗人。这两句是他的自我宣言：既是骑士又是诗人，武与文都属于他。阿拉伯古典诗 qasida 每行分两半，押同一个韵。据说他后来遇袭时想逃跑，仆人念出这两句，他便回头迎战而死。"
+ },
+ {
+  "t": "被带离非洲来到美洲",
+  "by": "菲莉丝·惠特莉 Phillis Wheatley",
+  "year": "1773",
+  "where": "西非 / 美国",
+  "text": "Remember, Christians, Negros, black as Cain,\nMay be refin'd, and join th' angelic train.",
+  "tr": "记住，基督徒们，被称作黑如该隐的黑人，\n也可以被升华，加入天使的行列。",
+  "note": "Wheatley 约 7 岁时在西非被掳为奴隶，被带到波士顿，后来成为第一位出版诗集的非裔美国女性。整首诗表面上感谢被带到基督教世界，最后两行却直接反驳当时的种族偏见。读它要看到殖民和奴隶制背景下她必须使用的语言，以及其中的反抗。"
+ },
+ {
+  "t": "冬至长夜（时调）",
+  "by": "黄真伊 Hwang Jini",
+  "year": "16 世纪",
+  "where": "韩国 · 朝鲜王朝",
+  "text": "동짓달 기나긴 밤을 한 허리를 베어 내어\n춘풍 이불 아래 서리서리 넣었다가\n어른 님 오신 날 밤이거든 구비구비 펴리라",
+  "tr": "我要把冬至长夜剪下一截，\n叠好藏在春风被下，\n等心爱的人来的那夜，一折一折展开。",
+  "note": "黄真伊是朝鲜时代最著名的女诗人，身份是妓生 gisaeng。sijo（时调）是韩国传统的三行诗。把“时间”当作布料剪下来储存，这是一个惊人的 conceit（奇喻），让等待变成了可以触摸的东西。"
+ }
+]
