@@ -1,0 +1,888 @@
+{
+ "updated": "2026-12-06T16:47+00:00",
+ "motifs": [
+  {
+   "label": "礼服 gown",
+   "n": 4
+  },
+  {
+   "label": "红 / 酒红 red",
+   "n": 3
+  },
+  {
+   "label": "婚纱 bridal",
+   "n": 1
+  },
+  {
+   "label": "粉色 pink",
+   "n": 1
+  },
+  {
+   "label": "泡泡廓形 bubble",
+   "n": 1
+  },
+  {
+   "label": "薄纱 tulle & organza",
+   "n": 1
+  },
+  {
+   "label": "豹纹 leopard",
+   "n": 1
+  },
+  {
+   "label": "斗篷 cape",
+   "n": 1
+  },
+  {
+   "label": "蕾丝 lace",
+   "n": 1
+  },
+  {
+   "label": "黄油黄 butter yellow",
+   "n": 1
+  }
+ ],
+ "items": [
+  {
+   "title": "Clémentine Vaughn Revives Mom Claudia Schiffer’s ’90s Off-Duty Uniform",
+   "link": "https://www.vogue.com/article/clementine-vaughn-revives-mom-claudia-schiffer-90s-off-duty-uniform-2026-12-05",
+   "source": "Vogue",
+   "date": "2026-12-05T19:05+00:00",
+   "summary": "From a Cinderella-worthy Chloé gown to capri jeans and ballet flats, the 22-year-old is putting her own spin on her supermodel mother’s style.",
+   "image": "https://assets.vogue.com/photos/6b145ea2ac25c42147759809/master/pass/clementine_1794856140_4031867091110846873_1432621959.jpg",
+   "brands": [
+    "chloe"
+   ],
+   "motifs": [
+    "礼服 gown"
+   ],
+   "kind": "style",
+   "score": 8.5
+  },
+  {
+   "title": "The New Wave of Australian Fashion Brands Betting on the US",
+   "link": "https://www.businessoffashion.com/articles/global-markets/new-wave-of-australian-brands-betting-on-us/",
+   "source": "BoF",
+   "date": "2026-11-25T05:30+00:00",
+   "summary": "While brands like Zimmermann and Rebecca Vallance paved the way in the 2010s, a new guard of labels from down under have become some of American wholesalers’ top sellers, thanks to smart social selling skills and a crowd-pleasing aesthetic ",
+   "image": "https://img.businessoffashion.com/resizer/v2//KMPSJMYYFJCOPHHP3CUJEHOW5E.jpg?auth=162af2df91dc72ca98091a4bdafa2596355d6ecc257b4848e657c59c0b0e8674&smart=true&width=1800&height=1013",
+   "brands": [
+    "zimmermann"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 7.0
+  },
+  {
+   "title": "Vivienne Westwood 2027 Bridal Presented at Sanya International Bridal Fashion Week, China",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZ0QxZWpVdzU2eGtRcFRYNk9jYU1tZlF1LXo2Rlc0d2dSUWV6RHZwekQyVzdJNmRkMnJ3QTJsU0lIM3U1S0ZSMUxXSGFTS1I4V05Ia21Pd0JkS2pkdXVlMDhvVDNDMXRDV3VVSjNJckZ4ZU05X1FvMVBMcnp5RWxOVXlRaUhHUTRvVW5xbU40TDVxX21QQ0Z6eWZKV01ud1BfNk8zMHNRZ1AxZ3UxSnJlbWJra21pY3E2dnk0TEdHOV81TDFoVGhvbFMyNkpXZlktZUFZZzQ0QjBWOUk?oc=5",
+   "source": "StreetInsider",
+   "date": "2026-12-03T06:39+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "westwood"
+   ],
+   "motifs": [
+    "婚纱 bridal"
+   ],
+   "kind": "runway",
+   "score": 6.5
+  },
+  {
+   "title": "Zimmermann",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OYi1tLUpUZ1FGQmRQNERPYnZuWGVPYnZiYzYxcl92QTJPcmM2TFNycXA2TEFxYkJKUVhLeFZGdXJHVVNxNXc3WGNSWmhhcm5UZmF5d0VoS29WTXA3RmNjMjVPaG4yeVZtMTg4VEp0blc2NmlHZ1R6RURFRQ?oc=5",
+   "source": "FashionNetwork France",
+   "date": "2026-12-02T15:05+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "zimmermann"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 6.0
+  },
+  {
+   "title": "Andreas Kronthaler For Vivienne Westwood",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNnJRYnhnbGw3ODVHSWtJS2RkRzJvUlBIN0dLaFZMNDd2YmtHVXFKT3FHMXdyTkU1TTItRE5hZmo3THF6SHl2eUVRbUpXWVl4NEhoWklWeVRRa1pTOHZzb3Nzd0VjMEJZbXNvU0FwZUJvR3NvT25JQXNCX0EzbzlRSVoybWNpYVBFLTBhbXM3S1BpVGlKMElkb0Y1eF9RMU04VjBr?oc=5",
+   "source": "FashionNetwork France",
+   "date": "2026-12-01T22:49+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "westwood"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 6.0
+  },
+  {
+   "title": "Vivienne Westwood",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbWd1ZEpLRTB3NU00YnNWU2lZUEJyanFmbkV0MzBtMGpiTFZQMGtqa0l5OENjVjFOY1V5MnllVVVRRWJLYTJ6TmFMTFN2djVEX25sNTBOMmZQdDF3QUJST0xJTnNXdlJzQ25CeDNld2lwN3p6Y3Z2M2hGZWNkNzlQNjBPODU?oc=5",
+   "source": "FashionNetwork France",
+   "date": "2026-12-01T19:41+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "westwood"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 6.0
+  },
+  {
+   "title": "Pamela Anderson Braves the Rain in Vivienne Westwood Mules at 2026 British Fashion Awards",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY25PdTNHWnF0QlpRM242QjBCdGx0Q3B1Z2Q5eHNLTHdWd3pTMmNCcURLS3drTzdVU0RtTDIzTF9pbFBHMlZUUURURUdfT1UyU2JYU21ONWpqY1NfWURpM1FfRjNuSVZCaEZoNGU0NEZRY0RmYTRYeTdLdUlZel8za25BWW1qQ0N5ZTFjYThnM1dIOVZROHlxcC03LXBwdWVzZGdIcndNOHU0UmFmNGlwR3plUQ?oc=5",
+   "source": "WWD",
+   "date": "2026-12-01T19:10+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "westwood"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 6.0
+  },
+  {
+   "title": "French fashion house Chloé opens boutique in Palm Beach",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLUlfWnJfMlk0Nm1jTl9SWUU0Z2RCTlFQZU9vN0Z6Ylc3Vk9QV0NmVFYtWDhXVl9LVEtDU3JKUUZ3Z3ZlOVBFTmFkWDYxY0pUaWUtc1ZIT3MyeVItTXZyajhlV0lDdHlJM2tibURjTDdOaUdBY3VaTkpOTVVXaWxicEVDTVhzOEN3SFFnSVI3QU1OSGNNVnZKVUhrNGdpR0NjbmF6NWhjTXdidXBQR2FPNU4yNGNYVXVxNVpBRUdGelV3U2Y0c2c?oc=5",
+   "source": "The Palm Beach Post",
+   "date": "2026-11-30T00:02+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "chloe"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 6.0
+  },
+  {
+   "title": "Chloé Celebrates Evening Glamour in New Campaign Starring Claudia Schiffer",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT1RFRmhNSVE3YmhVVHlUSmdGRmh4STN5VnZHR3BYMVJGZGNnWVc4NWpYdWN5eGp1OHZacS1qNDNhNEs5TzNZX2FkdWdlOTJfcnlURERFUEg3Wk84UE1IWllISVBxdGdqRXMyaGxON1h5Umw5UnF3YVQyS0kzcXpXMGdYMmJGeVN6TXNXSWQxY2VvUlBXVFpTWUN2OTB3V0I5c3c?oc=5",
+   "source": "inkl",
+   "date": "2026-11-29T18:41+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "chloe"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 6.0
+  },
+  {
+   "title": "For Model Alice McGrath, Dior’s Dublin Show Was a Homecoming, Too",
+   "link": "https://www.vogue.com/slideshow/alice-mcgrath-dior-pre-fall-2027-dublin-diary",
+   "source": "Vogue",
+   "date": "2026-12-05T17:02+00:00",
+   "summary": "From childhood summers spent in Donegal to her first-ever modeling job with Jonathan Anderson, the Northern Irish model takes Vogue inside a particularly personal runway moment.",
+   "image": "https://assets.vogue.com/photos/6b14385a7ca0c4548f36c79e/master/pass/IMG_6281.jpeg",
+   "brands": [
+    "dior"
+   ],
+   "motifs": [],
+   "kind": "runway",
+   "score": 5.0
+  },
+  {
+   "title": "Jonathan Anderson’s Homecoming—The Dior Designer Brings His Pre-Fall 2027 Show to Dublin",
+   "link": "https://www.vogue.com/slideshow/jonathan-andersons-homecoming-the-dior-designer-brings-his-pre-fall-2027-show-to-dublin",
+   "source": "Vogue",
+   "date": "2026-12-04T20:47+00:00",
+   "summary": "Photographer Acielle Tanbetova captures the best behind-the-scenes moments from the French label’s pre-fall 2027 show in Dublin.",
+   "image": "https://assets.vogue.com/photos/6b1320e59513ddcd22a63277/master/pass/Dior_Fall27Dublin_backstage_Acielle_30.jpg",
+   "brands": [
+    "dior"
+   ],
+   "motifs": [],
+   "kind": "runway",
+   "score": 5.0
+  },
+  {
+   "title": "Great Craic: Here’s Everything That Went Down When Dior Took Dublin For Pre-Fall 2027",
+   "link": "https://www.whowhatwear.com/fashion/runway/dior-pre-fall-27-review",
+   "source": "Who What Wear",
+   "date": "2026-12-04T20:41+00:00",
+   "summary": "Live from Trinity College.",
+   "image": "https://cdn.mos.cms.futurecdn.net/KRKt9AnW6tFWjymha92oub-1920-80.png",
+   "brands": [
+    "dior"
+   ],
+   "motifs": [],
+   "kind": "runway",
+   "score": 5.0
+  },
+  {
+   "title": "Inside Dublin’s Dior show as Jonathan Anderson blends couture with Irish craft",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeWdfUWpuRnRzVjVYaUdUMklBTW42WG5xVWtadHNPTHZQTi1qZzlmcDJXbGR3WVRCYlZzam4xZk9rWlNKeHZydE9YMXFnSER2R1NLRWl1RDF6ZVJJSXIyN3VzcFM2XzA0d2NBaHVkMnVFMG54VGZQZDR6VTF0YjdXNw?oc=5",
+   "source": "Irish Examiner",
+   "date": "2026-12-04T18:35+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "dior"
+   ],
+   "motifs": [],
+   "kind": "couture",
+   "score": 5.0
+  },
+  {
+   "title": "Sofia Carson in Sculptural Elie Saab Couture at the UNICEF Gala",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNM0JxVWJ0ZndHN1dtSmFlLXZZQ2FKazVISlBaRThLZVkwM3NwNGw1cHpHRWFORTlBc1lFOTJ2VHZyQzZfVm05bWt5SGVjWVl4MEZBSzF2eTZSVVhYaGZ3aG5kdFlwTWdZbFEwenQxM1dWRWdvdi1kV0ZnTVZHeVpqMFE5bncxYVdGUWxSQ3FQX0F5RE90U0pCUUFTZDRWWHIyZ3FoaU1Fb3IwRkZsVkxBNHpHZ3ZCV0U2eU1xaDM1VU1CUF95RVZNVXNXQQ?oc=5",
+   "source": "Red Carpet Fashion Awards",
+   "date": "2026-12-02T20:19+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "eliesaab"
+   ],
+   "motifs": [],
+   "kind": "couture",
+   "score": 5.0
+  },
+  {
+   "title": "Taylor Swift Wears a Bubblegum-Pink Valentino Minidress to Receive a Prestigious Leadership Award",
+   "link": "https://www.harpersbazaar.com/celebrity/latest/a74591423/taylor-swift-pink-valentino-minidress-women-in-entertainment-gala-red-carpet-photos-easter-eggs/",
+   "source": "Harper's Bazaar",
+   "date": "2026-12-02T19:36+00:00",
+   "summary": "Queue up “Pink Clouding”",
+   "image": "https://hips.hearstapps.com/hmg-prod/images/b477adcd-ba98-4ccb-aad8-16c676ee8877.jpeg",
+   "brands": [
+    "valentino"
+   ],
+   "motifs": [
+    "粉色 pink",
+    "泡泡廓形 bubble"
+   ],
+   "kind": "style",
+   "score": 5.0
+  },
+  {
+   "title": "Marion Cotillard in Chanel Couture at the Marrakech Film Festival",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNWlmY1N4S2YxWVJ3WHBqWmxEdTE5R2prQ2t4VFdMbGZxQjBSSGxCOUVMZzZLMElWalFXS1J1OTM5WVNmTDlTUDJ6UWJPV3pTOUtnajgwUjdfTFZSQmQweV9lWHVINGxKQ2FvMUREbXV3WjM4alNEaENoZGx6ejBCUmdCNGdielRIS2FIdmJEYXVUOUoweTFReDl4SkFBaXhTUy1IS2VJb21yVGVMQWdwRHYzai1PQmdKMlZiWVdZa1hNdXdYM3c3aGM0Q2M3eEc5ckdVWHJTZXJVdzg?oc=5",
+   "source": "Red Carpet Fashion Awards",
+   "date": "2026-11-30T14:47+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "chanel"
+   ],
+   "motifs": [],
+   "kind": "couture",
+   "score": 5.0
+  },
+  {
+   "title": "Venus Williams Layers Her Intricate Couture Organza Gown With a Long Cashmere Knit Poncho",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYlowNTc3QTF0c25vU2huRGkwN3NiT1BzaEpuSUt2OGoxOFVsMlRfVUNoU1pvd0xwQjB0VzQtLXU3YjZleVp4TEZNOXR4a19aMWZwbDZEc1NXQk5oZmxQZkpfWTJya2tfS1ltSHNzQnBFaC0zMUllaVR5c25ZOW4xelpjMjNTRTF2dUxCZHJOei1FZWFkaEtyS2FqZTZmSHlkTVQwWW5BbEktZTlSY1pjczNuUQ?oc=5",
+   "source": "Yahoo",
+   "date": "2026-11-29T17:52+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [
+    "薄纱 tulle & organza",
+    "礼服 gown"
+   ],
+   "kind": "couture",
+   "score": 5.0
+  },
+  {
+   "title": "Dakota Johnson Does the Viral Opera Coat Her Way",
+   "link": "https://www.vogue.com/article/dakota-johnson-does-the-viral-opera-coat-her-way-2026-12-06",
+   "source": "Vogue",
+   "date": "2026-12-06T10:00+00:00",
+   "summary": "In floor-skimming, leopard-patterned Valentino at the Variety Hitmakers Brunch, Dakota Johnson takes the outerwear trend of the season to its logical extreme.",
+   "image": "https://assets.vogue.com/photos/6b1496dc2f6431c244d33b22/master/pass/2307834485",
+   "brands": [
+    "valentino"
+   ],
+   "motifs": [
+    "豹纹 leopard",
+    "斗篷 cape"
+   ],
+   "kind": "style",
+   "score": 4.0
+  },
+  {
+   "title": "The 12 Best-Dressed Stars at the 2026 Gotham Awards Chose Independent Designers",
+   "link": "https://www.elle.com/fashion/celebrity-style/a74569071/2026-gotham-awards-best-dressed-celebrities/",
+   "source": "ELLE",
+   "date": "2026-12-01T04:41+00:00",
+   "summary": "Top brands like Miu Miu, Chanel, and Tom Ford by Haider Ackermann were represented, too.",
+   "image": "https://hips.hearstapps.com/hmg-prod/images/29748c99-e59c-45ab-b96e-5a69ac481fb2.jpg",
+   "brands": [
+    "chanel",
+    "miumiu"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 4.0
+  },
+  {
+   "title": "Lily-Rose Depp Does Naked Dressing the Couture Way",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN2IyWGliU0tzd3FqNjFaM2RfSlFhOXpwbF96M2Z5b0hVR1E3Y0Jtd3VsTjU4VE9RYUFqZ2NpRV9IM1ZBQ0N5OHBNT3dYRTZwa1FXa0hMQTM2Vi1jTFRvUlppWTlRZU5Gd2l6UkZKWlMzREFlWUJBcGpCcEJ0Y2t1aVN1UWFNRm0wb2RvUEVrSnV0N01RVERlRi1Sel95ekFa?oc=5",
+   "source": "Vogue",
+   "date": "2026-11-30T19:42+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "couture",
+   "score": 4.0
+  },
+  {
+   "title": "Emma Corrin Wears a Sculptural Bird Necklace Backwards for the Pride and Prejudice London Premiere",
+   "link": "https://www.harpersbazaar.com/celebrity/latest/a74589777/emma-corrin-backwards-chanel-bird-necklace-pride-prejudice-london-premiere-red-carpet-photos/",
+   "source": "Harper's Bazaar",
+   "date": "2026-12-02T20:03+00:00",
+   "summary": "The actor hit the red carpet in a custom Chanel look",
+   "image": "https://hips.hearstapps.com/hmg-prod/images/771af04c-b3c1-4d9d-b879-48ad0f78d89c.jpeg",
+   "brands": [
+    "chanel"
+   ],
+   "motifs": [
+    "红 / 酒红 red"
+   ],
+   "kind": "style",
+   "score": 3.5
+  },
+  {
+   "title": "Kallmeyer Pre-Fall 2027",
+   "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/kallmeyer",
+   "source": "Vogue",
+   "date": "2026-12-06T16:43+00:00",
+   "summary": "",
+   "image": "https://assets.vogue.com/photos/6b1320588f2487885c23337c/master/pass/00004a-kallmeyer-pre-fall-2027-details-credit-brand.jpg",
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 3.0
+  },
+  {
+   "title": "Amanda Seyfried Dresses to Theme at SNL in a Lace-Trimmed Yellow Carolina Herrera Slip",
+   "link": "https://www.harpersbazaar.com/celebrity/latest/a74622821/amanda-seyfried-references-elizabeth-holmes-saturday-night-live-monologue/",
+   "source": "Harper's Bazaar",
+   "date": "2026-12-06T15:49+00:00",
+   "summary": "Live from New York!",
+   "image": "https://hips.hearstapps.com/hmg-prod/images/e342a31b-b9b7-4d42-aa57-9c644c61944e.jpeg",
+   "brands": [],
+   "motifs": [
+    "蕾丝 lace",
+    "黄油黄 butter yellow"
+   ],
+   "kind": "style",
+   "score": 3.0
+  },
+  {
+   "title": "Sonia Monalisa makes runway debut at Swahili Fashion Week with Gazelle Couture",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeThTdXpkTG9BMkw3RGR1emtuTGU5WjJzZUpvVWFidW5jamY4NS15enpEa0dvc0ZmVzVhY3FNeUZNZHIzWTF1R3VQVG1FcjdDTnc1NXRMZ3RUYk40bDU3c2VGTEJ1YXNvN2VpRU1kS21RUjVSX0c3Q3o0YUFWMVEwdnp5ZkVoY1JXeHkwTGZwdm9oZ0EyRm9TM212bGxNb1lRbERTbGZRbkRtNS0tT2ZyMnVMRXgwWDVTNVVwOEpDZ2E3TVZOVnZXVkpicUxGQ1phS21XOUVwdHQ4VlBG?oc=5",
+   "source": "The Citizen",
+   "date": "2026-12-06T10:13+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "couture",
+   "score": 3.0
+  },
+  {
+   "title": "What does couture owe its wearer?",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOelRfVDFvYVJOZWQxU2hGNGRmak1BWjRNNGU5QkNxZ2JDa1JDd2gyZ0RqN0xyd0UxR0tlbm1lWWRkaTlsNHNWVWxQam03elZlVk9zVWxFLXEtcWtMSHZFdXNZbVhIVXZqN0QzeGN0TmNCNFM2cmMtODd5M1NuRU43N3VneDhfbklq?oc=5",
+   "source": "Mumbai Mirror",
+   "date": "2026-12-05T22:32+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "couture",
+   "score": 3.0
+  },
+  {
+   "title": "Greta Lee Channeled ‘Sexy Librarian Chic’ at Dior’s Dublin Show",
+   "link": "https://www.elle.com/fashion/celebrity-style/a74613869/greta-lee-dior-fall-2027/",
+   "source": "ELLE",
+   "date": "2026-12-05T18:16+00:00",
+   "summary": "The actress talks front-row style, Jonathan Anderson, and returning to Broadway.",
+   "image": "https://hips.hearstapps.com/hmg-prod/images/da48ffc6-559d-4db8-bfa6-f0e10f8693fe.jpg",
+   "brands": [
+    "dior"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 3.0
+  },
+  {
+   "title": "The Street Style Set’s Favorite Winter Jackets",
+   "link": "https://www.vogue.com/article/the-street-style-sets-favorite-winter-jackets",
+   "source": "Vogue",
+   "date": "2026-12-05T11:00+00:00",
+   "summary": "It’s finally winter-jacket weather, which means we’re pulling out all of our favorite puffers and shearlings.",
+   "image": "https://assets.vogue.com/photos/6ac68f058c0d85d71b8f5e9b/master/pass/ParisFashionWeek_SS27_streetstyle_day9_philoh_15.jpg",
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 3.0
+  },
+  {
+   "title": "Princess Amalia of the Netherlands is the epitome of ladylike in £480 Self-Portrait dress",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZnoxamtrWmhhYmdJUFNQclNsWF9BeW5vTHNIMUg2LXN2UkNmTGFzbnEtQnJibWozN3p6ZXpqYk1TRkhWYkgxR1hJejE3VGYyWkFlYWUxX0NyUmpNVWxpeXRvV1BrRks4VHhwdzJILWJLdy1iYmctQV9OdFFkM1lOWFpGeURSelg4eXFtX01ibkwzSmpWZ0ZmdU1JYXJfUm1oMkU4N0ZOa0pFc1oySGFSd1ctTzhuUjhfeE5TODlHOWxqTlAxX0E?oc=5",
+   "source": "HELLO!",
+   "date": "2026-12-05T09:00+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "selfportrait"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 3.0
+  },
+  {
+   "title": "Grá Go Deo, Grá Go Dior: Irish Front-Row Faces Share Their Guide to Dublin",
+   "link": "https://www.vogue.com/article/dior-show-dublin-irish-celebrities-front-row",
+   "source": "Vogue",
+   "date": "2026-12-04T23:00+00:00",
+   "summary": "At Friday's Dior pre-fall 2027 show, coveted seats were occupied by both established and emerging names to know in Irish entertainment, sports, and pop culture. Here, they share with Vogue their local lore, Irishisms, cúpla focal, and insig",
+   "image": "https://assets.vogue.com/photos/6b13457353f3086a8f97f0d8/master/pass/IrishCelebsDior.jpg",
+   "brands": [
+    "dior"
+   ],
+   "motifs": [],
+   "kind": "runway",
+   "score": 3.0
+  },
+  {
+   "title": "“Ireland’s Always Been Cool”: Sharon Horgan Reports From Dior’s Dublin Frow",
+   "link": "https://www.vogue.co.uk/article/sharon-horgan-interview-dior-dublin",
+   "source": "British Vogue",
+   "date": "2026-12-04T20:17+00:00",
+   "summary": "Sharon Horgan takes British Vogue behind the scenes at Dior’s Pre-Fall presentation at Trinity College in Dublin, where she offers a word of caution to plastic Paddies.",
+   "image": "https://media.vogue.co.uk/photos/6b131c2d666f430149591545/master/pass/Dior-Vogue%20x%20SharonHorgan@JasonLloydEvans-017.JPG",
+   "brands": [
+    "dior"
+   ],
+   "motifs": [],
+   "kind": "runway",
+   "score": 3.0
+  },
+  {
+   "title": "It's It-Girl Official: This Will Be the Coolest Way to Wear a Blazer in 2027",
+   "link": "https://www.whowhatwear.com/fashion/celebrity-style/blazer-styling-trend-margot-robbie",
+   "source": "Who What Wear",
+   "date": "2026-12-04T11:10+00:00",
+   "summary": "Looking as cool as Chanel-clad Margot Robbie is within reach.",
+   "image": "https://cdn.mos.cms.futurecdn.net/bWzjpGPohuwHBnPpvHeA84-1920-80.jpg",
+   "brands": [
+    "chanel"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 3.0
+  },
+  {
+   "title": "Margot Robbie’s Square-Toe Chanel Heels Are the Highlight of Her Look",
+   "link": "https://www.harpersbazaar.com/celebrity/latest/a74603461/margot-robbie-square-toe-chanel-heels-wuthering-heights-london-screening-photos/",
+   "source": "Harper's Bazaar",
+   "date": "2026-12-03T20:42+00:00",
+   "summary": "She chose a sharp, layered look for a Wuthering Heights screening in London",
+   "image": "https://hips.hearstapps.com/hmg-prod/images/ddd2c51c-5d96-4a10-8f08-b0a56c2269ba.jpg",
+   "brands": [
+    "chanel"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 3.0
+  },
+  {
+   "title": "Chanel’s Métiers d’Art 2027 Show in Rome Had a Starry Front Row",
+   "link": "https://www.harpersbazaar.com/celebrity/latest/a74601460/all-the-stars-chanel-metiers-d-art-2027-show-rome-front-row-photos/",
+   "source": "Harper's Bazaar",
+   "date": "2026-12-03T17:40+00:00",
+   "summary": "Including Olivia Dean, Tilda Swinton, and Bruna Marquezine",
+   "image": "https://hips.hearstapps.com/hmg-prod/images/6c9feaa5-835a-4779-8d10-43fb703933cf.jpg",
+   "brands": [
+    "chanel"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 3.0
+  },
+  {
+   "title": "All attendees of the Dior Show in Dublin must follow this dress code requirement",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNb0U1Tmxna0xuV3F3b1FQekFYeUNTS0NMX2xRQURwTzFaWGRsQ1VtcWVWdHRxSzJfYlBhYUFJeEFHaC1KWkN4dkhIWm1MVXhkOTdIY3FtUDVsT2tZalZaOGdRSHJMamtTS1ZjVzVLSndibFRUeHJWYnA5NXktTnRfYUZua0FvMEnSAYwBQVVfeXFMTWljd1JBWTVBSmI4ZzZqOHRVczJHWjhNbjJaRUphNmprbE5iR2JQR01jdE5CQWdVN0RCRUdRek81UE12NkpnMkpSTVdNaG1FUUZBdF9XYkdfbTFqb1Qta2pfNWFMSzZUY2N3UkRXODdFU0lIMUVLMDdmX2FQb0I3TVVZeDJEN3dITzVRTGw?oc=5",
+   "source": "RSVP Live",
+   "date": "2026-12-03T17:01+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "dior"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 3.0
+  },
+  {
+   "title": "As Dior Descends On Dublin, Meet Trinity College’s Most Stylish Students",
+   "link": "https://www.vogue.co.uk/gallery/dior-dublin-trinity-college-street-style",
+   "source": "British Vogue",
+   "date": "2026-12-03T14:59+00:00",
+   "summary": "In celebration of Dior’s pre autumn/winter 2027 in Dublin, British Vogue seeks out the most stylish students on the city's university campus",
+   "image": "https://media.vogue.co.uk/photos/6b1156401df21951b2117dff/master/pass/Nicholas%20Maher_261117000000480004.jpg",
+   "brands": [
+    "dior"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 3.0
+  },
+  {
+   "title": "Zendaya's Custom Jean Paul Gaultier 'Dune: Part Three' Premiere Look Was Inspired By 1999 Couture",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ3FTN2JvUDR2dldBYjExNkxsZjJDUFUyemFVMXI4SlE3SHcyeFZCOVVsbmNmYmswTWFXbWFOam9uak43OTFzWGY2TWZoUWNMRDlnZHFZUWhGZVFHVTR4YWdxMTQ4alpMMW9EbVFrZ01DRnFQRVVRb2RQVGM0UUw1Z1lCY3lqZjBlclduWWhjOGRCX1BZME1la09CdmhkalEwbGU2aFNNT1VzaGhVc0hGMFEwZk1WSkJOaVNiYzB3?oc=5",
+   "source": "29Secrets",
+   "date": "2026-12-03T14:27+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "couture",
+   "score": 3.0
+  },
+  {
+   "title": "Zendaya Goes From Couture Goddess to Fremen Warrior in Jean Paul Gaultier for Dune Premiere",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZmZiYzJobkFNZ3AzNGdFVEtrTngycnpNVzJZdXE4SUNxZjNGNGY0ZGU2T210SGpqaEJvNHVmbENXZDVhMUt4YTNCanY4d1h1MUNTMWRvRkEyc21wU29Ca3VNTTAwM0o2bkhsa1F6V3FBaThCQ0RXUmlwUnFCTHg2bGFULTZ5d2FvRnVqYmlxR1ZqNHZMc1VRdlFBOTNJcnVrQ0xZaHhaYUpuUGFVRHBZaG4tOXFDOGV1WTFSX0E4SFczWnExcDk4ZFVyLUpWNHZaMDRXODlwaFlKX0dFUXYwWmtkaWVSR0gxWlAxONIB8gFBVV95cUxPY2lHQ2tHOGFJYVVTR3JmbDgxZEc4dDBDcXNiM0w2eUV4WkRRb1pMQWN4Y0E0OVhOYlhLbEtXa25Edy1LNUUtcVN5NGVrOU5KOGxwZ1JtcFg5RnU5YkYxd0VZSl9LQi1taExCZVJpMWZiNzBjbXFnRTFDSlRGdEdLNXpTTFQ4NWtDNUFBVWE2WnpoQlNsN19oeGdBVzVvZjB0V3F2RS15bkI3QWlyekhlbjd0NFhKc0FvT3FjN0JBMlVGSjNJYmNFMGhZVTFMU1picjd6ejR6Wi13b0ZFUXNRUm53VGVfTXhobURXOHFGWHlqZw?oc=5",
+   "source": "Times Now",
+   "date": "2026-12-03T10:30+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "couture",
+   "score": 3.0
+  },
+  {
+   "title": "Anya Taylor-Joy’s Gold Couture Armour for ‘Dune: Part Three’",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOc0ZhV1RhM1NvZ1hiRDRZZTJnUk0xbUczUVZsV1FfT0RDSzBBVkRlTTBvMjRvQ2lCbDJlb0xGRVR6cUlfVzE2NjZqbTFWVWhGSTRrTFV3d0tzOHJUUDJuM214LW5sbzRfZU8yM19aU1RmVmVKQ1NoVW5GRTJ4MDRQRG9rZHA3N1VXSE1xcFloMWlqcjdndExJQ1Y5dmFPSTZnMXNRdVAzOXFnOHlad0hMcU9IOUdYb3RSMVdzdFllOFhvYVVSQV9kbV9fRTZqZjJLV3hkWTRNSWhJUTg?oc=5",
+   "source": "Red Carpet Fashion Awards",
+   "date": "2026-12-03T09:45+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "couture",
+   "score": 3.0
+  },
+  {
+   "title": "An Exclusive Closer Look at Chanel’s 2027 Métiers d'Art Front Row in Rome",
+   "link": "https://www.vogue.co.uk/gallery/chanel-front-row-rome-show",
+   "source": "British Vogue",
+   "date": "2026-12-03T07:04+00:00",
+   "summary": "Lily-Rose Depp! A$AP Rocky! A Chanel show is always stacked with stars – and the Italian showcase was no different.",
+   "image": "https://media.vogue.co.uk/photos/6b11111489d94857d57b142c/master/pass/L2740446-1.jpg",
+   "brands": [
+    "chanel"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 3.0
+  },
+  {
+   "title": "Chanel’s Golden Boy Goes Baroque in Rome",
+   "link": "https://www.businessoffashion.com/reviews/fashion-week/chanels-golden-boy-goes-baroque-in-rome/",
+   "source": "BoF",
+   "date": "2026-12-03T02:19+00:00",
+   "summary": "‘I wanted to get out of my comfort zone and do something more extravagant,’ said designer Matthieu Blazy, taking cues from Gabrielle Chanel’s own Roman sojourn. But did he forget her rule to ‘take one thing off’?",
+   "image": "https://img.businessoffashion.com/resizer/v2//JBAOXVSQ6JBVVFUBWZYLUBE3TQ.png?auth=ab2fa9e7bc9af60e9942fc0fb8f142662666044ed01b0f865c0ebd09de7d9d39&smart=true&width=4088&height=2299",
+   "brands": [
+    "chanel"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 3.0
+  },
+  {
+   "title": "‘Pride And Prejudice’s Rhea Norwood Thinks Lydia Bennet Would Be A Miu Miu Girl",
+   "link": "https://www.vogue.co.uk/article/rhea-norwood-pride-and-prejudice-premiere",
+   "source": "British Vogue",
+   "date": "2026-12-02T14:46+00:00",
+   "summary": "The youngest Bennet sister takes British Vogue behind the scenes at the premiere of Netflix’s ‘Pride And Prejudice’.",
+   "image": "https://media.vogue.co.uk/photos/6b100da8f72f5f0a1ccfecce/master/pass/WhatsApp%20Image%202026-12-02%20at%2011.04.09%20(6).jpeg",
+   "brands": [
+    "miumiu"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 3.0
+  },
+  {
+   "title": "Seychelles Fashion Week: From coffee sacks to couture, creativity knows no bounds",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUThGTUpjT2VLb0s4QXFOcXIxbU1xNlViRC1xdlIwY3ZvUXlxUGRjU3RGQ1FodXpydEhMblNyUV9oNVgwOFVjaTEtZXZUaUUzMlhRZHRzNDhibUVsXzJBWGIzeW44b2VBNHpaMlc2ajBVQVFhbnpfd2pXSUwxeUtuZWZjVlozQ005aUozdnN1dnJzSUhkY2tRblI4ZHFnV1NMWDZRa0dtUGlCMGpBYm9TdzhhQi1XZGwyN1lLMWFOUWtOYV9fS2pnb2trUQ?oc=5",
+   "source": "Seychelles News Agency",
+   "date": "2026-12-02T07:23+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "couture",
+   "score": 3.0
+  },
+  {
+   "title": "Prada Group Renames to 1913 Group",
+   "link": "https://www.businessoffashion.com/articles/luxury/prada-group-renames-to-1913-group/",
+   "source": "BoF",
+   "date": "2026-12-01T11:13+00:00",
+   "summary": "The Prada, Miu Miu and Versace owner said the change was a way to avoid confusion between the group and its flagship Prada brand.",
+   "image": "https://img.businessoffashion.com/resizer/v2//WDK6K6JK2JGEFPDGA2RAMOW2HE.jpg?auth=a53f023a59f58daee3c487a97671d8458a87c475043eaefc95096e0205b0d59e&smart=true&width=1800&height=1013",
+   "brands": [
+    "miumiu"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 3.0
+  },
+  {
+   "title": "Matthieu Blazy Takes Home Top Prize at BFC’s Fashion Awards 2026",
+   "link": "https://www.businessoffashion.com/news/creative-class/matthieu-blazy-takes-home-top-prize-at-bfcs-fashion-awards-2026/",
+   "source": "BoF",
+   "date": "2026-11-30T23:22+00:00",
+   "summary": "Blazy won designer of the year for his electrifying revival of Chanel. Louise Trotter, Simone Rocha, Conner Ives, Sandra Choi, Gabriel Moses, Yohji Yamamoto and Joan Burstein were also recognised.",
+   "image": "https://img.businessoffashion.com/resizer/v2//WFXRL75UNNCBLIO2QQATZGAIBM.png?auth=8b5a281c3b4e63d2f968f53bbb01eb8f069a170ae06bcce322c3c1d8f5615afe&smart=true&width=2724&height=3406",
+   "brands": [
+    "chanel",
+    "rocha"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 3.0
+  },
+  {
+   "title": "Sabrina Carpenter Named Dior’s New Global Ambassador Ahead of the House’s Dublin Show",
+   "link": "https://www.elle.com/fashion/a74565109/sabrina-carpenter-dior-ambassador-news/",
+   "source": "ELLE",
+   "date": "2026-11-30T16:37+00:00",
+   "summary": "She joins Greta Lee, Mikey Madison, and more in Anderson’s Dior circle.",
+   "image": "https://hips.hearstapps.com/hmg-prod/images/ac2d416a-a191-4a6e-99cf-ed9a4cfa9d29.jpg",
+   "brands": [
+    "dior"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 3.0
+  },
+  {
+   "title": "When a Fashion Reboot Stalls, Who Should Take the Blame?",
+   "link": "https://www.businessoffashion.com/podcasts/media/when-a-fashion-reboot-stalls-who-should-take-the-blame/",
+   "source": "BoF",
+   "date": "2026-11-27T20:29+00:00",
+   "summary": "In their seasonal conversation on The BoF Podcast, Imran Amed, Bernstein’s Luca Solca and System’s Jonathan Wingfield get into why Chanel keeps gathering momentum, whether Kering’s bet on centralising manufacturing can pay off and what Dari",
+   "image": "https://img.businessoffashion.com/resizer/v2//5BVUEUIQG5B23M2BJJ262WAFFE.jpg?auth=6697fa7073eaa40f308dd931f18338681f8aa06af9f37b3fc641a3c9a4663c3c&smart=true&width=1800&height=1013",
+   "brands": [
+    "chanel"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 3.0
+  },
+  {
+   "title": "Zendaya’s Latest Dune Look Is a Custom Sand-Colored Leather Mugler Gown",
+   "link": "https://www.harpersbazaar.com/celebrity/latest/a74620617/zendaya-custom-mugler-sand-leather-gown-dune-berlin-premiere-photos/",
+   "source": "Harper's Bazaar",
+   "date": "2026-12-05T22:16+00:00",
+   "summary": "The method dressing continues",
+   "image": "https://hips.hearstapps.com/hmg-prod/images/c09f5069-2b2f-4094-bed7-29d9af3fcc4f.jpeg",
+   "brands": [],
+   "motifs": [
+    "礼服 gown"
+   ],
+   "kind": "style",
+   "score": 2.5
+  },
+  {
+   "title": "Princess Kate Kicks Off the Holiday Season in a Burgundy McQueen Coatdress",
+   "link": "https://www.harpersbazaar.com/celebrity/latest/a74614107/kate-middleton-royal-naval-air-station-yeovilton-visit-burgundy-alexander-mcqueen-coatdress-photos/",
+   "source": "Harper's Bazaar",
+   "date": "2026-12-04T18:21+00:00",
+   "summary": "It was another royal rewear for the Princess of Wales",
+   "image": "https://hips.hearstapps.com/hmg-prod/images/a6ab0cbe-fbb1-4d4f-9f6e-ce7a242c8dc2.jpeg",
+   "brands": [],
+   "motifs": [
+    "红 / 酒红 red"
+   ],
+   "kind": "style",
+   "score": 2.5
+  },
+  {
+   "title": "All the Looks From the Los Angeles Premiere of Dune: Part Three",
+   "link": "https://www.harpersbazaar.com/celebrity/red-carpet-dresses/a74600522/all-the-looks-dune-part-three-los-angeles-premiere-red-carpet-photos/",
+   "source": "Harper's Bazaar",
+   "date": "2026-12-03T15:54+00:00",
+   "summary": "From Zendaya’s custom JPG to Anya Taylor-Joy’s Margiela gown",
+   "image": "https://hips.hearstapps.com/hmg-prod/images/8bcb84f7-36cb-4e49-ac45-690e44ba85f2.jpg",
+   "brands": [],
+   "motifs": [
+    "礼服 gown"
+   ],
+   "kind": "style",
+   "score": 2.5
+  },
+  {
+   "title": "Simone Rocha and (RED) Launch Anniversary Holiday Collection",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTXI0bnphRzlScTVQSGZQaUlpbVpLTmx5SmdnRm94T3lNcDF4cVZ3RDBwTnJIaHRkWnJ5YjhXb2hnOXBNVmdpTWEzc3FlUVJhWFUzYzJSSW8tdVNaUWliX3NoVWQyYlo0VWliMEV0ZldNdUtGUXZVOFlEV3NRNVFoS1hoMEczQUVqUVNHcWZR?oc=5",
+   "source": "The Impression",
+   "date": "2026-11-30T21:24+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "rocha"
+   ],
+   "motifs": [
+    "红 / 酒红 red"
+   ],
+   "kind": "runway",
+   "score": 2.5
+  },
+  {
+   "title": "Nicole Kidman's daughter, Sunday Rose, modeled in the Dior pre-fall 2027 show in Ireland",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQelk3bTNwdi01WHlBYXpQRF9aemZ6Nm5IdEoxRkhLOU41d0NhTmZBeTh3YnZBdEMyaHdKSkNvOEZEamozb1JDWTBWY05HQTdMNkhTQWplMFY0bzNQS2FlWU5mWkwyMExvMDhGM2o1OGVHUlQxQ1JPcGpOcnk4TnpuRDI1MFM4allpUGdYMm1sYzUxcUFFS0M3VnZRTFg2QmRtVG54Wm13?oc=5",
+   "source": "HELLO!",
+   "date": "2026-12-05T11:05+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "dior"
+   ],
+   "motifs": [],
+   "kind": "runway",
+   "score": 2.0
+  },
+  {
+   "title": "Sabrina Carpenter Debuts Bold Dior Look at Dublin Runway Show",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCa0Z0M2lGNnlaRlp0MFozbm1sZURMQlRKU29lQ0NkSWlfQVI2TW5FT19ScEZYYldJcVlDY3pSUXJWUHk2TUR6TXNjbHFRWG1xUmxSM0psME1Nb0IwZ2l1WWlaQV94N21vdXc?oc=5",
+   "source": "Peradaban.id",
+   "date": "2026-12-05T10:02+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "dior"
+   ],
+   "motifs": [],
+   "kind": "runway",
+   "score": 2.0
+  },
+  {
+   "title": "Dior Takes Irish Craft To The Runway As Jonathan Anderson Returns To Dublin",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcVlCTS1TUGxfUmxGeFRLb1JnNlFSd0RFdG11V3V0MWxNOHpVMTVSd2hUbnZYandabDNBWjJSYzl3cEc1aWJocWxLQlNyWnV3dVJLRzJ3TktFYVZFVEJBMDBMbU42ZXVRdXJsajNnYmlLT0YzWFE4TVExRmwxQ2xRZXZjajJZOHFubVc2Z2gyWGd4c0FZT21hZ1NpR1NZY1NrbkpWXzl0WF9zNlFUWEpSQm9BV3NLQTR0bkFCNA?oc=5",
+   "source": "BusinessToday Malaysia",
+   "date": "2026-12-05T09:41+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "dior"
+   ],
+   "motifs": [],
+   "kind": "runway",
+   "score": 2.0
+  },
+  {
+   "title": "Dior Delivers a Collection Full of For-the-Heads References in Dublin",
+   "link": "https://www.harpersbazaar.com/fashion/a74616419/dior-prefall-2027-dublin-jonathan-anderson-review/",
+   "source": "Harper's Bazaar",
+   "date": "2026-12-04T22:00+00:00",
+   "summary": "In his home country of Ireland, Jonathan Anderson showed Donegal tweeds, updated riffs on the New Look, and so many Easter eggs",
+   "image": null,
+   "brands": [
+    "dior"
+   ],
+   "motifs": [],
+   "kind": "runway",
+   "score": 2.0
+  },
+  {
+   "title": "How Jonathan Anderson Wove Irish Craft Into Dior’s Fall 2027 Collection",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5oVDNGWl90bTFEQzVIRUtpYzYybmFIN01IMzlDM0R2VjRFX182V3hTbjg1VXZ5OW15THpYZHMzRktTUm5lLXZhVkM4My1yWVVNSHBEN1puUS1OVDJxbnpBanhTR1FhbFhMRm54Xw?oc=5",
+   "source": "ELLE",
+   "date": "2026-12-04T20:00+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "dior"
+   ],
+   "motifs": [],
+   "kind": "runway",
+   "score": 2.0
+  },
+  {
+   "title": "Chanel Takes Us to Rome for Matthieu Blazy's Métiers d'Art 2027 Collection",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONEIwOFI0eUM1UWd1VzZ2Y3FHdUNQdV9lSnhoVnAwZWNhbEcwbEhUNGgwXzBIYmx1Vm9ISVFpSTh1cjVNVTZsTWdBelRXYUw4N01mNzJYenlrTllsLXRGMEktRUlaV09zbWo0dmtlQ0Jhd3F1V0xTLVUwNWtEUmxTOEJYeGdhWFpoNGdVbFFBbGlSYVZtaHVHRmZNTHZic3M?oc=5",
+   "source": "Hypebae",
+   "date": "2026-12-03T11:20+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "chanel"
+   ],
+   "motifs": [],
+   "kind": "runway",
+   "score": 2.0
+  },
+  {
+   "title": "Alpha Industries And Cecilie Bahnsen Join Forces For New Collection",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRHJ3RzJNTlY5MUdXTHhBdVlOX2tadFZQbG4yVmlEQjVxS09RX2lDZHo5d2h0TnY5eHRScHVVLTBGU3lHd2VWT1FxbHJqbi1iSFk0WDdkbnlfUUFsWlhjNGw5cUNhbUlsOEZEdENvdktRQ3E3MVNDQ3cwdkpfS2c1enpBM0FmSU9yMjVObVM3VG5tVTFJMmFhelItc2Vud2x0VkE?oc=5",
+   "source": "Dance Wax",
+   "date": "2026-12-03T09:32+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "bahnsen"
+   ],
+   "motifs": [],
+   "kind": "runway",
+   "score": 2.0
+  },
+  {
+   "title": "UNIQLO x Cecilie Bahnsen celebrates femininity and meaningful connections with Fall/Winter 2026 Collection",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qWXZoY2RqX256X0dVREZrOTMxN3EtZ3NhVU9mNEh1YjZnU2NRcEhzWkxibEdBYmlhZ3A5bGxaRnVaWklKN3dmbVFlOVEwakQtSUkzcWppZVFsbXpNdi1HY0dOX05tTm1nU3lfcF8tVllzQnRzT0xBYg?oc=5",
+   "source": "LionhearTV",
+   "date": "2026-12-02T14:40+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "bahnsen"
+   ],
+   "motifs": [],
+   "kind": "runway",
+   "score": 2.0
+  },
+  {
+   "title": "UNIQLO, Cecilie Bahnsen bring playful winter styles to F/W 2026 collection",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1RXFGXzZaZy1Wb08ybmFOWGprWkJRRXU5OEZRNTljSndac2k1ZW1NSjN4LU5wUTBaaFZUa0tra1BoY1F5R3ZITW13YkE1cXdIYnozUnZIR2hIS1FNQ2F6dG5pYWdCRlpJWkRPRHluVVpKZw?oc=5",
+   "source": "Speed",
+   "date": "2026-12-02T03:08+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "bahnsen"
+   ],
+   "motifs": [],
+   "kind": "runway",
+   "score": 2.0
+  },
+  {
+   "title": "Simone Rocha's Latest Holiday Collection Aims To Save Lives With 100% of Sales Donated To Fight Aids",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV3BpSl9MTVMzSXZTQW1xcE0xNGptbk1BZUFMTVB0TkFBbzk2WXc5S285bjJWVEJlR3oySUw5elBTUlVqd1ZMV0wzeVo4RWRpdnNUdlJBU3hjLUVTQnNaTGtyakNJVEVybl9HSERmNUgzRnBPZ2lobWpFUFBaeVRIcjdMTmQybGFqcFI4?oc=5",
+   "source": "Fashion Times UK",
+   "date": "2026-11-30T11:35+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "rocha"
+   ],
+   "motifs": [],
+   "kind": "runway",
+   "score": 2.0
+  }
+ ],
+ "errors": []
+}

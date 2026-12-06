@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>秀场灵感 · Runway Notes</title>
+<style>
+  :root { --bg:#fbf6f4; --card:#fff; --ink:#3a2f33; --muted:#8a7a80; --line:#efe2e2; --accent:#d4708f; --soft:#fdeef2; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#1b1719; --card:#262023; --ink:#f1e6ea; --muted:#a8979d; --line:#3a3034; --accent:#f39bb6; --soft:#33262b; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.55 -apple-system, "PingFang SC", system-ui, sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 16px; }
+  a { color: var(--accent); }
+  h1 { font-size: 22px; margin: 4px 0 2px; }
+  h2 { font-size: 16px; margin: 0 0 10px; }
+  h3 { font-size: 15px; margin: 0; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px; margin-bottom:14px; }
+  .muted { color:var(--muted); font-size:13px; }
+  .row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  button { font: inherit; background:transparent; color:var(--accent); border:1px solid var(--accent); border-radius:999px; padding:6px 14px; cursor:pointer; }
+  button.on { background:var(--accent); color:#fff; }
+  .back { text-decoration:none; font-size:14px; border:1px solid var(--accent); border-radius:999px; padding:6px 14px; }
+  .tabs { position: sticky; top: 0; background: var(--bg); padding: 8px 0; z-index: 2; }
+  .today { display:grid; grid-template-columns: 1fr 1fr; gap:12px; }
+  @media (max-width: 620px) { .today { grid-template-columns: 1fr; } }
+  .today > div { background:var(--soft); border-radius:12px; padding:12px; }
+  .kicker { font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); font-weight:600; }
+  .big { font-size:18px; font-weight:600; margin:2px 0 4px; }
+  .chip { display:inline-block; font-size:12px; padding:2px 10px; border-radius:999px; background:var(--soft); color:var(--ink); margin:2px 4px 2px 0; }
+  .chip b { color: var(--accent); font-weight:600; margin-left:4px; }
+  .news { display:grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap:12px; }
+  .story { border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--bg); display:flex; flex-direction:column; text-decoration:none; color:inherit; }
+  .story img { width:100%; aspect-ratio: 4/5; object-fit: cover; display:block; background: var(--soft); }
+  .story .txt { padding:8px 10px 10px; display:grid; gap:4px; }
+  .story .t { font-weight:600; font-size:14px; line-height:1.35; }
+  .story .s { font-size:12px; color:var(--muted); }
+  .story.noimg .txt { padding-top: 12px; }
+  .badge { font-size:10px; font-weight:600; color:#fff; background:var(--accent); padding:1px 6px; border-radius:4px; margin-right:4px; }
+  .badge.fav { background: #b98a4a; }
+  .brands { display:grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap:12px; }
+  .brand { border:1px solid var(--line); border-radius:12px; padding:12px; background:var(--bg); display:grid; gap:6px; align-content:start; }
+  .brand .meta { font-size:12px; color:var(--muted); }
+  .brand .links a { font-size:13px; margin-right:12px; }
+  .brand.fav { border-color: var(--accent); }
+  .group { margin: 18px 0 8px; font-size:14px; font-weight:600; color:var(--muted); }
+  .terms { display:grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap:12px; }
+  .term { border:1px solid var(--line); border-radius:12px; padding:12px; background:var(--bg); display:grid; gap:6px; align-content:start; }
+  .term .en { font-size:13px; color:var(--muted); }
+  .own { display:flex; gap:6px; align-items:center; flex-wrap:wrap; font-size:12px; color:var(--muted); }
+  .own img { width:44px; height:44px; object-fit:cover; border-radius:8px; border:1px solid var(--line); }
+  .decode { display:grid; gap:12px; }
+  .decode .item { border-left: 3px solid var(--accent); padding: 4px 0 4px 12px; }
+  .decode ul { margin: 6px 0 0; padding-left: 18px; }
+  .hide { display:none !important; }
+  #search { width:100%; padding:8px 12px; border:1px solid var(--line); border-radius:999px; background:var(--bg); color:var(--ink); font: inherit; margin-bottom: 10px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="row" style="justify-content:space-between">
+    <div>
+      <h1>秀场灵感 Runway Notes</h1>
+      <div class="muted" id="updated">正在读取今天的秀场新闻…</div>
+    </div>
+    <a class="back" href="./">回到今日穿搭</a>
+  </div>
+
+  <section class="card" style="margin-top:14px">
+    <div class="today">
+      <div id="todayTerm"></div>
+      <div id="todayBrand"></div>
+    </div>
+  </section>
+
+  <div class="row tabs" id="tabs">
+    <button data-tab="news" class="on">秀场动态</button>
+    <button data-tab="brands">品牌图鉴</button>
+    <button data-tab="terms">裙子词典</button>
+    <button data-tab="decode">我的最爱拆解</button>
+  </div>
+
+  <section class="card" id="tab-news">
+    <h2>本周关键词</h2>
+    <div id="motifs" class="muted"></div>
+    <div class="row" style="margin:12px 0 10px" id="newsFilter">
+      <button data-f="all" class="on">全部</button>
+      <button data-f="show">秀场 / 高定</button>
+      <button data-f="mine">我喜欢的品牌</button>
+    </div>
+    <div class="news" id="news"></div>
+    <p class="muted" style="margin-top:12px">每天早上自动从 Vogue、British Vogue、Harper's Bazaar、ELLE、Fashionista、BoF 和 Google News 抓标题，只留秀场、高定和裙子相关的新闻，你喜欢的品牌排在前面。点卡片去原文看大图。</p>
+  </section>
+
+  <section class="card hide" id="tab-brands">
+    <h2>品牌图鉴</h2>
+    <p class="muted">从你喜欢的五个牌子出发：浪漫、蕾丝、蝴蝶结、碎花、胸衣线条、小飞袖。「看秀」打开 Vogue Runway 的全部秀场，「看图」打开图片搜索。</p>
+    <div id="brands"></div>
+  </section>
+
+  <section class="card hide" id="tab-terms">
+    <h2>裙子词典</h2>
+    <p class="muted">认识这些词，看秀和逛店就能说出一条裙子好看在哪里。带小图的是你衣柜里已经有的。</p>
+    <input id="search" type="search" placeholder="搜：袖、领、蕾丝、flutter…">
+    <div class="terms" id="terms"></div>
+  </section>
+
+  <section class="card hide" id="tab-decode">
+    <h2>我的最爱拆解</h2>
+    <div class="decode" id="decode"></div>
+  </section>
+</main>
+
+<script>
+const img = q => "https://www.google.com/search?tbm=isch&q=" + encodeURIComponent(q);
+const vogue = s => "https://www.vogue.com/fashion-shows/designer/" + s;
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+// ---------- brand guide ----------
+const BRANDS = [
+  // your favourites
+  { k: "westwood", g: "fav", name: "Vivienne Westwood", zh: "西太后", city: "London", v: "vivienne-westwood",
+    vibe: "英式朋克加 18 世纪宫廷：胸衣、垂坠、格纹、不对称剪裁。",
+    sig: "Sunday dress、Corset 胸衣、苏格兰格纹、土星 orb 标志、垂坠领口" },
+  { k: "chloe", g: "fav", name: "Chloé", zh: "蔻依", city: "Paris", v: "chloe",
+    vibe: "法式波西米亚：轻飘、蕾丝、荷叶边、奶油色和粉色。Chemena Kamali 时期最出名的是飘逸的荷叶边衬衫和蕾丝。",
+    sig: "荷叶边衬衫、蕾丝拼接、小飞袖、雪纺长裙、坡跟木底鞋" },
+  { k: "zimmermann", g: "fav", name: "Zimmermann", zh: "", city: "Sydney", v: "zimmermann",
+    vibe: "澳洲度假浪漫：亚麻和真丝印花、蕾丝镶边、层层荷叶边、腰部系带。",
+    sig: "碎花中长裙、蕾丝拼接、刺绣、层叠裙摆、泡泡袖" },
+  { k: "selkie", g: "fav", name: "Selkie", zh: "", city: "Los Angeles", v: null,
+    vibe: "童话公主感：夸张泡泡袖、欧根纱、蝴蝶结、名画印花。",
+    sig: "Puff dress 泡泡裙、欧根纱、珍珠扣、油画印花" },
+  { k: "hocb", g: "fav", name: "House of CB", zh: "", city: "London", v: "house-of-cb",
+    vibe: "胸衣结构的修身裙：缎面、网纱、方领和心形领，显腰线。",
+    sig: "胸衣式上身、缎面紧身裙、挤奶女工领、蕾丝" },
+  // romantic & similar
+  { k: "selfportrait", g: "sim", name: "Self-Portrait", zh: "", city: "London", v: "self-portrait",
+    vibe: "淑女蕾丝：镂空蕾丝、蝴蝶结、珍珠扣，像 Chloé 和 House of CB 之间。", sig: "水溶蕾丝中长裙、大蝴蝶结、针织套装" },
+  { k: "loveshackfancy", g: "sim", name: "LoveShackFancy", zh: "", city: "New York", v: "loveshackfancy",
+    vibe: "粉色碎花、荷叶边、蝴蝶结，复古甜美的草原风。", sig: "粉色碎花裙、层叠荷叶边、蕾丝镶边" },
+  { k: "rixo", g: "sim", name: "Rixo", zh: "", city: "London", v: "rixo",
+    vibe: "复古 70 年代印花茶歇裙，斜裁、飘逸，适合日常。", sig: "印花真丝中长裙、茶歇裙、斜裁" },
+  { k: "doen", g: "sim", name: "Dôen", zh: "", city: "Los Angeles", v: "doen",
+    vibe: "复古棉质连衣裙：方领、泡泡袖、碎花、自然面料，清纯日常。", sig: "棉质碎花裙、泡泡袖、刺绣、罩衫褶" },
+  { k: "ullajohnson", g: "sim", name: "Ulla Johnson", zh: "", city: "New York", v: "ulla-johnson",
+    vibe: "手工感波西米亚：钩针、扎染、层叠飘逸长裙。", sig: "印花长裙、钩针、褶皱" },
+  { k: "bahnsen", g: "sim", name: "Cecilie Bahnsen", zh: "", city: "Copenhagen", v: "cecilie-bahnsen",
+    vibe: "立体娃娃裙：绗缝、镂空、蝴蝶结，体积感很强但很清纯。", sig: "Babydoll 娃娃裙、立体绗缝、白色和粉色" },
+  { k: "rocha", g: "sim", name: "Simone Rocha", zh: "", city: "London", v: "simone-rocha",
+    vibe: "暗黑浪漫：珍珠、薄纱、蝴蝶结、泡泡廓形。", sig: "珍珠装饰、薄纱、蝴蝶结、红黑白" },
+  { k: "goddard", g: "sim", name: "Molly Goddard", zh: "", city: "London", v: "molly-goddard",
+    vibe: "糖果色多层薄纱蓬蓬裙，罩衫褶上身。", sig: "层层薄纱裙、罩衫褶、亮色" },
+  { k: "erdem", g: "sim", name: "Erdem", zh: "", city: "London", v: "erdem",
+    vibe: "维多利亚式花朵：高领、蕾丝、花卉印花，很文艺。", sig: "花卉印花长裙、蕾丝、高领" },
+  { k: "shrimps", g: "sim", name: "Shrimps", zh: "", city: "London", v: "shrimps",
+    vibe: "俏皮少女：珍珠、蝴蝶结、格纹、毛绒。", sig: "珍珠扣针织、蝴蝶结、格纹" },
+  { k: "mirrorpalais", g: "sim", name: "Mirror Palais", zh: "", city: "New York", v: "mirror-palais",
+    vibe: "胸衣线条加蕾丝，性感又浪漫，接近 House of CB。", sig: "胸衣上身、蕾丝吊带裙" },
+  { k: "sandyliang", g: "sim", name: "Sandy Liang", zh: "", city: "New York", v: "sandy-liang",
+    vibe: "芭蕾少女：蝴蝶结、玛丽珍、抓绒、格纹，日系甜妹会很喜欢。", sig: "蝴蝶结发夹、芭蕾风、玛丽珍鞋" },
+  { k: "miumiu", g: "sim", name: "Miu Miu", zh: "缪缪", city: "Milan", v: "miu-miu",
+    vibe: "学院少女风的风向标：短裙、开衫、Polo、芭蕾鞋。", sig: "学院套装、低腰短裙、芭蕾鞋" },
+  { k: "alemais", g: "sim", name: "Alémais", zh: "", city: "Melbourne", v: "alemais",
+    vibe: "澳洲印花亚麻，和 Zimmermann 同一种度假感。", sig: "印花亚麻裙、刺绣" },
+  { k: "aje", g: "sim", name: "Aje", zh: "", city: "Sydney", v: "aje",
+    vibe: "立体雕塑感的女性化连衣裙，泡泡袖和褶皱。", sig: "雕塑感袖子、亚麻、褶皱" },
+  { k: "vampireswife", g: "sim", name: "The Vampire's Wife", zh: "", city: "London", v: "the-vampires-wife",
+    vibe: "高领荷叶边中长裙，复古哥特浪漫。", sig: "高领荷叶边裙、亮面面料" },
+  { k: "rodarte", g: "sim", name: "Rodarte", zh: "", city: "Los Angeles", v: "rodarte",
+    vibe: "仙气哥特：薄纱、花朵、蕾丝，像童话。", sig: "薄纱礼服、花朵装饰" },
+  { k: "batsheva", g: "sim", name: "Batsheva", zh: "", city: "New York", v: "batsheva",
+    vibe: "草原裙：高领、荷叶边、复古印花。", sig: "Prairie dress 草原裙" },
+  // Chinese designers
+  { k: "susanfang", g: "cn", name: "Susan Fang", zh: "方妍", city: "Shanghai / London", v: "susan-fang",
+    vibe: "空气感：泡泡珠串、透明薄纱、糖果色，非常梦幻。", sig: "气泡珠串、透纱、彩虹色" },
+  { k: "yuhanwang", g: "cn", name: "Yuhan Wang", zh: "王钰涵", city: "London", v: "yuhan-wang",
+    vibe: "柔美复古：蕾丝、碎花、蝴蝶结、束腰，东方女性视角的浪漫。", sig: "蕾丝束腰裙、复古花卉" },
+  { k: "shushutong", g: "cn", name: "Shushu/Tong", zh: "", city: "Shanghai", v: null,
+    vibe: "少女感：蝴蝶结、泡泡袖、娃娃领，带一点叛逆。", sig: "蝴蝶结、娃娃领、短裙" },
+  // couture to watch
+  { k: "valli", g: "hc", name: "Giambattista Valli", zh: "", city: "Paris", v: "giambattista-valli",
+    vibe: "高定里最甜的：大体积薄纱、荷叶边、粉色。", sig: "薄纱蓬蓬礼服、花朵" },
+  { k: "dior", g: "hc", name: "Dior", zh: "迪奥", city: "Paris", v: "christian-dior",
+    vibe: "Bar jacket 收腰廓形，现在由 Jonathan Anderson 做创意总监。", sig: "New Look 收腰、刺绣" },
+  { k: "chanel", g: "hc", name: "Chanel", zh: "香奈儿", city: "Paris", v: "chanel",
+    vibe: "粗花呢、珍珠、蝴蝶结，现在由 Matthieu Blazy 设计。", sig: "粗花呢套装、山茶花、珍珠" },
+  { k: "valentino", g: "hc", name: "Valentino", zh: "华伦天奴", city: "Rome", v: "valentino",
+    vibe: "Valentino 红、蝴蝶结、大量褶饰。", sig: "红色礼服、蝴蝶结" },
+  { k: "eliesaab", g: "hc", name: "Elie Saab", zh: "", city: "Beirut / Paris", v: "elie-saab",
+    vibe: "满钻刺绣、透纱，童话公主礼服。", sig: "珠绣透纱礼服" },
+  { k: "murad", g: "hc", name: "Zuhair Murad", zh: "", city: "Beirut / Paris", v: "zuhair-murad",
+    vibe: "立体花朵刺绣、透纱长裙。", sig: "立体花朵刺绣" },
+  { k: "schiaparelli", g: "hc", name: "Schiaparelli", zh: "夏帕瑞丽", city: "Paris", v: "schiaparelli",
+    vibe: "超现实主义：金色雕塑配饰、夸张廓形。", sig: "金色身体雕塑、超现实" },
+];
+const GROUPS = { fav: "你的最爱", sim: "同一种浪漫：你可能也会喜欢", cn: "中国设计师", hc: "高定 Haute Couture：看秀学审美" };
+
+// ---------- glossary ----------
+const TERMS = [
+  { zh: "小飞袖", en: "Flutter sleeve", d: "从肩膀垂下来的短荷叶袖，走路时会飘。Chloé、Zimmermann 夏天常用。", where: "Chloé, Zimmermann, Dôen", own: ["pink-ribbon-cami.jpg"] },
+  { zh: "泡泡袖", en: "Puff sleeve", d: "袖山抽褶鼓起来，显肩窄、显减龄。Selkie 把它做得特别夸张。", where: "Selkie, Dôen, Aje", own: ["mocha-plaid-top.jpg", "pink-striped-shirt.jpg", "sage-lace-corset-top.jpg"] },
+  { zh: "主教袖", en: "Bishop sleeve", d: "上窄下宽，到袖口收紧鼓起，很复古。", where: "Erdem, Ulla Johnson" },
+  { zh: "朱丽叶袖", en: "Juliet sleeve", d: "上臂泡泡，小臂贴身的长袖，中世纪感。", where: "Erdem, The Vampire's Wife" },
+  { zh: "羊腿袖", en: "Leg-of-mutton sleeve", d: "肩部大泡泡，往下越来越窄，维多利亚时期的样子。", where: "Simone Rocha, Erdem" },
+  { zh: "胸衣式上身", en: "Corset bodice", d: "用骨条或分割线做出收腰，像内衣外穿。西太后和 House of CB 的灵魂。", where: "Vivienne Westwood, House of CB, Mirror Palais", own: ["sage-lace-corset-top.jpg"] },
+  { zh: "挤奶女工裙", en: "Milkmaid dress", d: "宽方领加泡泡袖，胸下收紧，裙摆蓬。", where: "House of CB, Dôen" },
+  { zh: "娃娃裙", en: "Babydoll dress", d: "胸下就开始放开的短裙，非常减龄。", where: "Cecilie Bahnsen, Miu Miu" },
+  { zh: "吊带裙", en: "Slip dress", d: "细肩带、贴身斜裁，原本是内衣款。", where: "Rixo, Chloé", own: ["matcha-slip-dress.jpg"] },
+  { zh: "茶歇裙", en: "Tea dress", d: "V 领或系带领、中长、印花，适合白天。", where: "Rixo, Zimmermann" },
+  { zh: "草原裙", en: "Prairie dress", d: "高领、长袖、荷叶边、碎花，美国西部拓荒时期的样子。", where: "Batsheva, LoveShackFancy" },
+  { zh: "心形领", en: "Sweetheart neckline", d: "领口像爱心上半部分，显锁骨。", where: "House of CB, Self-Portrait" },
+  { zh: "方领", en: "Square neckline", d: "领口是方的，显脖子长，复古。", where: "Dôen, House of CB" },
+  { zh: "娃娃领", en: "Peter Pan collar", d: "小圆翻领，学院感、乖巧。", where: "Shushu/Tong, Miu Miu", own: ["blue-stripe-collar-dress.jpg"] },
+  { zh: "荷叶边 / 木耳边", en: "Ruffle / Frill", d: "抽褶出来的波浪边；大的叫 flounce，细的像木耳。", where: "Chloé, LoveShackFancy", own: ["cream-ruffle-blouse.jpg", "blue-stripe-ruffle-shirt.jpg"] },
+  { zh: "层叠裙摆", en: "Tiered skirt", d: "一层一层往下变宽的裙子，越往下越飘。", where: "Zimmermann, Molly Goddard" },
+  { zh: "罩衫褶", en: "Smocking / Shirring", d: "用松紧线密密抽褶，有弹性，常在上身或袖口。", where: "Dôen, Molly Goddard" },
+  { zh: "垂坠", en: "Drape", d: "面料自然堆叠下垂，西太后 Sunday dress 的领口就是这个。", where: "Vivienne Westwood, Andreas Kronthaler" },
+  { zh: "斜裁", en: "Bias cut", d: "沿 45 度布纹剪裁，贴身又会流动。", where: "Rixo, Chloé" },
+  { zh: "高腰 / 帝政腰", en: "Empire waist", d: "腰线在胸下，显腿长。", where: "Chloé, Dôen" },
+  { zh: "低腰", en: "Drop waist", d: "腰线在胯部，20 年代感，最近很流行。", where: "Miu Miu, Chloé" },
+  { zh: "灯笼摆 / 泡泡摆", en: "Bubble hem", d: "裙摆往里收，鼓成一个泡泡。", where: "Simone Rocha, Cecilie Bahnsen" },
+  { zh: "英式镂空刺绣", en: "Broderie anglaise", d: "白棉布上绣出小孔花纹，夏天清纯感满分。", where: "Zimmermann, Dôen", own: ["white-embroidered-dress.jpg"] },
+  { zh: "水溶蕾丝", en: "Guipure lace", d: "没有网底、花纹立体的厚蕾丝，Self-Portrait 招牌。", where: "Self-Portrait, Chloé" },
+  { zh: "尚蒂伊蕾丝", en: "Chantilly lace", d: "很细很薄的网底蕾丝，常用来镶边。", where: "Chloé, Mirror Palais", own: ["black-ribbon-lace-cami.jpg"] },
+  { zh: "雪纺", en: "Chiffon", d: "轻薄透、会飘的面料。", where: "Chloé, Elie Saab", own: ["rose-chiffon-maxi-dress.png", "floral-chiffon-blouse.jpg"] },
+  { zh: "欧根纱", en: "Organza", d: "硬挺透明的纱，可以撑出体积。", where: "Selkie, Simone Rocha" },
+  { zh: "薄纱", en: "Tulle", d: "网眼细纱，叠很多层就是蓬蓬裙。", where: "Molly Goddard, Giambattista Valli" },
+  { zh: "提花", en: "Jacquard", d: "花纹是织出来的，不是印上去的。西太后 Sunday dress 有提花版。", where: "Vivienne Westwood" },
+  { zh: "碎花", en: "Ditsy floral", d: "很小的碎花印花，乖巧日常。", where: "Dôen, Rixo", own: ["floral-chiffon-blouse.jpg"] },
+  { zh: "格纹", en: "Tartan / Check", d: "苏格兰格是西太后的招牌之一。", where: "Vivienne Westwood, Shrimps", own: ["burgundy-plaid-dress.jpg"] },
+  { zh: "玫瑰花饰", en: "Rosette", d: "布料做成的立体玫瑰，常在领口或腰间。", where: "Giambattista Valli, Valentino" },
+  { zh: "蝴蝶结", en: "Bow", d: "最近几年最大的甜美元素，从发夹到大裙摆都有。", where: "Sandy Liang, Self-Portrait, Simone Rocha", own: ["pink-ribbon-cami.jpg", "black-ribbon-lace-cami.jpg"] },
+  { zh: "高定", en: "Haute couture", d: "巴黎时装公会认证、手工量身定做的服装，每年 1 月和 7 月在巴黎发布。", where: "Dior, Chanel, Valentino" },
+  { zh: "成衣", en: "Ready-to-wear (RTW)", d: "可以直接买的季节系列，2–3 月发秋冬，9–10 月发春夏。", where: "所有品牌" },
+  { zh: "早秋 / 度假系列", en: "Pre-fall / Resort", d: "两季之间的系列，通常更好穿。12 月就是早秋系列发布的时候。", where: "Dior, Chanel 的 Métiers d'Art" },
+];
+
+// ---------- decoding your favourites ----------
+const DECODE = [
+  { t: "Chloé 粉色小飞袖", q: "Chloé pink flutter sleeve dress",
+    why: ["小飞袖让肩膀看起来很轻，配粉色就是温柔不甜腻。", "常和荷叶边领口、蕾丝拼接、轻薄雪纺一起出现，整条裙子会飘。", "Chloé 的粉是偏灰的裸粉和奶油粉，不是亮粉。"],
+    look: "Flutter sleeve, ruffle neckline, chiffon, dusty pink, lace insert", more: "Zimmermann, Dôen, LoveShackFancy, Self-Portrait" },
+  { t: "西太后 Sunday dress", q: "Vivienne Westwood Sunday dress",
+    why: ["第一次出现在 1997 年春夏的 Vive La Bagatelle 系列，最近被重新推出。", "无袖、垂坠领口、省道收身，裙摆很蓬，上身参考 18 世纪的沙龙礼服。", "有条纹、波点、提花等版本，同一个廓形换面料就是不同气质。"],
+    look: "Draped neckline, fitted bodice with darts, full skirt, midi length", more: "Andreas Kronthaler for Vivienne Westwood, Erdem, Rixo" },
+  { t: "Zimmermann 的度假浪漫", q: "Zimmermann floral lace midi dress runway",
+    why: ["真丝和亚麻的印花，加蕾丝镶边和层叠裙摆。", "腰部系带或镂空让长裙也不显臃肿。"],
+    look: "Tiered skirt, lace trim, floral print, linen, tie waist", more: "Alémais, Aje, Ulla Johnson" },
+  { t: "Selkie 的公主泡泡袖", q: "Selkie puff dress",
+    why: ["夸张的泡泡袖加欧根纱，体积全在肩膀上，腰身显得很细。", "常用名画印花和蝴蝶结。"],
+    look: "Exaggerated puff sleeve, organza, sweetheart neckline, bows", more: "Cecilie Bahnsen, Simone Rocha, Molly Goddard" },
+  { t: "House of CB 的胸衣线条", q: "House of CB corset dress",
+    why: ["胸衣结构把腰收出来，心形领和方领显锁骨。", "缎面和网纱让修身款看起来不廉价。"],
+    look: "Corset bodice, sweetheart neckline, satin, mesh, milkmaid", more: "Mirror Palais, Self-Portrait, Vivienne Westwood" },
+];
+
+// ---------- rendering ----------
+function dayIndex(n) { const d = new Date(); return Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5) % n; }
+function ownHtml(own) {
+  if (!own?.length) return "";
+  return `<div class="own">你衣柜里有：${own.map(f => `<img src="photos/${f}" alt="">`).join("")}</div>`;
+}
+function termHtml(t) {
+  return `<div class="term" data-s="${esc((t.zh + t.en + t.d + t.where).toLowerCase())}">
+    <h3>${esc(t.zh)} <span class="en">${esc(t.en)}</span></h3>
+    <div>${esc(t.d)}</div>
+    <div class="muted">在哪里看：${esc(t.where)}</div>
+    ${ownHtml(t.own)}
+    <div><a href="${img(t.en + " dress runway")}" target="_blank" rel="noopener">看图</a></div></div>`;
+}
+function brandHtml(b) {
+  return `<div class="brand${b.g === "fav" ? " fav" : ""}">
+    <h3>${esc(b.name)}${b.zh ? ` <span class="muted">${esc(b.zh)}</span>` : ""}</h3>
+    <div class="meta">${esc(b.city)}</div>
+    <div>${esc(b.vibe)}</div>
+    <div class="muted">代表：${esc(b.sig)}</div>
+    <div class="links">${b.v ? `<a href="${vogue(b.v)}" target="_blank" rel="noopener">看秀</a>` : ""}<a href="${img(b.name + " dress")}" target="_blank" rel="noopener">看图</a></div></div>`;
+}
+
+const tTerm = TERMS[dayIndex(TERMS.length)];
+document.getElementById("todayTerm").innerHTML = `<div class="kicker">今日认识一个词</div>
+  <div class="big">${esc(tTerm.zh)} · ${esc(tTerm.en)}</div><div>${esc(tTerm.d)}</div>
+  <div class="muted" style="margin-top:4px">在哪里看：${esc(tTerm.where)}</div>${ownHtml(tTerm.own)}
+  <div style="margin-top:4px"><a href="${img(tTerm.en + " dress runway")}" target="_blank" rel="noopener">看图</a></div>`;
+const others = BRANDS.filter(b => b.g !== "fav");
+const tBrand = others[(dayIndex(others.length) * 7) % others.length];
+document.getElementById("todayBrand").innerHTML = `<div class="kicker">今日认识一个品牌</div>
+  <div class="big">${esc(tBrand.name)}${tBrand.zh ? " · " + esc(tBrand.zh) : ""}</div><div>${esc(tBrand.vibe)}</div>
+  <div class="muted" style="margin-top:4px">代表：${esc(tBrand.sig)}</div>
+  <div style="margin-top:4px">${tBrand.v ? `<a href="${vogue(tBrand.v)}" target="_blank" rel="noopener">看秀</a> · ` : ""}<a href="${img(tBrand.name + " dress")}" target="_blank" rel="noopener">看图</a></div>`;
+
+document.getElementById("brands").innerHTML = Object.entries(GROUPS).map(([g, label]) =>
+  `<div class="group">${label}</div><div class="brands">${BRANDS.filter(b => b.g === g).map(brandHtml).join("")}</div>`).join("");
+document.getElementById("terms").innerHTML = TERMS.map(termHtml).join("");
+document.getElementById("search").oninput = e => {
+  const q = e.target.value.trim().toLowerCase();
+  document.querySelectorAll(".term").forEach(el => el.classList.toggle("hide", q && !el.dataset.s.includes(q)));
+};
+document.getElementById("decode").innerHTML = DECODE.map(d => `<div class="item">
+  <h3>${esc(d.t)}</h3><ul>${d.why.map(w => `<li>${esc(w)}</li>`).join("")}</ul>
+  <div class="muted" style="margin-top:6px">关键词：${esc(d.look)}</div>
+  <div class="muted">同类品牌：${esc(d.more)}</div>
+  <div style="margin-top:4px"><a href="${img(d.q)}" target="_blank" rel="noopener">看图</a></div></div>`).join("");
+
+// tabs
+document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => {
+  document.querySelectorAll("#tabs button").forEach(x => x.classList.toggle("on", x === b));
+  ["news", "brands", "terms", "decode"].forEach(t => document.getElementById("tab-" + t).classList.toggle("hide", t !== b.dataset.tab));
+});
+
+// daily news (trends.json is refreshed by a GitHub Action every morning)
+const FAV = new Set(BRANDS.filter(b => b.g === "fav").map(b => b.k));
+const NAME = Object.fromEntries(BRANDS.map(b => [b.k, b.name]));
+let stories = [], filter = "all";
+function renderNews() {
+  const list = stories.filter(s => filter === "all" || (filter === "show" ? s.kind !== "style" : s.brands.some(b => FAV.has(b))));
+  document.getElementById("news").innerHTML = list.length ? list.map(s => {
+    const when = new Date(s.date).toLocaleDateString("zh-CN", { month: "numeric", day: "numeric" });
+    const kind = s.kind === "couture" ? "高定" : s.kind === "runway" ? "秀场" : "";
+    const tags = s.brands.map(b => `<span class="badge${FAV.has(b) ? " fav" : ""}">${esc(NAME[b] || b)}</span>`).join("");
+    return `<a class="story${s.image ? "" : " noimg"}" href="${esc(s.link)}" target="_blank" rel="noopener">
+      ${s.image ? `<img src="${esc(s.image)}" loading="lazy" referrerpolicy="no-referrer" alt="" onerror="this.remove()">` : ""}
+      <div class="txt"><div>${kind ? `<span class="badge">${kind}</span>` : ""}${tags}</div>
+      <div class="t">${esc(s.title)}</div>
+      ${s.summary ? `<div class="s">${esc(s.summary)}</div>` : ""}
+      <div class="s">${esc(s.source)} · ${when}</div></div></a>`;
+  }).join("") : `<p class="muted">这个分类今天没有新闻，过两天再来看看。</p>`;
+}
+document.querySelectorAll("#newsFilter button").forEach(b => b.onclick = () => {
+  filter = b.dataset.f;
+  document.querySelectorAll("#newsFilter button").forEach(x => x.classList.toggle("on", x === b));
+  renderNews();
+});
+fetch("trends.json?" + new Date().toISOString().slice(0, 13)).then(r => r.json()).then(d => {
+  stories = d.items || [];
+  const u = new Date(d.updated);
+  document.getElementById("updated").textContent = `每天自动更新 · 上次更新 ${u.toLocaleString("zh-CN", { month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" })}`;
+  document.getElementById("motifs").innerHTML = (d.motifs || []).length
+    ? d.motifs.map(m => `<span class="chip">${esc(m.label)}<b>${m.n}</b></span>`).join("")
+    : "这周的新闻里还没有明显的关键词。";
+  renderNews();
+}).catch(() => { document.getElementById("updated").textContent = "今天的秀场新闻还没准备好。"; });
+</script>
+</body>
+</html>
