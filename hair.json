@@ -16,7 +16,11 @@
    "heat": false,
    "min": 3,
    "how": "中分，两侧在耳朵下方扎低马尾，发圈往下拉一点留出蓬松。刘海用手指抓散，露出一点额头更减龄。",
-   "how_en": "Centre part, two low tails just below the ears; tug the bands down a little for volume. Finger-separate the bangs so a bit of forehead shows."
+   "how_en": "Centre part, two low tails just below the ears; tug the bands down a little for volume. Finger-separate the bangs so a bit of forehead shows.",
+   "nikki": [
+    "清晨阳光",
+    "时空漫游"
+   ]
   },
   {
    "key": "high-twin-tails",
@@ -31,7 +35,10 @@
    "heat": false,
    "min": 5,
    "how": "耳朵上方扎两束，锁骨长度扎出来是短短的两撮，正好俏皮。发尾用直板夹往外一翻。",
-   "how_en": "Two tails above the ears; at collarbone length they come out short and perky. Flip the ends outward with the straightener."
+   "how_en": "Two tails above the ears; at collarbone length they come out short and perky. Flip the ends outward with the straightener.",
+   "nikki": [
+    "时空漫游"
+   ]
   },
   {
    "key": "space-buns",
@@ -46,7 +53,13 @@
    "heat": false,
    "min": 8,
    "how": "先扎两个高马尾，拧转绕成小丸子，用 U 型夹固定。粉色头发盘成丸子像两颗草莓软糖。今天别戴头戴式耳机。",
-   "how_en": "Two high tails, twist and coil into buns, pin with U-pins. Pink hair in buns looks like two gummy sweets. Skip the over-ear headphones today."
+   "how_en": "Two high tails, twist and coil into buns, pin with U-pins. Pink hair in buns looks like two gummy sweets. Skip the over-ear headphones today.",
+   "nikki": [
+    "草莓软糖",
+    "桃华梦",
+    "元气丸子",
+    "粉红星愿"
+   ]
   },
   {
    "key": "half-up-princess",
@@ -62,7 +75,11 @@
    "heat": false,
    "min": 3,
    "how": "取耳朵以上的头发在后脑扎起，下面散开。刘海保持空气感，两侧各留一缕鬓发修饰脸型。",
-   "how_en": "Gather the hair above the ears at the back of the head, leave the rest down. Keep the bangs airy and leave one wisp by each cheek."
+   "how_en": "Gather the hair above the ears at the back of the head, leave the rest down. Keep the bangs airy and leave one wisp by each cheek.",
+   "nikki": [
+    "冒险少女",
+    "凌乱萌·红"
+   ]
   },
   {
    "key": "half-up-bun",
@@ -77,7 +94,11 @@
    "heat": false,
    "min": 3,
    "how": "头顶一半头发拧成小丸子，下半部分用直板夹外翻。韩系又不费力。小揪揪会顶到耳机头梁。",
-   "how_en": "Twist the top half into a small bun; flip the lower half outward. Easy and Korean-cool. The bun gets in the way of a headphone band."
+   "how_en": "Twist the top half into a small bun; flip the lower half outward. Easy and Korean-cool. The bun gets in the way of a headphone band.",
+   "nikki": [
+    "粉樱跃动",
+    "原宿风潮·粉"
+   ]
   },
   {
    "key": "boxer-braids",
@@ -93,7 +114,10 @@
    "heat": false,
    "min": 15,
    "how": "中分，从发际线开始两条贴头皮的三股反编（Dutch braid），锁骨长度编到后颈就收尾，发尾留小辫子。刘海不编，散在前面。大风天最稳。",
-   "how_en": "Centre part, two Dutch braids tight to the scalp from the hairline; at your length they finish at the nape, so leave short tails. Keep the bangs out. The most wind-proof option."
+   "how_en": "Centre part, two Dutch braids tight to the scalp from the hairline; at your length they finish at the nape, so leave short tails. Keep the bangs out. The most wind-proof option.",
+   "nikki": [
+    "酸甜莓果"
+   ]
   },
   {
    "key": "side-french-braid",
@@ -109,7 +133,10 @@
    "heat": false,
    "min": 8,
    "how": "深侧分，在头发多的一侧沿耳朵上方编一条法式辫，编到耳后用发夹别住，另一侧自然垂下。",
-   "how_en": "Deep side part; French-braid along the heavier side above the ear and pin it behind the ear. The other side falls loose."
+   "how_en": "Deep side part; French-braid along the heavier side above the ear and pin it behind the ear. The other side falls loose.",
+   "nikki": [
+    "甜甜"
+   ]
   },
   {
    "key": "low-pony-ribbon",
@@ -124,7 +151,10 @@
    "heat": false,
    "min": 3,
    "how": "后颈扎一个松松的低马尾，用丝带或蝴蝶结发圈盖住皮筋。前面拉出两缕碎发。配蕾丝上衣特别搭。",
-   "how_en": "A loose low ponytail at the nape, cover the band with a ribbon or bow scrunchie. Pull out two face-framing pieces. Lovely with the lace tops."
+   "how_en": "A loose low ponytail at the nape, cover the band with a ribbon or bow scrunchie. Pull out two face-framing pieces. Lovely with the lace tops.",
+   "nikki": [
+    "棉花糖栗子"
+   ]
   },
   {
    "key": "high-pony",
@@ -139,7 +169,10 @@
    "heat": false,
    "min": 2,
    "how": "后脑勺高位扎马尾，短发尾会翘起来像小扫把，很元气。碎发用一点发蜡压住。",
-   "how_en": "High ponytail at the crown; the short ends stick up like a little brush, very fresh. Smooth flyaways with a bit of wax."
+   "how_en": "High ponytail at the crown; the short ends stick up like a little brush, very fresh. Smooth flyaways with a bit of wax.",
+   "nikki": [
+    "棉花糖栗子"
+   ]
   },
   {
    "key": "sleek-inward",
@@ -155,7 +188,12 @@
    "heat": true,
    "min": 10,
    "how": "直板夹从发根拉直，到发尾时手腕往里转半圈做出内扣。刘海用直板夹轻轻往下弯，乖巧又干净。",
-   "how_en": "Straighten from the roots and turn the wrist inward at the ends for a neat curve under. Curve the bangs gently down. Clean and polished."
+   "how_en": "Straighten from the roots and turn the wrist inward at the ends for a neat curve under. Curve the bangs gently down. Clean and polished.",
+   "nikki": [
+    "砂砾·粉",
+    "冬日诗言",
+    "流光"
+   ]
   },
   {
    "key": "flipped-ends",
@@ -170,7 +208,12 @@
    "heat": true,
    "min": 8,
    "how": "直板夹夹到发尾往外翻，层次感出来了，Y2K 感。粉色头发外翻会更显发色。",
-   "how_en": "Run the straightener to the ends and flip them outward to show the layers, very Y2K. Flipped ends show off the pink."
+   "how_en": "Run the straightener to the ends and flip them outward to show the layers, very Y2K. Flipped ends show off the pink.",
+   "nikki": [
+    "风落小卷·妃",
+    "恶作剧桃桃",
+    "树莓黑巧"
+   ]
   },
   {
    "key": "water-waves",
@@ -185,7 +228,12 @@
    "heat": true,
    "min": 15,
    "how": "用 25mm 卷发棒，一层层交替内卷外卷，卷完用手指梳开成水波纹。刘海单独往下卷一下。",
-   "how_en": "25 mm curling iron, alternate the direction section by section, then finger-comb into ripples. Give the bangs a single downward curl."
+   "how_en": "25 mm curling iron, alternate the direction section by section, then finger-comb into ripples. Give the bangs a single downward curl.",
+   "nikki": [
+    "丁香苏铁",
+    "夏日将至",
+    "樱染之恋"
+   ]
   },
   {
    "key": "loose-waves",
@@ -201,7 +249,12 @@
    "heat": true,
    "min": 12,
    "how": "32mm 卷发棒，发根留 5cm 不卷，从中段往下卷，最后喷一点定型喷雾抓乱。约会、Go out 都好用。",
-   "how_en": "32 mm iron, leave the top 5 cm straight, curl from mid-length down, then mist and scrunch. Good for a date or a night out."
+   "how_en": "32 mm iron, leave the top 5 cm straight, curl from mid-length down, then mist and scrunch. Good for a date or a night out.",
+   "nikki": [
+    "霞云倾流",
+    "香芋拿铁",
+    "暖暖秀场"
+   ]
   },
   {
    "key": "braided-crown",
@@ -216,7 +269,8 @@
    "heat": false,
    "min": 10,
    "how": "刘海后方取一束头发，从一侧耳朵编到另一侧，像发箍一样，两端用 U 型夹藏好。刘海照常留在前面。编发会被耳机压扁，今天适合不戴耳机。",
-   "how_en": "Take a section just behind the bangs and braid it ear to ear like a headband; tuck the ends with U-pins. Bangs stay in front. Headphones would flatten it."
+   "how_en": "Take a section just behind the bangs and braid it ear to ear like a headband; tuck the ends with U-pins. Bangs stay in front. Headphones would flatten it.",
+   "nikki": []
   },
   {
    "key": "face-braids",
@@ -232,7 +286,10 @@
    "heat": false,
    "min": 5,
    "how": "两侧鬓角各编一条细细的三股辫，其余头发散开。可以用珍珠发夹固定辫尾。",
-   "how_en": "Braid one skinny plait at each temple, leave the rest down. Fix the ends with pearl clips if you have them."
+   "how_en": "Braid one skinny plait at each temple, leave the rest down. Fix the ends with pearl clips if you have them.",
+   "nikki": [
+    "甜甜"
+   ]
   },
   {
    "key": "fishtail-pigtails",
@@ -247,7 +304,10 @@
    "heat": false,
    "min": 12,
    "how": "中分，两侧各编一条低位鱼骨辫，编完把辫子边缘轻轻扯松。锁骨发编出来短短的，很学院。",
-   "how_en": "Centre part, a low fishtail on each side, then pancake the edges. At your length they come out short and schoolgirl-cute."
+   "how_en": "Centre part, a low fishtail on each side, then pancake the edges. At your length they come out short and schoolgirl-cute.",
+   "nikki": [
+    "风沙日暖"
+   ]
   },
   {
    "key": "bow-half-up",
@@ -262,7 +322,10 @@
    "heat": false,
    "min": 4,
    "how": "像公主头一样半扎，在扎发处夹一个蝴蝶结（丝绒、缎面或格子都行）。配格子单品会很统一。",
-   "how_en": "Half-up like the princess style, with a bow at the tie (velvet, satin or plaid). Matches the plaid pieces nicely."
+   "how_en": "Half-up like the princess style, with a bow at the tie (velvet, satin or plaid). Matches the plaid pieces nicely.",
+   "nikki": [
+    "冒险少女"
+   ]
   },
   {
    "key": "clip-stack",
@@ -278,7 +341,10 @@
    "heat": false,
    "min": 3,
    "how": "侧分，把一侧头发拧一下往耳后别，用 3-4 个发夹一排叠着夹。珍珠发夹和你的土星珍珠项链呼应。",
-   "how_en": "Side part, twist one side back behind the ear and line up 3–4 clips. Pearl clips echo your Saturn pearl necklace."
+   "how_en": "Side part, twist one side back behind the ear and line up 3–4 clips. Pearl clips echo your Saturn pearl necklace.",
+   "nikki": [
+    "匆匆"
+   ]
   },
   {
    "key": "low-chignon",
@@ -292,7 +358,10 @@
    "heat": false,
    "min": 10,
    "how": "后颈扎低马尾，拧转绕成小发髻，用 U 型夹别住，前面留刘海和两缕鬓发。面试、晚餐、去教堂都合适。",
-   "how_en": "Low ponytail at the nape, twist and coil into a bun, pin with U-pins; keep the bangs and two wisps out. Works for an interview, dinner or a service."
+   "how_en": "Low ponytail at the nape, twist and coil into a bun, pin with U-pins; keep the bangs and two wisps out. Works for an interview, dinner or a service.",
+   "nikki": [
+    "莓果情结"
+   ]
   },
   {
    "key": "claw-twist",
@@ -308,7 +377,10 @@
    "heat": false,
    "min": 2,
    "how": "头发全部往上拧成一条，向上折起，用抓夹夹住。锁骨长度刚好能夹，发尾从夹子上方散开。两分钟出门。",
-   "how_en": "Twist all the hair upward, fold, and secure with a claw clip. Collarbone length is just enough; the ends fan out above the clip. Out the door in two minutes."
+   "how_en": "Twist all the hair upward, fold, and secure with a claw clip. Collarbone length is just enough; the ends fan out above the clip. Out the door in two minutes.",
+   "nikki": [
+    "莓果情结"
+   ]
   },
   {
    "key": "bubble-pigtails",
@@ -324,7 +396,10 @@
    "heat": false,
    "min": 6,
    "how": "两个低马尾，每隔 3cm 加一个小皮筋，再把每一节轻轻扯蓬。短发也能做出 2-3 个泡泡。",
-   "how_en": "Two low tails, add a small band every 3 cm and puff each section out. Even at your length you get 2–3 bubbles each."
+   "how_en": "Two low tails, add a small band every 3 cm and puff each section out. Even at your length you get 2–3 bubbles each.",
+   "nikki": [
+    "清晨阳光"
+   ]
   },
   {
    "key": "side-swept-bangs",
@@ -339,7 +414,10 @@
    "heat": true,
    "min": 4,
    "how": "用直板夹把刘海往一边带，变成斜刘海，其余头发内扣。换个刘海就像换了个人，适合想成熟一点的日子。",
-   "how_en": "Sweep the bangs to one side with the straightener and curve the rest under. A different fringe changes the whole face; for a more grown-up day."
+   "how_en": "Sweep the bangs to one side with the straightener and curve the rest under. A different fringe changes the whole face; for a more grown-up day.",
+   "nikki": [
+    "喧嚣夜风"
+   ]
   },
   {
    "key": "bang-braid",
@@ -354,7 +432,8 @@
    "heat": false,
    "min": 6,
    "how": "把刘海从一侧开始编成贴头皮的小辫子，别到耳后，露出额头。去健身、刮大风、刘海油了都能用。",
-   "how_en": "French-braid the bangs back along one side and pin behind the ear to show the forehead. For the gym, a windy day, or a second-day fringe."
+   "how_en": "French-braid the bangs back along one side and pin behind the ear to show the forehead. For the gym, a windy day, or a second-day fringe.",
+   "nikki": []
   },
   {
    "key": "zigzag-part",
@@ -369,7 +448,11 @@
    "heat": false,
    "min": 2,
    "how": "用尖尾梳划出 Z 字分缝，发根更蓬，也能把长出来的黑色发根藏得更自然。配任何散发造型。",
-   "how_en": "Draw a zigzag part with a tail comb: more volume at the roots, and the dark regrowth blends in better. Works with any loose style."
+   "how_en": "Draw a zigzag part with a tail comb: more volume at the roots, and the dark regrowth blends in better. Works with any loose style.",
+   "nikki": [
+    "亮粉心情",
+    "树莓黑巧"
+   ]
   },
   {
    "key": "two-plaits",
@@ -384,7 +467,11 @@
    "heat": false,
    "min": 6,
    "how": "中分，耳后两条普通三股辫，辫尾用细皮筋。最简单的日系减龄，下雨天也不怕。",
-   "how_en": "Centre part, two simple plaits behind the ears with small bands. The easiest sweet look, and fine in the rain."
+   "how_en": "Centre part, two simple plaits behind the ears with small bands. The easiest sweet look, and fine in the rain.",
+   "nikki": [
+    "风沙日暖",
+    "酸甜莓果"
+   ]
   },
   {
    "key": "half-up-twists",
@@ -400,7 +487,8 @@
    "heat": false,
    "min": 4,
    "how": "两侧各取一束头发往后拧，在后脑汇合用小抓夹或发夹固定。比公主头更有细节。",
-   "how_en": "Twist a section back from each side and join them at the back with a small claw or clip. A more detailed princess style."
+   "how_en": "Twist a section back from each side and join them at the back with a small claw or clip. A more detailed princess style.",
+   "nikki": []
   },
   {
    "key": "tucked-sleek",
@@ -415,7 +503,10 @@
    "heat": false,
    "min": 3,
    "how": "抹一点护发油，把两侧头发别到耳后，刘海往下顺。耳朵露出来正好戴耳环。",
-   "how_en": "A little hair oil, tuck both sides behind the ears, smooth the bangs down. Shows off earrings."
+   "how_en": "A little hair oil, tuck both sides behind the ears, smooth the bangs down. Shows off earrings.",
+   "nikki": [
+    "喧嚣夜风"
+   ]
   },
   {
    "key": "messy-low-bun",
@@ -430,7 +521,10 @@
    "heat": false,
    "min": 2,
    "how": "随手在后颈绕个松散低丸子，拉出鬓角碎发。图书馆、实验室、在家都适合。",
-   "how_en": "A loose bun at the nape, pull out a few face-framing strands. Library, lab or staying in."
+   "how_en": "A loose bun at the nape, pull out a few face-framing strands. Library, lab or staying in.",
+   "nikki": [
+    "莓果情结"
+   ]
   },
   {
    "key": "scarf-pony",
@@ -446,7 +540,8 @@
    "heat": false,
    "min": 3,
    "how": "低马尾或半扎，用一条小丝巾或长丝带绕两圈打结，尾巴垂下来。Westwood 风的复古感。",
-   "how_en": "Low or half-up ponytail, wrap a small scarf or long ribbon twice and knot it, ends hanging down. A vintage, Westwood-ish touch."
+   "how_en": "Low or half-up ponytail, wrap a small scarf or long ribbon twice and knot it, ends hanging down. A vintage, Westwood-ish touch.",
+   "nikki": []
   },
   {
    "key": "heatless-curls",
@@ -462,7 +557,281 @@
    "heat": false,
    "min": 5,
    "how": "今晚洗完头吹到八成干，分两股拧成麻花辫或绕在发带上睡觉，明早拆开就是自然卷。粉色头发少用热工具更不容易褪色。",
-   "how_en": "Tonight, blow-dry to 80% and twist into two braids or wrap round a heatless band to sleep; unwrap tomorrow for soft curls. Less heat keeps the pink from fading."
+   "how_en": "Tonight, blow-dry to 80% and twist into two braids or wrap round a heatless band to sleep; unwrap tomorrow for soft curls. Less heat keeps the pink from fading.",
+   "nikki": [
+    "奶糖少女",
+    "熏然梦寐",
+    "奶油慕斯·秘"
+   ]
   }
- ]
+ ],
+ "nikki": {
+  "丁香苏铁": {
+   "name": "丁香苏铁",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/a/af/gg0mh2jj33vc50jml7mj5qzlmg4gzf7.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/a/af/gg0mh2jj33vc50jml7mj5qzlmg4gzf7.png/230px-%E5%A4%A7%C2%B7%E4%B8%81%E9%A6%99%E8%8B%8F%E9%93%81.png",
+   "page": "https://wiki.biligame.com/qjnn/%E4%B8%81%E9%A6%99%E8%8B%8F%E9%93%81"
+  },
+  "亮粉心情": {
+   "name": "亮粉心情",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/d/d4/s0qlsc7fcoop0nb947skqdd0o3biok9.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/d/d4/s0qlsc7fcoop0nb947skqdd0o3biok9.png/230px-%E5%A4%A7%C2%B7%E4%BA%AE%E7%B2%89%E5%BF%83%E6%83%85.png",
+   "page": "https://wiki.biligame.com/qjnn/%E4%BA%AE%E7%B2%89%E5%BF%83%E6%83%85"
+  },
+  "元气丸子": {
+   "name": "元气丸子",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/3/34/kvy4z0gsy4tvjs5fh6nu4nw8kmym3u4.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/3/34/kvy4z0gsy4tvjs5fh6nu4nw8kmym3u4.png/230px-%E5%A4%A7%C2%B7%E5%85%83%E6%B0%94%E4%B8%B8%E5%AD%90.png",
+   "page": "https://wiki.biligame.com/qjnn/%E5%85%83%E6%B0%94%E4%B8%B8%E5%AD%90"
+  },
+  "冒险少女": {
+   "name": "冒险少女",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/8/8c/59gsb7jg543jp692ar4goq8bp8zk01z.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/8/8c/59gsb7jg543jp692ar4goq8bp8zk01z.png/230px-%E5%A4%A7%C2%B7%E5%86%92%E9%99%A9%E5%B0%91%E5%A5%B3.png",
+   "page": "https://wiki.biligame.com/qjnn/%E5%86%92%E9%99%A9%E5%B0%91%E5%A5%B3"
+  },
+  "冬日诗言": {
+   "name": "冬日诗言",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/0/03/dt62ygedlshp25wccoyzqnrqas79rcd.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/0/03/dt62ygedlshp25wccoyzqnrqas79rcd.png/230px-%E5%A4%A7%C2%B7%E5%86%AC%E6%97%A5%E8%AF%97%E8%A8%80.png",
+   "page": "https://wiki.biligame.com/qjnn/%E5%86%AC%E6%97%A5%E8%AF%97%E8%A8%80"
+  },
+  "凌乱萌·红": {
+   "name": "凌乱萌·红",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/9/98/r3j9539aao56fehm9xr3ppg4q26avxt.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/9/98/r3j9539aao56fehm9xr3ppg4q26avxt.png/230px-%E5%A4%A7%C2%B7%E5%87%8C%E4%B9%B1%E8%90%8C%C2%B7%E7%BA%A2.png",
+   "page": "https://wiki.biligame.com/qjnn/%E5%87%8C%E4%B9%B1%E8%90%8C%C2%B7%E7%BA%A2"
+  },
+  "匆匆": {
+   "name": "匆匆",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/6/60/35fkllcifj3lc26um6f1v0fn2ltdsxu.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/6/60/35fkllcifj3lc26um6f1v0fn2ltdsxu.png/230px-%E5%A4%A7%C2%B7%E5%8C%86%E5%8C%86.png",
+   "page": "https://wiki.biligame.com/qjnn/%E5%8C%86%E5%8C%86"
+  },
+  "原宿风潮·粉": {
+   "name": "原宿风潮·粉",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/e/e1/9l2r7i0j1u9b03kouvkvkw98xuiwbes.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/e/e1/9l2r7i0j1u9b03kouvkvkw98xuiwbes.png/230px-%E5%A4%A7%C2%B7%E5%8E%9F%E5%AE%BF%E9%A3%8E%E6%BD%AE%C2%B7%E7%B2%89.png",
+   "page": "https://wiki.biligame.com/qjnn/%E5%8E%9F%E5%AE%BF%E9%A3%8E%E6%BD%AE%C2%B7%E7%B2%89"
+  },
+  "喧嚣夜风": {
+   "name": "喧嚣夜风",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/7/7b/nkv7piua5ftoefyfuvzaqirevadvl4y.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/7/7b/nkv7piua5ftoefyfuvzaqirevadvl4y.png/230px-%E5%A4%A7%C2%B7%E5%96%A7%E5%9A%A3%E5%A4%9C%E9%A3%8E.png",
+   "page": "https://wiki.biligame.com/qjnn/%E5%96%A7%E5%9A%A3%E5%A4%9C%E9%A3%8E"
+  },
+  "夏日将至": {
+   "name": "夏日将至",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/3/3e/4c8z4ee2bbq4vl1f2mlmziefije1l67.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/3/3e/4c8z4ee2bbq4vl1f2mlmziefije1l67.png/230px-%E5%A4%A7%C2%B7%E5%A4%8F%E6%97%A5%E5%B0%86%E8%87%B3.png",
+   "page": "https://wiki.biligame.com/qjnn/%E5%A4%8F%E6%97%A5%E5%B0%86%E8%87%B3"
+  },
+  "奶油慕斯·秘": {
+   "name": "奶油慕斯·秘",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/4/45/j1zk389urjb16sreheg7qgfodpsks80.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/4/45/j1zk389urjb16sreheg7qgfodpsks80.png/230px-%E5%A4%A7%C2%B7%E5%A5%B6%E6%B2%B9%E6%85%95%E6%96%AF%C2%B7%E7%A7%98.png",
+   "page": "https://wiki.biligame.com/qjnn/%E5%A5%B6%E6%B2%B9%E6%85%95%E6%96%AF%C2%B7%E7%A7%98"
+  },
+  "奶糖少女": {
+   "name": "奶糖少女",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/0/08/1mmxghr267yr6bfm2pz9u1gu0o9b7e7.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/0/08/1mmxghr267yr6bfm2pz9u1gu0o9b7e7.png/230px-%E5%A4%A7%C2%B7%E5%A5%B6%E7%B3%96%E5%B0%91%E5%A5%B3.png",
+   "page": "https://wiki.biligame.com/qjnn/%E5%A5%B6%E7%B3%96%E5%B0%91%E5%A5%B3"
+  },
+  "恶作剧桃桃": {
+   "name": "恶作剧桃桃",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/b/b2/5kipesjfn9jt298rdnv0o3j828kuqvz.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/b/b2/5kipesjfn9jt298rdnv0o3j828kuqvz.png/230px-%E5%A4%A7%C2%B7%E6%81%B6%E4%BD%9C%E5%89%A7%E6%A1%83%E6%A1%83.png",
+   "page": "https://wiki.biligame.com/qjnn/%E6%81%B6%E4%BD%9C%E5%89%A7%E6%A1%83%E6%A1%83"
+  },
+  "时空漫游": {
+   "name": "时空漫游",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/2/2a/ahtmwsjtbkb8zmxxz3rcgpb1frjiudp.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/2/2a/ahtmwsjtbkb8zmxxz3rcgpb1frjiudp.png/230px-%E5%A4%A7%C2%B7%E6%97%B6%E7%A9%BA%E6%BC%AB%E6%B8%B8.png",
+   "page": "https://wiki.biligame.com/qjnn/%E6%97%B6%E7%A9%BA%E6%BC%AB%E6%B8%B8"
+  },
+  "暖暖秀场": {
+   "name": "暖暖秀场",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/d/d8/65oev99g2kkrxrtwbhixlyqqwaoup1y.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/d/d8/65oev99g2kkrxrtwbhixlyqqwaoup1y.png/230px-%E5%A4%A7%C2%B7%E6%9A%96%E6%9A%96%E7%A7%80%E5%9C%BA.png",
+   "page": "https://wiki.biligame.com/qjnn/%E6%9A%96%E6%9A%96%E7%A7%80%E5%9C%BA"
+  },
+  "树莓黑巧": {
+   "name": "树莓黑巧",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/4/4b/lfabn4e0c8j7zecz0e7f3a17f2fzhm2.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/4/4b/lfabn4e0c8j7zecz0e7f3a17f2fzhm2.png/230px-%E5%A4%A7%C2%B7%E6%A0%91%E8%8E%93%E9%BB%91%E5%B7%A7.png",
+   "page": "https://wiki.biligame.com/qjnn/%E6%A0%91%E8%8E%93%E9%BB%91%E5%B7%A7"
+  },
+  "桃华梦": {
+   "name": "桃华梦",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/6/69/7vh7b39o36enig64idvv1ade6bkmahp.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/6/69/7vh7b39o36enig64idvv1ade6bkmahp.png/230px-%E5%A4%A7%C2%B7%E6%A1%83%E5%8D%8E%E6%A2%A6.png",
+   "page": "https://wiki.biligame.com/qjnn/%E6%A1%83%E5%8D%8E%E6%A2%A6"
+  },
+  "棉花糖栗子": {
+   "name": "棉花糖栗子",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/f/f2/lp0tl3pehd7nv8smg9s7e7epoved2cg.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/f/f2/lp0tl3pehd7nv8smg9s7e7epoved2cg.png/230px-%E5%A4%A7%C2%B7%E6%A3%89%E8%8A%B1%E7%B3%96%E6%A0%97%E5%AD%90.png",
+   "page": "https://wiki.biligame.com/qjnn/%E6%A3%89%E8%8A%B1%E7%B3%96%E6%A0%97%E5%AD%90"
+  },
+  "樱染之恋": {
+   "name": "樱染之恋",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/4/41/75wjwvxwsfnplsw578sq6nb0g4xx8wx.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/4/41/75wjwvxwsfnplsw578sq6nb0g4xx8wx.png/230px-%E5%A4%A7%C2%B7%E6%A8%B1%E6%9F%93%E4%B9%8B%E6%81%8B.png",
+   "page": "https://wiki.biligame.com/qjnn/%E6%A8%B1%E6%9F%93%E4%B9%8B%E6%81%8B"
+  },
+  "流光": {
+   "name": "流光",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/b/b1/kh3cd4cu2y9te2h2exzhdgdypgdomjm.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/b/b1/kh3cd4cu2y9te2h2exzhdgdypgdomjm.png/230px-%E5%A4%A7%C2%B7%E6%B5%81%E5%85%89.png",
+   "page": "https://wiki.biligame.com/qjnn/%E6%B5%81%E5%85%89"
+  },
+  "清晨阳光": {
+   "name": "清晨阳光",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/7/75/jzq67h7dyd787km3yc6gpajxh7zvdkc.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/7/75/jzq67h7dyd787km3yc6gpajxh7zvdkc.png/230px-%E5%A4%A7%C2%B7%E6%B8%85%E6%99%A8%E9%98%B3%E5%85%89.png",
+   "page": "https://wiki.biligame.com/qjnn/%E6%B8%85%E6%99%A8%E9%98%B3%E5%85%89"
+  },
+  "熏然梦寐": {
+   "name": "熏然梦寐",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/1/17/mkpjxdnoz0iw3vf250xv6fhwqhio0d6.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/1/17/mkpjxdnoz0iw3vf250xv6fhwqhio0d6.png/230px-%E5%A4%A7%C2%B7%E7%86%8F%E7%84%B6%E6%A2%A6%E5%AF%90.png",
+   "page": "https://wiki.biligame.com/qjnn/%E7%86%8F%E7%84%B6%E6%A2%A6%E5%AF%90"
+  },
+  "甜甜": {
+   "name": "甜甜",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/8/80/dwdfdvf1d3drfa0jfsjymiekojh8fn9.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/8/80/dwdfdvf1d3drfa0jfsjymiekojh8fn9.png/230px-%E5%A4%A7%C2%B7%E7%94%9C%E7%94%9C.png",
+   "page": "https://wiki.biligame.com/qjnn/%E7%94%9C%E7%94%9C"
+  },
+  "砂砾·粉": {
+   "name": "砂砾·粉",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/3/32/lpdxg2lwrdsremnrfp8jf7bhmfi2g2l.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/3/32/lpdxg2lwrdsremnrfp8jf7bhmfi2g2l.png/230px-%E5%A4%A7%C2%B7%E7%A0%82%E7%A0%BE%C2%B7%E7%B2%89.png",
+   "page": "https://wiki.biligame.com/qjnn/%E7%A0%82%E7%A0%BE%C2%B7%E7%B2%89"
+  },
+  "粉樱跃动": {
+   "name": "粉樱跃动",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/a/a7/g9yqilk0wtgeks1h5pcx1f17gnv1qip.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/a/a7/g9yqilk0wtgeks1h5pcx1f17gnv1qip.png/230px-%E5%A4%A7%C2%B7%E7%B2%89%E6%A8%B1%E8%B7%83%E5%8A%A8.png",
+   "page": "https://wiki.biligame.com/qjnn/%E7%B2%89%E6%A8%B1%E8%B7%83%E5%8A%A8"
+  },
+  "草莓软糖": {
+   "name": "草莓软糖",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/f/f5/rqd72ign1e4e5bv31ypqpq3jyhplqul.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/f/f5/rqd72ign1e4e5bv31ypqpq3jyhplqul.png/230px-%E5%A4%A7%C2%B7%E8%8D%89%E8%8E%93%E8%BD%AF%E7%B3%96.png",
+   "page": "https://wiki.biligame.com/qjnn/%E8%8D%89%E8%8E%93%E8%BD%AF%E7%B3%96"
+  },
+  "莓果情结": {
+   "name": "莓果情结",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/a/a3/48ytzf790ld9u4qfgo9sxu58kdhtocr.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/a/a3/48ytzf790ld9u4qfgo9sxu58kdhtocr.png/230px-%E5%A4%A7%C2%B7%E8%8E%93%E6%9E%9C%E6%83%85%E7%BB%93.png",
+   "page": "https://wiki.biligame.com/qjnn/%E8%8E%93%E6%9E%9C%E6%83%85%E7%BB%93"
+  },
+  "酸甜莓果": {
+   "name": "酸甜莓果",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/a/af/8cimejsjlwhavbvmuzkbktrvgv7idfy.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/a/af/8cimejsjlwhavbvmuzkbktrvgv7idfy.png/230px-%E5%A4%A7%C2%B7%E9%85%B8%E7%94%9C%E8%8E%93%E6%9E%9C.png",
+   "page": "https://wiki.biligame.com/qjnn/%E9%85%B8%E7%94%9C%E8%8E%93%E6%9E%9C"
+  },
+  "霞云倾流": {
+   "name": "霞云倾流",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/f/f7/0ghh4mcv7imz84uqmhmruoxj2f35hag.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/f/f7/0ghh4mcv7imz84uqmhmruoxj2f35hag.png/230px-%E5%A4%A7%C2%B7%E9%9C%9E%E4%BA%91%E5%80%BE%E6%B5%81.png",
+   "page": "https://wiki.biligame.com/qjnn/%E9%9C%9E%E4%BA%91%E5%80%BE%E6%B5%81"
+  },
+  "风沙日暖": {
+   "name": "风沙日暖",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/1/11/fpe3ucwx8hggh29qa7sq1rxdlzfobru.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/1/11/fpe3ucwx8hggh29qa7sq1rxdlzfobru.png/230px-%E5%A4%A7%C2%B7%E9%A3%8E%E6%B2%99%E6%97%A5%E6%9A%96.png",
+   "page": "https://wiki.biligame.com/qjnn/%E9%A3%8E%E6%B2%99%E6%97%A5%E6%9A%96"
+  },
+  "风落小卷·妃": {
+   "name": "风落小卷·妃",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/7/74/cwpstpzhlsgmve09ow9pt5u3r95qvtn.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/7/74/cwpstpzhlsgmve09ow9pt5u3r95qvtn.png/230px-%E5%A4%A7%C2%B7%E9%A3%8E%E8%90%BD%E5%B0%8F%E5%8D%B7%C2%B7%E5%A6%83.png",
+   "page": "https://wiki.biligame.com/qjnn/%E9%A3%8E%E8%90%BD%E5%B0%8F%E5%8D%B7%C2%B7%E5%A6%83"
+  },
+  "香芋拿铁": {
+   "name": "香芋拿铁",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/5/55/3zgzzo08zlfr7hq5u2s9ntgq0a6um0q.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/5/55/3zgzzo08zlfr7hq5u2s9ntgq0a6um0q.png/230px-%E5%A4%A7%C2%B7%E9%A6%99%E8%8A%8B%E6%8B%BF%E9%93%81.png",
+   "page": "https://wiki.biligame.com/qjnn/%E9%A6%99%E8%8A%8B%E6%8B%BF%E9%93%81"
+  },
+  "粉红星愿": {
+   "name": "粉红星愿",
+   "game": "无限暖暖",
+   "game_en": "Infinity Nikki",
+   "img": "https://patchwiki.biligame.com/images/wxnn/4/4d/j856bqoxk9n0tdf1qewqou2y364rk1y.jpg",
+   "thumb": "https://patchwiki.biligame.com/images/wxnn/4/4d/j856bqoxk9n0tdf1qewqou2y364rk1y.jpg",
+   "page": "https://wiki.biligame.com/wxnn/%E9%83%A8%E4%BB%B6%E7%B2%89%E7%BA%A2%E6%98%9F%E6%84%BF",
+   "photo": true
+  }
+ },
+ "nikki_note": "发型参考图来自暖暖系列游戏（叠纸游戏），图片链接到哔哩哔哩 BWIKI，版权归原作者。",
+ "nikki_note_en": "Reference art from the Nikki games (Papergames), linked from the Bilibili BWIKI; all rights belong to their owners."
 }
