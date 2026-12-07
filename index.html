@@ -148,7 +148,7 @@ const T = {
     note: "仓库里的衣服来自 clothes.json。这里上传的照片只存在这个浏览器里；把照片发给 Claude 就能正式加进衣服库和甜妹搭配。",
     count: (n, off) => `(${n} 件${off ? `，${off} 件待洗` : ""})`,
     match: "用这件搭配", matching: "正在用这件搭配", pinned: n => `围绕「${n}」搭配，点「换一套」看更多。`, unpin: "不指定了",
-    wash: "待洗", unwash: "洗好了，放回", inWash: "待洗中", wornTag: "本轮已穿",
+    wash: "待洗", unwash: "洗好了，放回", inWash: "待洗中", wornTag: "本轮已穿", notRec: "不进推荐（只穿宽松裤）",
     warmth: "保暖", waterproof: "防水", pattern: "有花纹", del: "删除", delQ: "删除这件衣服？", namePh: "名字（可选）",
     cats: { outer: "外套", top: "上衣", dress: "连衣裙", bottom: "下装", legs: "袜子/打底", shoes: "鞋", acc: "配饰" },
     roles: { outer: "外套", mid: "外层", top: "上衣", dress: "连衣裙", base: "内搭" },
@@ -184,7 +184,7 @@ const T = {
     note: "Repo clothes come from clothes.json. Photos you add here stay in this browser; send them to Claude to add them to the wardrobe and the sweet looks properly.",
     count: (n, off) => `(${n} items${off ? `, ${off} in the wash` : ""})`,
     match: "Style this", matching: "Styling this", pinned: n => `Built around "${n}". Tap Shuffle for more.`, unpin: "Clear",
-    wash: "To wash", unwash: "Washed, put back", inWash: "In the wash", wornTag: "Worn this round",
+    wash: "To wash", unwash: "Washed, put back", inWash: "In the wash", wornTag: "Worn this round", notRec: "Not recommended (loose trousers only)",
     warmth: "Warmth", waterproof: "Waterproof", pattern: "Patterned", del: "Delete", delQ: "Delete this item?", namePh: "Name (optional)",
     cats: { outer: "coat", top: "top", dress: "dress", bottom: "bottoms", legs: "socks/tights", shoes: "shoes", acc: "accessories" },
     roles: { outer: "Coat", mid: "Over", top: "Top", dress: "Dress", base: "Under" },
@@ -321,7 +321,7 @@ function renderItems() {
   for (const it of sorted) {
     const d = document.createElement("div");
     d.className = "item" + (laundry.has(it.id) ? " off" : "");
-    const status = laundry.has(it.id) ? `<div class="badge">${L().inWash}</div>` : worn.has(it.id) ? `<div class="badge">${L().wornTag}</div>` : "";
+    const status = laundry.has(it.id) ? `<div class="badge">${L().inWash}</div>` : !comfyOk(it) ? `<div class="badge">${L().notRec}</div>` : worn.has(it.id) ? `<div class="badge">${L().wornTag}</div>` : "";
     if (it.repo) {
       const styles = (it.styles || []).map(s => L().styles[s]).join(" · ");
       d.innerHTML = `<img src="${it.img}" alt="" loading="lazy"><div class="meta">
@@ -439,8 +439,10 @@ const outerWarmth = t => t < 3 ? 5 : t < 6 ? 4 : t < 12 ? 3 : t < 17 ? 2 : null;
 const topRange    = t => t < 20 ? [1, 4] : [1, 2];
 const bottomRange = t => t < 20 ? [1, 4] : [1, 2];
 
+// the user only wears loose, comfy trousers below: skirts, leggings and shorts stay out of recommendations
+const comfyOk = i => i.cat !== "bottom" || !(isSkirt(i) || /打底|leggings|短裤|shorts/i.test(i.name + i.name_en));
 function poolOf(filter, style) {
-  let pool = items.filter(i => filter(i) && !laundry.has(i.id));
+  let pool = items.filter(i => filter(i) && !laundry.has(i.id) && comfyOk(i));
   if (style && pool.some(i => hasStyle(i, style))) pool = pool.filter(i => hasStyle(i, style));
   return pool;
 }
@@ -482,6 +484,7 @@ function designedLook(l, allowPin) {
     const k = typeof e === "string" ? e : e.file;
     const it = items.find(i => i.file === k || i.key === k);
     if (!it || (laundry.has(it.id) && !(allowPin && it.id === pinId))) return null;
+    if (!comfyOk(it) && !(allowPin && it.id === pinId)) return null;
     out.push({ it, role: typeof e === "string" ? null : e.role });
   }
   return out;
@@ -545,7 +548,8 @@ const HOW = {
 };
 // weighted pick: favourites (fav in clothes.json) come up far more often, pieces worn this round less
 function weighted(pool) {
-  const w = i => (i.fav ? 5 : 1) * (worn.has(i.id) ? 0.4 : 1) * (recentIds.has(i.id) ? 0.15 : 1);
+  // trousers are the everyday, so dresses come up at half weight
+  const w = i => (i.fav ? 5 : 1) * (i.cat === "dress" ? 0.5 : 1) * (worn.has(i.id) ? 0.4 : 1) * (recentIds.has(i.id) ? 0.15 : 1);
   let r = rand(100000) / 100000 * pool.reduce((t, i) => t + w(i), 0);
   for (const i of pool) { r -= w(i); if (r <= 0) return i; }
   return pool[pool.length - 1];
@@ -559,7 +563,7 @@ function creativeLook(ctx, pin) {
   const onlySport = i => (i.styles || []).length && i.styles.every(s => s === "sport");
   // everything not in the wash, minus pieces that are only sporty; sweet mode keeps to sweet/cute pieces
   const wide = i => i.cat === "bottom" && /阔腿|wide-leg/i.test(i.name + i.name_en);
-  const base = items.filter(i => !laundry.has(i.id) && !onlySport(i) && (!styles || styles.some(s => hasStyle(i, s)) || wide(i)));
+  const base = items.filter(i => !laundry.has(i.id) && !onlySport(i) && comfyOk(i) && (!styles || styles.some(s => hasStyle(i, s)) || wide(i)));
   if (pin && !base.includes(pin)) base.push(pin);
   // a picked piece: a top or dress becomes the hero; a bottom or knit layer gets a slot; coats, shoes and accessories are added at the end
   const pinHero = pin && ["top", "dress"].includes(pin.cat);
@@ -626,7 +630,7 @@ function autoLook(ctx, tOut, tIn, tCoat) {
   const hasDress = poolOf(i => i.cat === "dress", style).length > 0, hasBottom = poolOf(i => i.cat === "bottom").length > 0;
   const sweetish = style === "cute" || style === "sweet";
   const dressDay = hasDress && style !== "sport" && !ctx.home &&
-    (!hasBottom || (sweetish ? seed % 3 !== 0 : seed % 2 === 1));
+    (!hasBottom || seed % 4 === 1);
   const parts = [];
   const accCold = (ctx.outdoor ? tOut < 3 : tOut < 0) && !ctx.tempGiven && !ctx.goout && !ctx.heated && rand(2) === 0;
   const acc = !ctx.home && style !== "sport" && accCold
