@@ -465,6 +465,22 @@
    ],
    "tip": "蓝条纹衬衫在灰色围巾领毛衣里面，只露木耳边袖口；藏青网球裙。蓝灰一身，很安静。",
    "tip_en": "Blue striped shirt under the grey scarf-neck sweater, only the ruffle cuffs showing; navy tennis skirt. Quiet blue-grey all over."
+  },
+  {
+   "name": "雪白小镇",
+   "name_en": "Snow-white town",
+   "items": [
+    "aw-white-puffer.jpg",
+    "white-embroidered-dress",
+    {
+     "file": "white-polo-shirt.jpg",
+     "role": "under"
+    },
+    "silver-mary-janes.jpg",
+    "mulberry-blue-scarf.jpg"
+   ],
+   "tip": "白色 Polo 衬衫穿在刺绣系带连衣裙里面，领子翻出来、袖口露一截；外面白色短款羽绒服，浅蓝围巾是唯一的颜色。全身白，粉色头发会特别跳。（2026-12-08 实穿）",
+   "tip_en": "White Polo shirt under the embroidered lace-up dress, collar out and cuffs showing; white cropped puffer on top, the pale blue scarf as the only colour. All white makes the pink hair pop. (Worn 2026-12-08)"
   }
  ]
 }
