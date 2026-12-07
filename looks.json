@@ -458,6 +458,91 @@
    ],
    "tip": "白色 Polo 衬衫穿在刺绣系带连衣裙里面，领子翻出来、袖口露一截；外面白色短款羽绒服，浅蓝围巾是唯一的颜色。全身白，粉色头发会特别跳。（2026-12-08 实穿）",
    "tip_en": "White Polo shirt under the embroidered lace-up dress, collar out and cuffs showing; white cropped puffer on top, the pale blue scarf as the only colour. All white makes the pink hair pop. (Worn 2026-12-08)"
+  },
+  {
+   "name": "酒红学院",
+   "name_en": "Burgundy campus",
+   "items": [
+    "grey-scarf-sweater",
+    {
+     "file": "burgundy-plaid-blouse.jpg",
+     "role": "under"
+    },
+    "navy-tennis-skirt.jpg",
+    "silver-mary-janes.jpg"
+   ],
+   "tip": "酒红格子立领衬衫穿在灰色围巾领毛衣里面，立领和袖口翻出来；配藏青网球裙。酒红 + 灰 + 藏青，标准英伦学院。",
+   "tip_en": "Burgundy plaid stand-collar blouse under the grey scarf-neck sweater, collar and cuffs out; navy tennis skirt. Burgundy, grey and navy: classic British campus."
+  },
+  {
+   "name": "格子开衫日",
+   "name_en": "Plaid cardigan day",
+   "items": [
+    "grey-knit-zip-cardigan.jpg",
+    "burgundy-plaid-blouse.jpg",
+    "grey-wide-jeans.jpg",
+    "nike-gt-hustle-3.jpg"
+   ],
+   "tip": "酒红格子衬衫外面套灰色开衫，袖口翻一截；灰色阔腿牛仔裤 + 运动鞋，上课图书馆都舒服。",
+   "tip_en": "Grey cardigan over the burgundy plaid blouse with a cuff turned back; grey wide-leg jeans and sneakers for lectures or the library."
+  },
+  {
+   "name": "小狗学院",
+   "name_en": "Puppy prep",
+   "items": [
+    {
+     "file": "white-polo-shirt.jpg",
+     "role": "under"
+    },
+    "dog-sweatshirt.jpg",
+    "brown-plaid-skirt.jpg",
+    "silver-mary-janes.jpg"
+   ],
+   "tip": "白衬衫领子翻出小狗卫衣，下面棕格子长裙。卫衣的休闲 + 格子裙的复古，很像英国学生的周末。",
+   "tip_en": "White shirt collar out over the dog sweatshirt, brown plaid midi skirt below. Casual sweatshirt meets vintage plaid, very British student weekend."
+  },
+  {
+   "name": "柠檬奶咖",
+   "name_en": "Lemon latte",
+   "items": [
+    "cream-v-knit",
+    {
+     "file": "yellow-plaid-tie-shirt",
+     "role": "under"
+    },
+    "brown-wide-sweatpants.jpg",
+    "nike-gt-hustle-3.jpg"
+   ],
+   "tip": "黄格子衬衫穿在奶白 V 领针织里面，领子翻出来；配深棕阔腿卫裤。黄 + 奶白 + 深棕，甜上衣配舒服裤子。",
+   "tip_en": "Yellow plaid shirt under the cream V-knit with the collar out; chocolate wide-leg sweatpants. Yellow, cream and brown: sweet on top, comfy below."
+  },
+  {
+   "name": "藏青条纹书卷",
+   "name_en": "Navy pinstripe scholar",
+   "items": [
+    "cream-v-knit",
+    "navy-midi-dress.jpg",
+    "silver-mary-janes.jpg",
+    "mulberry-blue-scarf.jpg"
+   ],
+   "tip": "奶白短针织套在藏青细条纹连衣裙外面，像上衣 + 半裙；浅蓝围巾提亮。安静的学院风。",
+   "tip_en": "Cream cropped knit over the navy pinstripe dress so it reads as top and skirt; pale blue scarf to lift it. Quiet and scholarly."
+  },
+  {
+   "name": "蕾丝卫裤",
+   "name_en": "Lace and joggers",
+   "items": [
+    "grey-knit-zip-cardigan.jpg",
+    "black-ribbon-lace-cami",
+    {
+     "file": "white-polo-shirt.jpg",
+     "role": "under"
+    },
+    "oatmeal-wide-sweatpants.jpg",
+    "nike-gt-hustle-3.jpg"
+   ],
+   "tip": "白衬衫打底，外面奶油蕾丝黑丝带吊带，再套灰开衫；下面燕麦色阔腿卫裤。你最常穿的「甜上衣 + 舒服裤子」。",
+   "tip_en": "White shirt base, cream lace cami with black ribbon over it, grey cardigan on top; oatmeal wide-leg sweatpants. Your everyday formula: sweet on top, comfy below."
   }
  ]
 }

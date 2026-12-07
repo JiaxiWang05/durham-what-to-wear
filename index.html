@@ -137,7 +137,7 @@
 // ---------- text in both languages ----------
 const T = {
   zh: {
-    title: "杜伦今天穿什么", runway: "秀场灵感", news: "今日世界", arts: "每日艺文", rec: "今日穿搭", shuffle: "换一套", sweet: "日系甜妹", creative: "创意叠穿", creativeTag: "随机创意叠穿", daily: "日常", goout: "Go out", heated: "室内有暖气",
+    title: "杜伦今天穿什么", runway: "秀场灵感", news: "今日世界", arts: "每日艺文", rec: "今日穿搭", shuffle: "换一套", sweet: "学院甜妹", creative: "创意叠穿", creativeTag: "随机创意叠穿", daily: "日常", goout: "Go out", heated: "室内有暖气",
     occPh: "穿去哪？比如：周六约会，室内大概 20 度", occGo: "推荐",
     examples: ["约会 室内20度", "上课", "图书馆", "去健身房", "面试", "圣诞市场 户外", "在家"],
     wear: "今天就穿这套", nope: "不喜欢这套", noped: "记住了，这几件不会再这样配。", worn: "已记下", reset: c => ` ${c}全部穿过一轮，重新开始。`, sep: "、",
@@ -169,11 +169,11 @@ const T = {
       layer: "叠穿：", outside: t => `外面现在体感约 ${t}°C，路上冷的话带件外套。`, empty: "先在下面上传你的衣服照片。",
       avg: t => `白天平均体感约 ${t}°C。`, cold: "很冷，记得围巾手套。",
       rain: r => `降水概率 ${r}%，穿防水外套/鞋或带伞。`, swing: "早晚温差大，选能脱的外套。",
-      coat: c => `外面冷，出门加上${c}。`, sweetAuto: "甜妹小技巧：配银色玛丽珍鞋，头发扎双马尾或丸子头更减龄。"
+      coat: c => `外面冷，出门加上${c}。`, sweetAuto: "学院甜妹小技巧：领子翻出来、格子配藏青或酒红；裙子配银色玛丽珍，阔腿裤配运动鞋。"
     }
   },
   en: {
-    title: "Durham: what to wear today", runway: "Runway notes", news: "World today", arts: "Daily arts", rec: "Today's outfit", shuffle: "Shuffle", sweet: "Japanese sweet", creative: "Creative layers", creativeTag: "Random creative layering", daily: "Everyday", goout: "Go out", heated: "Heated indoors",
+    title: "Durham: what to wear today", runway: "Runway notes", news: "World today", arts: "Daily arts", rec: "Today's outfit", shuffle: "Shuffle", sweet: "Preppy sweet", creative: "Creative layers", creativeTag: "Random creative layering", daily: "Everyday", goout: "Go out", heated: "Heated indoors",
     occPh: "Where are you going? e.g. Saturday date, about 20°C inside", occGo: "Suggest",
     examples: ["date, 20°C inside", "lecture", "library", "gym", "interview", "Christmas market, outdoors", "staying in"],
     wear: "Wearing this today", nope: "Not this one", noped: "Got it, these won't be paired again.", worn: "Saved", reset: c => ` Every ${c} has been worn once, starting a new round.`, sep: ", ",
@@ -195,7 +195,7 @@ const T = {
     wx: w => `<div><b>${w.now}°C</b> <span class="muted">feels ${w.feelNow}°C · wind ${w.wind} km/h</span></div>
               <div class="muted">Daytime feels ${w.feelMin}–${w.feelMax}°C · rain ${w.rain}%</div>`,
     heard: "Picked up: ", notHeard: "Didn't recognise the occasion, so this is an everyday outfit. Try: date, gym, lecture, interview, outdoors, 20°C inside…",
-    tags: { sweet: "Japanese sweet", cute: "going out / date", sport: "sport", formal: "smart occasion", casual: "comfy everyday", home: "staying in",
+    tags: { sweet: "preppy sweet", cute: "going out / date", sport: "sport", formal: "smart occasion", casual: "comfy everyday", home: "staying in",
             outdoor: "outdoors for a while", rain: "rain", warmer: "feel the cold", indoor: t => `${t}°C inside` },
     tips: {
       goout: o => "Go out: dressed for a 15–22°C venue" + (o ? "; wear the coat outside." : "; no coat needed."),
@@ -205,7 +205,7 @@ const T = {
       layer: "Layered: ", outside: t => `It feels about ${t}°C outside, so take a coat for the journey if needed.`, empty: "Add photos of your clothes below to start.",
       avg: t => `Average daytime feels-like about ${t}°C.`, cold: "Very cold: scarf and gloves.",
       rain: r => `${r}% chance of rain: waterproof coat/shoes or an umbrella.`, swing: "Big temperature swing today: pick a coat you can take off.",
-      coat: c => `It's cold out: add the ${c} for the journey.`, sweetAuto: "Sweet tip: the silver Mary Janes, and twin tails or a bun for a younger look."
+      coat: c => `It's cold out: add the ${c} for the journey.`, sweetAuto: "Preppy sweet tip: collars out, plaid with navy or burgundy; Mary Janes with skirts, sneakers with wide-leg trousers."
     }
   }
 };
@@ -511,34 +511,37 @@ const FAM = { zh: { red: "酒红", pink: "粉红", brown: "奶咖棕", yellow: "
               en: { red: "burgundy", pink: "pink", brown: "mocha brown", yellow: "butter yellow", green: "matcha green", blue: "blue", grey: "grey", cream: "cream" } };
 // colour ideas: each says whether a piece fits, given the anchor piece
 const PALETTES = [
-  { id: "tonal", w: 3, ok: (a, b) => fam(b) === fam(a) || isLight(b), anchor: it => !["grey", "cream"].includes(fam(it)) },
+  { id: "tonal", w: 2, ok: (a, b) => fam(b) === fam(a) || isLight(b), anchor: it => !["grey", "cream"].includes(fam(it)) },
   { id: "cream", w: 2, ok: (a, b) => isLight(b), anchor: isLight },
   { id: "accent", w: 2, ok: (a, b) => isLight(b) || isGrey(b), anchor: it => !["grey", "cream"].includes(fam(it)) },
   { id: "grey", w: 1, ok: (a, b) => isGrey(b) || isLight(b), anchor: it => fam(it) === "grey" },
-  { id: "neutral", w: 3, ok: (a, b) => fam(b) === fam(a) || isLight(b) || isGrey(b) || isDark(b) }
+  { id: "neutral", w: 3, ok: (a, b) => fam(b) === fam(a) || isLight(b) || isGrey(b) || isDark(b) },
+  // British-campus colours: plaid and stripes with navy, burgundy, brown, cream and grey
+  { id: "preppy", w: 4, ok: (a, b) => ["red", "brown", "cream", "grey"].includes(fam(b)) || isLight(b) || (fam(b) === "blue" && isDark(b)),
+    anchor: it => it.pattern || ["red", "brown", "cream"].includes(fam(it)) || (fam(it) === "blue" && isDark(it)) }
 ];
 // weighted: grey has the most pieces, so it gets picked least often
 const PAL_BAG = PALETTES.flatMap(p => Array(p.w).fill(p));
 const lay = (it, r) => (it.lay || []).includes(r);
 // layering structures, outermost first; each slot names what can fill it
 const STRUCTS = [
-  { id: "camiShirt", slots: [["over", i => i.cat === "top" && lay(i, "over")], ["under", i => lay(i, "under")], ["bottom", i => i.cat === "bottom"]] },
-  { id: "dressShirt", slots: [["dress", i => i.cat === "dress" && lay(i, "overdress")], ["under", i => lay(i, "under")]] },
-  { id: "knitDress", slots: [["mid", i => lay(i, "knit")], ["dress", i => i.cat === "dress"]] },
-  { id: "knitCollar", slots: [["top", i => lay(i, "knit")], ["under", i => lay(i, "under") && /衬衫|shirt|blouse/i.test(i.name_en + i.name)], ["bottom", i => i.cat === "bottom"]] },
-  { id: "cardiTop", slots: [["mid", i => [].concat(i.layer || []).includes("mid")], ["top", i => i.cat === "top" && !lay(i, "knit")], ["bottom", i => i.cat === "bottom"]] },
-  { id: "overLong", slots: [["over", i => i.cat === "top" && lay(i, "over")], ["under", i => lay(i, "under") && i.warmth >= 2 && !/衬衫|shirt|blouse/i.test(i.name_en + i.name)], ["bottom", i => i.cat === "bottom"]] },
-  { id: "triple", slots: [["mid", i => [].concat(i.layer || []).includes("mid")], ["over", i => i.cat === "top" && lay(i, "over")], ["under", i => lay(i, "under")], ["bottom", i => i.cat === "bottom"]] }
+  { id: "camiShirt", w: 2, slots: [["over", i => i.cat === "top" && lay(i, "over")], ["under", i => lay(i, "under")], ["bottom", i => i.cat === "bottom"]] },
+  { id: "dressShirt", w: 3, slots: [["dress", i => i.cat === "dress" && lay(i, "overdress")], ["under", i => lay(i, "under")]] },
+  { id: "knitDress", w: 1, slots: [["mid", i => lay(i, "knit")], ["dress", i => i.cat === "dress"]] },
+  { id: "knitCollar", w: 3, slots: [["top", i => lay(i, "knit")], ["under", i => lay(i, "under") && /衬衫|shirt|blouse/i.test(i.name_en + i.name)], ["bottom", i => i.cat === "bottom"]] },
+  { id: "cardiTop", w: 2, slots: [["mid", i => [].concat(i.layer || []).includes("mid")], ["top", i => i.cat === "top" && !lay(i, "knit")], ["bottom", i => i.cat === "bottom"]] },
+  { id: "overLong", w: 2, slots: [["over", i => i.cat === "top" && lay(i, "over")], ["under", i => lay(i, "under") && i.warmth >= 2 && !/衬衫|shirt|blouse/i.test(i.name_en + i.name)], ["bottom", i => i.cat === "bottom"]] },
+  { id: "triple", w: 1, slots: [["mid", i => [].concat(i.layer || []).includes("mid")], ["over", i => i.cat === "top" && lay(i, "over")], ["under", i => lay(i, "under")], ["bottom", i => i.cat === "bottom"]] }
 ];
 const HOW = {
   zh: { camiShirt: "吊带 / 背心叠在衬衫外面，袖子和领子露出来。", dressShirt: "衬衫 / T 恤穿在无袖连衣裙里面，日系经典叠穿。",
         knitDress: "毛衣套在连衣裙外面，下摆露出裙子，像一件新的半裙。", knitCollar: "衬衫穿在毛衣里面，领子和袖口翻出来。",
         cardiTop: "开衫敞开或拉一半，露出里面的上衣。", overLong: "短上衣 / 露肩上衣叠在修身长袖外面，袖子从里面伸出来。", triple: "三层叠穿：衬衫 → 吊带 → 开衫，越往外越松。",
-        tonal: f => `同色系：${f}色一身，深浅叠起来更高级。`, cream: "奶油白一身，最清纯。", grey: "灰色系 + 白，温柔的雾感。", neutral: f => `${f}色做主角，其他用白、灰、藏青压住。`, accent: f => `一件${f}色做亮点，其他都是白和灰。` },
+        tonal: f => `同色系：${f}色一身，深浅叠起来更高级。`, cream: "奶油白一身，最清纯。", grey: "灰色系 + 白，温柔的雾感。", preppy: () => "英伦学院配色：格子 / 条纹配藏青、酒红、棕和奶白。", neutral: f => `${f}色做主角，其他用白、灰、藏青压住。`, accent: f => `一件${f}色做亮点，其他都是白和灰。` },
   en: { camiShirt: "Cami/vest over a shirt with the sleeves and collar showing.", dressShirt: "Shirt or tee under the sleeveless dress, a classic Japanese layer.",
         knitDress: "Knit over the dress so the hem peeks out like a new skirt.", knitCollar: "Shirt under the knit with the collar and cuffs flipped out.",
         cardiTop: "Cardigan open or half-zipped over the top.", overLong: "Short or off-shoulder top over a fitted long-sleeve, sleeves peeking out.", triple: "Three layers: shirt, then cami, then cardigan, each looser than the last.",
-        tonal: f => `Tonal: all ${f}, light and dark shades together.`, cream: "All cream: the most innocent look.", grey: "Greys with white: soft and misty.", neutral: f => `${f} as the star, grounded with white, grey and navy.`, accent: f => `One ${f} piece as the pop, everything else white and grey.` }
+        tonal: f => `Tonal: all ${f}, light and dark shades together.`, cream: "All cream: the most innocent look.", grey: "Greys with white: soft and misty.", preppy: () => "British-campus colours: plaid or stripes with navy, burgundy, brown and cream.", neutral: f => `${f} as the star, grounded with white, grey and navy.`, accent: f => `One ${f} piece as the pop, everything else white and grey.` }
 };
 // weighted pick: favourites (fav in clothes.json) come up far more often, pieces worn this round less
 function weighted(pool) {
@@ -555,7 +558,8 @@ function creativeLook(ctx, pin) {
   const style = ctx.style, styles = style === "sweet" ? ["sweet", "cute"] : null;
   const onlySport = i => (i.styles || []).length && i.styles.every(s => s === "sport");
   // everything not in the wash, minus pieces that are only sporty; sweet mode keeps to sweet/cute pieces
-  const base = items.filter(i => !laundry.has(i.id) && !onlySport(i) && (!styles || styles.some(s => hasStyle(i, s))));
+  const wide = i => i.cat === "bottom" && /阔腿|wide-leg/i.test(i.name + i.name_en);
+  const base = items.filter(i => !laundry.has(i.id) && !onlySport(i) && (!styles || styles.some(s => hasStyle(i, s)) || wide(i)));
   if (pin && !base.includes(pin)) base.push(pin);
   // a picked piece: a top or dress becomes the hero; a bottom or knit layer gets a slot; coats, shoes and accessories are added at the end
   const pinHero = pin && ["top", "dress"].includes(pin.cat);
@@ -569,7 +573,7 @@ function creativeLook(ctx, pin) {
     const fits = STRUCTS.filter(st => st.slots.some(([, can]) => can(hero)) &&
       (!pinSlots || st.slots.some(([, can]) => can(pin) && !can(hero)) || st.slots.filter(([, can]) => can(pin)).length > 1));
     if (!fits.length) continue;
-    const st = fits[rand(fits.length)];
+    const sbag = fits.flatMap(x => Array(x.w || 1).fill(x)), st = sbag[rand(sbag.length)];
     const pals = PAL_BAG.filter(p => !p.anchor || p.anchor(hero));
     const pal = pals[rand(pals.length)];
     const fitsPal = i => pal.ok(hero, i) && !(i.pattern && used.some(u => u.pattern)) && used.every(u => !disliked.has(pairKey(u, i)));
@@ -600,6 +604,8 @@ function creativeLook(ctx, pin) {
     if ((style === "sweet" || style === "cute") && used.some(isSkirt)) {
       if (tAvg < 10 && rand(2) === 0) { const lg = poolOf(i => i.cat === "legs")[0]; if (lg) parts.push({ it: lg }); }
       const sh = poolOf(i => i.cat === "shoes" && hasStyle(i, "sweet"))[0]; if (sh) parts.push({ it: sh });
+    } else if ((style === "sweet" || style === "cute") && used.some(i => i.cat === "bottom")) {
+      const sh = poolOf(i => i.cat === "shoes" && hasStyle(i, "casual"))[0]; if (sh) parts.push({ it: sh });
     }
     if (pin && !parts.some(q => q.it === pin)) {
       const same = parts.findIndex(q => q.it.cat === pin.cat && pin.cat !== "acc");
