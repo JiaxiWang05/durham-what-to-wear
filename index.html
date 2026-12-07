@@ -55,6 +55,9 @@
   .item .wash { padding:3px 6px; font-size:12px; }
   .item.off .wash { background:var(--accent); color:#fff; }
   .item:not(.off) .wash { background:transparent; color:var(--accent); border:1px solid var(--accent); }
+  .item .wash.pinned { background:var(--accent); color:#fff; }
+  .pinbar:not(:empty) { margin-top:10px; padding:8px 12px; background:var(--soft); border-radius:12px; color:var(--ink); display:flex; align-items:center; justify-content:space-between; gap:8px; }
+  .pinbar button { padding:3px 10px; font-size:12px; }
   .badge { font-size:11px; color:var(--accent); }
   #wearMsg { margin-left:8px; }
   label.up input { display:none; }
@@ -84,7 +87,7 @@
 
   <section class="card" id="weather"></section>
 
-  <section class="card">
+  <section class="card" id="rec">
     <div class="row" style="justify-content:space-between">
       <h2 data-t="rec"></h2>
       <button class="ghost" id="shuffle" data-t="shuffle"></button>
@@ -102,6 +105,7 @@
     </form>
     <div class="row chips" id="examples"></div>
     <div id="occInfo" class="muted"></div>
+    <div id="pinBar" class="muted pinbar"></div>
     <div id="lookName" class="lookname"></div>
     <div class="figure" id="figure"></div>
     <div class="row" style="justify-content:center; margin-top:10px">
@@ -143,6 +147,7 @@ const T = {
     wardrobe: "我的衣服库", add: "+ 添加新衣服",
     note: "仓库里的衣服来自 clothes.json。这里上传的照片只存在这个浏览器里；把照片发给 Claude 就能正式加进衣服库和甜妹搭配。",
     count: (n, off) => `(${n} 件${off ? `，${off} 件待洗` : ""})`,
+    match: "用这件搭配", matching: "正在用这件搭配", pinned: n => `围绕「${n}」搭配，点「换一套」看更多。`, unpin: "不指定了",
     wash: "待洗", unwash: "洗好了，放回", inWash: "待洗中", wornTag: "本轮已穿",
     warmth: "保暖", waterproof: "防水", pattern: "有花纹", del: "删除", delQ: "删除这件衣服？", namePh: "名字（可选）",
     cats: { outer: "外套", top: "上衣", dress: "连衣裙", bottom: "下装", legs: "袜子/打底", shoes: "鞋", acc: "配饰" },
@@ -178,6 +183,7 @@ const T = {
     wardrobe: "My wardrobe", add: "+ Add new clothes",
     note: "Repo clothes come from clothes.json. Photos you add here stay in this browser; send them to Claude to add them to the wardrobe and the sweet looks properly.",
     count: (n, off) => `(${n} items${off ? `, ${off} in the wash` : ""})`,
+    match: "Style this", matching: "Styling this", pinned: n => `Built around "${n}". Tap Shuffle for more.`, unpin: "Clear",
     wash: "To wash", unwash: "Washed, put back", inWash: "In the wash", wornTag: "Worn this round",
     warmth: "Warmth", waterproof: "Waterproof", pattern: "Patterned", del: "Delete", delQ: "Delete this item?", namePh: "Name (optional)",
     cats: { outer: "coat", top: "top", dress: "dress", bottom: "bottoms", legs: "socks/tights", shoes: "shoes", acc: "accessories" },
@@ -282,7 +288,7 @@ document.getElementById("file").onchange = async e => {
 // ---------- laundry + wear rotation (kept in this browser) ----------
 function loadSet(k) { try { return new Set(JSON.parse(localStorage.getItem(k) || "[]")); } catch { return new Set(); } }
 function saveSet(k, s) { try { localStorage.setItem(k, JSON.stringify([...s])); } catch {} }
-let laundry = loadSet("laundry"), worn = loadSet("worn"), lastLook = [];
+let laundry = loadSet("laundry"), worn = loadSet("worn"), lastLook = [], pinId = null;
 
 function washButton(d, it) {
   const b = document.createElement("button");
@@ -291,6 +297,18 @@ function washButton(d, it) {
   b.onclick = () => {
     laundry.has(it.id) ? laundry.delete(it.id) : laundry.add(it.id);
     saveSet("laundry", laundry); renderItems(); recommend();
+  };
+  d.querySelector(".meta").appendChild(b);
+}
+// "style this": build the outfit around this piece
+function matchButton(d, it) {
+  const b = document.createElement("button");
+  b.className = "wash" + (pinId === it.id ? " pinned" : "");
+  b.textContent = pinId === it.id ? L().matching : L().match;
+  b.onclick = () => {
+    pinId = pinId === it.id ? null : it.id;
+    seed++; renderItems(); recommend();
+    if (pinId) document.getElementById("rec").scrollIntoView({ behavior: "smooth" });
   };
   d.querySelector(".meta").appendChild(b);
 }
@@ -309,7 +327,7 @@ function renderItems() {
       d.innerHTML = `<img src="${it.img}" alt="" loading="lazy"><div class="meta">
         <div>${esc(nm(it))}</div>
         <div class="tag">${L().cats[it.cat]} · ${L().warmth} ${it.warmth}${it.waterproof ? " · " + L().waterproof : ""}${styles ? " · " + styles : ""}</div>${status}</div>`;
-      washButton(d, it);
+      matchButton(d, it); washButton(d, it);
       box.appendChild(d); continue;
     }
     const st = it.styles || [];
@@ -337,7 +355,7 @@ function renderItems() {
       items = items.filter(x => x.id !== it.id); remove(it.id); renderItems(); recommend();
     };
     if (status) d.querySelector(".meta").insertAdjacentHTML("afterbegin", status);
-    washButton(d, it);
+    matchButton(d, it); washButton(d, it);
     box.appendChild(d);
   }
 }
@@ -458,12 +476,12 @@ function pickLayer(role, exclude, style, ok) {
 const isSkirt = it => !!it && (it.cat === "dress" || /裙|skirt/i.test((it.name || "") + (it.name_en || "")));
 
 // one of Claude's designed looks (looks.json), resolved against the wardrobe; null if a piece is missing or in the wash
-function designedLook(l) {
+function designedLook(l, allowPin) {
   const out = [];
   for (const e of l.items) {
     const k = typeof e === "string" ? e : e.file;
     const it = items.find(i => i.file === k || i.key === k);
-    if (!it || laundry.has(it.id)) return null;
+    if (!it || (laundry.has(it.id) && !(allowPin && it.id === pinId))) return null;
     out.push({ it, role: typeof e === "string" ? null : e.role });
   }
   return out;
@@ -533,17 +551,24 @@ const isDark = it => hsl(it.color).l < 0.3;
 // on a cold day: no shorts, no thin trousers (skirts are fine, they get tights)
 const coldOk = it => it.cat !== "bottom" || isSkirt(it) || (it.warmth >= 2 && !/短裤|shorts/i.test(it.name + it.name_en));
 const isCold = () => weather && (weather.feelMin + weather.feelMax) / 2 < 10;
-function creativeLook(ctx) {
+function creativeLook(ctx, pin) {
   const style = ctx.style, styles = style === "sweet" ? ["sweet", "cute"] : null;
   const onlySport = i => (i.styles || []).length && i.styles.every(s => s === "sport");
   // everything not in the wash, minus pieces that are only sporty; sweet mode keeps to sweet/cute pieces
   const base = items.filter(i => !laundry.has(i.id) && !onlySport(i) && (!styles || styles.some(s => hasStyle(i, s))));
+  if (pin && !base.includes(pin)) base.push(pin);
+  // a picked piece: a top or dress becomes the hero; a bottom or knit layer gets a slot; coats, shoes and accessories are added at the end
+  const pinHero = pin && ["top", "dress"].includes(pin.cat);
+  const pinSlots = pin && !pinHero && STRUCTS.some(st => st.slots.some(([, can]) => can(pin)));
   const tAvg = weather ? (weather.feelMin + weather.feelMax) / 2 : 8;
   // the hero: one top or dress the whole look is built around
-  const heroes = base.filter(i => ["top", "dress"].includes(i.cat) && STRUCTS.some(st => st.slots.some(([, can]) => can(i))));
+  let heroes = base.filter(i => ["top", "dress"].includes(i.cat) && STRUCTS.some(st => st.slots.some(([, can]) => can(i))));
+  if (pinHero) heroes = heroes.includes(pin) ? [pin] : [];
   for (let tries = 0; tries < 40 && heroes.length; tries++) {
     const hero = weighted(heroes);
-    const fits = STRUCTS.filter(st => st.slots.some(([, can]) => can(hero)));
+    const fits = STRUCTS.filter(st => st.slots.some(([, can]) => can(hero)) &&
+      (!pinSlots || st.slots.some(([, can]) => can(pin) && !can(hero)) || st.slots.filter(([, can]) => can(pin)).length > 1));
+    if (!fits.length) continue;
     const st = fits[rand(fits.length)];
     const pals = PAL_BAG.filter(p => !p.anchor || p.anchor(hero));
     const pal = pals[rand(pals.length)];
@@ -551,6 +576,7 @@ function creativeLook(ctx) {
     const used = [hero];
     const slots = st.slots.map(([role, can]) => ({ role, can }));
     const heroSlot = slots.find(x => x.can(hero)); heroSlot.it = hero;
+    if (pinSlots) { const ps = slots.find(x => !x.it && x.can(pin)); if (!ps) continue; ps.it = pin; used.push(pin); }
     let ok = true;
     for (const sl of slots) {
       if (sl.it) continue;
@@ -562,9 +588,10 @@ function creativeLook(ctx) {
     }
     if (!ok) continue;
     // "tonal" only counts if at least two pieces really share a colour family
-    if (pal.id === "tonal" && used.filter(u => fam(u) === fam(hero)).length < 2) continue;
+    if (pal.id === "tonal" && !pin && used.filter(u => fam(u) === fam(hero)).length < 2) continue;
     // cold day and no knit layer yet: half the time throw a cardigan / zip hoodie over the top
-    if (tAvg < 10 && !slots.some(x => x.role === "mid") && hero.cat !== "dress" && rand(2) === 0) {
+    if (pin && [].concat(pin.layer || []).includes("mid") && !used.includes(pin)) slots.unshift({ role: "mid", it: pin });
+    else if (tAvg < 10 && !slots.some(x => x.role === "mid") && hero.cat !== "dress" && rand(2) === 0) {
       const m = base.filter(i => [].concat(i.layer || []).includes("mid") && fitsPal(i));
       if (m.length) slots.unshift({ role: "mid", it: m[rand(m.length)] });
     }
@@ -574,8 +601,12 @@ function creativeLook(ctx) {
       if (tAvg < 10 && rand(2) === 0) { const lg = poolOf(i => i.cat === "legs")[0]; if (lg) parts.push({ it: lg }); }
       const sh = poolOf(i => i.cat === "shoes" && hasStyle(i, "sweet"))[0]; if (sh) parts.push({ it: sh });
     }
+    if (pin && !parts.some(q => q.it === pin)) {
+      const same = parts.findIndex(q => q.it.cat === pin.cat && pin.cat !== "acc");
+      if (same >= 0) parts[same] = { it: pin }; else if (pin.cat === "outer") parts.unshift({ it: pin }); else parts.push({ it: pin });
+    }
     const H = HOW[lang], f = FAM[lang][fam(hero)];
-    const star = (lang === "en" ? "Built around: " : "主角：") + nm(hero) + (lang === "en" ? ". " : "。");
+    const star = (lang === "en" ? "Built around: " : "主角：") + nm(pin || hero) + (lang === "en" ? ". " : "。");
     return { parts, tip: star + (typeof H[pal.id] === "function" ? H[pal.id](f) : H[pal.id]) + " " + H[st.id] };
   }
   return null;
@@ -631,8 +662,11 @@ function recommend() {
   let parts, title = "", tip = "";
   // sweet mode alternates Claude's designed looks (shuffled order) with creative layered looks;
   // creative mode is always a creative look; the other modes use the weather recommender
-  const ready = style === "sweet" && !ctx.fromText ? looks.map(l => ({ l, p: designedLook(l) })).filter(x => x.p && (!isCold() || x.p.every(q => coldOk(q.it)))) : [];
-  const cre = (mode === "creative" && !ctx.fromText) || (style === "sweet" && (!ready.length || seed % 2 === 1)) ? creativeLook(ctx) : null;
+  const pin = pinId ? items.find(i => i.id === pinId) : null;
+  const ready = pin ? looks.map(l => ({ l, p: designedLook(l, true) })).filter(x => x.p && x.p.some(q => q.it === pin))
+    : style === "sweet" && !ctx.fromText ? looks.map(l => ({ l, p: designedLook(l) })).filter(x => x.p && (!isCold() || x.p.every(q => coldOk(q.it)))) : [];
+  const cre = pin ? (ready.length && seed % 2 === 0 ? null : creativeLook(ctx, pin) || creativeLook({ ...ctx, style: null }, pin))
+    : (mode === "creative" && !ctx.fromText) || (style === "sweet" && (!ready.length || seed % 2 === 1)) ? creativeLook(ctx) : null;
   if (cre) {
     parts = cre.parts; tip = cre.tip; title = `<small>${L().creativeTag}</small>`;
   } else if (ready.length) {
@@ -643,9 +677,16 @@ function recommend() {
     parts = x.p; title = `${esc(tr(x.l, "name"))}<small>${L().designed}</small>`; tip = tr(x.l, "tip");
   } else {
     parts = autoLook(ctx, tOut, tIn, tCoat);
+    if (pin && !parts.some(q => q.it === pin)) {
+      const same = parts.findIndex(q => q.it.cat === pin.cat);
+      if (same >= 0) parts[same] = { it: pin, role: parts[same].role }; else parts.push({ it: pin });
+    }
     if (style === "sweet") { title = `<small>${L().auto}</small>`; tip = L().tips.sweetAuto; }
   }
   document.getElementById("lookName").innerHTML = title;
+  const bar = document.getElementById("pinBar");
+  bar.innerHTML = pin ? `${esc(L().pinned(nm(pin)))} <button class="ghost" id="unpin">${esc(L().unpin)}</button>` : "";
+  if (pin) document.getElementById("unpin").onclick = () => { pinId = null; renderItems(); recommend(); };
 
   const R = L().roles, C = L().cats;
   const slot = (it, cls, role, label) =>
