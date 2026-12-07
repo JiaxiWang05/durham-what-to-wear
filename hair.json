@@ -1,0 +1,468 @@
+{
+ "me": "空气刘海 + 粉紫色锁骨长层次发（有一点黑色发根）",
+ "me_en": "Wispy bangs + pink-lilac layered collarbone-length hair (some dark regrowth)",
+ "styles": [
+  {
+   "key": "low-twin-tails",
+   "name": "低双马尾",
+   "name_en": "Low twin tails",
+   "styles": [
+    "sweet",
+    "cute",
+    "casual"
+   ],
+   "wind": true,
+   "phones": true,
+   "heat": false,
+   "min": 3,
+   "how": "中分，两侧在耳朵下方扎低马尾，发圈往下拉一点留出蓬松。刘海用手指抓散，露出一点额头更减龄。",
+   "how_en": "Centre part, two low tails just below the ears; tug the bands down a little for volume. Finger-separate the bangs so a bit of forehead shows."
+  },
+  {
+   "key": "high-twin-tails",
+   "name": "高双马尾",
+   "name_en": "High twin tails",
+   "styles": [
+    "sweet",
+    "cute"
+   ],
+   "wind": false,
+   "phones": true,
+   "heat": false,
+   "min": 5,
+   "how": "耳朵上方扎两束，锁骨长度扎出来是短短的两撮，正好俏皮。发尾用直板夹往外一翻。",
+   "how_en": "Two tails above the ears; at collarbone length they come out short and perky. Flip the ends outward with the straightener."
+  },
+  {
+   "key": "space-buns",
+   "name": "双丸子头",
+   "name_en": "Space buns",
+   "styles": [
+    "sweet",
+    "cute"
+   ],
+   "wind": true,
+   "phones": false,
+   "heat": false,
+   "min": 8,
+   "how": "先扎两个高马尾，拧转绕成小丸子，用 U 型夹固定。粉色头发盘成丸子像两颗草莓软糖。今天别戴头戴式耳机。",
+   "how_en": "Two high tails, twist and coil into buns, pin with U-pins. Pink hair in buns looks like two gummy sweets. Skip the over-ear headphones today."
+  },
+  {
+   "key": "half-up-princess",
+   "name": "公主头半扎",
+   "name_en": "Half-up princess",
+   "styles": [
+    "sweet",
+    "cute",
+    "formal"
+   ],
+   "wind": false,
+   "phones": true,
+   "heat": false,
+   "min": 3,
+   "how": "取耳朵以上的头发在后脑扎起，下面散开。刘海保持空气感，两侧各留一缕鬓发修饰脸型。",
+   "how_en": "Gather the hair above the ears at the back of the head, leave the rest down. Keep the bangs airy and leave one wisp by each cheek."
+  },
+  {
+   "key": "half-up-bun",
+   "name": "半扎小揪揪",
+   "name_en": "Half-up mini bun",
+   "styles": [
+    "cute",
+    "casual"
+   ],
+   "wind": false,
+   "phones": false,
+   "heat": false,
+   "min": 3,
+   "how": "头顶一半头发拧成小丸子，下半部分用直板夹外翻。韩系又不费力。小揪揪会顶到耳机头梁。",
+   "how_en": "Twist the top half into a small bun; flip the lower half outward. Easy and Korean-cool. The bun gets in the way of a headphone band."
+  },
+  {
+   "key": "boxer-braids",
+   "name": "拳击辫",
+   "name_en": "Boxer braids",
+   "styles": [
+    "sport",
+    "casual",
+    "cute"
+   ],
+   "wind": true,
+   "phones": true,
+   "heat": false,
+   "min": 15,
+   "how": "中分，从发际线开始两条贴头皮的三股反编（Dutch braid），锁骨长度编到后颈就收尾，发尾留小辫子。刘海不编，散在前面。大风天最稳。",
+   "how_en": "Centre part, two Dutch braids tight to the scalp from the hairline; at your length they finish at the nape, so leave short tails. Keep the bangs out. The most wind-proof option."
+  },
+  {
+   "key": "side-french-braid",
+   "name": "单侧法式编发",
+   "name_en": "Side French braid",
+   "styles": [
+    "sweet",
+    "formal",
+    "cute"
+   ],
+   "wind": true,
+   "phones": true,
+   "heat": false,
+   "min": 8,
+   "how": "深侧分，在头发多的一侧沿耳朵上方编一条法式辫，编到耳后用发夹别住，另一侧自然垂下。",
+   "how_en": "Deep side part; French-braid along the heavier side above the ear and pin it behind the ear. The other side falls loose."
+  },
+  {
+   "key": "low-pony-ribbon",
+   "name": "低马尾 + 蝴蝶结",
+   "name_en": "Low ponytail with a bow",
+   "styles": [
+    "sweet",
+    "formal"
+   ],
+   "wind": true,
+   "phones": true,
+   "heat": false,
+   "min": 3,
+   "how": "后颈扎一个松松的低马尾，用丝带或蝴蝶结发圈盖住皮筋。前面拉出两缕碎发。配蕾丝上衣特别搭。",
+   "how_en": "A loose low ponytail at the nape, cover the band with a ribbon or bow scrunchie. Pull out two face-framing pieces. Lovely with the lace tops."
+  },
+  {
+   "key": "high-pony",
+   "name": "高马尾",
+   "name_en": "High ponytail",
+   "styles": [
+    "sport",
+    "casual"
+   ],
+   "wind": true,
+   "phones": true,
+   "heat": false,
+   "min": 2,
+   "how": "后脑勺高位扎马尾，短发尾会翘起来像小扫把，很元气。碎发用一点发蜡压住。",
+   "how_en": "High ponytail at the crown; the short ends stick up like a little brush, very fresh. Smooth flyaways with a bit of wax."
+  },
+  {
+   "key": "sleek-inward",
+   "name": "内扣直发",
+   "name_en": "Sleek inward bob",
+   "styles": [
+    "formal",
+    "casual",
+    "sweet"
+   ],
+   "wind": false,
+   "phones": true,
+   "heat": true,
+   "min": 10,
+   "how": "直板夹从发根拉直，到发尾时手腕往里转半圈做出内扣。刘海用直板夹轻轻往下弯，乖巧又干净。",
+   "how_en": "Straighten from the roots and turn the wrist inward at the ends for a neat curve under. Curve the bangs gently down. Clean and polished."
+  },
+  {
+   "key": "flipped-ends",
+   "name": "外翻锁骨发",
+   "name_en": "Flipped-out ends",
+   "styles": [
+    "cute",
+    "casual"
+   ],
+   "wind": false,
+   "phones": true,
+   "heat": true,
+   "min": 8,
+   "how": "直板夹夹到发尾往外翻，层次感出来了，Y2K 感。粉色头发外翻会更显发色。",
+   "how_en": "Run the straightener to the ends and flip them outward to show the layers, very Y2K. Flipped ends show off the pink."
+  },
+  {
+   "key": "water-waves",
+   "name": "水波纹",
+   "name_en": "Water waves",
+   "styles": [
+    "formal",
+    "cute"
+   ],
+   "wind": false,
+   "phones": true,
+   "heat": true,
+   "min": 15,
+   "how": "用 25mm 卷发棒，一层层交替内卷外卷，卷完用手指梳开成水波纹。刘海单独往下卷一下。",
+   "how_en": "25 mm curling iron, alternate the direction section by section, then finger-comb into ripples. Give the bangs a single downward curl."
+  },
+  {
+   "key": "loose-waves",
+   "name": "慵懒大波浪",
+   "name_en": "Loose waves",
+   "styles": [
+    "cute",
+    "formal",
+    "casual"
+   ],
+   "wind": false,
+   "phones": true,
+   "heat": true,
+   "min": 12,
+   "how": "32mm 卷发棒，发根留 5cm 不卷，从中段往下卷，最后喷一点定型喷雾抓乱。约会、Go out 都好用。",
+   "how_en": "32 mm iron, leave the top 5 cm straight, curl from mid-length down, then mist and scrunch. Good for a date or a night out."
+  },
+  {
+   "key": "braided-crown",
+   "name": "编发发箍",
+   "name_en": "Braided headband",
+   "styles": [
+    "sweet",
+    "formal"
+   ],
+   "wind": true,
+   "phones": false,
+   "heat": false,
+   "min": 10,
+   "how": "刘海后方取一束头发，从一侧耳朵编到另一侧，像发箍一样，两端用 U 型夹藏好。刘海照常留在前面。编发会被耳机压扁，今天适合不戴耳机。",
+   "how_en": "Take a section just behind the bangs and braid it ear to ear like a headband; tuck the ends with U-pins. Bangs stay in front. Headphones would flatten it."
+  },
+  {
+   "key": "face-braids",
+   "name": "两侧小细辫",
+   "name_en": "Two tiny face braids",
+   "styles": [
+    "cute",
+    "sweet",
+    "casual"
+   ],
+   "wind": false,
+   "phones": true,
+   "heat": false,
+   "min": 5,
+   "how": "两侧鬓角各编一条细细的三股辫，其余头发散开。可以用珍珠发夹固定辫尾。",
+   "how_en": "Braid one skinny plait at each temple, leave the rest down. Fix the ends with pearl clips if you have them."
+  },
+  {
+   "key": "fishtail-pigtails",
+   "name": "鱼骨辫双马尾",
+   "name_en": "Fishtail pigtails",
+   "styles": [
+    "sweet",
+    "cute"
+   ],
+   "wind": true,
+   "phones": true,
+   "heat": false,
+   "min": 12,
+   "how": "中分，两侧各编一条低位鱼骨辫，编完把辫子边缘轻轻扯松。锁骨发编出来短短的，很学院。",
+   "how_en": "Centre part, a low fishtail on each side, then pancake the edges. At your length they come out short and schoolgirl-cute."
+  },
+  {
+   "key": "bow-half-up",
+   "name": "蝴蝶结半扎",
+   "name_en": "Bow half-up",
+   "styles": [
+    "sweet",
+    "formal"
+   ],
+   "wind": false,
+   "phones": true,
+   "heat": false,
+   "min": 4,
+   "how": "像公主头一样半扎，在扎发处夹一个蝴蝶结（丝绒、缎面或格子都行）。配格子单品会很统一。",
+   "how_en": "Half-up like the princess style, with a bow at the tie (velvet, satin or plaid). Matches the plaid pieces nicely."
+  },
+  {
+   "key": "clip-stack",
+   "name": "发夹叠夹",
+   "name_en": "Clip stacking",
+   "styles": [
+    "cute",
+    "sweet",
+    "casual"
+   ],
+   "wind": false,
+   "phones": true,
+   "heat": false,
+   "min": 3,
+   "how": "侧分，把一侧头发拧一下往耳后别，用 3-4 个发夹一排叠着夹。珍珠发夹和你的土星珍珠项链呼应。",
+   "how_en": "Side part, twist one side back behind the ear and line up 3–4 clips. Pearl clips echo your Saturn pearl necklace."
+  },
+  {
+   "key": "low-chignon",
+   "name": "低盘发",
+   "name_en": "Low chignon",
+   "styles": [
+    "formal"
+   ],
+   "wind": true,
+   "phones": true,
+   "heat": false,
+   "min": 10,
+   "how": "后颈扎低马尾，拧转绕成小发髻，用 U 型夹别住，前面留刘海和两缕鬓发。面试、晚餐、去教堂都合适。",
+   "how_en": "Low ponytail at the nape, twist and coil into a bun, pin with U-pins; keep the bangs and two wisps out. Works for an interview, dinner or a service."
+  },
+  {
+   "key": "claw-twist",
+   "name": "抓夹法式盘发",
+   "name_en": "Claw-clip French twist",
+   "styles": [
+    "casual",
+    "formal",
+    "cute"
+   ],
+   "wind": true,
+   "phones": true,
+   "heat": false,
+   "min": 2,
+   "how": "头发全部往上拧成一条，向上折起，用抓夹夹住。锁骨长度刚好能夹，发尾从夹子上方散开。两分钟出门。",
+   "how_en": "Twist all the hair upward, fold, and secure with a claw clip. Collarbone length is just enough; the ends fan out above the clip. Out the door in two minutes."
+  },
+  {
+   "key": "bubble-pigtails",
+   "name": "泡泡辫",
+   "name_en": "Bubble pigtails",
+   "styles": [
+    "sweet",
+    "cute",
+    "sport"
+   ],
+   "wind": true,
+   "phones": true,
+   "heat": false,
+   "min": 6,
+   "how": "两个低马尾，每隔 3cm 加一个小皮筋，再把每一节轻轻扯蓬。短发也能做出 2-3 个泡泡。",
+   "how_en": "Two low tails, add a small band every 3 cm and puff each section out. Even at your length you get 2–3 bubbles each."
+  },
+  {
+   "key": "side-swept-bangs",
+   "name": "刘海换侧分",
+   "name_en": "Side-swept bangs",
+   "styles": [
+    "formal",
+    "casual"
+   ],
+   "wind": false,
+   "phones": true,
+   "heat": true,
+   "min": 4,
+   "how": "用直板夹把刘海往一边带，变成斜刘海，其余头发内扣。换个刘海就像换了个人，适合想成熟一点的日子。",
+   "how_en": "Sweep the bangs to one side with the straightener and curve the rest under. A different fringe changes the whole face; for a more grown-up day."
+  },
+  {
+   "key": "bang-braid",
+   "name": "刘海编进辫子",
+   "name_en": "Braided-back bangs",
+   "styles": [
+    "sport",
+    "casual"
+   ],
+   "wind": true,
+   "phones": true,
+   "heat": false,
+   "min": 6,
+   "how": "把刘海从一侧开始编成贴头皮的小辫子，别到耳后，露出额头。去健身、刮大风、刘海油了都能用。",
+   "how_en": "French-braid the bangs back along one side and pin behind the ear to show the forehead. For the gym, a windy day, or a second-day fringe."
+  },
+  {
+   "key": "zigzag-part",
+   "name": "Z 字分缝",
+   "name_en": "Zigzag part",
+   "styles": [
+    "cute",
+    "casual"
+   ],
+   "wind": false,
+   "phones": true,
+   "heat": false,
+   "min": 2,
+   "how": "用尖尾梳划出 Z 字分缝，发根更蓬，也能把长出来的黑色发根藏得更自然。配任何散发造型。",
+   "how_en": "Draw a zigzag part with a tail comb: more volume at the roots, and the dark regrowth blends in better. Works with any loose style."
+  },
+  {
+   "key": "two-plaits",
+   "name": "低双麻花辫",
+   "name_en": "Two low plaits",
+   "styles": [
+    "sweet",
+    "casual"
+   ],
+   "wind": true,
+   "phones": true,
+   "heat": false,
+   "min": 6,
+   "how": "中分，耳后两条普通三股辫，辫尾用细皮筋。最简单的日系减龄，下雨天也不怕。",
+   "how_en": "Centre part, two simple plaits behind the ears with small bands. The easiest sweet look, and fine in the rain."
+  },
+  {
+   "key": "half-up-twists",
+   "name": "两侧拧发半扎",
+   "name_en": "Twisted half-up",
+   "styles": [
+    "sweet",
+    "cute",
+    "formal"
+   ],
+   "wind": false,
+   "phones": true,
+   "heat": false,
+   "min": 4,
+   "how": "两侧各取一束头发往后拧，在后脑汇合用小抓夹或发夹固定。比公主头更有细节。",
+   "how_en": "Twist a section back from each side and join them at the back with a small claw or clip. A more detailed princess style."
+  },
+  {
+   "key": "tucked-sleek",
+   "name": "湿发感贴耳",
+   "name_en": "Sleek tuck-behind-ears",
+   "styles": [
+    "formal",
+    "cute"
+   ],
+   "wind": true,
+   "phones": true,
+   "heat": false,
+   "min": 3,
+   "how": "抹一点护发油，把两侧头发别到耳后，刘海往下顺。耳朵露出来正好戴耳环。",
+   "how_en": "A little hair oil, tuck both sides behind the ears, smooth the bangs down. Shows off earrings."
+  },
+  {
+   "key": "messy-low-bun",
+   "name": "慵懒低丸子",
+   "name_en": "Messy low bun",
+   "styles": [
+    "casual",
+    "sport"
+   ],
+   "wind": true,
+   "phones": true,
+   "heat": false,
+   "min": 2,
+   "how": "随手在后颈绕个松散低丸子，拉出鬓角碎发。图书馆、实验室、在家都适合。",
+   "how_en": "A loose bun at the nape, pull out a few face-framing strands. Library, lab or staying in."
+  },
+  {
+   "key": "scarf-pony",
+   "name": "丝巾绑马尾",
+   "name_en": "Scarf-tied ponytail",
+   "styles": [
+    "sweet",
+    "formal",
+    "cute"
+   ],
+   "wind": true,
+   "phones": true,
+   "heat": false,
+   "min": 3,
+   "how": "低马尾或半扎，用一条小丝巾或长丝带绕两圈打结，尾巴垂下来。Westwood 风的复古感。",
+   "how_en": "Low or half-up ponytail, wrap a small scarf or long ribbon twice and knot it, ends hanging down. A vintage, Westwood-ish touch."
+  },
+  {
+   "key": "heatless-curls",
+   "name": "无热卷（今晚做，明天用）",
+   "name_en": "Heatless curls (set tonight)",
+   "styles": [
+    "sweet",
+    "cute",
+    "casual"
+   ],
+   "wind": false,
+   "phones": true,
+   "heat": false,
+   "min": 5,
+   "how": "今晚洗完头吹到八成干，分两股拧成麻花辫或绕在发带上睡觉，明早拆开就是自然卷。粉色头发少用热工具更不容易褪色。",
+   "how_en": "Tonight, blow-dry to 80% and twist into two braids or wrap round a heatless band to sleep; unwrap tomorrow for soft curls. Less heat keeps the pink from fading."
+  }
+ ]
+}

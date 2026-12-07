@@ -58,6 +58,10 @@
   .badge { font-size:11px; color:var(--accent); }
   #wearMsg { margin-left:8px; }
   label.up input { display:none; }
+  .hairname { font-size:18px; font-weight:600; margin:6px 0 4px; }
+  .pills { display:flex; flex-wrap:wrap; gap:4px; margin-bottom:6px; }
+  .pills span { font-size:11px; color:var(--accent); border:1px solid var(--accent); border-radius:999px; padding:0 8px; }
+  .pills span.warn { color:var(--muted); border-color:var(--line); }
   a.runway { color:var(--accent); border:1px solid var(--accent); border-radius:999px; padding:7px 14px; text-decoration:none; }
 </style>
 </head>
@@ -99,6 +103,14 @@
 
   <section class="card">
     <div class="row" style="justify-content:space-between">
+      <h2 data-t="hair"></h2>
+      <button class="ghost" id="hairNext" data-t="hairNext"></button>
+    </div>
+    <div id="hair"></div>
+  </section>
+
+  <section class="card">
+    <div class="row" style="justify-content:space-between">
       <h2><span data-t="wardrobe"></span> <span class="muted" id="count"></span></h2>
       <label class="up"><input type="file" id="file" accept="image/*" multiple><button type="button" onclick="this.previousElementSibling.click()" data-t="add"></button></label>
     </div>
@@ -115,6 +127,9 @@ const T = {
     occPh: "穿去哪？比如：周六约会，室内大概 20 度", occGo: "推荐",
     examples: ["约会 室内20度", "上课", "图书馆", "去健身房", "面试", "圣诞市场 户外", "在家"],
     wear: "今天就穿这套", nope: "不喜欢这套", noped: "记住了，这几件不会再这样配。", worn: "已记下", reset: c => ` ${c}全部穿过一轮，重新开始。`, sep: "、",
+    hair: "今日发型", hairNext: "换一个", hairMe: "按你的头发：",
+    hairTags: { min: m => `${m} 分钟`, heat: "要卷发棒/直板夹", noHeat: "不用热工具", phones: "戴耳机 OK", noPhones: "会压到耳机", wind: "防风防雨" },
+    hairWx: "今天风大或可能下雨，选了扎得住的发型。",
     wardrobe: "我的衣服库", add: "+ 添加新衣服",
     note: "仓库里的衣服来自 clothes.json。这里上传的照片只存在这个浏览器里；把照片发给 Claude 就能正式加进衣服库和甜妹搭配。",
     count: (n, off) => `(${n} 件${off ? `，${off} 件待洗` : ""})`,
@@ -147,6 +162,9 @@ const T = {
     occPh: "Where are you going? e.g. Saturday date, about 20°C inside", occGo: "Suggest",
     examples: ["date, 20°C inside", "lecture", "library", "gym", "interview", "Christmas market, outdoors", "staying in"],
     wear: "Wearing this today", nope: "Not this one", noped: "Got it, these won't be paired again.", worn: "Saved", reset: c => ` Every ${c} has been worn once, starting a new round.`, sep: ", ",
+    hair: "Today's hair", hairNext: "Another", hairMe: "For your hair: ",
+    hairTags: { min: m => `${m} min`, heat: "needs curler/straightener", noHeat: "no heat", phones: "headphones OK", noPhones: "clashes with headphones", wind: "wind & rain proof" },
+    hairWx: "Windy or rainy today, so this one stays put.",
     wardrobe: "My wardrobe", add: "+ Add new clothes",
     note: "Repo clothes come from clothes.json. Photos you add here stay in this browser; send them to Claude to add them to the wardrobe and the sweet looks properly.",
     count: (n, off) => `(${n} items${off ? `, ${off} in the wash` : ""})`,
@@ -184,7 +202,7 @@ const tr = (o, k) => lang === "en" ? o[k + "_en"] || o[k] : o[k] || o[k + "_en"]
 const nm = it => tr(it, "name") || L().cats[it.cat];
 const hasStyle = (it, s) => (it.styles || []).includes(s);
 
-let items = [], weather = null, seed = 0, looks = [];
+let items = [], weather = null, seed = 0, looks = [], hair = { styles: [] }, hairSeed = 0, hairCtx = {};
 
 // ---------- storage (IndexedDB, falls back to memory) ----------
 let db = null;
@@ -627,7 +645,27 @@ function recommend() {
   if (wet) tips.push(P.rain(weather.rain));
   if (weather.feelMax - weather.feelMin > 6 && !ctx.home) tips.push(P.swing);
   document.getElementById("tips").textContent = tips.join(" ");
+  hairCtx = ctx; renderHair();
 }
+
+// ---------- daily hairstyle (hair.json): one a day, matched to the outfit mode and the weather ----------
+function renderHair() {
+  const box = document.getElementById("hair");
+  let pool = hair.styles;
+  if (!pool.length || !weather) { box.innerHTML = ""; return; }
+  const st = hairCtx.style === "sweet" ? ["sweet"] : hairCtx.style ? [hairCtx.style] : hairCtx.goout ? ["cute", "formal"] : null;
+  if (st) { const f = pool.filter(h => h.styles.some(s => st.includes(s))); if (f.length) pool = f; }
+  const rough = !hairCtx.home && (weather.wind >= 25 || weather.rain >= 50);
+  if (rough) { const f = pool.filter(h => h.wind); if (f.length) pool = f; }
+  const day = Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / 864e5);
+  const h = pool[(day * 7 + hairSeed) % pool.length];
+  const G = L().hairTags;
+  const pills = [`<span>${G.min(h.min)}</span>`, `<span>${h.heat ? G.heat : G.noHeat}</span>`,
+    `<span class="${h.phones ? "" : "warn"}">${h.phones ? G.phones : G.noPhones}</span>`, h.wind ? `<span>${G.wind}</span>` : ""].join("");
+  box.innerHTML = `<div class="hairname">${esc(tr(h, "name"))}</div><div class="pills">${pills}</div>` +
+    `<div>${esc(tr(h, "how"))}</div><div class="muted" style="margin-top:6px">${esc(L().hairMe + tr(hair, "me"))}${rough ? " " + esc(L().hairWx) : ""}</div>`;
+}
+document.getElementById("hairNext").onclick = () => { hairSeed++; renderHair(); };
 
 // ---------- controls ----------
 let recent = [], recentIds = new Set();
@@ -708,6 +746,7 @@ paintModes(); applyLang();
   await openDB();
   const lk = await getJSON("looks.json", {});
   looks = lk.looks || [];
+  hair = await getJSON("hair.json", { styles: [] });
   items = [...await loadRepo(), ...await loadAll()];
   seed = new Date().getDate();
   renderItems(); getWeather();
