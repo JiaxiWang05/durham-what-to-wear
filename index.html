@@ -139,7 +139,7 @@ const T = {
     wear: "今天就穿这套", nope: "不喜欢这套", noped: "记住了，这几件不会再这样配。", worn: "已记下", reset: c => ` ${c}全部穿过一轮，重新开始。`, sep: "、",
     hair: "今日发型", hairNext: "换一个", hairMe: "按你的头发：",
     hairTags: { min: m => `${m} 分钟`, heat: "要卷发棒/直板夹", noHeat: "不用热工具", phones: "戴耳机 OK", noPhones: "会压到耳机", wind: "防风防雨" },
-    hairWx: "今天风大或可能下雨，选了扎得住的发型。", hairRef: "暖暖参考图", hairGal: n => `暖暖系列粉色锁骨发图鉴（${n} 款）`,
+    hairWx: "今天风大或可能下雨，选了扎得住的发型。", hairRef: "暖暖参考图", hairAlt: "今天还可以试：", hairGal: n => `暖暖系列粉色锁骨发图鉴（${n} 款）`,
     wardrobe: "我的衣服库", add: "+ 添加新衣服",
     note: "仓库里的衣服来自 clothes.json。这里上传的照片只存在这个浏览器里；把照片发给 Claude 就能正式加进衣服库和甜妹搭配。",
     count: (n, off) => `(${n} 件${off ? `，${off} 件待洗` : ""})`,
@@ -174,7 +174,7 @@ const T = {
     wear: "Wearing this today", nope: "Not this one", noped: "Got it, these won't be paired again.", worn: "Saved", reset: c => ` Every ${c} has been worn once, starting a new round.`, sep: ", ",
     hair: "Today's hair", hairNext: "Another", hairMe: "For your hair: ",
     hairTags: { min: m => `${m} min`, heat: "needs curler/straightener", noHeat: "no heat", phones: "headphones OK", noPhones: "clashes with headphones", wind: "wind & rain proof" },
-    hairWx: "Windy or rainy today, so this one stays put.", hairRef: "Nikki reference", hairGal: n => `Pink collarbone-length hair from the Nikki games (${n})`,
+    hairWx: "Windy or rainy today, so this one stays put.", hairRef: "Nikki reference", hairAlt: "Also try today:", hairGal: n => `Pink collarbone-length hair from the Nikki games (${n})`,
     wardrobe: "My wardrobe", add: "+ Add new clothes",
     note: "Repo clothes come from clothes.json. Photos you add here stay in this browser; send them to Claude to add them to the wardrobe and the sweet looks properly.",
     count: (n, off) => `(${n} items${off ? `, ${off} in the wash` : ""})`,
@@ -702,7 +702,8 @@ function renderHair() {
   const rough = !hairCtx.home && (weather.wind >= 25 || weather.rain >= 50);
   if (rough) { const f = pool.filter(h => h.wind); if (f.length) pool = f; }
   const day = Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / 864e5);
-  const h = pool[(day * 7 + hairSeed) % pool.length];
+  const at = k => pool[(day * 7 + hairSeed + k * 11) % pool.length];
+  const h = at(0), alts = [at(1), at(2)].filter((a, i, arr) => a !== h && arr.indexOf(a) === i);
   const galOpen = box.querySelector("details.gal")?.open ? " open" : "";
   const G = L().hairTags;
   const pills = [`<span>${G.min(h.min)}</span>`, `<span>${h.heat ? G.heat : G.noHeat}</span>`,
@@ -712,6 +713,17 @@ function renderHair() {
     `<div>${esc(tr(h, "how"))}</div><div class="muted" style="margin-top:6px">${esc(L().hairMe + tr(hair, "me"))}${rough ? " " + esc(L().hairWx) : ""}</div>` +
     (hair.nikki ? `<details class="gal"${galOpen}><summary>${esc(L().hairGal(Object.keys(hair.nikki).length))}</summary>${nikkiStrip(Object.values(hair.nikki), true)}` +
       `<div class="muted">${esc(tr(hair, "nikki_note"))}</div></details>` : "");
+  // two more ideas for today; tapping one makes it the main pick
+  if (alts.length) {
+    const alt = document.createElement("div");
+    alt.innerHTML = `<div class="muted" style="margin-top:10px">${esc(L().hairAlt)}</div><div class="nikki">` + alts.map((a, i) => {
+      const r = (a.nikki || []).map(n => hair.nikki?.[n]).find(Boolean);
+      return `<a href="#" data-k="${i + 1}"><div class="pic">${r ? `<img src="${esc(r.img)}" class="${r.photo ? "photo" : ""}" loading="lazy" alt="">` : ""}</div>${esc(tr(a, "name"))}</a>`;
+    }).join("") + `</div>`;
+    alt.querySelectorAll("a[data-k]").forEach(el => el.onclick = e => { e.preventDefault(); hairSeed += +el.dataset.k * 11; renderHair(); });
+    box.querySelector(".muted").after(alt);
+  }
+  box.querySelectorAll("img").forEach(im => im.onerror = () => { im.parentElement.style.display = "none"; });
 }
 // reference pictures from the Nikki games, linked from the wiki (not copied into this repo)
 function nikkiStrip(refs, small) {

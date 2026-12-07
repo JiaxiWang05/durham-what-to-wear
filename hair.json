@@ -270,7 +270,10 @@
    "min": 10,
    "how": "刘海后方取一束头发，从一侧耳朵编到另一侧，像发箍一样，两端用 U 型夹藏好。刘海照常留在前面。编发会被耳机压扁，今天适合不戴耳机。",
    "how_en": "Take a section just behind the bangs and braid it ear to ear like a headband; tuck the ends with U-pins. Bangs stay in front. Headphones would flatten it.",
-   "nikki": []
+   "nikki": [
+    "凌乱萌·红",
+    "暖暖秀场"
+   ]
   },
   {
    "key": "face-braids",
@@ -433,7 +436,9 @@
    "min": 6,
    "how": "把刘海从一侧开始编成贴头皮的小辫子，别到耳后，露出额头。去健身、刮大风、刘海油了都能用。",
    "how_en": "French-braid the bangs back along one side and pin behind the ear to show the forehead. For the gym, a windy day, or a second-day fringe.",
-   "nikki": []
+   "nikki": [
+    "甜甜"
+   ]
   },
   {
    "key": "zigzag-part",
@@ -488,7 +493,10 @@
    "min": 4,
    "how": "两侧各取一束头发往后拧，在后脑汇合用小抓夹或发夹固定。比公主头更有细节。",
    "how_en": "Twist a section back from each side and join them at the back with a small claw or clip. A more detailed princess style.",
-   "nikki": []
+   "nikki": [
+    "凌乱萌·红",
+    "冒险少女"
+   ]
   },
   {
    "key": "tucked-sleek",
@@ -541,7 +549,10 @@
    "min": 3,
    "how": "低马尾或半扎，用一条小丝巾或长丝带绕两圈打结，尾巴垂下来。Westwood 风的复古感。",
    "how_en": "Low or half-up ponytail, wrap a small scarf or long ribbon twice and knot it, ends hanging down. A vintage, Westwood-ish touch.",
-   "nikki": []
+   "nikki": [
+    "棉花糖栗子",
+    "冒险少女"
+   ]
   },
   {
    "key": "heatless-curls",
