@@ -253,7 +253,30 @@
    "nikki": [
     "霞云倾流",
     "香芋拿铁",
-    "暖暖秀场"
+    "暖暖秀场",
+    "慵懒中分·粉"
+   ]
+  },
+  {
+   "key": "egg-roll-curls",
+   "name": "蛋卷卷",
+   "name_en": "Egg-roll curls",
+   "styles": [
+    "sweet",
+    "cute",
+    "casual"
+   ],
+   "wind": false,
+   "phones": true,
+   "heat": true,
+   "min": 20,
+   "how": "22–25mm 卷发棒，头发分 8–10 小股，每股竖着夹、离脸方向卷，发根留 3cm 不卷，发尾也卷进去。卷完先别碰，等凉了再用手指拨开，抹一点弹力素。刘海用直板夹往里弯一下。不想用热工具就睡前编 6–8 条小麻花辫，第二天拆开也是蛋卷。",
+   "how_en": "22–25 mm iron, 8–10 small sections, each wrapped vertically away from the face, leaving the top 3 cm straight and curling the ends in. Let them cool before touching, then finger them apart with a little curl cream. Curve the bangs under with the straightener. No heat: sleep in 6–8 small plaits and unpick them in the morning.",
+   "nikki": [
+    "优雅卷发",
+    "紫棠细卷",
+    "娜塔莎·华丽",
+    "公主卷发"
    ]
   },
   {
@@ -570,6 +593,7 @@
    "how": "今晚洗完头吹到八成干，分两股拧成麻花辫或绕在发带上睡觉，明早拆开就是自然卷。粉色头发少用热工具更不容易褪色。",
    "how_en": "Tonight, blow-dry to 80% and twist into two braids or wrap round a heatless band to sleep; unwrap tomorrow for soft curls. Less heat keeps the pink from fading.",
    "nikki": [
+    "优雅卷发",
     "奶糖少女",
     "熏然梦寐",
     "奶油慕斯·秘"
@@ -841,6 +865,46 @@
    "thumb": "https://patchwiki.biligame.com/images/wxnn/4/4d/j856bqoxk9n0tdf1qewqou2y364rk1y.jpg",
    "page": "https://wiki.biligame.com/wxnn/%E9%83%A8%E4%BB%B6%E7%B2%89%E7%BA%A2%E6%98%9F%E6%84%BF",
    "photo": true
+  },
+  "优雅卷发": {
+   "name": "优雅卷发",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/6/62/5rr42dmumiu3njkok5j2t4z97nn6431.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/6/62/5rr42dmumiu3njkok5j2t4z97nn6431.png/230px-%E5%A4%A7%C2%B7%E4%BC%98%E9%9B%85%E5%8D%B7%E5%8F%91.png",
+   "page": "https://wiki.biligame.com/qjnn/%E4%BC%98%E9%9B%85%E5%8D%B7%E5%8F%91"
+  },
+  "公主卷发": {
+   "name": "公主卷发",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/8/85/hri2vkzatl2hfr9w1syqw1e3c33q2ci.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/8/85/hri2vkzatl2hfr9w1syqw1e3c33q2ci.png/230px-%E5%A4%A7%C2%B7%E5%85%AC%E4%B8%BB%E5%8D%B7%E5%8F%91.png",
+   "page": "https://wiki.biligame.com/qjnn/%E5%85%AC%E4%B8%BB%E5%8D%B7%E5%8F%91"
+  },
+  "娜塔莎·华丽": {
+   "name": "娜塔莎·华丽",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/4/42/iob6uii74w0hpsr5ix92gc5ed2g1adz.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/4/42/iob6uii74w0hpsr5ix92gc5ed2g1adz.png/230px-%E5%A4%A7%C2%B7%E5%A8%9C%E5%A1%94%E8%8E%8E%C2%B7%E5%8D%8E%E4%B8%BD.png",
+   "page": "https://wiki.biligame.com/qjnn/%E5%A8%9C%E5%A1%94%E8%8E%8E%C2%B7%E5%8D%8E%E4%B8%BD"
+  },
+  "慵懒中分·粉": {
+   "name": "慵懒中分·粉",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/c/c7/m2442bqea6a8xyaa4vr7kwcven3g18g.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/c/c7/m2442bqea6a8xyaa4vr7kwcven3g18g.png/230px-%E5%A4%A7%C2%B7%E6%85%B5%E6%87%92%E4%B8%AD%E5%88%86%C2%B7%E7%B2%89.png",
+   "page": "https://wiki.biligame.com/qjnn/%E6%85%B5%E6%87%92%E4%B8%AD%E5%88%86%C2%B7%E7%B2%89"
+  },
+  "紫棠细卷": {
+   "name": "紫棠细卷",
+   "game": "奇迹暖暖",
+   "game_en": "Love Nikki",
+   "img": "https://patchwiki.biligame.com/images/qjnn/c/cf/48nxmuwsowbb73g76tl3pyky49rdtcb.png",
+   "thumb": "https://patchwiki.biligame.com/images/qjnn/thumb/c/cf/48nxmuwsowbb73g76tl3pyky49rdtcb.png/230px-%E5%A4%A7%C2%B7%E7%B4%AB%E6%A3%A0%E7%BB%86%E5%8D%B7.png",
+   "page": "https://wiki.biligame.com/qjnn/%E7%B4%AB%E6%A3%A0%E7%BB%86%E5%8D%B7"
   }
  },
  "nikki_note": "发型参考图来自暖暖系列游戏（叠纸游戏），图片链接到哔哩哔哩 BWIKI，版权归原作者。",
