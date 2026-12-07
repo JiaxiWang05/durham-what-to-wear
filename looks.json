@@ -304,6 +304,167 @@
    ],
    "tip": "蕾丝吊带外面套 Scuba 拉链卫衣，拉链拉到胸下，露出蕾丝边和粉丝带；甜感上衣配松垮卫裤，舒服又不随便。（2026-12-07 实穿）",
    "tip_en": "Scuba zip hoodie over the lace cami, zipped to just below the chest so the lace edge and pink ribbon show; a sweet top with slouchy joggers keeps it comfy but not sloppy. (Worn 2026-12-07)"
+  },
+  {
+   "name": "灰格子辣妹学院",
+   "name_en": "Tartan schoolgirl edge",
+   "items": [
+    "grey-tartan-crop.jpg",
+    {
+     "file": "grey-rib-tee.jpg",
+     "role": "under"
+    },
+    "navy-tennis-skirt.jpg",
+    "star-fishnet-tights.jpg",
+    "silver-mary-janes.jpg"
+   ],
+   "tip": "露肩格子短上衣套在灰色坑条长袖外面，长袖的袖子和领口从里面露出来；配藏青网球裙和星星网袜，甜里带一点酷。",
+   "tip_en": "Off-shoulder tartan over the grey ribbed long-sleeve so its sleeves and neckline show; navy tennis skirt and star fishnets for sweet with an edge."
+  },
+  {
+   "name": "雾灰格子",
+   "name_en": "Misty tartan",
+   "items": [
+    "grey-knit-zip-cardigan.jpg",
+    "grey-tartan-crop.jpg",
+    {
+     "file": "white-polo-shirt.jpg",
+     "role": "under"
+    },
+    "grey-wide-jeans.jpg"
+   ],
+   "tip": "白衬衫打底、领子翻出来，外面叠格子露肩上衣，再套灰色针织开衫拉一半。全身灰调，只有白领子提亮。戴珍珠项链。",
+   "tip_en": "White shirt underneath with the collar out, tartan off-shoulder over it, grey knit cardigan half-zipped on top. All grey, lifted by the white collar. Add the pearl necklace."
+  },
+  {
+   "name": "黑粉小雏菊",
+   "name_en": "Black-and-pink daisies",
+   "items": [
+    "black-lace-top.jpg",
+    {
+     "file": "white-polo-shirt.jpg",
+     "role": "under"
+    },
+    "pink-pace-rival-skirt.jpg",
+    "silver-mary-janes.jpg"
+   ],
+   "tip": "黑色蕾丝小飞袖上衣叠在白衬衫外面，白袖子从飞袖里伸出来；下面粉色百褶裙。黑 + 粉 + 白，像一块草莓奥利奥。",
+   "tip_en": "Black lace cap-sleeve top over the white shirt, white sleeves coming out from under the flutter sleeves, pink pleated skirt below. Black, pink and white like a strawberry Oreo."
+  },
+  {
+   "name": "雏菊针织日",
+   "name_en": "Daisy knit day",
+   "items": [
+    "grey-knit-zip-cardigan.jpg",
+    "black-lace-top.jpg",
+    {
+     "file": "grey-rib-tee.jpg",
+     "role": "under"
+    },
+    "grey-wide-jeans.jpg"
+   ],
+   "tip": "灰色长袖打底，外面黑色蕾丝上衣，再套灰色开衫敞开穿。黄色蕾丝边是全身唯一的亮色，上课图书馆都合适。",
+   "tip_en": "Grey long-sleeve base, black lace top over it, grey cardigan left open. The yellow lace trim is the only colour, fine for lectures or the library."
+  },
+  {
+   "name": "森林奶咖",
+   "name_en": "Forest mocha",
+   "items": [
+    "mocha-plaid-top.jpg",
+    {
+     "file": "olive-rib-long-sleeve.jpg",
+     "role": "under"
+    },
+    "brown-wide-sweatpants.jpg"
+   ],
+   "tip": "摩卡格子泡泡袖上衣叠在橄榄绿修身长袖外面，泡泡袖鼓起来、绿色袖子伸出来；配深棕阔腿卫裤，棕绿秋冬色。",
+   "tip_en": "Mocha plaid puff-sleeve over the olive fitted long-sleeve, puffs up and green sleeves out; chocolate wide-leg sweatpants for a brown-and-olive winter palette."
+  },
+  {
+   "name": "燕麦拿铁",
+   "name_en": "Oat latte",
+   "items": [
+    "grey-knit-zip-cardigan.jpg",
+    "mocha-plaid-top.jpg",
+    {
+     "file": "white-polo-shirt.jpg",
+     "role": "under"
+    },
+    "oatmeal-wide-sweatpants.jpg"
+   ],
+   "tip": "白衬衫打底，摩卡格子上衣在中间，灰开衫最外面；下面燕麦色阔腿裤。奶咖色从深到浅，舒服又有层次。",
+   "tip_en": "White shirt base, mocha plaid in the middle, grey cardigan outermost, oatmeal wide-leg trousers. Coffee tones from dark to light, comfy but layered."
+  },
+  {
+   "name": "海军草莓",
+   "name_en": "Navy strawberry",
+   "items": [
+    "cream-v-knit",
+    {
+     "file": "pink-striped-shirt.jpg",
+     "role": "under"
+    },
+    "navy-tennis-skirt.jpg",
+    "silver-mary-janes.jpg"
+   ],
+   "tip": "粉白条纹衬衫穿在奶白 V 领短针织里面，领子和泡泡袖口翻出来；配藏青网球裙。粉 + 藏青很学院。",
+   "tip_en": "Pink striped shirt under the cream cropped V-knit with the collar and puff cuffs out; navy tennis skirt. Pink with navy reads very preppy."
+  },
+  {
+   "name": "粉条纹丝带",
+   "name_en": "Pink stripes and ribbon",
+   "items": [
+    "black-ribbon-lace-cami",
+    {
+     "file": "pink-striped-shirt.jpg",
+     "role": "under"
+    },
+    "grey-wide-jeans.jpg"
+   ],
+   "tip": "奶油蕾丝吊带叠在粉白条纹衬衫外面，黑丝带系成蝴蝶结；配灰色阔腿牛仔裤，甜和随性各一半。",
+   "tip_en": "Cream lace cami over the pink striped shirt, black ribbon tied in a bow; grey wide-leg jeans make it half sweet, half easy."
+  },
+  {
+   "name": "粉灰开衫",
+   "name_en": "Pink and grey",
+   "items": [
+    "grey-knit-zip-cardigan.jpg",
+    "pink-striped-shirt.jpg",
+    "grey-wide-jeans.jpg",
+    "mulberry-blue-scarf.jpg"
+   ],
+   "tip": "粉条纹衬衫外面套灰色开衫，袖口翻出一截条纹；灰牛仔裤 + 浅蓝围巾，粉灰蓝很温柔。",
+   "tip_en": "Grey cardigan over the pink striped shirt with a striped cuff turned back; grey jeans and the pale blue scarf. Soft pink, grey and blue."
+  },
+  {
+   "name": "薄荷苏打",
+   "name_en": "Mint soda",
+   "items": [
+    "grey-knit-zip-cardigan.jpg",
+    "matcha-slip-dress.jpg",
+    {
+     "file": "blue-stripe-ruffle-shirt",
+     "role": "under"
+    },
+    "silver-mary-janes.jpg"
+   ],
+   "tip": "蓝白条纹木耳边衬衫穿在抹茶绿吊带裙里面，木耳边领和泡泡袖露出来，外面灰开衫。蓝 + 抹茶绿像汽水。",
+   "tip_en": "Blue striped ruffle shirt under the matcha slip dress, ruffle collar and puff sleeves showing, grey cardigan on top. Blue and matcha like a soda."
+  },
+  {
+   "name": "蓝调学院",
+   "name_en": "Blue campus",
+   "items": [
+    "grey-scarf-sweater",
+    {
+     "file": "blue-stripe-ruffle-shirt",
+     "role": "under"
+    },
+    "navy-tennis-skirt.jpg",
+    "silver-mary-janes.jpg"
+   ],
+   "tip": "蓝条纹衬衫在灰色围巾领毛衣里面，只露木耳边袖口；藏青网球裙。蓝灰一身，很安静。",
+   "tip_en": "Blue striped shirt under the grey scarf-neck sweater, only the ruffle cuffs showing; navy tennis skirt. Quiet blue-grey all over."
   }
  ]
 }

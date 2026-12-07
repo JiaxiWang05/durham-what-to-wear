@@ -476,16 +476,18 @@ function fam(it) {
   if (c.s < 0.12) return "grey";
   if (c.l > 0.85 && c.s < 0.6) return "cream";
   const h = c.h;
+  if ((h >= 330 || h < 30) && c.l < 0.45) return h < 20 && h >= 0 && c.l < 0.3 ? "brown" : "red";
   return h >= 330 || h < 15 ? "pink" : h < 45 ? "brown" : h < 70 ? "yellow" : h < 175 ? "green" : h < 270 ? "blue" : "pink";
 }
-const FAM = { zh: { pink: "粉红", brown: "奶咖棕", yellow: "奶黄", green: "抹茶绿", blue: "蓝", grey: "灰", cream: "奶油白" },
-              en: { pink: "pink", brown: "mocha brown", yellow: "butter yellow", green: "matcha green", blue: "blue", grey: "grey", cream: "cream" } };
+const FAM = { zh: { red: "酒红", pink: "粉红", brown: "奶咖棕", yellow: "奶黄", green: "抹茶绿", blue: "蓝", grey: "灰", cream: "奶油白" },
+              en: { red: "burgundy", pink: "pink", brown: "mocha brown", yellow: "butter yellow", green: "matcha green", blue: "blue", grey: "grey", cream: "cream" } };
 // colour ideas: each says whether a piece fits, given the anchor piece
 const PALETTES = [
   { id: "tonal", w: 3, ok: (a, b) => fam(b) === fam(a) || isLight(b), anchor: it => !["grey", "cream"].includes(fam(it)) },
   { id: "cream", w: 2, ok: (a, b) => isLight(b), anchor: isLight },
   { id: "accent", w: 2, ok: (a, b) => isLight(b) || isGrey(b), anchor: it => !["grey", "cream"].includes(fam(it)) },
-  { id: "grey", w: 1, ok: (a, b) => isGrey(b) || isLight(b), anchor: it => fam(it) === "grey" }
+  { id: "grey", w: 1, ok: (a, b) => isGrey(b) || isLight(b), anchor: it => fam(it) === "grey" },
+  { id: "neutral", w: 3, ok: (a, b) => fam(b) === fam(a) || isLight(b) || isGrey(b) || isDark(b) }
 ];
 // weighted: grey has the most pieces, so it gets picked least often
 const PAL_BAG = PALETTES.flatMap(p => Array(p.w).fill(p));
@@ -497,48 +499,74 @@ const STRUCTS = [
   { id: "knitDress", slots: [["mid", i => lay(i, "knit")], ["dress", i => i.cat === "dress"]] },
   { id: "knitCollar", slots: [["top", i => lay(i, "knit")], ["under", i => lay(i, "under") && /衬衫|shirt|blouse/i.test(i.name_en + i.name)], ["bottom", i => i.cat === "bottom"]] },
   { id: "cardiTop", slots: [["mid", i => [].concat(i.layer || []).includes("mid")], ["top", i => i.cat === "top" && !lay(i, "knit")], ["bottom", i => i.cat === "bottom"]] },
+  { id: "overLong", slots: [["over", i => i.cat === "top" && lay(i, "over")], ["under", i => lay(i, "under") && i.warmth >= 2 && !/衬衫|shirt|blouse/i.test(i.name_en + i.name)], ["bottom", i => i.cat === "bottom"]] },
   { id: "triple", slots: [["mid", i => [].concat(i.layer || []).includes("mid")], ["over", i => i.cat === "top" && lay(i, "over")], ["under", i => lay(i, "under")], ["bottom", i => i.cat === "bottom"]] }
 ];
 const HOW = {
   zh: { camiShirt: "吊带 / 背心叠在衬衫外面，袖子和领子露出来。", dressShirt: "衬衫 / T 恤穿在无袖连衣裙里面，日系经典叠穿。",
         knitDress: "毛衣套在连衣裙外面，下摆露出裙子，像一件新的半裙。", knitCollar: "衬衫穿在毛衣里面，领子和袖口翻出来。",
-        cardiTop: "开衫敞开或拉一半，露出里面的上衣。", triple: "三层叠穿：衬衫 → 吊带 → 开衫，越往外越松。",
-        tonal: f => `同色系：${f}色一身，深浅叠起来更高级。`, cream: "奶油白一身，最清纯。", grey: "灰色系 + 白，温柔的雾感。", accent: f => `一件${f}色做亮点，其他都是白和灰。` },
+        cardiTop: "开衫敞开或拉一半，露出里面的上衣。", overLong: "短上衣 / 露肩上衣叠在修身长袖外面，袖子从里面伸出来。", triple: "三层叠穿：衬衫 → 吊带 → 开衫，越往外越松。",
+        tonal: f => `同色系：${f}色一身，深浅叠起来更高级。`, cream: "奶油白一身，最清纯。", grey: "灰色系 + 白，温柔的雾感。", neutral: f => `${f}色做主角，其他用白、灰、藏青压住。`, accent: f => `一件${f}色做亮点，其他都是白和灰。` },
   en: { camiShirt: "Cami/vest over a shirt with the sleeves and collar showing.", dressShirt: "Shirt or tee under the sleeveless dress, a classic Japanese layer.",
         knitDress: "Knit over the dress so the hem peeks out like a new skirt.", knitCollar: "Shirt under the knit with the collar and cuffs flipped out.",
-        cardiTop: "Cardigan open or half-zipped over the top.", triple: "Three layers: shirt, then cami, then cardigan, each looser than the last.",
-        tonal: f => `Tonal: all ${f}, light and dark shades together.`, cream: "All cream: the most innocent look.", grey: "Greys with white: soft and misty.", accent: f => `One ${f} piece as the pop, everything else white and grey.` }
+        cardiTop: "Cardigan open or half-zipped over the top.", overLong: "Short or off-shoulder top over a fitted long-sleeve, sleeves peeking out.", triple: "Three layers: shirt, then cami, then cardigan, each looser than the last.",
+        tonal: f => `Tonal: all ${f}, light and dark shades together.`, cream: "All cream: the most innocent look.", grey: "Greys with white: soft and misty.", neutral: f => `${f} as the star, grounded with white, grey and navy.`, accent: f => `One ${f} piece as the pop, everything else white and grey.` }
 };
+// weighted pick: favourites (fav in clothes.json) come up far more often, pieces worn this round less
+function weighted(pool) {
+  const w = i => (i.fav ? 5 : 1) * (worn.has(i.id) ? 0.4 : 1) * (recentIds.has(i.id) ? 0.15 : 1);
+  let r = rand(100000) / 100000 * pool.reduce((t, i) => t + w(i), 0);
+  for (const i of pool) { r -= w(i); if (r <= 0) return i; }
+  return pool[pool.length - 1];
+}
+const isDark = it => hsl(it.color).l < 0.3;
+// on a cold day: no shorts, no thin trousers (skirts are fine, they get tights)
+const coldOk = it => it.cat !== "bottom" || isSkirt(it) || (it.warmth >= 2 && !/短裤|shorts/i.test(it.name + it.name_en));
+const isCold = () => weather && (weather.feelMin + weather.feelMax) / 2 < 10;
 function creativeLook(ctx) {
   const style = ctx.style, styles = style === "sweet" ? ["sweet", "cute"] : null;
+  const onlySport = i => (i.styles || []).length && i.styles.every(s => s === "sport");
   // everything not in the wash, minus pieces that are only sporty; sweet mode keeps to sweet/cute pieces
-  const base = items.filter(i => !laundry.has(i.id) && !hasStyle(i, "sport") &&
-                                 (!styles || styles.some(s => hasStyle(i, s))));
-  for (let tries = 0; tries < 30; tries++) {
-    const st = STRUCTS[rand(STRUCTS.length)], pal = PAL_BAG[rand(PAL_BAG.length)];
-    // the anchor is the first slot's piece; the rest must fit the colour idea and the pattern rule
-    const used = [];
+  const base = items.filter(i => !laundry.has(i.id) && !onlySport(i) && (!styles || styles.some(s => hasStyle(i, s))));
+  const tAvg = weather ? (weather.feelMin + weather.feelMax) / 2 : 8;
+  // the hero: one top or dress the whole look is built around
+  const heroes = base.filter(i => ["top", "dress"].includes(i.cat) && STRUCTS.some(st => st.slots.some(([, can]) => can(i))));
+  for (let tries = 0; tries < 40 && heroes.length; tries++) {
+    const hero = weighted(heroes);
+    const fits = STRUCTS.filter(st => st.slots.some(([, can]) => can(hero)));
+    const st = fits[rand(fits.length)];
+    const pals = PAL_BAG.filter(p => !p.anchor || p.anchor(hero));
+    const pal = pals[rand(pals.length)];
+    const fitsPal = i => pal.ok(hero, i) && !(i.pattern && used.some(u => u.pattern)) && used.every(u => !disliked.has(pairKey(u, i)));
+    const used = [hero];
+    const slots = st.slots.map(([role, can]) => ({ role, can }));
+    const heroSlot = slots.find(x => x.can(hero)); heroSlot.it = hero;
     let ok = true;
-    for (const [role, can] of st.slots) {
-      let cand = base.filter(i => can(i) && !used.includes(i));
-      if (!used.length && pal.anchor) cand = cand.filter(pal.anchor);
-      if (used.length) cand = cand.filter(i => pal.ok(used[0], i) && !(i.pattern && used.some(u => u.pattern)) &&
-                                                 used.every(u => !disliked.has(pairKey(u, i))));
+    for (const sl of slots) {
+      if (sl.it) continue;
+      let cand = base.filter(i => sl.can(i) && !used.includes(i) && fitsPal(i) && (!isCold() || coldOk(i)));
       const fresh = cand.filter(i => !recentIds.has(i.id));
       if (fresh.length) cand = fresh;
       if (!cand.length) { ok = false; break; }
-      const it = cand[rand(cand.length)]; it._role = role; used.push(it);
+      sl.it = weighted(cand); used.push(sl.it);
     }
     if (!ok) continue;
     // "tonal" only counts if at least two pieces really share a colour family
-    if (pal.id === "tonal" && used.filter(u => fam(u) === fam(used[0])).length < 2) continue;
-    const parts = used.map(it => ({ it, role: it._role === "under" ? "under" : it._role === "mid" ? "mid" : null }));
-    // sweet finish: Mary Janes with skirts and dresses
+    if (pal.id === "tonal" && used.filter(u => fam(u) === fam(hero)).length < 2) continue;
+    // cold day and no knit layer yet: half the time throw a cardigan / zip hoodie over the top
+    if (tAvg < 10 && !slots.some(x => x.role === "mid") && hero.cat !== "dress" && rand(2) === 0) {
+      const m = base.filter(i => [].concat(i.layer || []).includes("mid") && fitsPal(i));
+      if (m.length) slots.unshift({ role: "mid", it: m[rand(m.length)] });
+    }
+    const parts = slots.map(x => ({ it: x.it, role: x.role === "under" ? "under" : x.role === "mid" ? "mid" : null }));
+    // sweet finish: Mary Janes with skirts and dresses; tights with them when it is cold
     if ((style === "sweet" || style === "cute") && used.some(isSkirt)) {
+      if (tAvg < 10 && rand(2) === 0) { const lg = poolOf(i => i.cat === "legs")[0]; if (lg) parts.push({ it: lg }); }
       const sh = poolOf(i => i.cat === "shoes" && hasStyle(i, "sweet"))[0]; if (sh) parts.push({ it: sh });
     }
-    const H = HOW[lang], f = FAM[lang][fam(used[0])];
-    return { parts, tip: (typeof H[pal.id] === "function" ? H[pal.id](f) : H[pal.id]) + " " + H[st.id] };
+    const H = HOW[lang], f = FAM[lang][fam(hero)];
+    const star = (lang === "en" ? "Built around: " : "主角：") + nm(hero) + (lang === "en" ? ". " : "。");
+    return { parts, tip: star + (typeof H[pal.id] === "function" ? H[pal.id](f) : H[pal.id]) + " " + H[st.id] };
   }
   return null;
 }
@@ -556,7 +584,12 @@ function autoLook(ctx, tOut, tIn, tCoat) {
   const accCold = (ctx.outdoor ? tOut < 3 : tOut < 0) && !ctx.tempGiven && !ctx.goout && !ctx.heated && rand(2) === 0;
   const acc = !ctx.home && style !== "sport" && accCold
     ? ["hat", "scarf", "gloves"].map(k => choose(poolOf(i => i.cat === "acc" && (i.kind || "scarf") === k), () => 0, false)).filter(Boolean) : [];
-  const top = dressDay ? pick("dress", bottoms, false, style) : pick("top", tops, false, style);
+  let top = dressDay ? pick("dress", bottoms, false, style) : pick("top", tops, false, style);
+  // half the time, wear one of the favourites instead
+  if (!dressDay && style !== "sport" && rand(2) === 0) {
+    const fv = poolOf(i => i.cat === "top" && i.fav, style).filter(i => !recentIds.has(i.id));
+    if (fv.length) top = fv[rand(fv.length)];
+  }
   const bottom = dressDay ? null : pick("bottom", bottoms, false, style, i => goesWith(top, i));
   const skirt = dressDay || isSkirt(bottom);
   const legs = skirt && sweetish && tOut < 15 && !ctx.home && rand(2) === 0
@@ -588,14 +621,15 @@ function recommend() {
   let parts, title = "", tip = "";
   // sweet mode alternates Claude's designed looks (shuffled order) with creative layered looks;
   // creative mode is always a creative look; the other modes use the weather recommender
-  const ready = style === "sweet" && !ctx.fromText ? looks.map(l => ({ l, p: designedLook(l) })).filter(x => x.p) : [];
+  const ready = style === "sweet" && !ctx.fromText ? looks.map(l => ({ l, p: designedLook(l) })).filter(x => x.p && (!isCold() || x.p.every(q => coldOk(q.it)))) : [];
   const cre = (mode === "creative" && !ctx.fromText) || (style === "sweet" && (!ready.length || seed % 2 === 1)) ? creativeLook(ctx) : null;
   if (cre) {
     parts = cre.parts; tip = cre.tip; title = `<small>${L().creativeTag}</small>`;
   } else if (ready.length) {
-    const order = ready.map((_, i) => i);
+    // looks with a favourite piece go in the bag three times, so they come up about three times as often
+    const order = ready.flatMap((r, i) => Array(r.p.some(q => q.it.fav) ? 3 : 1).fill(i));
     const r0 = rs; rs = 12345; for (let i = order.length - 1; i > 0; i--) { const j = rand(i + 1); [order[i], order[j]] = [order[j], order[i]]; } rs = r0;
-    const x = ready[order[Math.floor(seed / 2) % ready.length]];
+    const x = ready[order[Math.floor(seed / 2) % order.length]];
     parts = x.p; title = `${esc(tr(x.l, "name"))}<small>${L().designed}</small>`; tip = tr(x.l, "tip");
   } else {
     parts = autoLook(ctx, tOut, tIn, tCoat);
