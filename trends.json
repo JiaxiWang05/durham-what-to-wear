@@ -1,28 +1,8 @@
 {
- "updated": "2026-12-09T20:59+00:00",
+ "updated": "2026-12-10T22:45+00:00",
  "motifs": [
   {
    "label": "礼服 gown",
-   "n": 3
-  },
-  {
-   "label": "婚纱 bridal",
-   "n": 2
-  },
-  {
-   "label": "胸衣 corset",
-   "n": 2
-  },
-  {
-   "label": "荷叶边 ruffle",
-   "n": 2
-  },
-  {
-   "label": "黄油黄 butter yellow",
-   "n": 2
-  },
-  {
-   "label": "蕾丝 lace",
    "n": 2
   },
   {
@@ -36,9 +16,85 @@
   {
    "label": "透纱 sheer",
    "n": 1
+  },
+  {
+   "label": "丝绒 velvet",
+   "n": 1
+  },
+  {
+   "label": "婚纱 bridal",
+   "n": 1
+  },
+  {
+   "label": "蕾丝 lace",
+   "n": 1
+  },
+  {
+   "label": "荷叶边 ruffle",
+   "n": 1
+  },
+  {
+   "label": "胸衣 corset",
+   "n": 1
   }
  ],
  "items": [
+  {
+   "title": "The Virgil Abloh Foundation and Nike Celebrated the Opening of Virgil Abloh: The Codes at The Shed",
+   "link": "https://www.vogue.com/slideshow/virgil-abloh-the-codes-exhibition-opening-night-the-shed-new-york",
+   "source": "Vogue",
+   "date": "2026-12-10T18:47+00:00",
+   "summary": "Guests including Gigi Hadid, Paloma Elsesser, Luka Sabbat, and Hannah Bronfman made their way to The Shed for a preview of the new Virgil Abloh retrospective exhibition, curated by Chloe and Mahfuz Sultan.",
+   "image": "https://assets.vogue.com/photos/6b1ac31158670356a12d1c81/master/pass/BFA_57177_8430733.jpg",
+   "brands": [
+    "chloe"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 7.0
+  },
+  {
+   "title": "Lennox Zimmermann swaps bikes mid-air while doing a backflip",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb1ZtZE9rREZDVzVaekhYTkFIOWI2SGdyR2lSZE1KTjRTamV2WGhCTE52ZFJSekliaXdCbUYwQU8taEFCcFV4eHlCY1R3RGZmNXRLTGNOdW9sU1hpU0cwZ25zOVlvTWlNUzFXa1o0Y3RmNGVHQWxVbmRDRTRseUlUbmtZc0M?oc=5",
+   "source": "Red Bull",
+   "date": "2026-12-10T04:18+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "zimmermann"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 6.0
+  },
+  {
+   "title": "Florence Pugh Wears Vivienne Westwood Platforms in London",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uS3ZoYnNIU1Q5YnVoNk5UZk1jNTF4eDlTR3JjSjlqN0NKdWo5R0xoRTZkSHFqWWk0REN1c2Iwczhha3NtRzJRMFI5RFdWWUlWcVpSQ0ptbl9MaE9ldEVwSkFDZlp6REltNFF4UjRRcndNRkxhYjRxazlDMA?oc=5",
+   "source": "BeritaJejaring.co.id",
+   "date": "2026-12-09T19:36+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "westwood"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 6.0
+  },
+  {
+   "title": "Florence Pugh Wears Vivienne Westwood Suiting for Avengers: Doomsday London Photocall",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRW1vU3Z4RVJjMkZxYkJKbEVsVWM3d0NfVlRRSWZwZDdhUGpPaG1MMks5SUkyWWsxWGZTa3duQVRkNVMtdE1EbHZ2VEVmdlA0bFFRb216OEpEVmI3eUlNakpTMnNidGY3aHJ1OW1SM0Y4N3RHTlhGbE01dXpmNDZsYTY3QUE3TUNFNmRLaUtDTE43OFo0cmZJbEZkVXBqTFJ3OExRb0JZcUdxUlRpU1N3?oc=5",
+   "source": "inkl",
+   "date": "2026-12-09T04:15+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "westwood"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 6.0
+  },
   {
    "title": "Nina Dakin Sells Debut Middle-Grade Graphic Novel The Selkie Coat Shop",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTEY2RFJzdHk2cmdGT19ISU1fWC1tNV9ET3dtVDdPUU1STGNwT2VVMzR5dVhiQVdiYnNSdGtXUklRRjBQTFdBT1hyQ2o4aGRNcm1COGRzU0JFWm5xYnRXek51MTZhREVMS3lhV2R4QWlDTS1qa2lRb0htek1GZ19xcGdabEF1RGc3NU83QkRzMHpRXzBrLVF3NVEybVp5WFNjV1gxTnRR?oc=5",
@@ -68,6 +124,20 @@
    "score": 6.0
   },
   {
+   "title": "Florence Pugh Creates a Gilded Gold Moment in Vivienne Westwood",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZzc5YXRDUFpLUGRZSXl5ekdQclBOM0Z4dGh2cDB3UllkcktSOUxnMUZveFNJNXlVNEd6RlNVeUF2WUp3bUhmbjI2WDRZRmVZaERYbGtMcklQcDlFa0JDRUhfVHBxdTBrM2hodGM0RVNaamF1Uk4yajVFY2NvTjM1aTBONGthaUY2UV96NDRETGNDekdpbHBKSWtrOEFOdmpDUjBCaXo2OGFrcGJLZEE?oc=5",
+   "source": "WWD",
+   "date": "2026-12-07T16:46+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "westwood"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 6.0
+  },
+  {
    "title": "Pop-Up Crisis Returns With Support From Vivienne Westwood, JW Anderson and Manolo Blahnik",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdXZzYWVhY0I2WGJmZU1maktsNHc2R0pyNjFfdmhNZFdrU0Vlam9XMloxN0h2alpTcFNqRUt2WEJEZzdvN3kzSTRaRzNkdFhOZk5BUWtlaVA1UWZ1eDFxZWYzTG9wa3REbzRLTlMxdTZoX3JKSlRaOFhhcXBpZk4ydEQ1a0h0cEVWLXhHRmhUbFBNakhlTHJTYktjN3djdmxqUlBrNXJ1RmxJZWVxZWViblQ4bGk?oc=5",
    "source": "WWD",
@@ -76,6 +146,34 @@
    "image": null,
    "brands": [
     "westwood"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 6.0
+  },
+  {
+   "title": "Apple Martin Is Chloé’s New Summer Muse in ‘Chloé à la Plage’ Campaign",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN0dqYzZra2tITU9VYXdfOGJzdm55Mk1weU5iekZGYkxSSlNKZGtvWE5sZGhwQW5ZbUUwNXZUdk1YY2FiYmRhekFXV0FmYjR5ejE2Ym1fTkRHRXgwQUxvemFRSHZMVlRjenlnOHJkLXBlMVJ1b2lKbkd5N084c0lyNEc4LUhTcGZmaC01VEU4OFFpM1Y5a1lIdkY5cDlPYnVKcFk1ZTNyeXM4SldGQnMzeENYRWI4Zw?oc=5",
+   "source": "L'OFFICIEL USA",
+   "date": "2026-12-05T08:00+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "chloe"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 6.0
+  },
+  {
+   "title": "Stella McCartney | Fashion, Chloé, Advocacy, Biography, & Facts",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBobUNSYW5JdXJfWUV5QlpZM1V5a2pTTUJSb0x3TTVLT1kyM2lsMWdzVDFFeDlFZUgtQ0RmdkFCVjJ2Uy1OZWhTWEs1RjY2QXRTZzBpdVlNal9SYV9GcEpsUnc4Yw?oc=5",
+   "source": "Britannica",
+   "date": "2026-12-04T08:00+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "chloe"
    ],
    "motifs": [],
    "kind": "style",
@@ -96,20 +194,30 @@
    "score": 5.0
   },
   {
-   "title": "Lily Collins and Ashley Park Say a Big, Ballgowned Au Revoir to “Emily in Paris”",
-   "link": "https://www.vogue.com/article/lily-collins-and-ashley-park-emily-in-paris-premiere-ballgowns-2026-12-09",
-   "source": "Vogue",
-   "date": "2026-12-09T14:09+00:00",
-   "summary": "Ringing in the sixth and final season of the hit Netflix show, Emily and Mindy had one final ball in full skirted Elie Saab and bridal Vera Wang.",
-   "image": "https://assets.vogue.com/photos/6b19598f0112309421b30db1/master/pass/2308951252",
-   "brands": [
-    "eliesaab"
-   ],
+   "title": "Anya Taylor-Joy Wore a 2004 Scherrer Couture Gown Tiled in Mirrors to the Dune: Part Three London Premiere",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOM3NRY3FQenBfejlvZjVzUTdkcUtGRGtTeFYwa2c4ZjBDLURxUDk5dVY1RlgwRWZOd1lCVjhnMkM1QXdCUGFxbUF2eHpTZGJNbjJWaVV4Wk40SER5UjJWOW51bWpfcjJUVjVqdjJoU2JXZWNJcFU1TWY2eWxNZHd5Z0NyWTJCcHB3OGVTSUhsOXE1MEp6SFBpaGpvcjF3QkZ2NEQtbjllQkpLaFdOc0tZeTJYQUpGUTVmZkhyelhfaGhDc01RM0NrNVN4RUo?oc=5",
+   "source": "Creepy Catalog",
+   "date": "2026-12-10T18:45+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
    "motifs": [
-    "婚纱 bridal"
+    "礼服 gown"
    ],
-   "kind": "style",
+   "kind": "couture",
    "score": 4.5
+  },
+  {
+   "title": "66 Runway Looks That Suit the 2027 Met Gala Dress Code, “Simply Extraordinary”",
+   "link": "https://www.vogue.com/article/2027-met-gala-dress-code-inspired-runway-looks",
+   "source": "Vogue",
+   "date": "2026-12-10T17:01+00:00",
+   "summary": "Behold: runway looks that befit the 2027 Met Gala dress code, \"simply extraordinary.\"",
+   "image": "https://assets.vogue.com/photos/6b1acacb48d11da9e57ac13b/master/pass/Met_Theme.jpg",
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 4.0
   },
   {
    "title": "Taylor Swift Turns to Chanel for a Classic Little Black Dress",
@@ -155,38 +263,48 @@
    "score": 3.5
   },
   {
-   "title": "The Price of Couture: Hunter Schafer Says She Almost Passed Out Wearing John Galliano's 'Tiniest' Margiela Corset",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMTYxcXZvTnk0bzNZbnlod2xQWnBHWmdfankzSjBfaERQNmlvOTdqLXNpRHNoVURIaTVfeFUxdkR6SFFySkY3amdqT2ZtNGpkajBuQjFoODZ3WHJfWWpCcWNQa2pSTDNkcTUxeEpGMU9PUFZBQWFXS3ZRQWZwcjZuX0RDRnZYWTByVHA2cnI4NU1JWU1YTDQ2WGZR?oc=5",
-   "source": "Fashion Times UK",
-   "date": "2026-12-09T06:31+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [
-    "胸衣 corset"
-   ],
-   "kind": "couture",
-   "score": 3.5
-  },
-  {
-   "title": "Nahmias Pre-Fall 2027 Menswear",
-   "link": "https://www.vogue.com/fashion-shows/pre-fall-2027-menswear/nahmias",
+   "title": "Adam Lippes Pre-Fall 2027",
+   "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/adam-lippes",
    "source": "Vogue",
-   "date": "2026-12-09T20:55+00:00",
+   "date": "2026-12-10T22:41+00:00",
    "summary": "",
-   "image": "https://assets.vogue.com/photos/6b19365bab08f2131d8248a4/master/pass/00001-nahmias-pre-fall-2027-menswear-credit-brand.jpg",
+   "image": "https://assets.vogue.com/photos/6b196c996c26bec95b9213de/master/pass/00001-adam-lippes-pre-fall-2027-credit-brand.jpg",
    "brands": [],
    "motifs": [],
    "kind": "runway",
    "score": 3.0
   },
   {
-   "title": "Taylor Swift Made Her Hollywood Awards-Season Debut at the Academy Women’s Luncheon With Chanel",
-   "link": "https://www.vogue.com/slideshow/taylor-swift-academy-womens-luncheon-chanel",
+   "title": "Markarian Pre-Fall 2027",
+   "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/markarian",
    "source": "Vogue",
-   "date": "2026-12-09T12:05+00:00",
-   "summary": "Chanel's annual luncheon at the Academy Museum of Motion Pictures brought together Jessica Lange, Jessica Alba, Mindy Kaling, Eva Longoria, Leslie Mann, Tracee Ellis Ross, Rita Wilson, Halle Bailey, Carrie Coon, and Justine Lupe, who was sh",
-   "image": "https://assets.vogue.com/photos/6b199d367582b1441ad8d871/master/pass/2026_12_08_AcademyWomensLuncheon_PresentedbyChanel_0567.jpg",
+   "date": "2026-12-10T22:41+00:00",
+   "summary": "",
+   "image": "https://assets.vogue.com/photos/6b1811b63065f6790cb8bc81/master/pass/00001-markarian-pre-fall-2027-credit-brand.jpg",
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 3.0
+  },
+  {
+   "title": "Huishan Zhang Pre-Fall 2027",
+   "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/huishan-zhang",
+   "source": "Vogue",
+   "date": "2026-12-10T22:41+00:00",
+   "summary": "",
+   "image": "https://assets.vogue.com/photos/6b1a87478c7927b5670f4296/master/pass/00001-huishan-zhang-pre-fall-2027-credit-brand.jpg",
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 3.0
+  },
+  {
+   "title": "Chanel and Fendi Agree—Fellini Café Is Where They Want to Grab a Cup of Coffee",
+   "link": "https://www.vogue.com/article/fellini-cafe-franco-noriega",
+   "source": "Vogue",
+   "date": "2026-12-10T22:06+00:00",
+   "summary": "Model-turned-hospitality entrepreneur Franco Noriega's charming chain of cafes, Fellini, has taken the fashion world by storm.",
+   "image": "https://assets.vogue.com/photos/6b1ace4ceda0c552d530d453/master/pass/Fellini_Chelsea_WEB-1.jpg",
    "brands": [
     "chanel"
    ],
@@ -195,15 +313,39 @@
    "score": 3.0
   },
   {
-   "title": "Vogue’s Favorite Runway Shows of 2026",
-   "link": "https://www.vogue.com/article/vogues-favorite-runway-shows-of-2026",
+   "title": "Proof That Fashion Was Space-Obsessed Before NASA’s New Telescope",
+   "link": "https://www.vogue.com/article/the-best-space-inspired-looks-from-the-runway",
    "source": "Vogue",
-   "date": "2026-12-09T11:00+00:00",
-   "summary": "Vogue Runway reviewed hundreds of runway shows in 2026. When one of them gives you that “visceral full-body sensation”—that’s what we do it for.",
-   "image": "https://assets.vogue.com/photos/6b185d26a6e57ca95362178c/master/pass/IMG_6246.jpg",
+   "date": "2026-12-10T20:52+00:00",
+   "summary": "Out-of-this-world catwalk fashions to marvel at.",
+   "image": "https://assets.vogue.com/photos/55c650e208298d8be217bce6/master/pass/00290fullscreen.jpg",
    "brands": [],
    "motifs": [],
    "kind": "runway",
+   "score": 3.0
+  },
+  {
+   "title": "Anya Taylor-Joy Wears Archival Couture at London Premiere",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qdzdBVEY3elVCck4zSVBzRnBGb21LQVdITEpxRDRESFNZRmhBWDZybFlDWjRvTEdUU3ZJRXRkYVFVbEVXU3JwVzRBLVRESm5FZ2Y4aGdaTHBZMUZWbjhGcGdINVFYd2J5aEtaUHNlMA?oc=5",
+   "source": "cwibc.co.id",
+   "date": "2026-12-10T06:09+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "couture",
+   "score": 3.0
+  },
+  {
+   "title": "Anya Taylor-Joy wears 18.5-foot couture overskirt to 'Dune: Part Three' London premiere",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcHJHV24zNzlZUnczTWxTYkF6ZE1taUZYbEpGOEhvQ3ZWYktOWWdELV9SWEkwMXBFTnltUUtSOHBkZm14XzRVV2t3d3FwLXotbDRYQlJmQVFtbHBWTVFhNDFHRDV0a1diSEVSV3dtV2wxM3dpakZkdlRkNmUtX3JNeTYwWWxwTGFSSnhtNjhkQnJqY0Nlb1FnQWVYZ2poVkdXSTg3TkE2cmdMeU41OHZZRVVDUXQwTktQRnloSXB0VTBUOHFQZjM5V2g4SUVXR1NOOFg0OEFkOE82LW40Z0Rj?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "date": "2026-12-09T20:37+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "couture",
    "score": 3.0
   },
   {
@@ -248,18 +390,6 @@
    "score": 3.0
   },
   {
-   "title": "What does couture owe its wearer?",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOelRfVDFvYVJOZWQxU2hGNGRmak1BWjRNNGU5QkNxZ2JDa1JDd2gyZ0RqN0xyd0UxR0tlbm1lWWRkaTlsNHNWVWxQam03elZlVk9zVWxFLXEtcWtMSHZFdXNZbVhIVXZqN0QzeGN0TmNCNFM2cmMtODd5M1NuRU43N3VneDhfbklq?oc=5",
-   "source": "Mumbai Mirror",
-   "date": "2026-12-08T02:32+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "couture",
-   "score": 3.0
-  },
-  {
    "title": "Florence Pugh wears Iris van Herpen couture to 'Avengers: Doomsday' London fan event",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BTHRDeTJCYzNFTUNGS3VWeVRRZEwwSnExdzVNRUc0ckVnN0tSM25qSG1udVppck04NkxPeVFYR0JkTHE5N0pZTEFmU3JYTEFJRDlPTjdya00zOEwxa09icHRkanYxNjFDOGFXNjh4RTdQUW9hTEV0SlNHSzF3WVk?oc=5",
    "source": "Inquisitr",
@@ -272,80 +402,10 @@
    "score": 3.0
   },
   {
-   "title": "\"Tonight Is About the Clothes\": Get Ready With Coco Gauff for a Miu Miu Night Out in Miami",
-   "link": "https://www.whowhatwear.com/fashion/celebrity-style/coco-gauff-miu-miu-beauty-miutine-club-miami-2026-interview",
-   "source": "Who What Wear",
-   "date": "2026-12-07T21:00+00:00",
-   "summary": "\"The big lashes are definitely not natural!\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/jaysSYQknBMKuXbBFjoNiA-1920-80.png",
-   "brands": [
-    "miumiu"
-   ],
-   "motifs": [],
-   "kind": "style",
-   "score": 3.0
-  },
-  {
-   "title": "Jonathan Anderson Had Ed Ruscha on His Mood Board Before They Met",
-   "link": "https://www.harpersbazaar.com/culture/features/a74612395/jonathan-anderson-ed-ruscha-dior-collaboration-details/",
-   "source": "Harper's Bazaar",
-   "date": "2026-12-07T17:34+00:00",
-   "summary": "Derek C. Blasberg goes behind the scenes with the designer and the legendary artist to discuss the shared obsessions that led to their surprising new collaboration for Dior",
-   "image": "https://hips.hearstapps.com/hmg-prod/images/db25932d-d0e2-4f71-8697-90e3799661e6.jpg",
-   "brands": [
-    "dior"
-   ],
-   "motifs": [],
-   "kind": "style",
-   "score": 3.0
-  },
-  {
    "title": "C-Drama Actresses and Their Most Stunning Couture Looks at iQIYI Scream Night 2026",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa2ZRNW10M0RiVzlWRVJyem10LXdoeUFXQlBZVlV3WUhUZGtoQzAxRERiTGVfM3VaRkZ5ajdJQWRSQ1FMVW1OT3JvSDBGNUF4VUlZM29ianIxRDIyYVN3MHA1QzhZd1R2SWFCRkRHcXBXc0F3SWc1MmFLUlR2bVppS0hZSEJBNmpKS0NxUF9xNVd6SmxJNHJRQXFTb0pXb1dLTjdudnNwcE0?oc=5",
    "source": "Metro.Style",
    "date": "2026-12-07T05:42+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "couture",
-   "score": 3.0
-  },
-  {
-   "title": "Taylor Swift Makes a Surprise Toy Story 5 Appearance in a Ruffled Alaïa Dress",
-   "link": "https://www.harpersbazaar.com/celebrity/latest/a74624477/taylor-swift-surprise-appearance-toy-story-5-screening-ruffled-black-alaia-dress-photos/",
-   "source": "Harper's Bazaar",
-   "date": "2026-12-06T22:22+00:00",
-   "summary": "She traded TS yellow for Reputation black",
-   "image": "https://hips.hearstapps.com/hmg-prod/images/ce84784e-e561-48b3-bbbb-2a0b3b544d1b.jpeg",
-   "brands": [],
-   "motifs": [
-    "荷叶边 ruffle",
-    "黄油黄 butter yellow"
-   ],
-   "kind": "style",
-   "score": 3.0
-  },
-  {
-   "title": "Amanda Seyfried Dresses to Theme at SNL in a Lace-Trimmed Yellow Carolina Herrera Slip",
-   "link": "https://www.harpersbazaar.com/celebrity/latest/a74622821/amanda-seyfried-references-elizabeth-holmes-saturday-night-live-monologue/",
-   "source": "Harper's Bazaar",
-   "date": "2026-12-06T15:49+00:00",
-   "summary": "Live from New York!",
-   "image": "https://hips.hearstapps.com/hmg-prod/images/e342a31b-b9b7-4d42-aa57-9c644c61944e.jpeg",
-   "brands": [],
-   "motifs": [
-    "蕾丝 lace",
-    "黄油黄 butter yellow"
-   ],
-   "kind": "style",
-   "score": 3.0
-  },
-  {
-   "title": "Sonia Monalisa makes runway debut at Swahili Fashion Week with Gazelle Couture",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeThTdXpkTG9BMkw3RGR1emtuTGU5WjJzZUpvVWFidW5jamY4NS15enpEa0dvc0ZmVzVhY3FNeUZNZHIzWTF1R3VQVG1FcjdDTnc1NXRMZ3RUYk40bDU3c2VGTEJ1YXNvN2VpRU1kS21RUjVSX0c3Q3o0YUFWMVEwdnp5ZkVoY1JXeHkwTGZwdm9oZ0EyRm9TM212bGxNb1lRbERTbGZRbkRtNS0tT2ZyMnVMRXgwWDVTNVVwOEpDZ2E3TVZOVnZXVkpicUxGQ1phS21XOUVwdHQ4VlBG?oc=5",
-   "source": "The Citizen",
-   "date": "2026-12-06T10:13+00:00",
    "summary": "",
    "image": null,
    "brands": [],
@@ -382,54 +442,18 @@
    "score": 3.0
   },
   {
-   "title": "All attendees of the Dior Show in Dublin must follow this dress code requirement",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNb0U1Tmxna0xuV3F3b1FQekFYeUNTS0NMX2xRQURwTzFaWGRsQ1VtcWVWdHRxSzJfYlBhYUFJeEFHaC1KWkN4dkhIWm1MVXhkOTdIY3FtUDVsT2tZalZaOGdRSHJMamtTS1ZjVzVLSndibFRUeHJWYnA5NXktTnRfYUZua0FvMEnSAYwBQVVfeXFMTWljd1JBWTVBSmI4ZzZqOHRVczJHWjhNbjJaRUphNmprbE5iR2JQR01jdE5CQWdVN0RCRUdRek81UE12NkpnMkpSTVdNaG1FUUZBdF9XYkdfbTFqb1Qta2pfNWFMSzZUY2N3UkRXODdFU0lIMUVLMDdmX2FQb0I3TVVZeDJEN3dITzVRTGw?oc=5",
-   "source": "RSVP Live",
-   "date": "2026-12-03T17:01+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [
-    "dior"
+   "title": "Nara Smith Is Golden in a Crinkly Velvet Dress Perfect for the Holidays",
+   "link": "https://www.harpersbazaar.com/celebrity/latest/a74655191/nara-smith-holiday-dressing-gold-tove-dress-jennifer-hudson-show-photos/",
+   "source": "Harper's Bazaar",
+   "date": "2026-12-09T21:09+00:00",
+   "summary": "She shimmered on the Jennifer Hudson Show",
+   "image": "https://hips.hearstapps.com/hmg-prod/images/1289cb65-3360-4949-88a6-373b09c3b995.jpeg",
+   "brands": [],
+   "motifs": [
+    "丝绒 velvet"
    ],
-   "motifs": [],
    "kind": "style",
-   "score": 3.0
-  },
-  {
-   "title": "Zendaya's Custom Jean Paul Gaultier 'Dune: Part Three' Premiere Look Was Inspired By 1999 Couture",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ3FTN2JvUDR2dldBYjExNkxsZjJDUFUyemFVMXI4SlE3SHcyeFZCOVVsbmNmYmswTWFXbWFOam9uak43OTFzWGY2TWZoUWNMRDlnZHFZUWhGZVFHVTR4YWdxMTQ4alpMMW9EbVFrZ01DRnFQRVVRb2RQVGM0UUw1Z1lCY3lqZjBlclduWWhjOGRCX1BZME1la09CdmhkalEwbGU2aFNNT1VzaGhVc0hGMFEwZk1WSkJOaVNiYzB3?oc=5",
-   "source": "29Secrets",
-   "date": "2026-12-03T14:27+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "couture",
-   "score": 3.0
-  },
-  {
-   "title": "Zendaya Goes From Couture Goddess to Fremen Warrior in Jean Paul Gaultier for Dune Premiere",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZmZiYzJobkFNZ3AzNGdFVEtrTngycnpNVzJZdXE4SUNxZjNGNGY0ZGU2T210SGpqaEJvNHVmbENXZDVhMUt4YTNCanY4d1h1MUNTMWRvRkEyc21wU29Ca3VNTTAwM0o2bkhsa1F6V3FBaThCQ0RXUmlwUnFCTHg2bGFULTZ5d2FvRnVqYmlxR1ZqNHZMc1VRdlFBOTNJcnVrQ0xZaHhaYUpuUGFVRHBZaG4tOXFDOGV1WTFSX0E4SFczWnExcDk4ZFVyLUpWNHZaMDRXODlwaFlKX0dFUXYwWmtkaWVSR0gxWlAxONIB8gFBVV95cUxPY2lHQ2tHOGFJYVVTR3JmbDgxZEc4dDBDcXNiM0w2eUV4WkRRb1pMQWN4Y0E0OVhOYlhLbEtXa25Edy1LNUUtcVN5NGVrOU5KOGxwZ1JtcFg5RnU5YkYxd0VZSl9LQi1taExCZVJpMWZiNzBjbXFnRTFDSlRGdEdLNXpTTFQ4NWtDNUFBVWE2WnpoQlNsN19oeGdBVzVvZjB0V3F2RS15bkI3QWlyekhlbjd0NFhKc0FvT3FjN0JBMlVGSjNJYmNFMGhZVTFMU1picjd6ejR6Wi13b0ZFUXNRUm53VGVfTXhobURXOHFGWHlqZw?oc=5",
-   "source": "Times Now",
-   "date": "2026-12-03T10:30+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "couture",
-   "score": 3.0
-  },
-  {
-   "title": "Anya Taylor-Joy’s Gold Couture Armour for ‘Dune: Part Three’",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOc0ZhV1RhM1NvZ1hiRDRZZTJnUk0xbUczUVZsV1FfT0RDSzBBVkRlTTBvMjRvQ2lCbDJlb0xGRVR6cUlfVzE2NjZqbTFWVWhGSTRrTFV3d0tzOHJUUDJuM214LW5sbzRfZU8yM19aU1RmVmVKQ1NoVW5GRTJ4MDRQRG9rZHA3N1VXSE1xcFloMWlqcjdndExJQ1Y5dmFPSTZnMXNRdVAzOXFnOHlad0hMcU9IOUdYb3RSMVdzdFllOFhvYVVSQV9kbV9fRTZqZjJLV3hkWTRNSWhJUTg?oc=5",
-   "source": "Red Carpet Fashion Awards",
-   "date": "2026-12-03T09:45+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "couture",
-   "score": 3.0
+   "score": 2.5
   },
   {
    "title": "Princess Kate Gets Into the Festive Spirit in Checkered Trousers and a Cozy Wool Coat",
@@ -490,32 +514,32 @@
    "score": 2.5
   },
   {
-   "title": "Rosalía’s Drop-Waist Torishéju Gown Reimagines Suiting",
-   "link": "https://www.harpersbazaar.com/celebrity/latest/a74623573/rosalia-tailored-torisheju-gown-2026-variety-hitmakers-brunch-red-carpet-photos/",
-   "source": "Harper's Bazaar",
-   "date": "2026-12-06T19:28+00:00",
-   "summary": "The artist made a statement in a straight-off-the-runway look",
-   "image": "https://hips.hearstapps.com/hmg-prod/images/4a055a71-a136-424a-84d4-1b65579786c0.jpeg",
-   "brands": [],
-   "motifs": [
-    "礼服 gown"
+   "title": "LoveShackFancy Pre-Fall 2027 Ready-to-Wear Collection",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZXBvbW14c1RRWDNjOGVhaUNhWEpxWEVxcXZRQ1lfWExwSmhMa21jRUFTV21TOUtRNmcwYVkzQ0JqUUlwQ3BOZy1YM3h2ZWx3djMtU044OXg5LWRFcEtqWlFzNEV6UC1kV2lPYjR3dlM0dWhKQ3BzWjhaSWpVdmd2RHVUV1pDOWg1cE40eWoxcTdPZTh3YnVnbEFLY2YzNnhDTHNBMC1xUVlua2hwRk5sSDI2NDNELWM?oc=5",
+   "source": "WWD",
+   "date": "2026-12-10T16:42+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "loveshackfancy"
    ],
+   "motifs": [],
    "kind": "runway",
-   "score": 2.5
+   "score": 2.0
   },
   {
-   "title": "Zendaya’s Latest Dune Look Is a Custom Sand-Colored Leather Mugler Gown",
-   "link": "https://www.harpersbazaar.com/celebrity/latest/a74620617/zendaya-custom-mugler-sand-leather-gown-dune-berlin-premiere-photos/",
-   "source": "Harper's Bazaar",
-   "date": "2026-12-05T22:16+00:00",
-   "summary": "The method dressing continues",
-   "image": "https://hips.hearstapps.com/hmg-prod/images/c09f5069-2b2f-4094-bed7-29d9af3fcc4f.jpeg",
-   "brands": [],
-   "motifs": [
-    "礼服 gown"
+   "title": "Simone Rocha x Crocs Bids Goodbye with a Stylish Sixth Collection",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRjZNMDFhTzN1aXVDT2Y0azRDWGNlR2tsaWdvM2hTQnM2d0tDRTE4eGd4ZFZwNmMzSC1zN2RWWDVXM0FLQjZPUXVMcHhldnVLMTM0NHQtTzZ3c1Y5cUIxSUlsSkZrVlJKUEVadkNidFBac2hkQlRfeUFZVXpMWFo4cU40TUtaV29VWG9NaFNyZXZ0XzJsWHpCQktUdjdYb1lpejN3?oc=5",
+   "source": "L'Officiel Philippines",
+   "date": "2026-12-10T07:37+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "rocha"
    ],
-   "kind": "style",
-   "score": 2.5
+   "motifs": [],
+   "kind": "runway",
+   "score": 2.0
   },
   {
    "title": "In History-Making McQueen, Zendaya Teaches Another Runway History Lesson",
@@ -586,20 +610,6 @@
    "score": 2.0
   },
   {
-   "title": "Dior Takes Irish Craft To The Runway As Jonathan Anderson Returns To Dublin",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcVlCTS1TUGxfUmxGeFRLb1JnNlFSd0RFdG11V3V0MWxNOHpVMTVSd2hUbnZYandabDNBWjJSYzl3cEc1aWJocWxLQlNyWnV3dVJLRzJ3TktFYVZFVEJBMDBMbU42ZXVRdXJsajNnYmlLT0YzWFE4TVExRmwxQ2xRZXZjajJZOHFubVc2Z2gyWGd4c0FZT21hZ1NpR1NZY1NrbkpWXzl0WF9zNlFUWEpSQm9BV3NLQTR0bkFCNA?oc=5",
-   "source": "BusinessToday Malaysia",
-   "date": "2026-12-05T09:41+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [
-    "dior"
-   ],
-   "motifs": [],
-   "kind": "runway",
-   "score": 2.0
-  },
-  {
    "title": "Christian Dior Pre-Fall 2027 Collection",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYWlZUX2xSZWhoUXpobjdQOVFzMVZKYnkyeUpwNzhZX3lkUE1tb1RKNDRIT3N5QXlGdzZLUHBhTllabDRfeHFPanlfVUdNaTlvSG9KU0hjX1FaekdDZ28tNmlEN3RzMkJXVl9iTnBBMktVZw?oc=5",
    "source": "Vogue",
@@ -614,40 +624,60 @@
    "score": 2.0
   },
   {
-   "title": "Great Craic: Here’s Everything That Went Down When Dior Took Dublin For Pre-Fall 2027",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83WW5RR1JIamRxZW1LdXBZaGVmS2YwUUR0eWE5Q3ZvZmFsU0huV3JVYUFVN3VvQTdXZzVDbVctTHFTdUJzNkJRVlRZVzhnazQ2XzVfZ0cyeDZYQmlxUE9ZcUxqbTFrWlBDWXFfZjJrZnpDTnFV?oc=5",
+   "title": "I Skied the Swiss Alps in the New Skims x The North Face Collection—Here's My Full Review",
+   "link": "https://www.whowhatwear.com/fashion/winter/the-north-face-skims-launch-december-2026",
    "source": "Who What Wear",
-   "date": "2026-12-04T20:41+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [
-    "dior"
-   ],
+   "date": "2026-12-10T21:17+00:00",
+   "summary": "What to buy whether you're a skier or an après aficionado.",
+   "image": "https://cdn.mos.cms.futurecdn.net/Guk4kaZpAt5VLtaU8KCGRj-1920-80.gif",
+   "brands": [],
    "motifs": [],
    "kind": "runway",
-   "score": 2.0
+   "score": 1.0
   },
   {
-   "title": "Alpha Industries And Cecilie Bahnsen Join Forces For New Collection",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRHJ3RzJNTlY5MUdXTHhBdVlOX2tadFZQbG4yVmlEQjVxS09RX2lDZHo5d2h0TnY5eHRScHVVLTBGU3lHd2VWT1FxbHJqbi1iSFk0WDdkbnlfUUFsWlhjNGw5cUNhbUlsOEZEdENvdktRQ3E3MVNDQ3cwdkpfS2c1enpBM0FmSU9yMjVObVM3VG5tVTFJMmFhelItc2Vud2x0VkE?oc=5",
-   "source": "Dance Wax",
-   "date": "2026-12-03T09:32+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [
-    "bahnsen"
-   ],
-   "motifs": [],
-   "kind": "runway",
-   "score": 2.0
-  },
-  {
-   "title": "Even Victoria Beckham’s Kelly Is Getting Into the Holiday Spirit",
-   "link": "https://www.vogue.com/article/victoria-beckham-kelly-teddy-holiday-spirit-2026-12-09",
+   "title": "Is This Kim Kardashian’s Wildest Kelly Yet?",
+   "link": "https://www.vogue.com/article/kim-kardashian-silver-hermes-kelly-2026-12-10",
    "source": "Vogue",
-   "date": "2026-12-09T17:07+00:00",
-   "summary": "Among her impressive Hermès collection, Victoria Beckham’s cozy Kelly Teddy bag might just take the cake.",
-   "image": "https://assets.vogue.com/photos/6b196c1eb5da5aae11743de3/master/pass/BGUS_3756947_010.jpg",
+   "date": "2026-12-10T18:42+00:00",
+   "summary": "Today in St. Moritz, Switzerland, Kim Kardashian brought out what may just be the most impressive piece in her Hermès collection to date.",
+   "image": "https://assets.vogue.com/photos/6b1ae7d58c7927b5670f508e/master/pass/BGUS_3757858_001.jpg",
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 1.0
+  },
+  {
+   "title": "Celebrity Stylist Jared Ellner on His Stuart Weitzman Collaboration, Styling Emma Chamberlain, and More",
+   "link": "https://www.elle.com/fashion/celebrity-style/a74654849/jared-ellner-stuart-weitzman-collaboration-2026/",
+   "source": "ELLE",
+   "date": "2026-12-10T17:00+00:00",
+   "summary": "The celeb-favorite stylist shares the vintage inspiration behind the collection.",
+   "image": "https://hips.hearstapps.com/hmg-prod/images/e3187b3f-a064-4d05-80e0-06a45b868170.jpg",
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 1.0
+  },
+  {
+   "title": "The New Skims x The North Face Collection Is Its Best One Yet",
+   "link": "https://www.elle.com/fashion/shopping/a74655977/skims-the-north-face-collaboration-2026/",
+   "source": "ELLE",
+   "date": "2026-12-10T14:00+00:00",
+   "summary": "Prepare to see the next wave of cool girls taking over the slopes.",
+   "image": "https://hips.hearstapps.com/hmg-prod/images/dedf1073-7d25-43c3-a71a-b986d883e47e.jpg",
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 1.0
+  },
+  {
+   "title": "Inside the Revival of Prada's Iconic Archive From the '90s",
+   "link": "https://www.whowhatwear.com/fashion/fashion-flashback-prada-90s-archive-revival",
+   "source": "Who What Wear",
+   "date": "2026-12-10T12:00+00:00",
+   "summary": "A look at how Prada's 2026 holiday collection draws from its F/W 95 through F/W 96 archive.",
+   "image": "https://cdn.mos.cms.futurecdn.net/yucYErUzA8fep2nvthXWWP-1920-80.jpg",
    "brands": [],
    "motifs": [],
    "kind": "runway",
@@ -690,10 +720,34 @@
    "score": 1.0
   },
   {
+   "title": "Fashion Week Highlights Style Trends and Fashion Disasters",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XR1ZuY08tQmRwSjhybUt0MGNtdGdpaXJCVTNSeGN5X21RalhIb0RyblVBekppWmRkWjh1UklJSjF4ZDBYeUE4S09LRGJXTGFoNGVuaVY2eUltcG54RzI1QzZn?oc=5",
+   "source": "Limapagi",
+   "date": "2026-12-10T08:09+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 0.0
+  },
+  {
+   "title": "Fashion meets cinema at Azerbaijan Fashion Week's 21st season in Baku [PHOTOS]",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92NHNuYzFQbGhGem5DempEb0RYUnIyMzlWWkhWcjZyX3JsY0JVV2Frb3FzT0VJbUJVYnd4UUxsdHRKUTB5cV9lc01Da2F2aFBsNFRMNXpDWVU?oc=5",
+   "source": "AzerNews",
+   "date": "2026-12-10T06:27+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 0.0
+  },
+  {
    "title": "Australian Fashion Week 2027: Dates, venue and what's new",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40VG1NdDZoU01BNXBSaUNERUxBU1VaMkxHTnMtRWdya0FTMGRReHpPZ2RiWkwzTTA2eTd6N0ltVTlnZGwzUEtwajhDRFlhbUxqenFEbS1qRjJ1enE1RnA5VHJrd3FnS1F1S0E?oc=5",
    "source": "Harper's Bazaar Australia",
-   "date": "2026-12-09T15:16+00:00",
+   "date": "2026-12-09T16:37+00:00",
    "summary": "",
    "image": null,
    "brands": [],
@@ -702,34 +756,10 @@
    "score": 0.0
   },
   {
-   "title": "The perfect partner to capture every glamorous moment Proud to welcome Rai Films as the Co-Partner for Zee Media Fashion Week 2026. Here's to celebrating fashion, creativity and unforgettable moments together #ZeeMediaFashionWeek2026 #ZMFW2026 #RaiFilms #CoPartner #FashionAndGlamour #DelhiFashionWeek",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdWdhZ2c0Z2diWjk2WjI0bkJVRm90REhpSVFYV1N3MWNnYWJYLUk0NG90Z0pWMm1GVzNXTXVFMFd0SnNMRHI2NFNzaHdhUXliNkJtcHJSbV9XaUNnNzN5ZTJsSHRkVFBNOE5hc3UzTUk5REtsUjRUNHduSkRHbVl0Ykt5bmt1Q09pN1ZKYVQzNmJ4ME9SRWpwWG1nOXFRTnZuX21pMGxldkhFYV9xTDVtTUJNZDREMTZSZmNYMXo5WXdSVmdWNTFRYjJ5VFRLYk9JSnpnaUJwOExHQQ?oc=5",
-   "source": "Facebook",
-   "date": "2026-12-09T15:01+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 0.0
-  },
-  {
-   "title": "Fashion Week Sri Lanka 2026 by Prasanna Weerasooriya",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSzl6alJBUUxKRVlDN0s1bzZrUG0wamxWVjRic3pXcXJaSGJYU0lpS2dOcTE1ek5aMGQ2M3NGb1hLTXgydk45T3hzY1FZQUpRWE5YbWsyckpGSmFrVUl2eDNWRDlFMlRBQ3dVS3N4ZTFOV2JqbGpiSWdGMVBIY3V2NmxQd2p5bmluVmxuRDkyXzdsdnVLNm9NZ0VR?oc=5",
-   "source": "PaeseRoma",
-   "date": "2026-12-09T13:51+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 0.0
-  },
-  {
-   "title": "Every great runway needs exceptional talent Proud to welcome DANJ Entertainment Inc. as our Official Talent Partner for Zee Media Fashion Week 2026. Together, we're bringing talent, glamour and unforgettable fashion moments to the runway! #ZeeMediaFashionWeek2026 #ZMFW2026 #TalentPartner #DANJEntertainment #DelhiFashionWeek",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUmk2YjVlTUFaSFkxeDJGN21NLUZlQ1QtSGRwbnBJRmtBTTRtN2lxQkVNa2p2V3NkSm5FZ0NtR1I3WFE4ckQ5M2lQeV9KazlxVm1zdGNjSldjTVVJaUZldFQyeDNYMHF2Z3ZQUXFfNVhWQkFsZW1ZNWRvSXQ5dHNIcjlUZ3pLcVRreVpGWjZ1X2xRVjdqRjdXbFJXc0ltOHJGQkxIeFBCTndhNVZaSmp2U3ZMRm4ydkVfVjdsZ3c0RExOVzh6MmdjVktrcUVGWXZQRXpQTXgxWGc?oc=5",
-   "source": "Facebook",
-   "date": "2026-12-09T13:19+00:00",
+   "title": "Vogue’s Favorite Runway Shows of 2026",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jMi1PcVdZSjhhUG16b2Z0SGZVdXJEaDZYejRzYmxVQ3dkRHMzaTZPbWR0bmozQ0Z0WUxuUURFakluZjV3Z3A0cnRyYnQyNXpzdUpsV3lJWC1IZ0RMYm42V3pTRS1uc04wYnNDZU00bS1qb2h4?oc=5",
+   "source": "Vogue",
+   "date": "2026-12-09T11:00+00:00",
    "summary": "",
    "image": null,
    "brands": [],
@@ -774,58 +804,22 @@
    "score": 0.0
   },
   {
+   "title": "Khaite Pre-Fall 2027 Collection",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mNFg5YnZsSG84QmhnOUFMSUJJazRvc1NIWDRfbHRxay1lZmxiTzNjVkZOU2pacmcxV1JwOVMtTzFRczdtU2NLVWpTUko3TWlfeXJrNjloY3VkdWZpT05UUThqWkhPQUU?oc=5",
+   "source": "Vogue",
+   "date": "2026-12-07T14:03+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 0.0
+  },
+  {
    "title": "Inanda designer Muzi Mlambo wins top international award at Seychelles Fashion Week",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ3ltSER6RWpkVnBXWVpiRjg3N0p6bUhBUlRhdUxfTUVnWGRJdGZKN2lNSGNibGdPSTBubjFqTWFmbVpjcmlabWE1QlpSWDJadzhRVW1ZU09EUzZ1UktiYUoyMjltQmNOdFVZWWpKT3NCM2kyenFON0RTdnMxcnNIYVp1SHRuXzdWcjVGX2g5MGpaWWllMWFTWmVuSEpOZFprSzQ3MGVGWFVrWmxxd05rQ2Jpb3VyNmE1eEtVRjMxdTBlc2dY?oc=5",
    "source": "Time Out Worldwide",
    "date": "2026-12-07T11:00+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 0.0
-  },
-  {
-   "title": "Australian Fashion Week Is Expanding Its Horizons In 2027",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUXA0Ulo1aHNYcENGMExQWVpTUUYtUnZfYTExRmd5NUdsUzNkbWluWDJ3aG1tT2toZHVSQ3pHcW1GYnNlZnJkWlBNWVRjOHhzLTVvU0FWVUtzc0hhODFvRGg1VEVaVWh1MjY3MWE3Mzg4Sk5wNDhaeVdVMkRlUUoyRnVTTEZRU0wxR1hNeDJmbFdVZw?oc=5",
-   "source": "Marie Claire",
-   "date": "2026-12-06T23:49+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 0.0
-  },
-  {
-   "title": "How you can attend Australian Fashion Week in 2027",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONG5YQUtWQ0JxUmc5QW9mTTI3RHNEQkNoQ1U5eWRRY3Q5UzZxdDJrSnhsMFRaYjQ3SUFVUXNIY3Q1OVVBendUekEtVU52dU9NN1dUc05DUkU5V3NpQUt6WVRqRnZJMDRIWmZoVURveXZxR0xsbTg0OFNWOFpMelJJemV5RjJFazBDYlFXUUg2Rk1VckpTZm5hSFVveU1HajN3UFdVSmJmWjFacEhnQkhoOHZDUmJvSDk5UDZrZGg2SEV0Vl9GQUxmSDJGLTVYZzQ3VXMxMWw1cFQ?oc=5",
-   "source": "The Australian",
-   "date": "2026-12-06T21:00+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 0.0
-  },
-  {
-   "title": "Arka Fashion Week ’26 brings designers, music and ideas to Dhaka",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1nWG13ZVBhVE1SWGtPM3BYSFF6QzZqMXFsVDF0RUh4R2t2akN1LUVfOURUZmRlRnZkc19Md0RucG9DVzJMLV9rdnQyRFJGSDJr?oc=5",
-   "source": "bdnews24.com",
-   "date": "2026-12-05T14:41+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 0.0
-  },
-  {
-   "title": "Statement Hats Are Trending On The Runways – Here's How To Style The Bold Accessory For Winter",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BVnhpNmRwR0xTYkktN28zaGZxeXg3elNqaTRXcjM0QjFfWkI1R2hZNmUxZkp0NzNEdjhaQlEwbUR5MFRlU0RRYzBfajYtVkg2X0hTYTJyNXo2dEdTbnBLb01Hdw?oc=5",
-   "source": "The Zoe Report",
-   "date": "2026-12-05T13:00+00:00",
    "summary": "",
    "image": null,
    "brands": [],
