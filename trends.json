@@ -1,20 +1,24 @@
 {
- "updated": "2026-12-11T23:32+00:00",
+ "updated": "2026-12-12T22:12+00:00",
  "motifs": [
   {
    "label": "格纹 check",
-   "n": 4
+   "n": 3
   },
   {
    "label": "红 / 酒红 red",
    "n": 2
   },
   {
-   "label": "婚纱 bridal",
-   "n": 2
+   "label": "礼服 gown",
+   "n": 1
   },
   {
-   "label": "礼服 gown",
+   "label": "亮片珠饰 embellished",
+   "n": 1
+  },
+  {
+   "label": "婚纱 bridal",
    "n": 1
   },
   {
@@ -48,6 +52,20 @@
    "motifs": [],
    "kind": "runway",
    "score": 7.0
+  },
+  {
+   "title": "Vivienne Westwood Took Over Mexico City With Its First Latin American Runway",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeDVsRnJfVDVocWloLTZuUkY3aG5PQ1E3SjRyUGp0RUZJMy1BWURqWk1JNTQ4bnoySkJwcE5WTzF2TDNPdFBLbFBkc1VxalNTNTF6bVhzLVg2cG9BdV9ha3JGa1RQWXVLMUN3azFPTzlycmo5bXBSLUx2WXZiM0tXMTZ6UldKNXBWb3hQVld3?oc=5",
+   "source": "Hypebeast",
+   "date": "2026-12-11T23:48+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "westwood"
+   ],
+   "motifs": [],
+   "kind": "runway",
+   "score": 6.0
   },
   {
    "title": "Stella McCartney, Bottega Veneta and Vivienne Westwood Among 2026 PETA Fashion Award Winners",
@@ -93,8 +111,8 @@
   },
   {
    "title": "Vivienne Westwood Mexico City show is Latin America first for the label",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN29VWE14WnphdGw1czdHQ01tWk9sa0tldUd0SV81aFloMzdFN0NpVW9JNFdWV0ltUzdSMnQtTXBBeHZrOEJlaUpqOXNaT3l6T3c2TzhHV0s3NkdYSmdYVW5oMUZOaVhqUGFkQ2tETFQ2QndxUElOY1pVeGJLN3ZtamYxMzFCZzEzM2pHektscXdwZ0xoeHVYcUIyeE9KQWI5NUN3NHZxUDRJRl9vLUVyenhwYUpZcmJuN1E4?oc=5",
-   "source": "FashionNetwork India",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPREl4YWRWcjhCUUlnN003NlZtNWRtWkhSNVZxYXBfUXZjTmo4UVhaOFdYYWVNSDg2cXZHeTRGaDg2aEZkYUlYYmliSnR1VXppeWYyOWwtTktsTXRHTTV4SlFVemJqQlhMT19ISUZvcF9kcHRmMEZNNWlkZTVzb3UwNWN5SFhfaW9aWjMzR3ZfQ1IydVBoM1pCM296TFZQb1pDN1E3NFlQdnNEeVZVRHFpU0tzR3N3M3JnVTN3?oc=5",
+   "source": "FashionNetwork France",
    "date": "2026-12-11T11:14+00:00",
    "summary": "",
    "image": null,
@@ -190,24 +208,10 @@
    "score": 6.0
   },
   {
-   "title": "Apple Martin Is Chloé’s New Summer Muse in ‘Chloé à la Plage’ Campaign",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN0dqYzZra2tITU9VYXdfOGJzdm55Mk1weU5iekZGYkxSSlNKZGtvWE5sZGhwQW5ZbUUwNXZUdk1YY2FiYmRhekFXV0FmYjR5ejE2Ym1fTkRHRXgwQUxvemFRSHZMVlRjenlnOHJkLXBlMVJ1b2lKbkd5N084c0lyNEc4LUhTcGZmaC01VEU4OFFpM1Y5a1lIdkY5cDlPYnVKcFk1ZTNyeXM4SldGQnMzeENYRWI4Zw?oc=5",
-   "source": "L'OFFICIEL USA",
-   "date": "2026-12-05T08:00+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [
-    "chloe"
-   ],
-   "motifs": [],
-   "kind": "style",
-   "score": 6.0
-  },
-  {
    "title": "LoveShackFancy Pre-Fall 2027",
    "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/loveshackfancy",
    "source": "Vogue",
-   "date": "2026-12-11T23:32+00:00",
+   "date": "2026-12-12T22:09+00:00",
    "summary": "",
    "image": "https://assets.vogue.com/photos/6b1a76a2a8152bd9e73e3ec7/master/pass/00001-loveshackfancy-pre-fall-2027-credit-brand.jpg",
    "brands": [
@@ -232,20 +236,6 @@
    "score": 4.5
   },
   {
-   "title": "Taylor Swift Turns to Chanel for a Classic Little Black Dress",
-   "link": "https://www.harpersbazaar.com/celebrity/latest/a74651483/taylor-swift-little-black-dress-chanel-academy-womens-luncheon-photos/",
-   "source": "Harper's Bazaar",
-   "date": "2026-12-09T15:21+00:00",
-   "summary": "Her monochrome streak has continued",
-   "image": "https://hips.hearstapps.com/hmg-prod/images/80506b1b-3487-4ade-b57c-7ef296664b6e.jpeg",
-   "brands": [
-    "chanel"
-   ],
-   "motifs": [],
-   "kind": "style",
-   "score": 4.0
-  },
-  {
    "title": "We Shopped the Barneys New York Costco Partnership",
    "link": "https://www.vogue.com/article/barneys-new-york-costco",
    "source": "Vogue",
@@ -263,7 +253,7 @@
    "title": "Heirlome Pre-Fall 2027",
    "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/heirlome",
    "source": "Vogue",
-   "date": "2026-12-11T23:32+00:00",
+   "date": "2026-12-12T22:09+00:00",
    "summary": "",
    "image": "https://assets.vogue.com/photos/6b19679459932bb77e6b2c57/master/pass/00001-heirlome-pre-fall-2027-credit-brand.jpg",
    "brands": [],
@@ -275,7 +265,7 @@
    "title": "Ashlyn Pre-Fall 2027",
    "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/ashlyn",
    "source": "Vogue",
-   "date": "2026-12-11T23:32+00:00",
+   "date": "2026-12-12T22:09+00:00",
    "summary": "",
    "image": "https://assets.vogue.com/photos/6b1811686e2329982520464e/master/pass/00001-ashlyn-pre-fall-2027-credit-brand.jpg",
    "brands": [],
@@ -287,12 +277,48 @@
    "title": "Fforme Pre-Fall 2027",
    "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/fforme",
    "source": "Vogue",
-   "date": "2026-12-11T23:32+00:00",
+   "date": "2026-12-12T22:09+00:00",
    "summary": "",
    "image": "https://assets.vogue.com/photos/6b1936690607ea9c9f7aeb33/master/pass/00001-fforme-pre-fall-2027-credit-brand.jpg",
    "brands": [],
    "motifs": [],
    "kind": "runway",
+   "score": 3.0
+  },
+  {
+   "title": "It’s Sweater Weather! Get Cozy the Street Style Way",
+   "link": "https://www.vogue.com/article/its-sweater-weather-get-cozy-the-street-style-way",
+   "source": "Vogue",
+   "date": "2026-12-12T11:00+00:00",
+   "summary": "See how street stylers make knits the foundation of a winter wardrobe.",
+   "image": "https://assets.vogue.com/photos/69b18f32faa06ce459f4b4d7/master/pass/PFW_fw26_streetstyle_day8_philoh_21.jpg",
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 3.0
+  },
+  {
+   "title": "2024 Spring Couture",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QY1cxLTlVdEx3WmNBU0ZxeVY5bmI5eTJFal9MTzdSdy1lUTk0WFhaR2VaTzBDWlF4Z1RMbXJGTWVBWW1RR0ZGcFc3T1RGYzNRM3dXaEx3?oc=5",
+   "source": "WWD",
+   "date": "2026-12-12T00:14+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "couture",
+   "score": 3.0
+  },
+  {
+   "title": "2023 Fall Couture",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PRmtWRUhBbzdBbEE2Vkd2cGpWM1NpUTJ1bm9CZDhTQU9Cc2lsV0plb3VqcmppU3hIeE9JQldtUjZUV1BWT29abUdmb01mM2VOVUFj?oc=5",
+   "source": "WWD",
+   "date": "2026-12-11T23:38+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "couture",
    "score": 3.0
   },
   {
@@ -308,32 +334,6 @@
     "格纹 check"
    ],
    "kind": "style",
-   "score": 3.0
-  },
-  {
-   "title": "Move Over Mistletoe—The Hottest Holiday Decoration This Year Is Pomegranates",
-   "link": "https://www.vogue.com/article/pomegranates-holiday-decorating-trend",
-   "source": "Vogue",
-   "date": "2026-12-11T11:11+00:00",
-   "summary": "From candlelit dinner parties to the Chanel runway, designers and florists are trading traditional holly and pine for this ancient symbol of festive maximalism.",
-   "image": "https://assets.vogue.com/photos/6b1bd2d6077d93e666e0651c/master/pass/Credit%20Drew%20Escriva%20-%20IMG_7187.JPG",
-   "brands": [
-    "chanel"
-   ],
-   "motifs": [],
-   "kind": "runway",
-   "score": 3.0
-  },
-  {
-   "title": "Phil Oh’s Favorite Street Style Photos of 2026",
-   "link": "https://www.vogue.com/slideshow/phil-ohs-2026-in-photos",
-   "source": "Vogue",
-   "date": "2026-12-11T11:00+00:00",
-   "summary": "With the year winding down, we asked Phil Oh to look through his catalogue of street style photos and pick his favorites.",
-   "image": "https://assets.vogue.com/photos/6b1ad3d2ce8a0566e230202a/master/pass/PHILOH-FAVORITE51-2026%20-%204%20copy.jpg",
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
    "score": 3.0
   },
   {
@@ -353,18 +353,6 @@
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qdzdBVEY3elVCck4zSVBzRnBGb21LQVdITEpxRDRESFNZRmhBWDZybFlDWjRvTEdUU3ZJRXRkYVFVbEVXU3JwVzRBLVRESm5FZ2Y4aGdaTHBZMUZWbjhGcGdINVFYd2J5aEtaUHNlMA?oc=5",
    "source": "cwibc.co.id",
    "date": "2026-12-10T06:09+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "couture",
-   "score": 3.0
-  },
-  {
-   "title": "Dune Part Three Stars Showcase Couture at London Premiere",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rSVNwYm1wOTlReFNSVTNyYVR4WUpJUHY5RzZWempSdUxkTWFFclFKZUlFeXlPZFpSTDBYSVk0OTJIbVhYNFdSSXJ5NG41cjRYY2R4QUV2TExpeDhLNlRDRUNnaDZpZ2tp?oc=5",
-   "source": "cwibc.co.id",
-   "date": "2026-12-10T00:13+00:00",
    "summary": "",
    "image": null,
    "brands": [],
@@ -435,18 +423,18 @@
    "score": 3.0
   },
   {
-   "title": "Princess Amalia of the Netherlands is the epitome of ladylike in £480 Self-Portrait dress",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZnoxamtrWmhhYmdJUFNQclNsWF9BeW5vTHNIMUg2LXN2UkNmTGFzbnEtQnJibWozN3p6ZXpqYk1TRkhWYkgxR1hJejE3VGYyWkFlYWUxX0NyUmpNVWxpeXRvV1BrRks4VHhwdzJILWJLdy1iYmctQV9OdFFkM1lOWFpGeURSelg4eXFtX01ibkwzSmpWZ0ZmdU1JYXJfUm1oMkU4N0ZOa0pFc1oySGFSd1ctTzhuUjhfeE5TODlHOWxqTlAxX0E?oc=5",
-   "source": "HELLO!",
-   "date": "2026-12-05T09:00+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [
-    "selfportrait"
+   "title": "Nobody Does High-Low Dressing Quite Like Crown Princess Victoria of Sweden",
+   "link": "https://www.vogue.com/article/high-low-dressing-crown-princess-victoria-of-sweden-2026-12-12",
+   "source": "Vogue",
+   "date": "2026-12-12T11:53+00:00",
+   "summary": "For the Nobel Prize ceremony in Stockholm, Swedish royal Princess Victoria paired recycled sequins from the high street with a tiara of Napoleonic provenance.",
+   "image": "https://assets.vogue.com/photos/6b1d32ae57935ddfbaf44eca/master/pass/GettyImages-2309210084.jpg",
+   "brands": [],
+   "motifs": [
+    "亮片珠饰 embellished"
    ],
-   "motifs": [],
    "kind": "style",
-   "score": 3.0
+   "score": 2.5
   },
   {
    "title": "Have We Reached Peak Method Dressing?",
@@ -505,34 +493,6 @@
    "score": 2.5
   },
   {
-   "title": "Princess Kate Gets Into the Festive Spirit in Checkered Trousers and a Cozy Wool Coat",
-   "link": "https://www.harpersbazaar.com/celebrity/latest/a74651523/kate-middleton-checkered-trousers-cashmere-turtleneck-chelsea-boots/",
-   "source": "Harper's Bazaar",
-   "date": "2026-12-09T15:19+00:00",
-   "summary": "Giving us all the winter dressing inspiration",
-   "image": "https://hips.hearstapps.com/hmg-prod/images/334696d3-9f34-4773-b70a-36f30d07492f.jpg",
-   "brands": [],
-   "motifs": [
-    "格纹 check"
-   ],
-   "kind": "style",
-   "score": 2.5
-  },
-  {
-   "title": "Sculptural Bottega Was At The Heart Of This Romantic Wedding In Tuscany",
-   "link": "https://www.vogue.co.uk/gallery/bottega-veneta-wedding-dress",
-   "source": "British Vogue",
-   "date": "2026-12-08T14:37+00:00",
-   "summary": "Three resolutely individual wedding dresses ensured this bride shone during her Italian celebrations marrying friendship with fun.",
-   "image": "https://media.vogue.co.uk/photos/6b1809f888cbc193ad84fe2e/master/pass/IMG_2232.jpg",
-   "brands": [],
-   "motifs": [
-    "婚纱 bridal"
-   ],
-   "kind": "style",
-   "score": 2.5
-  },
-  {
    "title": "Ruffles! Corsets! Lace! The art of period drama dressing",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLWJDMXBvTE1vcWEySEJXUU9lTzIzNTBCbHIxSE5pbk9rVEZ2MmRmUlVLcmZJTnRzRGswdkZ2b21yYzZwZG1HNDlpRGotVlRhSlo2ei1kc2dyQWhHcmlkamNxOXdMa1YxUzZhR0FaOXd3bUlNQmtPQU5RU19aaUx6cjNoWTBnaURLRTZtZHF4dUZZWWRBUWlfN1BwQTlwYUNfcUF3?oc=5",
    "source": "Luxury London",
@@ -547,6 +507,20 @@
    ],
    "kind": "style",
    "score": 2.5
+  },
+  {
+   "title": "LoveShackFancy Pre-Fall 2027 Fashion Show",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUV8wUzd5SHBFRFh6THE4YTRGYnFmRUVrd0tyVWZLemp1SkFYS2loODdWOU13UHpNazRfUC1SbmdDOVYyc1RpcEtoeFNxdXREZlVraGthcVVGdmpMa1BCXzM5MUxSVk42OTNZVTF5cnFLVFUweVlTWTRLODRXT3hQdG9WX0dOaVFqaG12ZWZB?oc=5",
+   "source": "Vogue",
+   "date": "2026-12-12T00:11+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "loveshackfancy"
+   ],
+   "motifs": [],
+   "kind": "runway",
+   "score": 2.0
   },
   {
    "title": "LoveShackFancy Pre-Fall 2027 Collection",
@@ -631,34 +605,6 @@
    "score": 2.0
   },
   {
-   "title": "Nicole Kidman's daughter, Sunday Rose, modeled in the Dior pre-fall 2027 show in Ireland",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQelk3bTNwdi01WHlBYXpQRF9aemZ6Nm5IdEoxRkhLOU41d0NhTmZBeTh3YnZBdEMyaHdKSkNvOEZEamozb1JDWTBWY05HQTdMNkhTQWplMFY0bzNQS2FlWU5mWkwyMExvMDhGM2o1OGVHUlQxQ1JPcGpOcnk4TnpuRDI1MFM4allpUGdYMm1sYzUxcUFFS0M3VnZRTFg2QmRtVG54Wm13?oc=5",
-   "source": "HELLO!",
-   "date": "2026-12-05T11:05+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [
-    "dior"
-   ],
-   "motifs": [],
-   "kind": "runway",
-   "score": 2.0
-  },
-  {
-   "title": "Sabrina Carpenter Debuts Bold Dior Look at Dublin Runway Show",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCa0Z0M2lGNnlaRlp0MFozbm1sZURMQlRKU29lQ0NkSWlfQVI2TW5FT19ScEZYYldJcVlDY3pSUXJWUHk2TUR6TXNjbHFRWG1xUmxSM0psME1Nb0IwZ2l1WWlaQV94N21vdXc?oc=5",
-   "source": "Peradaban.id",
-   "date": "2026-12-05T10:02+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [
-    "dior"
-   ],
-   "motifs": [],
-   "kind": "runway",
-   "score": 2.0
-  },
-  {
    "title": "Every Prada Spring 2027 Skirt, as Seen on Celebrities",
    "link": "https://www.vogue.com/article/prada-spring-2027-skirt-celebrity-style-tracker",
    "source": "Vogue",
@@ -677,18 +623,6 @@
    "date": "2026-12-11T13:00+00:00",
    "summary": "Designers are rejecting AI-like perfection by spotlighting messy, deliberately unpolished details — a trend that’s just getting started, according to WGSN.",
    "image": "https://fashionista.com/.image/MjIxNjA0MDQyMzMyMTg2NDg2/wgsn-anti-ai.jpg?profile=rss",
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 1.0
-  },
-  {
-   "title": "I Skied the Swiss Alps in The North Face x Skims—Here's My Full Review of the Newest Collection",
-   "link": "https://www.whowhatwear.com/fashion/winter/the-north-face-skims-launch-december-2026",
-   "source": "Who What Wear",
-   "date": "2026-12-10T21:17+00:00",
-   "summary": "What to buy whether you're a skier or an après aficionado.",
-   "image": "https://cdn.mos.cms.futurecdn.net/Guk4kaZpAt5VLtaU8KCGRj-1920-80.gif",
    "brands": [],
    "motifs": [],
    "kind": "runway",
@@ -731,18 +665,6 @@
    "score": 1.0
   },
   {
-   "title": "Inside the Revival of Prada's Iconic Archive From the '90s",
-   "link": "https://www.whowhatwear.com/fashion/fashion-flashback-prada-90s-archive-revival",
-   "source": "Who What Wear",
-   "date": "2026-12-10T12:00+00:00",
-   "summary": "A look at how Prada's 2026 holiday collection draws from its F/W 95 through F/W 96 archive.",
-   "image": "https://cdn.mos.cms.futurecdn.net/yucYErUzA8fep2nvthXWWP-1920-80.jpg",
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 1.0
-  },
-  {
    "title": "Alexander McQueen Dress From the Runway Show Lady Gaga Accidentally Crashed Could Fetch $300,000",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSzl3ajRjNjNMaHZpZzNGRmZtbllXWEVZVVZnZmNueWREVkpKdmNMUHF3ZHg3alQ3RU4ySEQwd3g1d1djVUxZaFpzQ3haMFVIb2VjVDJFQ3QwNlN2SDZuSGZ0Yjd6UWRyam9kUTZqVWpqSjh4Nnp2RlJRa29PRkZvdGxWNngzUFhWLS1tbXBnbw?oc=5",
    "source": "Fashion Times UK",
@@ -755,22 +677,22 @@
    "score": 1.0
   },
   {
-   "title": "Kuala Lumpur Fashion Week 2026: SHAZNASH Says Now Is Worth Dressing Up For",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0LVFvejZKcE1EcHdMdExDVWdHQ0xhSnpTZFRYLTIwTVRKR2gxYjQ2YThUNFZzLUFCTUpUX25ONzVSWk1KZG9ESjl5c1lKWWd6Y01IR3dqeXJHajkyM1ZtbGMtWld0MzU1aUNaODhmWW1fUQ?oc=5",
-   "source": "MEGA Magazine",
-   "date": "2026-12-05T13:55+00:00",
+   "title": "Ao Dai Fashion Week 2027: Spreading Vietnamese cultural pride in Europe",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUU9qOXZ4aDFiTzA1MVlHQkVERGxjNXNxQnk1QVAxMHZscVhTMzVFLVNpOGRHOVppWmMzWnRQTE5venBJbF9odjY1RzJnb0hFYVRPYzZ0WWNCUVl0SlFrU2dQbVhjZFdicDJUZkVWLU1CbEVMOWw2YzZHMDRNMFcyRGNuSm9rSFNHX0Ftczdzb216LW1DMFFTcw?oc=5",
+   "source": "Vietnam.vn",
+   "date": "2026-12-12T11:17+00:00",
    "summary": "",
    "image": null,
    "brands": [],
    "motifs": [],
    "kind": "runway",
-   "score": 1.0
+   "score": 0.0
   },
   {
-   "title": "Cayman Instyle Fashion Week founder Norma Ebanks attends Seychelles Fashion Week",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbWoxR0ZDaFpQcGl3c0ljelVlV1FRcGVJRWdQN29vX0RnbXJwa29QLVdHbUVzand5NWYzU1FVSDFNU1pSdW9hMkp6OWlobzl4aDA3NkxVRC1jaVM5dG9GMmRWR05jVGRaZHFMV2NtWExFQ0M4RUFJMEhuZHVCLUdEaEtxdFlPTkhRV1dxUDVUQ0gwOVhsN09BV3FEWG1jZC1jaUZlanpYY2d0VWU4MTJzN0ZVR2ZPdlZQTzJHVWl4bw?oc=5",
-   "source": "Cayman Compass",
-   "date": "2026-12-11T17:59+00:00",
+   "title": "Culture, craft, and global reach at African Fashion Week Nigeria’s 12th edition",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWjBGQVZWRDlWajdWNnRka2xLUmtFNWNndEhEazBrZ1VlbDFNM0RoNlBmZGJnMUVFdGZmanFET1UteXREbjNTSGhQVG1MQlZYMWVxRnpXV05pdTZCeklVTDk2Yl9ublhvdlRNZ1BVdjluR0x6MFI1ZnMyU2JxYXhsWUFYTEdoZDNFeHhUZ25kamktQmFFNjlCazIwdTVmUmxDS0FsSzBiODNxMjBmQUdtdW5GeHExNW81WjZEN2wtNEhWNlk?oc=5",
+   "source": "Business News Nigeria",
+   "date": "2026-12-12T04:17+00:00",
    "summary": "",
    "image": null,
    "brands": [],
@@ -803,10 +725,10 @@
    "score": 0.0
   },
   {
-   "title": "Autistic 11-Year-Old Aryah Lopez Walks Four Runways at New York Fashion Week",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbjl3WWs2M0czVGRUWEpNajVJYW82dzRFekE1dW5YRDdCZlRXdll1VWVKbjJ3WEFYRWx6Zzh3YkVpQ3FoTzJ2Ml9kT3ZPVERTMXdWU1YyU1c3b3JCWjhmWmJwUm93aWYyeGdtRVpGRFJYZ1luTjFwdnkwRDdocDZ2TUtfdmtkNkRpenY4YzJuall0QnE5ZG9IeVQ1NXkxa25nUjc3TVQyMmFqVFFVNDN5UWpRbkJSbDRQ?oc=5",
-   "source": "GreaterGood",
-   "date": "2026-12-10T13:11+00:00",
+   "title": "Fashion Week Highlights Style Trends and Fashion Disasters",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XR1ZuY08tQmRwSjhybUt0MGNtdGdpaXJCVTNSeGN5X21RalhIb0RyblVBekppWmRkWjh1UklJSjF4ZDBYeUE4S09LRGJXTGFoNGVuaVY2eUltcG54RzI1QzZn?oc=5",
+   "source": "Limapagi",
+   "date": "2026-12-10T08:09+00:00",
    "summary": "",
    "image": null,
    "brands": [],
@@ -815,10 +737,82 @@
    "score": 0.0
   },
   {
-   "title": "Fashion Week Highlights Style Trends and Fashion Disasters",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XR1ZuY08tQmRwSjhybUt0MGNtdGdpaXJCVTNSeGN5X21RalhIb0RyblVBekppWmRkWjh1UklJSjF4ZDBYeUE4S09LRGJXTGFoNGVuaVY2eUltcG54RzI1QzZn?oc=5",
-   "source": "Limapagi",
-   "date": "2026-12-10T08:09+00:00",
+   "title": "Fashion meets cinema at Azerbaijan Fashion Week's 21st season in Baku [PHOTOS]",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92NHNuYzFQbGhGem5DempEb0RYUnIyMzlWWkhWcjZyX3JsY0JVV2Frb3FzT0VJbUJVYnd4UUxsdHRKUTB5cV9lc01Da2F2aFBsNFRMNXpDWVU?oc=5",
+   "source": "AzerNews",
+   "date": "2026-12-10T06:27+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 0.0
+  },
+  {
+   "title": "Australian Fashion Week 2027: Dates, venue and what's new",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40VG1NdDZoU01BNXBSaUNERUxBU1VaMkxHTnMtRWdya0FTMGRReHpPZ2RiWkwzTTA2eTd6N0ltVTlnZGwzUEtwajhDRFlhbUxqenFEbS1qRjJ1enE1RnA5VHJrd3FnS1F1S0E?oc=5",
+   "source": "Harper's Bazaar Australia",
+   "date": "2026-12-09T16:37+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 0.0
+  },
+  {
+   "title": "Every great runway needs exceptional talent Proud to welcome DANJ Entertainment Inc. as our Official Talent Partner for Zee Media Fashion Week 2026. Together, we're bringing talent, glamour and unforgettable fashion moments to the runway! #ZeeMediaFashionWeek2026 #ZMFW2026 #TalentPartner #DANJEntertainment #DelhiFashionWeek",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUmk2YjVlTUFaSFkxeDJGN21NLUZlQ1QtSGRwbnBJRmtBTTRtN2lxQkVNa2p2V3NkSm5FZ0NtR1I3WFE4ckQ5M2lQeV9KazlxVm1zdGNjSldjTVVJaUZldFQyeDNYMHF2Z3ZQUXFfNVhWQkFsZW1ZNWRvSXQ5dHNIcjlUZ3pLcVRreVpGWjZ1X2xRVjdqRjdXbFJXc0ltOHJGQkxIeFBCTndhNVZaSmp2U3ZMRm4ydkVfVjdsZ3c0RExOVzh6MmdjVktrcUVGWXZQRXpQTXgxWGc?oc=5",
+   "source": "Facebook",
+   "date": "2026-12-09T13:19+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 0.0
+  },
+  {
+   "title": "Vogue’s Favorite Runway Shows of 2026",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jMi1PcVdZSjhhUG16b2Z0SGZVdXJEaDZYejRzYmxVQ3dkRHMzaTZPbWR0bmozQ0Z0WUxuUURFakluZjV3Z3A0cnRyYnQyNXpzdUpsV3lJWC1IZ0RMYm42V3pTRS1uc04wYnNDZU00bS1qb2h4?oc=5",
+   "source": "Vogue",
+   "date": "2026-12-09T11:00+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 0.0
+  },
+  {
+   "title": "Dolce & Gabbana | Domenico, Stefano, Biographies, History, Collections, & Facts",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsSzhteU02N2pSN01nYUd3R05xQi1Ua1d3N3NZeVJCWl9KeDFGd1ItR0lVSC1jeTMxTkwxUlEtODcyRFFLQXlxREU4alVIS0hrQ2pNdjVra1pneTdXd0Nr?oc=5",
+   "source": "Britannica",
+   "date": "2026-12-09T08:00+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 0.0
+  },
+  {
+   "title": "Unconventional Materials Challenge Materializes In Disappointment On 'Project Runway Canada' Season 2",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZ1V4N1RjWF8tVnBiWlZ4bEtDM0FYMGhfSzRNbTFsWk0zSTNhM2Q0cXNHdWRhVE5uNFlrN01DTF8xMXhQc3I4TzhObDhETjBMVEthdWZyTWhmdzhMYXJpRXpBU1R1SjRFZk1MMFU2MWZkUTdseGN6ZEtLb1R0UWc1WC1FaDVsd25CdHBMTWo1bXJSM3ZHTVpYQktyNm9UMmd1YVh6X1JCenR3azRfcGlsWWIyclU3NndXUl9VZU51ZXJ2MXFtWlk5Vl9qYmo3QnRpLXZqX1ZQcVJnVDhi?oc=5",
+   "source": "29Secrets",
+   "date": "2026-12-07T18:39+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 0.0
+  },
+  {
+   "title": "The Difference Between Showing Up and Standing Out at Denver Fashion Week Model Auditions",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSmUxRXdjb0E3eUdUY3gyekk4ejNOcVVYWEFiTkhlT1pNMHVKMF8yYnRGc1lEU2NlVHRSTk9sODJyS2pSYUtIYk5FcnlsV0tvLVRjUGp1UFI1eTAtWnJFSDlsMXZob0NiRzVjUWkyX0UyM0ZWODB6N294ZkgzRkFaTUFHTURqQQ?oc=5",
+   "source": "303 Magazine",
+   "date": "2026-12-07T18:26+00:00",
    "summary": "",
    "image": null,
    "brands": [],
