@@ -1,16 +1,17 @@
 {
- "updated": "2026-12-17T21:57+00:00",
+ "updated": "2026-12-18T05:00+00:00",
  "top": [
   {
-   "title": "Congress overrides Trump’s Epstein bill veto",
-   "summary": "Republican-controlled House and Senate overwhelmingly back legislation to force the release of more files",
-   "link": "https://www.ft.com/content/0deb55ce-39e2-401a-a71e-8ff22cd3678c?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "region": "英国",
+   "title": "US Congress override veto of Epstein bill",
+   "summary": "It's a stunning rebuke of Donald Trump by the US Congress, which is currently controlled by his own party. Both the House of Representatives and the Senate voted to override President Trump's veto of a bill requiring the release of the remaining Epstein files. In a surprise move,",
+   "link": "https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill",
+   "source": "France 24",
+   "region": "法国",
    "field": "国际",
-   "date": "2026-12-17T21:51+00:00",
+   "date": "2026-12-18T04:22+00:00",
    "nSources": 9,
    "regions": [
+    "中国（官方）",
     "卡塔尔",
     "印度",
     "德国",
@@ -19,25 +20,19 @@
     "英国",
     "香港"
    ],
-   "score": 19.5,
+   "score": 21.0,
    "coverage": [
+    {
+     "title": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override",
+     "link": "https://www.thehindu.com/news/international/trump-vetoes-epstein-files-bill-rejecting-calls-for-transparency-and-daring-congress-to-override/article71825957.ece",
+     "source": "The Hindu",
+     "region": "印度"
+    },
     {
      "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
      "link": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
      "region": "英国"
-    },
-    {
-     "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
-     "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
-     "source": "NPR",
-     "region": "美国"
-    },
-    {
-     "title": "Trump says he has nothing to hide as Congress overrides veto of Epstein bill",
-     "link": "https://www.france24.com/en/americas/20261217-us-house-has-enough-votes-to-override-trump-veto-of-epstein-bill",
-     "source": "France 24",
-     "region": "法国"
     },
     {
      "title": "US Congress overrides Trump’s Epstein veto in show of bipartisan defiance",
@@ -46,10 +41,16 @@
      "region": "香港"
     },
     {
-     "title": "Democrats vow to override Trump’s veto of Epstein files bill",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss",
-     "source": "Al Jazeera",
-     "region": "卡塔尔"
+     "title": "Trump claims will veto Epstein bill 'again and again'",
+     "link": "https://www.france24.com/en/video/20261217-trump-claims-will-veto-epstein-bill-again-and-again",
+     "source": "France 24",
+     "region": "法国"
+    },
+    {
+     "title": "Democrats slam Trump over Epstein bill veto",
+     "link": "https://newsus.cgtn.com/news/2026-12-18/Democrats-slam-Trump-over-Epstein-bill-veto-1SXvYDeiDuM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "source": "CGTN",
+     "region": "中国（官方）"
     },
     {
      "title": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
@@ -70,134 +71,129 @@
      "region": "英国"
     },
     {
-     "title": "Epstein records Bill becomes law as united U.S. Congress swiftly overrides Trump's veto",
-     "link": "https://www.thehindu.com/news/international/epstein-records-bill-becomes-law-as-united-us-congress-swiftly-overrides-trumps-veto/article71828616.ece",
-     "source": "The Hindu",
-     "region": "印度"
+     "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
+     "link": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
+     "source": "Al Jazeera",
+     "region": "卡塔尔"
     },
     {
-     "title": "Trump’s Epstein veto was political masochism – and Republicans are no longer joining",
-     "link": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-act",
+     "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – as it happened",
+     "link": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
      "source": "The Guardian",
      "region": "英国"
     }
    ]
   },
   {
-   "title": "Don’t expect the Lords to go quietly",
-   "summary": "Burnham’s plan for a new UK ‘senate of the nations and regions’ will prove easier said than done",
-   "link": "https://www.ft.com/content/9b07b531-9202-48b0-b3e6-2184a697a353",
-   "source": "Financial Times",
-   "region": "英国",
-   "field": "科技",
-   "date": "2026-12-17T20:51+00:00",
-   "nSources": 6,
+   "title": "Bondi attack may not have been preventable, Australia inquiry says",
+   "summary": "The antisemitism probe found that there were no intelligence failures before the Hanukkah massacre at Australia's Bondi Beach last year.",
+   "link": "https://www.dw.com/en/bondi-attack-may-not-have-been-preventable-australia-inquiry-says/a-80260413?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "region": "德国",
+   "field": "国际",
+   "date": "2026-12-18T04:16+00:00",
+   "nSources": 5,
    "regions": [
     "印度",
     "德国",
+    "新加坡",
     "法国",
     "英国",
     "香港"
    ],
-   "score": 13.5,
+   "score": 14.0,
    "coverage": [
     {
-     "title": "Can Burnham’s AI-powered 10-year plan truly ‘reset’ Britain?",
-     "link": "https://www.scmp.com/news/world/europe/article/3378513/can-burnhams-ai-powered-10-year-plan-truly-reset-britain",
-     "source": "SCMP",
-     "region": "香港"
-    },
-    {
-     "title": "UK PM Andy Burnham vows to abolish the House of Lords",
-     "link": "https://www.dw.com/en/uk-pm-andy-burnham-vows-to-abolish-the-house-of-lords/a-80247438?maca=en-rss-en-all-1573-rdf",
-     "source": "DW",
-     "region": "德国"
-    },
-    {
-     "title": "Andy Burnham says U.K. will abolish Parliament's unelected House of Lords",
-     "link": "https://www.thehindu.com/news/international/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords/article71827156.ece",
+     "title": "Australian inquiry into Bondi Beach mass shooting submits final report",
+     "link": "https://www.thehindu.com/news/international/australian-inquiry-into-bondi-beach-mass-shooting-submits-final-report/article71828811.ece",
      "source": "The Hindu",
      "region": "印度"
     },
     {
-     "title": "Palace seeks assurances over Burnham plan to replace House of Lords",
-     "link": "https://www.ft.com/content/66596aa5-e3c7-4975-89ef-816f8d5bacee?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "region": "英国"
+     "title": "Australia’s Bondi shooting inquiry clears spy agencies but flags flawed gun licensing",
+     "link": "https://www.scmp.com/news/asia/australasia/article/3378538/australias-bondi-shooting-inquiry-clears-spy-agencies-flags-flawed-gun-licensing",
+     "source": "SCMP",
+     "region": "香港"
     },
     {
-     "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – as it happened",
-     "link": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
+     "title": "‘No reasonable basis’ to suggest intelligence failings led to Bondi beach terror attack, royal commission finds",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/18/royal-commission-report-bondi-antisemitism-ntwnfb",
      "source": "The Guardian",
      "region": "英国"
     },
     {
-     "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-     "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Business",
-     "region": "英国"
+     "title": "Australia's Bondi inquiry says attack may not have been preventable",
+     "link": "https://www.channelnewsasia.com/world/australia-bondi-beach-shooting-inquiry-preventable-6724791",
+     "source": "CNA",
+     "region": "新加坡"
     },
     {
-     "title": "UK's Burnham wants to scrap 700-year old House of Lords. Here's what that means",
-     "link": "https://www.france24.com/en/europe/20261217-uk-pm-burnham-presents-plan-to-scrap-700-year-old-house-of-lords",
+     "title": "Bondi attack may not have been preventable, Australia inquiry says",
+     "link": "https://www.dw.com/en/bondi-attack-may-not-have-been-preventable-australia-inquiry-says/a-80260413?maca=en-rss-en-all-1573-rdf",
+     "source": "DW",
+     "region": "德国"
+    },
+    {
+     "title": "Australia inquiry finds no intelligence failure before Bondi attack",
+     "link": "https://www.france24.com/en/australia/20261218-australia-inquiry-finds-no-intelligence-failure-before-bondi-attack",
      "source": "France 24",
      "region": "法国"
     }
    ]
   },
   {
-   "title": "Philippine Senate ousts VP Sara Duterte from office",
-   "summary": "Vice President Sara Duterte faced impeachment over alleged accumulation of unexplained wealth. The move makes Duterte ineligible to be the next president of the Philippines.",
-   "link": "https://www.dw.com/en/philippine-senate-ousts-vp-sara-duterte-from-office/a-80247305?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "region": "德国",
-   "field": "国际",
-   "date": "2026-12-17T15:09+00:00",
-   "nSources": 5,
+   "title": "Lutnick grilled in US Senate over Nvidia scandal",
+   "summary": "US Commerce Secretary Howard Lutnick faced a bipartisan grilling in the Senate over how Nvidia’s advanced AI chips ended up in China. He defended his agency's delayed export restrictions, shifted blame to other Trump officials and denied conflicts of interest involving his family",
+   "link": "https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal",
+   "source": "France 24",
+   "region": "法国",
+   "field": "科技",
+   "date": "2026-12-17T23:36+00:00",
+   "nSources": 6,
    "regions": [
-    "印度",
+    "南美",
     "德国",
+    "法国",
     "美国",
-    "英国",
     "香港"
    ],
-   "score": 12.5,
+   "score": 13.5,
    "coverage": [
     {
-     "title": "Philippines’ Sara Duterte ousted in impeachment vote, ending 2028 presidential bid",
-     "link": "https://www.scmp.com/news/asia/southeast-asia/article/3378457/first-vote-goes-against-sara-duterte-philippine-senate-decides-impeachment-fate",
+     "title": "Huang told Congress of more relationships with foreigners than previously disclosed",
+     "link": "https://en.mercopress.com/2026/12/17/huang-told-congress-of-more-relationships-with-foreigners-than-previously-disclosed?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "source": "MercoPress",
+     "region": "南美"
+    },
+    {
+     "title": "Lutnick expects Alice Huang indictment, defends chip controls in US Senate hearing",
+     "link": "https://www.scmp.com/news/us/diplomacy/article/3378525/lutnick-rejects-allegations-weak-china-chip-controls-fiery-us-senate-hearing",
      "source": "SCMP",
      "region": "香港"
     },
     {
-     "title": "Philippine Senate ousts VP Sara Duterte from office",
-     "link": "https://www.dw.com/en/philippine-senate-ousts-vp-sara-duterte-from-office/a-80247305?maca=en-rss-en-all-1573-rdf",
-     "source": "DW",
-     "region": "德国"
+     "title": "REPLAY: US Commerce secretary faces Senate grilling amid Nvidia scandal",
+     "link": "https://www.france24.com/en/video/20261217-replay-us-commerce-secretary-faces-senate-grilling-amid-nvidia-scandal",
+     "source": "France 24",
+     "region": "法国"
     },
     {
-     "title": "Philippine Senate convicts V-P Sara Duterte, disqualifies her from future office",
-     "link": "https://www.thehindu.com/news/international/philippine-senators-find-sara-duterte-guilty-of-having-unexplained-wealth-after-impeachment-trial/article71826541.ece",
-     "source": "The Hindu",
-     "region": "印度"
-    },
-    {
-     "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
-     "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
-     "source": "NPR",
+     "title": "Nvidia options did something interesting during Lutnick's testimony",
+     "link": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
+     "source": "CNBC",
      "region": "美国"
     },
     {
-     "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-     "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "region": "英国"
+     "title": "Congress found a guy they’re madder at than Jensen Huang",
+     "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+     "source": "The Verge",
+     "region": "美国"
     },
     {
-     "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
-     "link": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
-     "source": "The Guardian",
-     "region": "英国"
+     "title": "US Commerce chief Howard Lutnick denies criticism over Nvidia scandal",
+     "link": "https://www.dw.com/en/us-commerce-chief-howard-lutnick-denies-criticism-over-nvidia-scandal/a-80260301?maca=en-rss-en-all-1573-rdf",
+     "source": "DW",
+     "region": "德国"
     }
    ]
   },
@@ -208,23 +204,17 @@
    "source": "The Hindu",
    "region": "印度",
    "field": "国际",
-   "date": "2026-12-17T14:55+00:00",
+   "date": "2026-12-18T01:12+00:00",
    "nSources": 5,
    "regions": [
-    "俄罗斯（独立媒体）",
     "印度",
     "德国",
+    "法国",
     "英国",
     "非洲"
    ],
    "score": 12.5,
    "coverage": [
-    {
-     "title": "Putin’s deadline to seize Donbas slips to mid-2027, Bloomberg reports. Kyiv says he doesn’t want peace.",
-     "link": "https://meduza.io/en/feature/2026/12/16/putin-s-donbas-deadline-slips-to-2027-bloomberg-reports-as-kyiv-warns-that-he-doesn-t-want-peace",
-     "source": "Meduza",
-     "region": "俄罗斯（独立媒体）"
-    },
     {
      "title": "Trump ‘taking Russia’s side’: Zelenskyy",
      "link": "https://www.thehindu.com/news/international/trump-taking-russias-side-zelenskyy/article71826213.ece",
@@ -248,154 +238,12 @@
      "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
      "region": "英国"
-    }
-   ]
-  },
-  {
-   "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-   "summary": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
-   "source": "Al Jazeera",
-   "region": "卡塔尔",
-   "field": "国际",
-   "date": "2026-12-17T20:39+00:00",
-   "nSources": 4,
-   "regions": [
-    "卡塔尔",
-    "印度",
-    "德国",
-    "联合国",
-    "英国"
-   ],
-   "score": 11.5,
-   "coverage": [
-    {
-     "title": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
-     "link": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
-     "source": "The Guardian",
-     "region": "英国"
     },
     {
-     "title": "India condemns ‘accidental’ Israeli strike on UN post in Syria; three Nepalese personnel killed",
-     "link": "https://www.thehindu.com/news/national/india-condemns-accidental-israeli-strike-on-un-post-in-syria-three-nepalese-personnel-killed/article71825420.ece",
-     "source": "The Hindu",
-     "region": "印度"
-    },
-    {
-     "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169019",
-     "source": "UN News",
-     "region": "联合国"
-    },
-    {
-     "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
-     "source": "Al Jazeera",
-     "region": "卡塔尔"
-    },
-    {
-     "title": "Israel-Syria security deal in high demand, but details still unclear",
-     "link": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-all-1573-rdf",
-     "source": "DW",
-     "region": "德国"
-    }
-   ]
-  },
-  {
-   "title": "Congress found a guy they’re madder at than Jensen Huang",
-   "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senator",
-   "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-   "source": "The Verge",
-   "region": "美国",
-   "field": "科技",
-   "date": "2026-12-17T21:56+00:00",
-   "nSources": 5,
-   "regions": [
-    "法国",
-    "澳大利亚",
-    "美国",
-    "香港"
-   ],
-   "score": 11.0,
-   "coverage": [
-    {
-     "title": "Lutnick expects Alice Huang indictment, defends chip controls in US Senate hearing",
-     "link": "https://www.scmp.com/news/us/diplomacy/article/3378525/lutnick-rejects-allegations-weak-china-chip-controls-fiery-us-senate-hearing",
-     "source": "SCMP",
-     "region": "香港"
-    },
-    {
-     "title": "REPLAY: US Commerce secretary faces Senate grilling amid Nvidia scandal",
-     "link": "https://www.france24.com/en/video/20261217-replay-us-commerce-secretary-faces-senate-grilling-amid-nvidia-scandal",
+     "title": "Zelensky accuses Trump of 'taking Russia's side' after meeting EU chiefs",
+     "link": "https://www.france24.com/en/europe/20261218-zelensky-accuses-trump-of-taking-russia-side-after-meeting-eu-chiefs",
      "source": "France 24",
      "region": "法国"
-    },
-    {
-     "title": "Nvidia options did something interesting during Lutnick's testimony",
-     "link": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
-     "source": "CNBC",
-     "region": "美国"
-    },
-    {
-     "title": "Republicans chastise Trump's commerce secretary over Nvidia scandal",
-     "link": "https://www.abc.net.au/news/2026-12-18/howard-lutnick-gives-evidence-at-nvidia-hearing-congress/107141342",
-     "source": "ABC Australia",
-     "region": "澳大利亚"
-    },
-    {
-     "title": "Congress found a guy they’re madder at than Jensen Huang",
-     "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-     "source": "The Verge",
-     "region": "美国"
-    }
-   ]
-  },
-  {
-   "title": "US passes bill to ban Chinese cars",
-   "summary": "Legislation prevents ‘extinction’ of American carmaking industry, say lawmakers",
-   "link": "https://www.ft.com/content/e6350631-da3e-48c3-acf8-701787fb7be1?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "region": "英国",
-   "field": "国际",
-   "date": "2026-12-17T19:58+00:00",
-   "nSources": 5,
-   "regions": [
-    "卡塔尔",
-    "美国",
-    "英国",
-    "香港"
-   ],
-   "score": 11.0,
-   "coverage": [
-    {
-     "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
-     "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
-     "source": "CNBC",
-     "region": "美国"
-    },
-    {
-     "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-     "link": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Business",
-     "region": "英国"
-    },
-    {
-     "title": "US passes bill to ban Chinese cars",
-     "link": "https://www.ft.com/content/e6350631-da3e-48c3-acf8-701787fb7be1?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "region": "英国"
-    },
-    {
-     "title": "US House votes to approve Chinese car ban, sends to Trump",
-     "link": "https://www.scmp.com/news/china/diplomacy/article/3378532/us-house-votes-approve-chinese-car-ban-sends-trump",
-     "source": "SCMP",
-     "region": "香港"
-    },
-    {
-     "title": "US House votes to approve Chinese car ban, sends to Trump",
-     "link": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
-     "source": "Al Jazeera",
-     "region": "卡塔尔"
     }
    ]
   },
@@ -406,15 +254,15 @@
    "source": "DW",
    "region": "德国",
    "field": "国际",
-   "date": "2026-12-17T20:48+00:00",
-   "nSources": 4,
+   "date": "2026-12-17T22:09+00:00",
+   "nSources": 5,
    "regions": [
     "德国",
     "美国",
     "英国",
     "非洲"
    ],
-   "score": 10.0,
+   "score": 11.0,
    "coverage": [
     {
      "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
@@ -451,96 +299,260 @@
      "link": "http://www.africanews.com/2026/12/17/eu-hits-tiktok-with-record-19-billion-fine-over-addictive-design/",
      "source": "Africanews",
      "region": "非洲"
+    },
+    {
+     "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+     "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+     "source": "NPR",
+     "region": "美国"
     }
    ]
   },
   {
-   "title": "‘You’re hurting your country’: Lutnick grilled over Nvidia scandal",
-   "summary": "The hours-long hearing amounted to a contentious back-and-forth between lawmakers and the US Commerce secretary.",
-   "link": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss",
-   "source": "Al Jazeera",
-   "region": "卡塔尔",
-   "field": "科技",
-   "date": "2026-12-17T20:59+00:00",
+   "title": "New York: 15-year-old girl bailed in Jacky Liang murder case",
+   "summary": "A girl suspected of involvement in the death of Chinese cook Liang Jiecai has been released, pending trial. The teen is not accused of murder but of attempted assault, menacing and not paying for the subway.",
+   "link": "https://www.dw.com/en/new-york-15-year-old-girl-bailed-in-jacky-liang-murder-case/a-80260367?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "region": "德国",
+   "field": "国际",
+   "date": "2026-12-18T02:37+00:00",
    "nSources": 4,
    "regions": [
     "卡塔尔",
-    "法国",
-    "英国"
+    "印度",
+    "德国",
+    "香港"
    ],
-   "score": 8.5,
+   "score": 10.0,
    "coverage": [
     {
-     "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-     "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Business",
-     "region": "英国"
+     "title": "Judge releases the 15-year-old girl arrested after the NYC subway beating that killed Liang Jiecai",
+     "link": "https://www.thehindu.com/news/international/judge-releases-the-15-year-old-girl-arrested-after-the-nyc-subway-beating-that-killed-liang-jiecai/article71828799.ece",
+     "source": "The Hindu",
+     "region": "印度"
     },
     {
-     "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-     "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Tech",
-     "region": "英国"
+     "title": "Jacky Liang killing: US judge releases 15-year-old girl arrested in New York subway attack",
+     "link": "https://www.scmp.com/news/world/united-states-canada/article/3378536/jacky-liang-killing-us-judge-releases-15-year-old-girl-arrested-after-subway-beating",
+     "source": "SCMP",
+     "region": "香港"
     },
     {
-     "title": "Lutnick spars with US lawmakers in fiery hearing over Nvidia scandal",
-     "link": "https://www.ft.com/content/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "region": "英国"
+     "title": "New York: 15-year-old girl bailed in Jacky Liang murder case",
+     "link": "https://www.dw.com/en/new-york-15-year-old-girl-bailed-in-jacky-liang-murder-case/a-80260367?maca=en-rss-en-all-1573-rdf",
+     "source": "DW",
+     "region": "德国"
     },
     {
-     "title": "Nvidia scandal: US to indict suspected Chinese spy Alice Huang, top US official says",
-     "link": "https://www.france24.com/en/americas/20261217-us-to-indict-alice-huang-chinese-businesswoman-in-nvidia-scandal-commerce-secretary-says",
-     "source": "France 24",
-     "region": "法国"
-    },
-    {
-     "title": "‘You’re hurting your country’: Lutnick grilled over Nvidia scandal",
-     "link": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss",
+     "title": "How do New York’s juvenile justice laws apply to the case of Jacky Liang?",
+     "link": "https://www.aljazeera.com/news/2026/12/18/how-do-new-yorks-juvenile-justice-laws-apply-to-the-case-of-jacky-liang?traffic_source=rss",
      "source": "Al Jazeera",
      "region": "卡塔尔"
     }
    ]
   },
   {
-   "title": "Trump vetoes bill to release more Epstein files",
-   "summary": "US president says legislation would not ‘result in additional public transparency’",
-   "link": "https://www.ft.com/content/ff204306-3043-48f3-b521-2dbd0bdcd169?syn-25a6b1a6=1",
+   "title": "Don’t expect the Lords to go quietly",
+   "summary": "Burnham’s plan for a new UK ‘senate of the nations and regions’ will prove easier said than done",
+   "link": "https://www.ft.com/content/9b07b531-9202-48b0-b3e6-2184a697a353",
    "source": "Financial Times",
    "region": "英国",
    "field": "国际",
-   "date": "2026-12-17T18:26+00:00",
+   "date": "2026-12-18T00:47+00:00",
    "nSources": 4,
    "regions": [
     "印度",
-    "法国",
+    "德国",
+    "澳大利亚",
     "英国"
    ],
-   "score": 8.5,
+   "score": 10.0,
    "coverage": [
     {
-     "title": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override",
-     "link": "https://www.thehindu.com/news/international/trump-vetoes-epstein-files-bill-rejecting-calls-for-transparency-and-daring-congress-to-override/article71825957.ece",
+     "title": "UK PM Andy Burnham vows to abolish the House of Lords",
+     "link": "https://www.dw.com/en/uk-pm-andy-burnham-vows-to-abolish-the-house-of-lords/a-80247438?maca=en-rss-en-all-1573-rdf",
+     "source": "DW",
+     "region": "德国"
+    },
+    {
+     "title": "Andy Burnham says U.K. will abolish Parliament's unelected House of Lords",
+     "link": "https://www.thehindu.com/news/international/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords/article71827156.ece",
      "source": "The Hindu",
      "region": "印度"
     },
     {
-     "title": "Trump vetoes bill to release more Epstein files",
-     "link": "https://www.ft.com/content/ff204306-3043-48f3-b521-2dbd0bdcd169?syn-25a6b1a6=1",
+     "title": "Palace seeks assurances over Burnham plan to replace House of Lords",
+     "link": "https://www.ft.com/content/66596aa5-e3c7-4975-89ef-816f8d5bacee?syn-25a6b1a6=1",
      "source": "Financial Times",
      "region": "英国"
     },
     {
-     "title": "‘Sickening’: Trump vetoes release of more Epstein files",
-     "link": "https://www.france24.com/en/video/20261217-sickening-trump-vetoes-release-of-more-epstein-filessot",
-     "source": "France 24",
-     "region": "法国"
+     "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – as it happened",
+     "link": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
+     "source": "The Guardian",
+     "region": "英国"
     },
     {
-     "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
-     "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
+     "title": "King Charles makes rare intervention over UK PM's House of Lords plan",
+     "link": "https://www.abc.net.au/news/2026-12-18/house-of-lords-to-be-abolished-in-government-proposal/107515122",
+     "source": "ABC Australia",
+     "region": "澳大利亚"
+    }
+   ]
+  },
+  {
+   "title": "US passes bill to ban Chinese cars",
+   "summary": "Legislation prevents ‘extinction’ of American carmaking industry, say lawmakers",
+   "link": "https://www.ft.com/content/e6350631-da3e-48c3-acf8-701787fb7be1?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "region": "英国",
+   "field": "国际",
+   "date": "2026-12-17T18:11+00:00",
+   "nSources": 4,
+   "regions": [
+    "美国",
+    "英国",
+    "香港"
+   ],
+   "score": 8.5,
+   "coverage": [
+    {
+     "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
+     "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+     "source": "CNBC",
+     "region": "美国"
+    },
+    {
+     "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+     "link": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
      "region": "英国"
+    },
+    {
+     "title": "US passes bill to ban Chinese cars",
+     "link": "https://www.ft.com/content/e6350631-da3e-48c3-acf8-701787fb7be1?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "region": "英国"
+    },
+    {
+     "title": "US lawmakers vote to ban Chinese car imports, pending Trump’s signature",
+     "link": "https://www.scmp.com/news/china/diplomacy/article/3378532/us-house-votes-approve-chinese-car-ban-sends-trump",
+     "source": "SCMP",
+     "region": "香港"
+    }
+   ]
+  },
+  {
+   "title": "Bank of Japan raises rates to 31-year high",
+   "summary": "Quarter-point rise comes as Japanese inflation accelerates to its quickest pace in a year",
+   "link": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "region": "英国",
+   "field": "经济",
+   "date": "2026-12-18T04:19+00:00",
+   "nSources": 3,
+   "regions": [
+    "德国",
+    "美国",
+    "英国"
+   ],
+   "score": 7.5,
+   "coverage": [
+    {
+     "title": "ECB raises interest rates again amid Iran war energy inflation",
+     "link": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-rdf",
+     "source": "DW",
+     "region": "德国"
+    },
+    {
+     "title": "ECB raises interest rates a quarter point to 2.75%",
+     "link": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "region": "英国"
+    },
+    {
+     "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+     "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+     "source": "CNBC",
+     "region": "美国"
+    }
+   ]
+  },
+  {
+   "title": "New York judge to rule on whether Maduro has head-of-state immunity",
+   "summary": "Nicolás Maduro and his wife, Cilia Flores, argued before a federal court in New York for “sovereign immunity” as heads of state, seeking to avoid trial in the United States.",
+   "link": "https://en.mercopress.com/2026/12/17/new-york-judge-to-rule-on-whether-maduro-has-head-of-state-immunity?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "source": "MercoPress",
+   "region": "南美",
+   "field": "健康",
+   "date": "2026-12-18T01:20+00:00",
+   "nSources": 3,
+   "regions": [
+    "南美",
+    "卡塔尔",
+    "英国"
+   ],
+   "score": 7.5,
+   "coverage": [
+    {
+     "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
+     "link": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+     "source": "The Guardian",
+     "region": "英国"
+    },
+    {
+     "title": "New York judge to rule on whether Maduro has head-of-state immunity",
+     "link": "https://en.mercopress.com/2026/12/17/new-york-judge-to-rule-on-whether-maduro-has-head-of-state-immunity?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "source": "MercoPress",
+     "region": "南美"
+    },
+    {
+     "title": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
+     "link": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity?traffic_source=rss",
+     "source": "Al Jazeera",
+     "region": "卡塔尔"
+    }
+   ]
+  },
+  {
+   "title": "Netflix wins US rights for 2030 & 2034 World Cups",
+   "summary": "Netflix wins the rights to show the 2030 and 2034 men's World Cups in the United States.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "region": "英国",
+   "field": "体育",
+   "date": "2026-12-17T23:23+00:00",
+   "nSources": 3,
+   "regions": [
+    "印度",
+    "美国",
+    "英国"
+   ],
+   "score": 7.5,
+   "coverage": [
+    {
+     "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
+     "link": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
+     "source": "CNBC",
+     "region": "美国"
+    },
+    {
+     "title": "Netflix will stream the World Cup in 2030 and 2034",
+     "link": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+     "source": "The Verge",
+     "region": "美国"
+    },
+    {
+     "title": "Netflix wins US rights for 2030 & 2034 World Cups",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "region": "英国"
+    },
+    {
+     "title": "Netflix confirms deal for World Cup U.S. broadcasting rights",
+     "link": "https://www.thehindu.com/news/international/netflix-confirms-deal-for-world-cup-us-broadcasting-rights/article71828808.ece",
+     "source": "The Hindu",
+     "region": "印度"
     }
    ]
   },
@@ -551,27 +563,15 @@
    "source": "Al Jazeera",
    "region": "卡塔尔",
    "field": "经济",
-   "date": "2026-12-17T20:26+00:00",
+   "date": "2026-12-17T22:32+00:00",
    "nSources": 3,
    "regions": [
+    "南美",
     "卡塔尔",
-    "印度",
-    "英国"
+    "印度"
    ],
    "score": 7.5,
    "coverage": [
-    {
-     "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-     "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "region": "英国"
-    },
-    {
-     "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-     "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Business",
-     "region": "英国"
-    },
     {
      "title": "India-EU Investment Protection Agreement Negotiations in ‘Final Stages’: Goyal",
      "link": "https://www.thehindu.com/news/national/india-eu-investment-protection-agreement-negotiations-in-final-stages-goyal/article71827694.ece",
@@ -583,121 +583,132 @@
      "link": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
      "source": "Al Jazeera",
      "region": "卡塔尔"
-    }
-   ]
-  },
-  {
-   "title": "Nigeria power grip collapses for second time in 24 hours",
-   "summary": "Nigeria’s power grid collapsed again on Thursday - the second time in just over 24 hours.",
-   "link": "http://www.africanews.com/2026/12/17/nigeria-power-grip-collapses-for-second-time-in-24-hours/",
-   "source": "Africanews",
-   "region": "非洲",
-   "field": "国际",
-   "date": "2026-12-17T17:51+00:00",
-   "nSources": 3,
-   "regions": [
-    "卡塔尔",
-    "英国",
-    "非洲"
-   ],
-   "score": 7.5,
-   "coverage": [
-    {
-     "title": "Nigeria suffers nationwide blackout after grid collapses twice in 24 hours",
-     "link": "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours?traffic_source=rss",
-     "source": "Al Jazeera",
-     "region": "卡塔尔"
     },
     {
-     "title": "Nigeria hit by nationwide blackouts after power grid collapse",
-     "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "region": "英国"
-    },
-    {
-     "title": "Nigeria power grip collapses for second time in 24 hours",
-     "link": "http://www.africanews.com/2026/12/17/nigeria-power-grip-collapses-for-second-time-in-24-hours/",
-     "source": "Africanews",
-     "region": "非洲"
+     "title": "Uruguay welcomes Brazil-Canada trade talks outside Mercosur",
+     "link": "https://en.mercopress.com/2026/12/17/uruguay-welcomes-brazil-canada-trade-talks-outside-mercosur?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "source": "MercoPress",
+     "region": "南美"
     }
    ]
   }
  ],
  "fields": {
-  "经济": [
+  "科技": [
    {
-    "title": "ECB raises interest rates a quarter point to 2.75%",
-    "summary": "Central bank revises up inflation forecasts despite sharp fall in energy prices",
-    "link": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "region": "英国",
-    "field": "经济",
-    "date": "2026-12-17T16:47+00:00",
+    "title": "Can Burnham’s AI-powered 10-year plan truly ‘reset’ Britain?",
+    "summary": "Andy Burnham on Thursday laid out his 10-year plan “to reset” Britain, a blueprint to be underpinned by artificial intelligence, setting out proposals to nationalise failing water companies and overhaul housing policy. Pledging to “power up” the nation and restore the sense of op",
+    "link": "https://www.scmp.com/news/world/europe/article/3378513/can-burnhams-ai-powered-10-year-plan-truly-reset-britain",
+    "source": "SCMP",
+    "region": "香港",
+    "field": "科技",
+    "date": "2026-12-17T20:51+00:00",
     "nSources": 3,
     "regions": [
-     "德国",
-     "美国",
-     "英国"
+     "法国",
+     "英国",
+     "香港"
     ],
     "score": 7.5,
     "coverage": [
      {
-      "title": "The ECB raises rates again and forecasts higher inflation next year",
-      "link": "https://www.ft.com/content/cf98e7a3-ebf2-4cae-9ddd-8236ce59b7bd",
-      "source": "Financial Times",
+      "title": "Can Burnham’s AI-powered 10-year plan truly ‘reset’ Britain?",
+      "link": "https://www.scmp.com/news/world/europe/article/3378513/can-burnhams-ai-powered-10-year-plan-truly-reset-britain",
+      "source": "SCMP",
+      "region": "香港"
+     },
+     {
+      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+      "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
       "region": "英国"
      },
      {
-      "title": "ECB raises interest rates again amid Iran war energy inflation",
-      "link": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-rdf",
-      "source": "DW",
-      "region": "德国"
-     },
-     {
-      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
-      "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-      "source": "CNBC",
-      "region": "美国"
+      "title": "UK's Burnham wants to scrap 700-year old House of Lords. Here's what that means",
+      "link": "https://www.france24.com/en/europe/20261217-uk-pm-burnham-presents-plan-to-scrap-700-year-old-house-of-lords",
+      "source": "France 24",
+      "region": "法国"
      }
     ]
    },
    {
-    "title": "NYC Council passes delivery bill that targets Amazon’s package network",
-    "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
-    "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-    "source": "CNBC",
-    "region": "美国",
-    "field": "经济",
-    "date": "2026-12-17T21:47+00:00",
+    "title": "Lutnick blames Bessent and other Trump officials over Nvidia scandal",
+    "summary": "US attorney-general casts doubt on commerce secretary’s claim that the suspected spy Alice Huang will soon be indicted",
+    "link": "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "region": "英国",
+    "field": "科技",
+    "date": "2026-12-17T20:59+00:00",
+    "nSources": 3,
+    "regions": [
+     "法国",
+     "英国"
+    ],
+    "score": 6.0,
+    "coverage": [
+     {
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "region": "英国"
+     },
+     {
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Tech",
+      "region": "英国"
+     },
+     {
+      "title": "Nvidia scandal: US to indict suspected Chinese spy Alice Huang, top US official says",
+      "link": "https://www.france24.com/en/americas/20261217-us-to-indict-alice-huang-chinese-businesswoman-in-nvidia-scandal-commerce-secretary-says",
+      "source": "France 24",
+      "region": "法国"
+     },
+     {
+      "title": "Lutnick blames Bessent and other Trump officials over Nvidia scandal",
+      "link": "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "region": "英国"
+     }
+    ]
+   },
+   {
+    "title": "Chinese chipmaker Rayson soars 52% in Hong Kong debut after raising US$129 million",
+    "summary": "Chinese independent embedded memory maker Rayson Hi-Tech surged as much as 52 per cent in its Hong Kong debut on Friday after raising HK$1.01 billion (US$129 million) in its initial public offering. The shares opened at HK$279.80, 28 per cent above their offer price of HK$218, be",
+    "link": "https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million",
+    "source": "SCMP",
+    "region": "香港",
+    "field": "科技",
+    "date": "2026-12-18T03:17+00:00",
     "nSources": 2,
     "regions": [
-     "印度",
-     "美国"
+     "新加坡",
+     "香港"
     ],
     "score": 5.0,
     "coverage": [
      {
-      "title": "NYC Council passes delivery bill that targets Amazon’s package network",
-      "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-      "source": "CNBC",
-      "region": "美国"
+      "title": "Rayson jumps 44% in Hong Kong debut after $128 million IPO",
+      "link": "https://www.channelnewsasia.com/business/rayson-hi-tech-hong-kong-ipo-6724586",
+      "source": "CNA",
+      "region": "新加坡"
      },
      {
-      "title": "New York City moves to regulate Amazon deliveries as company threatens new fees",
-      "link": "https://www.thehindu.com/news/international/new-york-city-moves-to-regulate-amazon-deliveries-as-company-threatens-new-fees/article71828797.ece",
-      "source": "The Hindu",
-      "region": "印度"
+      "title": "Chinese chipmaker Rayson soars 52% in Hong Kong debut after raising US$129 million",
+      "link": "https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million",
+      "source": "SCMP",
+      "region": "香港"
      }
     ]
    },
    {
-    "title": "Micron beats on earnings as revenue more than quadruples",
-    "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
-    "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+    "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
+    "summary": "Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.",
+    "link": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
     "source": "CNBC",
     "region": "美国",
-    "field": "经济",
-    "date": "2026-12-17T21:29+00:00",
+    "field": "科技",
+    "date": "2026-12-18T02:38+00:00",
     "nSources": 2,
     "regions": [
      "新加坡",
@@ -706,318 +717,56 @@
     "score": 5.0,
     "coverage": [
      {
-      "title": "Micron forecasts second-quarter revenue above estimates on steady memory chip demand",
-      "link": "https://www.channelnewsasia.com/business/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-demand-6724116",
-      "source": "CNA",
-      "region": "新加坡"
-     },
-     {
-      "title": "Micron beats on earnings as revenue more than quadruples",
-      "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+      "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
+      "link": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
       "source": "CNBC",
       "region": "美国"
-     }
-    ]
-   },
-   {
-    "title": "EU, India sign free trade agreement",
-    "summary": "The European Union (EU) and India signed a free trade agreement in Brussels on Wednesday, according to a joint press release after the EU-India leaders' meeting.",
-    "link": "https://news.cgtn.com/news/2026-12-17/EU-India-sign-free-trade-agreement-1SWmMFZ5ims/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-    "source": "CGTN",
-    "region": "中国（官方）",
-    "field": "经济",
-    "date": "2026-12-17T16:43+00:00",
-    "nSources": 2,
-    "regions": [
-     "中国（官方）",
-     "印度"
-    ],
-    "score": 5.0,
-    "coverage": [
-     {
-      "title": "EU, India sign free trade agreement",
-      "link": "https://news.cgtn.com/news/2026-12-17/EU-India-sign-free-trade-agreement-1SWmMFZ5ims/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-      "source": "CGTN",
-      "region": "中国（官方）"
      },
      {
-      "title": "PM Modi departs for Delhi after concluding four-nation tour",
-      "link": "https://www.thehindu.com/news/national/pm-modi-departs-for-delhi-after-concluding-four-nation-tour/article71827809.ece",
-      "source": "The Hindu",
-      "region": "印度"
-     }
-    ]
-   },
-   {
-    "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
-    "summary": "U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.",
-    "link": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
-    "source": "CNBC",
-    "region": "美国",
-    "field": "经济",
-    "date": "2026-12-17T15:11+00:00",
-    "nSources": 2,
-    "regions": [
-     "美国",
-     "韩国"
-    ],
-    "score": 5.0,
-    "coverage": [
-     {
-      "title": "Lutnick rejects report on alleged Samsung stake request, shares S. Korean minister's denial message",
-      "link": "https://en.yna.co.kr/view/AEN20261217000200315",
-      "source": "Yonhap",
-      "region": "韩国"
-     },
-     {
-      "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
-      "link": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
-      "source": "CNBC",
-      "region": "美国"
-     }
-    ]
-   },
-   {
-    "title": "China hails U.S. ties after G20 talks, despite tensions",
-    "summary": "The fourth face-to-face talk this year between U.S. President Trump and Chinese counterpart Xi Jinping “sent a positive signal” about bilateral ties, said China’s Foreign Minister Wang Yi",
-    "link": "https://www.thehindu.com/news/international/china-hails-us-ties-after-g20-talks-despite-tensions/article71825749.ece",
-    "source": "The Hindu",
-    "region": "印度",
-    "field": "经济",
-    "date": "2026-12-17T10:56+00:00",
-    "nSources": 2,
-    "regions": [
-     "印度",
-     "香港"
-    ],
-    "score": 5.0,
-    "coverage": [
-     {
-      "title": "China hails U.S. ties after G20 talks, despite tensions",
-      "link": "https://www.thehindu.com/news/international/china-hails-us-ties-after-g20-talks-despite-tensions/article71825749.ece",
-      "source": "The Hindu",
-      "region": "印度"
-     },
-     {
-      "title": "Beijing says US, China to extend trade truce as chip, rare earth disputes linger",
-      "link": "https://www.scmp.com/economy/global-economy/article/3378449/beijing-confirms-further-extension-us-china-trade-truce",
-      "source": "SCMP",
-      "region": "香港"
-     }
-    ]
-   },
-   {
-    "title": "Global inflation and interest rates tracker",
-    "summary": "Explore the latest data on consumer price inflation (CPI) and central bank policy rates across major economies",
-    "link": "https://www.ft.com/content/088d3368-bb8b-4ff3-9df7-a7680d4d81b2?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "region": "英国",
-    "field": "经济",
-    "date": "2026-12-17T13:43+00:00",
-    "nSources": 2,
-    "regions": [
-     "英国"
-    ],
-    "score": 3.5,
-    "coverage": [
-     {
-      "title": "Global inflation and interest rates tracker",
-      "link": "https://www.ft.com/content/088d3368-bb8b-4ff3-9df7-a7680d4d81b2?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "region": "英国"
-     },
-     {
-      "title": "What's happening to UK interest rates and what does it mean for mortgages?",
-      "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "region": "英国"
-     }
-    ]
-   },
-   {
-    "title": "Bank of Japan to raise rates to 31-year high, signal more hikes",
-    "summary": "The BOJ's policy rate would still remain well below the Federal Reserve's 4.00-4.25 percent, leaving the yen vulnerable to selling.",
-    "link": "https://www.channelnewsasia.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-6724111",
-    "source": "CNA",
-    "region": "新加坡",
-    "field": "经济",
-    "date": "2026-12-17T21:47+00:00",
-    "nSources": 1,
-    "regions": [
-     "新加坡"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Bank of Japan to raise rates to 31-year high, signal more hikes",
-      "link": "https://www.channelnewsasia.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-6724111",
+      "title": "Elon Musk says SpaceX and he will donate incremental shares monthly",
+      "link": "https://www.channelnewsasia.com/business/elon-musk-says-spacex-and-he-will-donate-incremental-shares-monthly-6724626",
       "source": "CNA",
       "region": "新加坡"
      }
     ]
-   }
-  ],
-  "国际": [
-   {
-    "title": "Macron condemns Le Pen’s father at ceremony for Holocaust survivor",
-    "summary": "President references Jean-Marie Le Pen’s remarks about gas chambers, as far-right politicians attend tribute to Ginette Kolinka against her family’s wishes Emmanuel Macron has condemned as “murderers of memory” those who seek to minimise the role of Nazi gas chambers, during a st",
-    "link": "https://www.theguardian.com/world/2026/dec/17/ginette-kolinka-holocaust-survivor-tribute-macron-national-rally",
-    "source": "The Guardian",
-    "region": "英国",
-    "field": "国际",
-    "date": "2026-12-17T16:09+00:00",
-    "nSources": 3,
-    "regions": [
-     "德国",
-     "法国",
-     "英国"
-    ],
-    "score": 7.5,
-    "coverage": [
-     {
-      "title": "France honors Holocaust survivor, amid row over far-right attendees",
-      "link": "https://www.dw.com/en/france-honors-holocaust-survivor-amid-row-over-far-right-attendees/a-80250799?maca=en-rss-en-all-1573-rdf",
-      "source": "DW",
-      "region": "德国"
-     },
-     {
-      "title": "REPLAY: France pays national tribute to holocaust survivor Ginette Kolinka",
-      "link": "https://www.france24.com/en/video/20261217-replay-france-pays-national-tribute-to-holocaust-survivor-ginette-kolinka",
-      "source": "France 24",
-      "region": "法国"
-     },
-     {
-      "title": "Macron condemns Le Pen’s father at ceremony for Holocaust survivor",
-      "link": "https://www.theguardian.com/world/2026/dec/17/ginette-kolinka-holocaust-survivor-tribute-macron-national-rally",
-      "source": "The Guardian",
-      "region": "英国"
-     }
-    ]
    },
    {
-    "title": "US sees more departures than arrivals amid immigration crackdown",
-    "summary": "For the first time in 72 years, the United States has recorded its first net migration loss. Donald Trump's immigration crackdown has seen a surge of deportations and deterred immigrants from coming to the US.",
-    "link": "https://www.dw.com/en/us-sees-more-departures-than-arrivals-amid-immigration-crackdown/a-80260027?maca=en-rss-en-all-1573-rdf",
-    "source": "DW",
-    "region": "德国",
-    "field": "国际",
-    "date": "2026-12-17T20:35+00:00",
+    "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+    "summary": "In an onstage interview, the Canadian leader warned it was possible to see 'urban centres and others being shut off'.",
+    "link": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
+    "source": "Al Jazeera",
+    "region": "卡塔尔",
+    "field": "科技",
+    "date": "2026-12-18T02:02+00:00",
     "nSources": 2,
     "regions": [
-     "德国",
+     "卡塔尔",
      "新加坡"
     ],
     "score": 5.0,
     "coverage": [
      {
-      "title": "US records first net migration loss in more than 70 years, Census Bureau says",
-      "link": "https://www.channelnewsasia.com/world/us-records-first-net-migration-loss-in-more-70-years-census-bureau-says-6724046",
+      "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+      "link": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "region": "卡塔尔"
+     },
+     {
+      "title": "‘AI Commons’, economic integration among Singapore’s priorities as ASEAN chair: PM Wong",
+      "link": "https://www.channelnewsasia.com/singapore/singapore-canada-ai-commons-lawrence-wong-6724516",
       "source": "CNA",
       "region": "新加坡"
-     },
-     {
-      "title": "US sees more departures than arrivals amid immigration crackdown",
-      "link": "https://www.dw.com/en/us-sees-more-departures-than-arrivals-amid-immigration-crackdown/a-80260027?maca=en-rss-en-all-1573-rdf",
-      "source": "DW",
-      "region": "德国"
      }
     ]
    },
    {
-    "title": "EU values India's Black Sea role, urges New Delhi's push to end Ukraine war",
-    "summary": "Prolonged Russian blockades and port disruptions in the Black Sea have stalled key Ukrainian grain exports, adding pressure to global food prices and vulnerable importing nations, especially in several African and Asian countries",
-    "link": "https://www.thehindu.com/news/international/eu-values-indias-black-sea-role-urges-new-delhis-push-to-end-ukraine-war/article71826425.ece",
-    "source": "The Hindu",
-    "region": "印度",
-    "field": "国际",
-    "date": "2026-12-17T20:03+00:00",
-    "nSources": 2,
-    "regions": [
-     "乌克兰",
-     "印度"
-    ],
-    "score": 5.0,
-    "coverage": [
-     {
-      "title": "EU values India's Black Sea role, urges New Delhi's push to end Ukraine war",
-      "link": "https://www.thehindu.com/news/international/eu-values-indias-black-sea-role-urges-new-delhis-push-to-end-ukraine-war/article71826425.ece",
-      "source": "The Hindu",
-      "region": "印度"
-     },
-     {
-      "title": "Ukrainian strike disrupts Russian defense order for 250 Iskander missiles, all Yars missiles, General Staff says",
-      "link": "https://kyivindependent.com/ukrainian-strike-disrupts-russian-defense-order-for-250-iskander-missiles-all-yars-missiles-general-staff-says/",
-      "source": "Kyiv Independent",
-      "region": "乌克兰"
-     }
-    ]
-   },
-   {
-    "title": "Iran attacks most tankers in single day since start of war",
-    "summary": "Six ​of the eight tankers struck across the Gulf were carrying crude oil.",
-    "link": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
-    "source": "Al Jazeera",
-    "region": "卡塔尔",
-    "field": "国际",
-    "date": "2026-12-17T19:47+00:00",
-    "nSources": 2,
-    "regions": [
-     "卡塔尔",
-     "美国"
-    ],
-    "score": 5.0,
-    "coverage": [
-     {
-      "title": "Iran attacks most tankers in single day since start of war",
-      "link": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
-      "source": "Al Jazeera",
-      "region": "卡塔尔"
-     },
-     {
-      "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
-      "link": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-      "source": "CNBC",
-      "region": "美国"
-     }
-    ]
-   },
-   {
-    "title": "UNSC deadlock: Why the United Nations has failed to appoint its next leader",
-    "summary": "UN Security Council fails to agree on new UN leader, exposing deep political divisions among its members.",
-    "link": "https://www.aljazeera.com/features/2026/12/17/unsc-deadlock-why-the-united-nations-has-failed-to-appoint-its-next-leader?traffic_source=rss",
-    "source": "Al Jazeera",
-    "region": "卡塔尔",
-    "field": "国际",
-    "date": "2026-12-17T19:37+00:00",
-    "nSources": 2,
-    "regions": [
-     "卡塔尔",
-     "印度"
-    ],
-    "score": 5.0,
-    "coverage": [
-     {
-      "title": "With time running out, UN fails to agree on successor to Antonio Guterres for the 11th time",
-      "link": "https://www.thehindu.com/news/international/with-time-running-out-un-fails-to-agree-on-successor-to-antonio-guterres-for-the-11th-time/article71826054.ece",
-      "source": "The Hindu",
-      "region": "印度"
-     },
-     {
-      "title": "UNSC deadlock: Why the United Nations has failed to appoint its next leader",
-      "link": "https://www.aljazeera.com/features/2026/12/17/unsc-deadlock-why-the-united-nations-has-failed-to-appoint-its-next-leader?traffic_source=rss",
-      "source": "Al Jazeera",
-      "region": "卡塔尔"
-     }
-    ]
-   },
-   {
-    "title": "Russian double-tap strike injures 5 rescue workers in Zaporizhzhia",
-    "summary": "Russia has repeatedly carried out double-tap strikes targeting emergency workers across Ukraine.",
-    "link": "https://kyivindependent.com/russian-double-tap-strike-injures-5-rescue-workers-in-zaporizhzhia/",
-    "source": "Kyiv Independent",
-    "region": "乌克兰",
-    "field": "国际",
-    "date": "2026-12-17T19:26+00:00",
+    "title": "Finland accuses Russian intelligence services of trying to hack officials’ Signal accounts",
+    "summary": "Finland’s Security and Intelligence Service (SUPO) warned that Russian intelligence services are attempting to gain access to the accounts of Finnish officials on the messaging app Signal.",
+    "link": "https://meduza.io/en/news/2026/12/17/finland-accuses-russian-intelligence-services-of-trying-to-hack-officials-signal-accounts",
+    "source": "Meduza",
+    "region": "俄罗斯（独立媒体）",
+    "field": "科技",
+    "date": "2026-12-17T23:59+00:00",
     "nSources": 2,
     "regions": [
      "乌克兰",
@@ -1026,105 +775,45 @@
     "score": 5.0,
     "coverage": [
      {
-      "title": "A Russian strike on a museum in Ukraine destroyed three unique 18th-century warships — among the country’s most valuable historical artifacts",
-      "link": "https://meduza.io/en/feature/2026/12/17/a-russian-strike-on-a-museum-in-ukraine-destroyed-three-unique-18th-century-warships-among-the-country-s-most-valuable-historical-artifacts",
+      "title": "Finland accuses Russian intelligence services of trying to hack officials’ Signal accounts",
+      "link": "https://meduza.io/en/news/2026/12/17/finland-accuses-russian-intelligence-services-of-trying-to-hack-officials-signal-accounts",
       "source": "Meduza",
       "region": "俄罗斯（独立媒体）"
      },
      {
-      "title": "Russian double-tap strike injures 5 rescue workers in Zaporizhzhia",
-      "link": "https://kyivindependent.com/russian-double-tap-strike-injures-5-rescue-workers-in-zaporizhzhia/",
+      "title": "Russian agents targeting Finnish government employees in phishing campaign, intelligence service says",
+      "link": "https://kyivindependent.com/russian-agents-targeting-finnish-government-employees-in-phishing-campaign-intelligence-service-says/",
       "source": "Kyiv Independent",
       "region": "乌克兰"
      }
     ]
    },
    {
-    "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-    "summary": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for crimes against humanity allegedly commi",
-    "link": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
-    "source": "The Guardian",
+    "title": "FirstFT: Nasdaq soars as AI optimism returns",
+    "summary": "Also in today’s newsletter: Philippines’ Sara Duterte removed from vice-presidency and Congress overrides Trump veto over Epstein bill",
+    "link": "https://www.ft.com/content/e1ec8814-a5fd-4137-a4f8-8ed94122995c?syn-25a6b1a6=1",
+    "source": "Financial Times",
     "region": "英国",
-    "field": "国际",
-    "date": "2026-12-17T19:21+00:00",
+    "field": "科技",
+    "date": "2026-12-17T21:43+00:00",
     "nSources": 2,
     "regions": [
-     "卡塔尔",
+     "中国（官方）",
      "英国"
     ],
     "score": 5.0,
     "coverage": [
      {
-      "title": "ICC reveals arrest warrants for Venezuelan officials over alleged crimes",
-      "link": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
-      "source": "Al Jazeera",
-      "region": "卡塔尔"
+      "title": "Philippine Senate votes to oust Vice President Sara Duterte",
+      "link": "https://news.cgtn.com/news/2026-12-17/news-1SWUZKvPQHK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+      "source": "CGTN",
+      "region": "中国（官方）"
      },
      {
-      "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-      "link": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
-      "source": "The Guardian",
+      "title": "FirstFT: Nasdaq soars as AI optimism returns",
+      "link": "https://www.ft.com/content/e1ec8814-a5fd-4137-a4f8-8ed94122995c?syn-25a6b1a6=1",
+      "source": "Financial Times",
       "region": "英国"
-     }
-    ]
-   },
-   {
-    "title": "Somalia denounces UAE's appointment of new envoy to Somaliland",
-    "summary": "Somalia condemned on Thursday the appointment of a new United Arab Emirates representative to the breakaway region of Somaliland, calling it a \"flagrant violation\" of its sovereignty.",
-    "link": "http://www.africanews.com/2026/12/17/somalia-denounces-uaes-appointment-of-new-envoy-to-somaliland/",
-    "source": "Africanews",
-    "region": "非洲",
-    "field": "国际",
-    "date": "2026-12-17T18:39+00:00",
-    "nSources": 2,
-    "regions": [
-     "英国",
-     "非洲"
-    ],
-    "score": 5.0,
-    "coverage": [
-     {
-      "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
-      "link": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-      "source": "The Guardian",
-      "region": "英国"
-     },
-     {
-      "title": "Somalia denounces UAE's appointment of new envoy to Somaliland",
-      "link": "http://www.africanews.com/2026/12/17/somalia-denounces-uaes-appointment-of-new-envoy-to-somaliland/",
-      "source": "Africanews",
-      "region": "非洲"
-     }
-    ]
-   }
-  ],
-  "科技": [
-   {
-    "title": "Top headlines in major S. Korean newspapers",
-    "summary": "SEOUL, Dec. 17 (Yonhap) -- The following are the top headlines in major South Ko...",
-    "link": "https://en.yna.co.kr/view/AEN20261217000600320",
-    "source": "Yonhap",
-    "region": "韩国",
-    "field": "科技",
-    "date": "2026-12-17T21:04+00:00",
-    "nSources": 2,
-    "regions": [
-     "美国",
-     "韩国"
-    ],
-    "score": 5.0,
-    "coverage": [
-     {
-      "title": "Top headlines in major S. Korean newspapers",
-      "link": "https://en.yna.co.kr/view/AEN20261217000600320",
-      "source": "Yonhap",
-      "region": "韩国"
-     },
-     {
-      "title": "Treasury yields rise for a second day as stocks recover and oil climbs",
-      "link": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html",
-      "source": "CNBC",
-      "region": "美国"
      }
     ]
    },
@@ -1156,201 +845,94 @@
       "region": "美国"
      }
     ]
-   },
-   {
-    "title": "Huang told Congress of more relationships with foreigners than previously disclosed",
-    "summary": "Nvidia chief executive Jensen Huang acknowledged during a classified US congressional hearing having had relations with more foreign nationals than he had previously admitted, the BBC reported, after a source confirmed information first published by The New York Times.",
-    "link": "https://en.mercopress.com/2026/12/17/huang-told-congress-of-more-relationships-with-foreigners-than-previously-disclosed?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-    "source": "MercoPress",
-    "region": "南美",
-    "field": "科技",
-    "date": "2026-12-17T05:39+00:00",
-    "nSources": 2,
-    "regions": [
-     "南美",
-     "英国"
-    ],
-    "score": 5.0,
-    "coverage": [
-     {
-      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-      "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "region": "英国"
-     },
-     {
-      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-      "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Tech",
-      "region": "英国"
-     },
-     {
-      "title": "Huang told Congress of more relationships with foreigners than previously disclosed",
-      "link": "https://en.mercopress.com/2026/12/17/huang-told-congress-of-more-relationships-with-foreigners-than-previously-disclosed?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "source": "MercoPress",
-      "region": "南美"
-     }
-    ]
-   },
-   {
-    "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
-    "summary": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
-    "link": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
-    "source": "CNBC",
-    "region": "美国",
-    "field": "科技",
-    "date": "2026-12-17T03:28+00:00",
-    "nSources": 2,
-    "regions": [
-     "美国",
-     "英国"
-    ],
-    "score": 5.0,
-    "coverage": [
-     {
-      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
-      "link": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
-      "source": "CNBC",
-      "region": "美国"
-     },
-     {
-      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-      "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "region": "英国"
-     },
-     {
-      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-      "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Tech",
-      "region": "英国"
-     }
-    ]
-   },
-   {
-    "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
-    "summary": "TSMC confirmed on Wednesday that it plans to spend $22.6 billion to expand in Texas.",
-    "link": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
-    "source": "CNBC",
-    "region": "美国",
-    "field": "科技",
-    "date": "2026-12-16T23:18+00:00",
-    "nSources": 2,
-    "regions": [
-     "美国",
-     "韩国"
-    ],
-    "score": 5.0,
-    "coverage": [
-     {
-      "title": "Samsung Electronics plans nearly US$96 bln in additional U.S. chip investment in Texas",
-      "link": "https://en.yna.co.kr/view/AEN20261217000300315",
-      "source": "Yonhap",
-      "region": "韩国"
-     },
-     {
-      "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
-      "link": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
-      "source": "CNBC",
-      "region": "美国"
-     }
-    ]
-   },
-   {
-    "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-    "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
-    "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-    "source": "Ars Technica",
-    "region": "美国",
-    "field": "科技",
-    "date": "2026-12-16T21:15+00:00",
-    "nSources": 2,
-    "regions": [
-     "美国",
-     "英国"
-    ],
-    "score": 5.0,
-    "coverage": [
-     {
-      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-      "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-      "source": "Ars Technica",
-      "region": "美国"
-     },
-     {
-      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-      "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "region": "英国"
-     },
-     {
-      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-      "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Tech",
-      "region": "英国"
-     }
-    ]
-   },
-   {
-    "title": "You can use Claude to dictate text in other apps and websites now",
-    "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a t",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-    "source": "The Verge",
-    "region": "美国",
-    "field": "科技",
-    "date": "2026-12-17T18:12+00:00",
-    "nSources": 2,
-    "regions": [
-     "美国"
-    ],
-    "score": 3.5,
-    "coverage": [
-     {
-      "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
-      "link": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
-      "source": "CNBC",
-      "region": "美国"
-     },
-     {
-      "title": "You can use Claude to dictate text in other apps and websites now",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "source": "The Verge",
-      "region": "美国"
-     }
-    ]
-   },
-   {
-    "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-    "summary": "OpenAI canceled plans to unveil the gadget this year.",
-    "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-    "source": "Ars Technica",
-    "region": "美国",
-    "field": "科技",
-    "date": "2026-12-17T21:45+00:00",
-    "nSources": 1,
-    "regions": [
-     "美国"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-      "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-      "source": "Ars Technica",
-      "region": "美国"
-     }
-    ]
    }
   ],
-  "体育": [
+  "国际": [
    {
-    "title": "McIlroy goes close to hole-in-one with putter",
-    "summary": "Rory McIlroy almost holes a wonder shot from 150 yards with a putter at the Optum Golf Channel Games in Jupiter, Florida.",
-    "link": "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "region": "英国",
-    "field": "体育",
-    "date": "2026-12-17T20:08+00:00",
+    "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+    "summary": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+    "source": "NPR",
+    "region": "美国",
+    "field": "国际",
+    "date": "2026-12-17T15:09+00:00",
+    "nSources": 3,
+    "regions": [
+     "印度",
+     "美国",
+     "英国"
+    ],
+    "score": 7.5,
+    "coverage": [
+     {
+      "title": "Philippine Senate convicts V-P Sara Duterte, disqualifies her from future office",
+      "link": "https://www.thehindu.com/news/international/philippine-senators-find-sara-duterte-guilty-of-having-unexplained-wealth-after-impeachment-trial/article71826541.ece",
+      "source": "The Hindu",
+      "region": "印度"
+     },
+     {
+      "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+      "source": "NPR",
+      "region": "美国"
+     },
+     {
+      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+      "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "region": "英国"
+     },
+     {
+      "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+      "link": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+      "source": "The Guardian",
+      "region": "英国"
+     }
+    ]
+   },
+   {
+    "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+    "summary": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
+    "link": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
+    "source": "Al Jazeera",
+    "region": "卡塔尔",
+    "field": "国际",
+    "date": "2026-12-18T02:02+00:00",
+    "nSources": 3,
+    "regions": [
+     "卡塔尔",
+     "英国"
+    ],
+    "score": 6.0,
+    "coverage": [
+     {
+      "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+      "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+      "source": "The Guardian",
+      "region": "英国"
+     },
+     {
+      "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+      "link": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
+      "source": "Al Jazeera",
+      "region": "卡塔尔"
+     },
+     {
+      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "region": "英国"
+     }
+    ]
+   },
+   {
+    "title": "Jewish leaders say disagreement isn't 'licence to demonise Jews'",
+    "summary": "While the antisemitism royal commission's recommendations are \"very promising\", Australian Jews do not yet feel safe, says one of the community's leaders.",
+    "link": "https://www.abc.net.au/news/2026-12-18/jewish-community-reacts-to-antisemitism-royal-commission-report/107516294",
+    "source": "ABC Australia",
+    "region": "澳大利亚",
+    "field": "国际",
+    "date": "2026-12-18T04:46+00:00",
     "nSources": 2,
     "regions": [
      "澳大利亚",
@@ -1359,27 +941,332 @@
     "score": 5.0,
     "coverage": [
      {
-      "title": "McIlroy goes close to hole-in-one with putter",
-      "link": "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "region": "英国"
-     },
-     {
-      "title": "McIlroy comes close to hitting 150-yard hole-in-one with putter",
-      "link": "https://www.abc.net.au/news/2026-12-18/rory-mcilory-almost-hits-hole-in-one-with-putter-donald-trump/107514956",
+      "title": "Jewish leaders say disagreement isn't 'licence to demonise Jews'",
+      "link": "https://www.abc.net.au/news/2026-12-18/jewish-community-reacts-to-antisemitism-royal-commission-report/107516294",
       "source": "ABC Australia",
       "region": "澳大利亚"
+     },
+     {
+      "title": "Angus Taylor says antisemitism royal commission report ‘not good enough’ as peak Jewish group welcomes findings",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/18/angus-taylor-royal-commission-report-antisemitism-social-cohesion-bondi-attack-ntwnfb",
+      "source": "The Guardian",
+      "region": "英国"
      }
     ]
    },
    {
-    "title": "Man Utd target defender Simakan - Friday's gossip",
-    "summary": "Manchester United target defender Mohamed Simakan, but are likely to miss out on Jean-Philippe Mateta, while Juventus are also keen on Mateta, and Mateo Kovacic is on AC Milan's radar.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
+    "title": "Is Cuba next? Trump ramps up pressure on Havana",
+    "summary": "As U.S. pressure on Cuba intensifies and speculation grows about possible military action, Havana is making a diplomatic overture by agreeing to release more than 700 prisoners.",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6081561/cuba-us-venezuela-castro-trump-rubio",
+    "source": "NPR",
+    "region": "美国",
+    "field": "国际",
+    "date": "2026-12-18T03:46+00:00",
+    "nSources": 2,
+    "regions": [
+     "卡塔尔",
+     "美国"
+    ],
+    "score": 5.0,
+    "coverage": [
+     {
+      "title": "Is Cuba next? Trump ramps up pressure on Havana",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6081561/cuba-us-venezuela-castro-trump-rubio",
+      "source": "NPR",
+      "region": "美国"
+     },
+     {
+      "title": "Cuba strengthens defences as US military pressure mounts",
+      "link": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss",
+      "source": "Al Jazeera",
+      "region": "卡塔尔"
+     }
+    ]
+   },
+   {
+    "title": "US sees more departures than arrivals amid immigration crackdown",
+    "summary": "For the first time in 72 years, the United States has recorded its first net migration loss. Donald Trump's immigration crackdown has seen a surge of deportations and deterred immigrants from coming to the US.",
+    "link": "https://www.dw.com/en/us-sees-more-departures-than-arrivals-amid-immigration-crackdown/a-80260027?maca=en-rss-en-all-1573-rdf",
+    "source": "DW",
+    "region": "德国",
+    "field": "国际",
+    "date": "2026-12-18T03:08+00:00",
+    "nSources": 2,
+    "regions": [
+     "德国",
+     "香港"
+    ],
+    "score": 5.0,
+    "coverage": [
+     {
+      "title": "US sees more departures than arrivals amid immigration crackdown",
+      "link": "https://www.dw.com/en/us-sees-more-departures-than-arrivals-amid-immigration-crackdown/a-80260027?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "region": "德国"
+     },
+     {
+      "title": "More people leave US than arrive for first time in 72 years amid immigration crackdown",
+      "link": "https://www.scmp.com/news/world/united-states-canada/article/3378555/more-people-leave-us-arrive-first-time-72-years-amid-immigration-crackdown",
+      "source": "SCMP",
+      "region": "香港"
+     }
+    ]
+   },
+   {
+    "title": "Live: New Zealand all out for 384 after tailender's half century",
+    "summary": "Tailender Jacob Duffy blazes a vital half century as the Kiwi tail frustrates Australia before being bowled out for 384. Follow live.",
+    "link": "https://www.abc.net.au/news/2026-12-18/australia-vs-new-zealand-second-test-day-two-live-updates/107515822",
+    "source": "ABC Australia",
+    "region": "澳大利亚",
+    "field": "国际",
+    "date": "2026-12-18T02:45+00:00",
+    "nSources": 2,
+    "regions": [
+     "新加坡",
+     "澳大利亚"
+    ],
+    "score": 5.0,
+    "coverage": [
+     {
+      "title": "Live: New Zealand all out for 384 after tailender's half century",
+      "link": "https://www.abc.net.au/news/2026-12-18/australia-vs-new-zealand-second-test-day-two-live-updates/107515822",
+      "source": "ABC Australia",
+      "region": "澳大利亚"
+     },
+     {
+      "title": "New Zealand bowled out for 384 in second test v Australia",
+      "link": "https://www.channelnewsasia.com/sport/new-zealand-bowled-out-384-in-second-test-v-australia-6724646",
+      "source": "CNA",
+      "region": "新加坡"
+     }
+    ]
+   },
+   {
+    "title": "Two Iranian men jailed for spying on UK-based journalists",
+    "summary": "Mostafa Sepahvand and Farhad Javadi Manesh were sentenced to nine years and four years, respectively Two Iranian men were jailed on Thursday for spying on journalists in Britain on behalf of Iran’s ⁠Revolutionary Guards. Mostafa Sepahvand, 41, ⁠and Farhad Manesh, ​46, were convic",
+    "link": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
+    "source": "The Guardian",
     "region": "英国",
-    "field": "体育",
-    "date": "2026-12-17T21:24+00:00",
+    "field": "国际",
+    "date": "2026-12-18T02:26+00:00",
+    "nSources": 2,
+    "regions": [
+     "英国",
+     "香港"
+    ],
+    "score": 5.0,
+    "coverage": [
+     {
+      "title": "Two Iranian men jailed for spying on UK-based journalists",
+      "link": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
+      "source": "The Guardian",
+      "region": "英国"
+     },
+     {
+      "title": "UK jails 2 men for spying on London-based journalists for Iran’s Revolutionary Guard",
+      "link": "https://www.scmp.com/news/world/europe/article/3378547/uk-jails-2-men-spying-london-based-journalists-irans-revolutionary-guard",
+      "source": "SCMP",
+      "region": "香港"
+     }
+    ]
+   },
+   {
+    "title": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
+    "summary": "Protests erupted in central Tunis over worsening living conditions and curbed freedoms under President Kais Saied.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
+    "source": "Al Jazeera",
+    "region": "卡塔尔",
+    "field": "国际",
+    "date": "2026-12-17T22:40+00:00",
+    "nSources": 2,
+    "regions": [
+     "卡塔尔",
+     "法国"
+    ],
+    "score": 5.0,
+    "coverage": [
+     {
+      "title": "Tunisians mark uprising's anniversary with protests over deteriorating conditions",
+      "link": "https://www.france24.com/en/tunisians-mark-uprising-s-anniversary-with-protests-over-deteriorating-conditions",
+      "source": "France 24",
+      "region": "法国"
+     },
+     {
+      "title": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "region": "卡塔尔"
+     }
+    ]
+   }
+  ],
+  "经济": [
+   {
+    "title": "China, U.S. will work to extend trade truce: Chinese Ministry",
+    "summary": "U.S. President Donald Trump said he and Chinese President Xi Jinping discussed trade when they ‌met in Miami earlier this week, but gave no details about ‌the trade truce",
+    "link": "https://www.thehindu.com/news/international/china-us-will-work-to-extend-trade-truce-chinese-ministry/article71826772.ece",
+    "source": "The Hindu",
+    "region": "印度",
+    "field": "经济",
+    "date": "2026-12-18T03:33+00:00",
+    "nSources": 2,
+    "regions": [
+     "印度",
+     "英国",
+     "香港"
+    ],
+    "score": 6.5,
+    "coverage": [
+     {
+      "title": "Beijing ‘distorting’ US position on Taiwan after Trump-Xi meeting, Taipei claims",
+      "link": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims",
+      "source": "The Guardian",
+      "region": "英国"
+     },
+     {
+      "title": "China, U.S. will work to extend trade truce: Chinese Ministry",
+      "link": "https://www.thehindu.com/news/international/china-us-will-work-to-extend-trade-truce-chinese-ministry/article71826772.ece",
+      "source": "The Hindu",
+      "region": "印度"
+     },
+     {
+      "title": "US State Department rejects Beijing account of Trump’s Taiwan remarks as ‘inaccurate’",
+      "link": "https://www.scmp.com/news/china/diplomacy/article/3378546/us-state-department-rejects-beijing-account-trumps-taiwan-remarks-inaccurate",
+      "source": "SCMP",
+      "region": "香港"
+     }
+    ]
+   },
+   {
+    "title": "Lee, Fujimori hold 1st summit in Lima to discuss cooperation",
+    "summary": "LIMA, Dec. 17 (Yonhap) -- South Korean President Lee Jae Myung and his Peruvian ...",
+    "link": "https://en.yna.co.kr/view/AEN20261218000200315",
+    "source": "Yonhap",
+    "region": "韩国",
+    "field": "经济",
+    "date": "2026-12-18T04:20+00:00",
+    "nSources": 2,
+    "regions": [
+     "韩国",
+     "香港"
+    ],
+    "score": 5.0,
+    "coverage": [
+     {
+      "title": "(News Focus) Lee to seek progress on nuclear submarines, OPCON as Trump eyes investment pledges: U.S. experts",
+      "link": "https://en.yna.co.kr/view/AEN20261217002500315",
+      "source": "Yonhap",
+      "region": "韩国"
+     },
+     {
+      "title": "South Korea approves US$7.6 billion for Texas power plant ahead of Trump talks",
+      "link": "https://www.scmp.com/news/asia/east-asia/article/3378559/south-korea-approves-us76-billion-texas-power-plant-ahead-trump-talks",
+      "source": "SCMP",
+      "region": "香港"
+     }
+    ]
+   },
+   {
+    "title": "Bank of Japan hikes interest rates to 31-year high",
+    "summary": "The Bank of Japan signalled further interest rate hikes could follow as a weakening yen, rising energy costs and labour shortages fuel inflation concerns.",
+    "link": "https://www.channelnewsasia.com/east-asia/bank-japan-hikes-interest-rates-31-year-high-6724716",
+    "source": "CNA",
+    "region": "新加坡",
+    "field": "经济",
+    "date": "2026-12-18T03:20+00:00",
+    "nSources": 2,
+    "regions": [
+     "新加坡",
+     "英国"
+    ],
+    "score": 5.0,
+    "coverage": [
+     {
+      "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+      "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "region": "英国"
+     },
+     {
+      "title": "BOJ raises interest rates to 31-year high",
+      "link": "https://www.channelnewsasia.com/business/boj-raises-interest-rates-31-year-high-6724681",
+      "source": "CNA",
+      "region": "新加坡"
+     }
+    ]
+   },
+   {
+    "title": "NYC Council passes delivery bill that targets Amazon’s package network",
+    "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
+    "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+    "source": "CNBC",
+    "region": "美国",
+    "field": "经济",
+    "date": "2026-12-17T23:52+00:00",
+    "nSources": 2,
+    "regions": [
+     "印度",
+     "美国"
+    ],
+    "score": 5.0,
+    "coverage": [
+     {
+      "title": "NYC Council passes delivery bill that targets Amazon’s package network",
+      "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+      "source": "CNBC",
+      "region": "美国"
+     },
+     {
+      "title": "New York City moves to regulate Amazon deliveries as company threatens new fees",
+      "link": "https://www.thehindu.com/news/international/new-york-city-moves-to-regulate-amazon-deliveries-as-company-threatens-new-fees/article71828797.ece",
+      "source": "The Hindu",
+      "region": "印度"
+     },
+     {
+      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+      "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+      "source": "The Verge",
+      "region": "美国"
+     }
+    ]
+   },
+   {
+    "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+    "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+    "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "region": "英国",
+    "field": "经济",
+    "date": "2026-12-17T07:13+00:00",
+    "nSources": 2,
+    "regions": [
+     "印度",
+     "英国"
+    ],
+    "score": 5.0,
+    "coverage": [
+     {
+      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+      "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "region": "英国"
+     },
+     {
+      "title": "India has protected itself from future policy & tariff changes in both EU and U.S. deals",
+      "link": "https://www.thehindu.com/business/Economy/india-has-protected-itself-from-future-policy-tariff-changes-in-both-eu-and-us-deals/article71823497.ece",
+      "source": "The Hindu",
+      "region": "印度"
+     }
+    ]
+   },
+   {
+    "title": "Chinese IPO applications plummet 94% in second half",
+    "summary": "Only 15 listing bids accepted for review as regulators seek to limit offerings to support markets",
+    "link": "https://www.ft.com/content/ff0b6d85-e0b6-4619-a2f8-8f333c016b0e?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "region": "英国",
+    "field": "经济",
+    "date": "2026-12-18T04:02+00:00",
     "nSources": 1,
     "regions": [
      "英国"
@@ -1387,8 +1274,758 @@
     "score": 2.5,
     "coverage": [
      {
-      "title": "Man Utd target defender Simakan - Friday's gossip",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o?at_medium=RSS&at_campaign=rss",
+      "title": "Chinese IPO applications plummet 94% in second half",
+      "link": "https://www.ft.com/content/ff0b6d85-e0b6-4619-a2f8-8f333c016b0e?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "region": "英国"
+     }
+    ]
+   },
+   {
+    "title": "Malaysia's November exports rise 75.4% on year, largest monthly gain in decades",
+    "summary": "",
+    "link": "https://www.channelnewsasia.com/business/malaysias-november-exports-rise-754-year-largest-monthly-gain-in-decades-6724811",
+    "source": "CNA",
+    "region": "新加坡",
+    "field": "经济",
+    "date": "2026-12-18T04:02+00:00",
+    "nSources": 1,
+    "regions": [
+     "新加坡"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Malaysia's November exports rise 75.4% on year, largest monthly gain in decades",
+      "link": "https://www.channelnewsasia.com/business/malaysias-november-exports-rise-754-year-largest-monthly-gain-in-decades-6724811",
+      "source": "CNA",
+      "region": "新加坡"
+     }
+    ]
+   },
+   {
+    "title": "Investors react to BOJ's decision to raise rates",
+    "summary": "",
+    "link": "https://www.channelnewsasia.com/business/investors-react-bojs-decision-raise-rates-6724706",
+    "source": "CNA",
+    "region": "新加坡",
+    "field": "经济",
+    "date": "2026-12-18T03:13+00:00",
+    "nSources": 1,
+    "regions": [
+     "新加坡"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Investors react to BOJ's decision to raise rates",
+      "link": "https://www.channelnewsasia.com/business/investors-react-bojs-decision-raise-rates-6724706",
+      "source": "CNA",
+      "region": "新加坡"
+     }
+    ]
+   }
+  ],
+  "气候环境": [
+   {
+    "title": "New climate fund approves first tranche of $84m for five countries",
+    "summary": "Funds for Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu meet less than 3 percent of demand, campaigners say.",
+    "link": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
+    "source": "Al Jazeera",
+    "region": "卡塔尔",
+    "field": "气候环境",
+    "date": "2026-12-17T23:59+00:00",
+    "nSources": 2,
+    "regions": [
+     "卡塔尔",
+     "英国"
+    ],
+    "score": 5.0,
+    "coverage": [
+     {
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
+      "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "region": "英国"
+     },
+     {
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
+      "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "region": "英国"
+     },
+     {
+      "title": "New climate fund approves first tranche of $84m for five countries",
+      "link": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
+      "source": "Al Jazeera",
+      "region": "卡塔尔"
+     }
+    ]
+   },
+   {
+    "title": "Peruvians target German energy giant in new climate lawsuit",
+    "summary": "A group of Andean villagers have filed a new David vs. Goliath lawsuit against a German energy company as they seek its help to protect their city from the threat of a glacial lake flood.",
+    "link": "https://www.dw.com/en/peruvians-target-german-energy-giant-in-new-climate-lawsuit/a-80255430?maca=en-rss-en-all-1573-rdf",
+    "source": "DW",
+    "region": "德国",
+    "field": "气候环境",
+    "date": "2026-12-17T15:14+00:00",
+    "nSources": 2,
+    "regions": [
+     "德国",
+     "英国"
+    ],
+    "score": 5.0,
+    "coverage": [
+     {
+      "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
+      "link": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
+      "source": "The Guardian",
+      "region": "英国"
+     },
+     {
+      "title": "Peruvians target German energy giant in new climate lawsuit",
+      "link": "https://www.dw.com/en/peruvians-target-german-energy-giant-in-new-climate-lawsuit/a-80255430?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "region": "德国"
+     }
+    ]
+   },
+   {
+    "title": "Forest fires raise flooding risks in Indonesia, officials urge mitigation steps",
+    "summary": "Indonesia’s devastating forest and land fires this year could leave parts of the country particularly vulnerable to flooding as monsoon rains intensify, a disaster management expert has warned. The returning rains also threaten communities in Sumatra still struggling to recover f",
+    "link": "https://www.scmp.com/week-asia/health-environment/article/3378524/forest-fires-raise-flooding-risks-indonesia-officials-urge-mitigation-steps",
+    "source": "SCMP",
+    "region": "香港",
+    "field": "气候环境",
+    "date": "2026-12-18T02:00+00:00",
+    "nSources": 1,
+    "regions": [
+     "香港"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Forest fires raise flooding risks in Indonesia, officials urge mitigation steps",
+      "link": "https://www.scmp.com/week-asia/health-environment/article/3378524/forest-fires-raise-flooding-risks-indonesia-officials-urge-mitigation-steps",
+      "source": "SCMP",
+      "region": "香港"
+     }
+    ]
+   },
+   {
+    "title": "Gaza: Displaced families struggle to keep their belongings dry",
+    "summary": "Heavy rains continued to flood displacement camps on Thursday 17 December 2026, leaving families struggling to salvage their belongings. Damaged sanitation infrastructure is raising fears of infectious diseases.",
+    "link": "http://www.africanews.com/2026/12/17/gaza-displaced-families-struggle-to-keep-their-belongings-dry/",
+    "source": "Africanews",
+    "region": "非洲",
+    "field": "气候环境",
+    "date": "2026-12-17T18:36+00:00",
+    "nSources": 1,
+    "regions": [
+     "非洲"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Gaza: Displaced families struggle to keep their belongings dry",
+      "link": "http://www.africanews.com/2026/12/17/gaza-displaced-families-struggle-to-keep-their-belongings-dry/",
+      "source": "Africanews",
+      "region": "非洲"
+     }
+    ]
+   },
+   {
+    "title": "Pilots were warned of bad weather before fatal Florida jet crash",
+    "summary": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
+    "link": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "region": "英国",
+    "field": "气候环境",
+    "date": "2026-12-17T13:52+00:00",
+    "nSources": 1,
+    "regions": [
+     "英国"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Pilots were warned of bad weather before fatal Florida jet crash",
+      "link": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "region": "英国"
+     }
+    ]
+   },
+   {
+    "title": "Biodiversity: Can Africa Turn Its Natural Wealth into Economic Power? [Business Africa]",
+    "summary": "Can Africa turn its biodiversity into economic wealth? Leaders call for investment in green industries, conservation and inclusive jobs. Meanwhile, Sudan’s war economy deepens as collapsing formal markets push millions towards informal trade and survival networks.",
+    "link": "http://www.africanews.com/2026/12/17/biodiversity-can-africa-turn-its-natural-wealth-into-economic-power-business-africa/",
+    "source": "Africanews",
+    "region": "非洲",
+    "field": "气候环境",
+    "date": "2026-12-17T11:14+00:00",
+    "nSources": 1,
+    "regions": [
+     "非洲"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Biodiversity: Can Africa Turn Its Natural Wealth into Economic Power? [Business Africa]",
+      "link": "http://www.africanews.com/2026/12/17/biodiversity-can-africa-turn-its-natural-wealth-into-economic-power-business-africa/",
+      "source": "Africanews",
+      "region": "非洲"
+     }
+    ]
+   },
+   {
+    "title": "What is Doral Declaration announced at G-20 Miami summit? | Explained",
+    "summary": "G20 summit in Miami announces Doral Declaration minus consensus as Brazil refuses to endorse. The document prioritises energy and market forces, but skips critical areas like peace, conflict resolution and climate change and AI",
+    "link": "https://www.thehindu.com/news/international/doral-declaration-g20-leaders-summit-in-miami/article71826113.ece",
+    "source": "The Hindu",
+    "region": "印度",
+    "field": "气候环境",
+    "date": "2026-12-17T07:16+00:00",
+    "nSources": 1,
+    "regions": [
+     "印度"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "What is Doral Declaration announced at G-20 Miami summit? | Explained",
+      "link": "https://www.thehindu.com/news/international/doral-declaration-g20-leaders-summit-in-miami/article71826113.ece",
+      "source": "The Hindu",
+      "region": "印度"
+     }
+    ]
+   }
+  ],
+  "健康": [
+   {
+    "title": "Higher benefits for people who have paid into system under Burnham’s plan",
+    "summary": "Prime minister says those who lose jobs will get more than people who have never been in work in welfare shake-up People who lose their jobs will get higher benefits compared with those who have never been in work, Andy Burnham has said as he used his 10-year plan to outline a ra",
+    "link": "https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan",
+    "source": "The Guardian",
+    "region": "英国",
+    "field": "健康",
+    "date": "2026-12-17T22:52+00:00",
+    "nSources": 2,
+    "regions": [
+     "英国"
+    ],
+    "score": 3.5,
+    "coverage": [
+     {
+      "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+      "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "region": "英国"
+     },
+     {
+      "title": "Higher benefits for people who have paid into system under Burnham’s plan",
+      "link": "https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan",
+      "source": "The Guardian",
+      "region": "英国"
+     }
+    ]
+   },
+   {
+    "title": "16 Singaporeans arrested overseas for drug trafficking after being lured by online job offers",
+    "summary": "More than 470kg of cannabis was seized from consignments carried by the Singaporeans, who were recruited as drug couriers by a transnational syndicate, said the Central Narcotics Bureau.",
+    "link": "https://www.channelnewsasia.com/singapore/drug-trafficking-malaysia-cambodia-cnb-6724821",
+    "source": "CNA",
+    "region": "新加坡",
+    "field": "健康",
+    "date": "2026-12-18T04:14+00:00",
+    "nSources": 1,
+    "regions": [
+     "新加坡"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "16 Singaporeans arrested overseas for drug trafficking after being lured by online job offers",
+      "link": "https://www.channelnewsasia.com/singapore/drug-trafficking-malaysia-cambodia-cnb-6724821",
+      "source": "CNA",
+      "region": "新加坡"
+     }
+    ]
+   },
+   {
+    "title": "Former Brisbane doctor charged with sexually assaulting 46 women",
+    "summary": "Stan Theodoros was originally issued with 148 charges on May 19 for allegedly sexually assaulting 15 women while working as a doctor at a private health centre.",
+    "link": "https://www.abc.net.au/news/2026-12-18/historical-sex-charges-brisbane-doctor/107516756",
+    "source": "ABC Australia",
+    "region": "澳大利亚",
+    "field": "健康",
+    "date": "2026-12-18T02:17+00:00",
+    "nSources": 1,
+    "regions": [
+     "澳大利亚"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Former Brisbane doctor charged with sexually assaulting 46 women",
+      "link": "https://www.abc.net.au/news/2026-12-18/historical-sex-charges-brisbane-doctor/107516756",
+      "source": "ABC Australia",
+      "region": "澳大利亚"
+     }
+    ]
+   },
+   {
+    "title": "SA budget remains in black but final cost for new hospital still uncertain",
+    "summary": "The South Australian government has released its mid-year budget review, but the cost of one of its most expensive projects — the Women's and Children's Hospital — is still not finalised.",
+    "link": "https://www.abc.net.au/news/2026-12-18/sa-mid-year-budget-review/107514988",
+    "source": "ABC Australia",
+    "region": "澳大利亚",
+    "field": "健康",
+    "date": "2026-12-18T00:00+00:00",
+    "nSources": 1,
+    "regions": [
+     "澳大利亚"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "SA budget remains in black but final cost for new hospital still uncertain",
+      "link": "https://www.abc.net.au/news/2026-12-18/sa-mid-year-budget-review/107514988",
+      "source": "ABC Australia",
+      "region": "澳大利亚"
+     }
+    ]
+   },
+   {
+    "title": "'Hope dies at the end' — Triumph and heartbreak meet at Ukraine's largest POW exchange",
+    "summary": "CHERNIHIV — Yelyzaveta Kozhukhova shrieked with joy as she stood in front of a hospital in Chernihiv, close to the Belarusian border, after finding out her husband had just returned from 20 months of Russian captivity. \"Finally, the day has come when I can see (my husband) again,",
+    "link": "https://kyivindependent.com/hope-dies-at-the-end-triumph-and-heartbreak-meet-at-ukraines-largest-pow-exchange/",
+    "source": "Kyiv Independent",
+    "region": "乌克兰",
+    "field": "健康",
+    "date": "2026-12-17T18:59+00:00",
+    "nSources": 1,
+    "regions": [
+     "乌克兰"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "'Hope dies at the end' — Triumph and heartbreak meet at Ukraine's largest POW exchange",
+      "link": "https://kyivindependent.com/hope-dies-at-the-end-triumph-and-heartbreak-meet-at-ukraines-largest-pow-exchange/",
+      "source": "Kyiv Independent",
+      "region": "乌克兰"
+     }
+    ]
+   },
+   {
+    "title": "DR Congo: Uvira residents face growing disruption as fighting escalates",
+    "summary": "Fighting in the eastern Democratic Republic of Congo is disrupting daily life. In South Kivu, one of eight provinces affected by the Ebola outbreak, renewed clashes are compounding an already difficult situation. Fighters from the FRN group – formerly known as the M23 – have adva",
+    "link": "https://www.france24.com/en/video/20261217-dr-congo-uvira-residents-face-growing-disruption-as-fighting-escalates",
+    "source": "France 24",
+    "region": "法国",
+    "field": "健康",
+    "date": "2026-12-17T15:51+00:00",
+    "nSources": 1,
+    "regions": [
+     "法国"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "DR Congo: Uvira residents face growing disruption as fighting escalates",
+      "link": "https://www.france24.com/en/video/20261217-dr-congo-uvira-residents-face-growing-disruption-as-fighting-escalates",
+      "source": "France 24",
+      "region": "法国"
+     }
+    ]
+   },
+   {
+    "title": "Queen Mary Hospital to move services to new block from January 11 after lift scandal",
+    "summary": "Hong Kong’s Queen Mary Hospital will move clinical services to a new HK$13.5 billion (US$1.73 billion) block in stages from January 11 next year, about six months after a scandal involving defective lifts at the building in Pok Fu Lam. Libby Lee Ha-yun, the chief executive of the",
+    "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3378523/queen-mary-hospital-move-services-new-block-january-11-after-lift-scandal",
+    "source": "SCMP",
+    "region": "香港",
+    "field": "健康",
+    "date": "2026-12-17T15:10+00:00",
+    "nSources": 1,
+    "regions": [
+     "香港"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Queen Mary Hospital to move services to new block from January 11 after lift scandal",
+      "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3378523/queen-mary-hospital-move-services-new-block-january-11-after-lift-scandal",
+      "source": "SCMP",
+      "region": "香港"
+     }
+    ]
+   },
+   {
+    "title": "Five people die after eating anthrax-infected hippo meat in Kenya",
+    "summary": "Health officials say hundreds more may have been exposed in several villages near the Sabaki River where the hippo was found.",
+    "link": "http://www.africanews.com/2026/12/17/five-people-die-after-eating-anthrax-infected-hippo-meat-in-kenya/",
+    "source": "Africanews",
+    "region": "非洲",
+    "field": "健康",
+    "date": "2026-12-17T11:51+00:00",
+    "nSources": 1,
+    "regions": [
+     "非洲"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Five people die after eating anthrax-infected hippo meat in Kenya",
+      "link": "http://www.africanews.com/2026/12/17/five-people-die-after-eating-anthrax-infected-hippo-meat-in-kenya/",
+      "source": "Africanews",
+      "region": "非洲"
+     }
+    ]
+   }
+  ],
+  "文化": [
+   {
+    "title": "Industry minister urges U.S. to maintain 15 pct tariff rate",
+    "summary": "SEOUL, Dec. 17 (Yonhap) -- South Korea's industry minister has urged the United ...",
+    "link": "https://en.yna.co.kr/view/AEN20261217003600320",
+    "source": "Yonhap",
+    "region": "韩国",
+    "field": "文化",
+    "date": "2026-12-18T04:45+00:00",
+    "nSources": 1,
+    "regions": [
+     "韩国"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Industry minister urges U.S. to maintain 15 pct tariff rate",
+      "link": "https://en.yna.co.kr/view/AEN20261217003600320",
+      "source": "Yonhap",
+      "region": "韩国"
+     }
+    ]
+   },
+   {
+    "title": "Dinos sign ex-MLB pitcher Jason Alexander",
+    "summary": "SEOUL, Dec. 18 (Yonhap) -- The NC Dinos announced Friday they have signed former...",
+    "link": "https://en.yna.co.kr/view/AEN20261218004000315",
+    "source": "Yonhap",
+    "region": "韩国",
+    "field": "文化",
+    "date": "2026-12-18T02:48+00:00",
+    "nSources": 1,
+    "regions": [
+     "韩国"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "LIG D&A wins 233.7 bln-won deal to develop satellite radar payload",
+      "link": "https://en.yna.co.kr/view/AEN20261217004100320",
+      "source": "Yonhap",
+      "region": "韩国"
+     }
+    ]
+   },
+   {
+    "title": "Justin Timberlake: I was abused as a toddler by daycare centre pastor",
+    "summary": "Pop singer and actor reveals alleged abuse in docu-series Timberlake, and also discusses much-scrutinised relationship with Britney Spears Justin Timberlake has alleged he was abused as a toddler by a pastor linked to a daycare centre he attended. Speaking in the third episode of",
+    "link": "https://www.theguardian.com/music/2026/dec/18/justin-timberlake-i-was-abused-as-a-toddler-by-daycare-centre-pastor",
+    "source": "The Guardian",
+    "region": "英国",
+    "field": "文化",
+    "date": "2026-12-18T02:00+00:00",
+    "nSources": 1,
+    "regions": [
+     "英国"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Justin Timberlake: I was abused as a toddler by daycare centre pastor",
+      "link": "https://www.theguardian.com/music/2026/dec/18/justin-timberlake-i-was-abused-as-a-toddler-by-daycare-centre-pastor",
+      "source": "The Guardian",
+      "region": "英国"
+     }
+    ]
+   },
+   {
+    "title": "为了一个承诺 ——电影《武汉2020–天边》诞生记",
+    "summary": "千呼万唤始出来! 胡雪杨导演与作家严歌苓合作的电影『武汉2020—天边』，即将在文革六十周年岁末推出。",
+    "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E7%89%B9%E5%88%AB%E8%8A%82%E7%9B%AE/20261217-%E4%B8%BA%E4%BA%86%E4%B8%80%E4%B8%AA%E6%89%BF%E8%AF%BA-%E7%94%B5%E5%BD%B1-%E6%AD%A6%E6%B1%892020%E2%80%93%E5%A4%A9%E8%BE%B9-%E8%AF%9E%E7%94%9F%E8%AE%B0",
+    "source": "RFI 中文",
+    "region": "中文",
+    "field": "文化",
+    "date": "2026-12-17T23:25+00:00",
+    "nSources": 1,
+    "regions": [
+     "中文"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "为了一个承诺 ——电影《武汉2020–天边》诞生记",
+      "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E7%89%B9%E5%88%AB%E8%8A%82%E7%9B%AE/20261217-%E4%B8%BA%E4%BA%86%E4%B8%80%E4%B8%AA%E6%89%BF%E8%AF%BA-%E7%94%B5%E5%BD%B1-%E6%AD%A6%E6%B1%892020%E2%80%93%E5%A4%A9%E8%BE%B9-%E8%AF%9E%E7%94%9F%E8%AE%B0",
+      "source": "RFI 中文",
+      "region": "中文"
+     }
+    ]
+   },
+   {
+    "title": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
+    "summary": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
+    "source": "Al Jazeera",
+    "region": "卡塔尔",
+    "field": "文化",
+    "date": "2026-12-17T22:31+00:00",
+    "nSources": 1,
+    "regions": [
+     "卡塔尔"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
+      "source": "Al Jazeera",
+      "region": "卡塔尔"
+     }
+    ]
+   },
+   {
+    "title": "French actress Sophie Marceau backs Zhenya Berkovich, the Russian theater director jailed for ‘justifying terrorism’ over a play about women who joined Islamists in Syria",
+    "summary": "French actress Sophie Marceau posted on Facebook in support of Zhenya Berkovich, a Russian theater director and poet serving time in a penal colony after being convicted of “justifying terrorism.”",
+    "link": "https://meduza.io/en/news/2026/12/17/french-actress-sophie-marceau-backs-zhenya-berkovich-the-russian-theater-director-jailed-for-justifying-terrorism-over-a-play-about-women-who-joined-islamists-in-syria",
+    "source": "Meduza",
+    "region": "俄罗斯（独立媒体）",
+    "field": "文化",
+    "date": "2026-12-17T19:25+00:00",
+    "nSources": 1,
+    "regions": [
+     "俄罗斯（独立媒体）"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "French actress Sophie Marceau backs Zhenya Berkovich, the Russian theater director jailed for ‘justifying terrorism’ over a play about women who joined Islamists in Syria",
+      "link": "https://meduza.io/en/news/2026/12/17/french-actress-sophie-marceau-backs-zhenya-berkovich-the-russian-theater-director-jailed-for-justifying-terrorism-over-a-play-about-women-who-joined-islamists-in-syria",
+      "source": "Meduza",
+      "region": "俄罗斯（独立媒体）"
+     }
+    ]
+   },
+   {
+    "title": "The store that lost its way: historic Paris emporium BHV facing collapse",
+    "summary": "Decision to let fast-fashion retailer Shein open outlet in store was ‘beginning of the end’ for many shoppers For the last 170 years, the Bazar de l’Hôtel de Ville department store in central Paris has been a trusted purveyor of the capital’s shopping needs: first DIY, hardware a",
+    "link": "https://www.theguardian.com/world/2026/dec/17/bhv-facing-collapse-paris-france",
+    "source": "The Guardian",
+    "region": "英国",
+    "field": "文化",
+    "date": "2026-12-17T15:49+00:00",
+    "nSources": 1,
+    "regions": [
+     "英国"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "The store that lost its way: historic Paris emporium BHV facing collapse",
+      "link": "https://www.theguardian.com/world/2026/dec/17/bhv-facing-collapse-paris-france",
+      "source": "The Guardian",
+      "region": "英国"
+     }
+    ]
+   },
+   {
+    "title": "Not so merrily on high: Spanish city’s ding-dong over Christmas music edict",
+    "summary": "Bars and restaurants relieved as Murcia council says order to play festive-themed tunes only a ‘preference’ – though some anti-noise campaigners fear street party ‘hellscape’ The aim, as one city councillor put it, was to “aspire to that traditional Christmas, that Christian Chri",
+    "link": "https://www.theguardian.com/world/2026/dec/17/spanish-city-murcia-christmas-music-edict",
+    "source": "The Guardian",
+    "region": "英国",
+    "field": "文化",
+    "date": "2026-12-17T15:12+00:00",
+    "nSources": 1,
+    "regions": [
+     "英国"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Not so merrily on high: Spanish city’s ding-dong over Christmas music edict",
+      "link": "https://www.theguardian.com/world/2026/dec/17/spanish-city-murcia-christmas-music-edict",
+      "source": "The Guardian",
+      "region": "英国"
+     }
+    ]
+   }
+  ],
+  "体育": [
+   {
+    "title": "At least 15 people injured in clashes in southwestern Bangladesh ahead of Hasina’s planned return",
+    "summary": "Awami League activists threatening a siege of the Jazira police station were stopped by Border Guard Bangladesh, Special Response Battalion, and Ansar forces, Ittefaq reported",
+    "link": "https://www.thehindu.com/news/international/several-people-injured-in-clashes-in-southwestern-bangladesh-ahead-of-hasinas-planned-return/article71829789.ece",
+    "source": "The Hindu",
+    "region": "印度",
+    "field": "体育",
+    "date": "2026-12-18T04:37+00:00",
+    "nSources": 1,
+    "regions": [
+     "印度"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "At least 15 people injured in clashes in southwestern Bangladesh ahead of Hasina’s planned return",
+      "link": "https://www.thehindu.com/news/international/several-people-injured-in-clashes-in-southwestern-bangladesh-ahead-of-hasinas-planned-return/article71829789.ece",
+      "source": "The Hindu",
+      "region": "印度"
+     }
+    ]
+   },
+   {
+    "title": "China’s brain-computer interface gains put it ahead in tech race",
+    "summary": "Developments in brain-computer interfaces this year have improved lives in China and cemented its leadership in the emerging technology. Patients began receiving NEO, the world’s first brain implant approved for commercial use. Another device restored the ability to communicate v",
+    "link": "https://www.scmp.com/plus/news/china/science/article/3378543/chinas-brain-computer-interface-gains-put-it-ahead-tech-race",
+    "source": "SCMP",
+    "region": "香港",
+    "field": "体育",
+    "date": "2026-12-18T04:15+00:00",
+    "nSources": 1,
+    "regions": [
+     "香港"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "China’s brain-computer interface gains put it ahead in tech race",
+      "link": "https://www.scmp.com/plus/news/china/science/article/3378543/chinas-brain-computer-interface-gains-put-it-ahead-tech-race",
+      "source": "SCMP",
+      "region": "香港"
+     }
+    ]
+   },
+   {
+    "title": "Cricket Australia 'very hopeful' the sport will make the cut for 2032 Games",
+    "summary": "",
+    "link": "https://www.channelnewsasia.com/sport/cricket-australia-very-hopeful-sport-will-make-cut-2032-games-6724771",
+    "source": "CNA",
+    "region": "新加坡",
+    "field": "体育",
+    "date": "2026-12-18T03:37+00:00",
+    "nSources": 1,
+    "regions": [
+     "新加坡"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Cricket Australia 'very hopeful' the sport will make the cut for 2032 Games",
+      "link": "https://www.channelnewsasia.com/sport/cricket-australia-very-hopeful-sport-will-make-cut-2032-games-6724771",
+      "source": "CNA",
+      "region": "新加坡"
+     }
+    ]
+   },
+   {
+    "title": "Language schools race to secure VCE registration as parents voice concerns",
+    "summary": "Community language schools in Victoria have until today to submit their applications for VCE registration after the accreditation for the schools' peak body was revoked last month.",
+    "link": "https://www.abc.net.au/news/2026-12-18/victorian-language-schools-race-to-apply-for-vce-registration/107509964",
+    "source": "ABC Australia",
+    "region": "澳大利亚",
+    "field": "体育",
+    "date": "2026-12-18T01:39+00:00",
+    "nSources": 1,
+    "regions": [
+     "澳大利亚"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Language schools race to secure VCE registration as parents voice concerns",
+      "link": "https://www.abc.net.au/news/2026-12-18/victorian-language-schools-race-to-apply-for-vce-registration/107509964",
+      "source": "ABC Australia",
+      "region": "澳大利亚"
+     }
+    ]
+   },
+   {
+    "title": "Amazon versus Walmart – the race for faster delivery",
+    "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+    "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "region": "英国",
+    "field": "体育",
+    "date": "2026-12-18T00:02+00:00",
+    "nSources": 1,
+    "regions": [
+     "英国"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "region": "英国"
+     },
+     {
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "region": "英国"
+     },
+     {
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Tech",
+      "region": "英国"
+     }
+    ]
+   },
+   {
+    "title": "Third seed Price knocked out of World Championship",
+    "summary": "Gerwyn Price suffers the biggest shock of the PDC World Championship so far - suffering an opening-round exit after an under-par performance against Australian Raymond Smith.",
+    "link": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "region": "英国",
+    "field": "体育",
+    "date": "2026-12-17T23:16+00:00",
+    "nSources": 1,
+    "regions": [
+     "英国"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Third seed Price knocked out of World Championship",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "region": "英国"
+     }
+    ]
+   },
+   {
+    "title": "Vrancken's side keep believing to secure landmark win",
+    "summary": "Wouter Vrancken lavishes praise on his Hearts players for their belief as they secure a Conference League play-off tie in February.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "region": "英国",
+    "field": "体育",
+    "date": "2026-12-17T23:14+00:00",
+    "nSources": 1,
+    "regions": [
+     "英国"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Vrancken's Hearts keep believing to secure landmark win",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "region": "英国"
      }
@@ -1401,7 +2038,7 @@
     "source": "BBC Sport",
     "region": "英国",
     "field": "体育",
-    "date": "2026-12-17T21:00+00:00",
+    "date": "2026-12-17T23:09+00:00",
     "nSources": 1,
     "regions": [
      "英国"
@@ -1415,148 +2052,9 @@
       "region": "英国"
      }
     ]
-   },
-   {
-    "title": "Mariners captain says women's side 'left for dead' after club sale",
-    "summary": "Earlier this year new owners bought everything except the women's side and skipper Taren King says the final straw came when the women's gym equipment was relocated to the boys' academy.",
-    "link": "https://www.abc.net.au/news/2026-12-18/central-coast-mariners-captain-says-womens-side-left-for-dead/107509104",
-    "source": "ABC Australia",
-    "region": "澳大利亚",
-    "field": "体育",
-    "date": "2026-12-17T20:14+00:00",
-    "nSources": 1,
-    "regions": [
-     "澳大利亚"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Mariners captain says women's side 'left for dead' after club sale",
-      "link": "https://www.abc.net.au/news/2026-12-18/central-coast-mariners-captain-says-womens-side-left-for-dead/107509104",
-      "source": "ABC Australia",
-      "region": "澳大利亚"
-     }
-    ]
-   },
-   {
-    "title": "Inking of Hobart stadium contract won't be the last word on the build",
-    "summary": "The stadium that will catapult Tasmania's AFL dreams into reality passes a major milestone today, with the signing of the construction contract. But the club that was set to unite the state has divided it like never before.",
-    "link": "https://www.abc.net.au/news/2026-12-18/hobart-macquarie-point-stadium-signing-analysis/107511742",
-    "source": "ABC Australia",
-    "region": "澳大利亚",
-    "field": "体育",
-    "date": "2026-12-17T19:53+00:00",
-    "nSources": 1,
-    "regions": [
-     "澳大利亚"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Inking of Hobart stadium contract won't be the last word on the build",
-      "link": "https://www.abc.net.au/news/2026-12-18/hobart-macquarie-point-stadium-signing-analysis/107511742",
-      "source": "ABC Australia",
-      "region": "澳大利亚"
-     }
-    ]
-   },
-   {
-    "title": "How debutant Tribe seized the day in the Bullring",
-    "summary": "In little more than 24 hours, Asa Tribe went from being outside the England squad to scoring a half-century on his Test debut - this is how he seized the day in Johannesburg.",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "region": "英国",
-    "field": "体育",
-    "date": "2026-12-17T19:32+00:00",
-    "nSources": 1,
-    "regions": [
-     "英国"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "How debutant Tribe seized the day in the Bullring",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "region": "英国"
-     }
-    ]
-   },
-   {
-    "title": "British equestrian stars 'blindsided' by Brisbane 2032 decision",
-    "summary": "British equestrian stars tell BBC Sport they are \"worried\" that the sport's disciplines have missed out on an automatic spot at the Brisbane 2032 Olympics.",
-    "link": "https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "region": "英国",
-    "field": "体育",
-    "date": "2026-12-17T19:25+00:00",
-    "nSources": 1,
-    "regions": [
-     "英国"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "British equestrian stars 'blindsided' by Brisbane 2032 decision",
-      "link": "https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "region": "英国"
-     }
-    ]
-   },
-   {
-    "title": "Ex-England star Ince charged with assaulting police officer",
-    "summary": "The ex-Manchester United and Liverpool star was allegedly seen driving above the speed limit.",
-    "link": "https://www.bbc.co.uk/news/articles/cm78224qvzq5o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "region": "英国",
-    "field": "体育",
-    "date": "2026-12-17T19:24+00:00",
-    "nSources": 1,
-    "regions": [
-     "英国"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Ex-England star Ince charged with assaulting police officer",
-      "link": "https://www.bbc.co.uk/news/articles/cm78224qvzq5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "region": "英国"
-     }
-    ]
    }
   ],
   "科学": [
-   {
-    "title": "Ukraine wants to boost mobilization despite war fatigue",
-    "summary": "So far, many employed Ukrainians have been able to obtain military deferments, but the government is now tightening the criteria. Tens of thousands of men are likely to be affected.",
-    "link": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-all-1573-rdf",
-    "source": "DW",
-    "region": "德国",
-    "field": "科学",
-    "date": "2026-12-17T19:08+00:00",
-    "nSources": 2,
-    "regions": [
-     "乌克兰",
-     "德国"
-    ],
-    "score": 5.0,
-    "coverage": [
-     {
-      "title": "Ukraine wants to boost mobilization despite war fatigue",
-      "link": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-all-1573-rdf",
-      "source": "DW",
-      "region": "德国"
-     },
-     {
-      "title": "Exclusive: Russian losses in Ukraine include thousands of Ukrainians from occupied territories, research shows",
-      "link": "https://kyivindependent.com/exclusive-russian-losses-in-ukraine-include-thousands-of-ukrainians-from-occupied-territories-research-shows/",
-      "source": "Kyiv Independent",
-      "region": "乌克兰"
-     }
-    ]
-   },
    {
     "title": "Today’s young Russians will be ‘the first generation that won’t own property,’ says the head of Russia’s state-run pollster",
     "summary": "Valery Fedorov, director general of the state-run Russian Public Opinion Research Center, said today’s young Russians will be the first generation that won’t own property.",
@@ -1576,6 +2074,28 @@
       "link": "https://meduza.io/en/news/2026/12/18/today-s-young-russians-will-be-the-first-generation-that-won-t-own-property-says-the-head-of-russia-s-state-run-pollster",
       "source": "Meduza",
       "region": "俄罗斯（独立媒体）"
+     }
+    ]
+   },
+   {
+    "title": "Exclusive: Russian losses in Ukraine include thousands of Ukrainians from occupied territories, research shows",
+    "summary": "Mobilization of occupied civilians violates the Geneva Convention on the Protection of Civilian Persons in Time of War and is regarded as a war crime under international humanitarian law.",
+    "link": "https://kyivindependent.com/exclusive-russian-losses-in-ukraine-include-thousands-of-ukrainians-from-occupied-territories-research-shows/",
+    "source": "Kyiv Independent",
+    "region": "乌克兰",
+    "field": "科学",
+    "date": "2026-12-17T19:08+00:00",
+    "nSources": 1,
+    "regions": [
+     "乌克兰"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Exclusive: Russian losses in Ukraine include thousands of Ukrainians from occupied territories, research shows",
+      "link": "https://kyivindependent.com/exclusive-russian-losses-in-ukraine-include-thousands-of-ukrainians-from-occupied-territories-research-shows/",
+      "source": "Kyiv Independent",
+      "region": "乌克兰"
      }
     ]
    },
@@ -1711,796 +2231,233 @@
      }
     ]
    }
-  ],
-  "气候环境": [
-   {
-    "title": "Peruvians target German energy giant in new climate lawsuit",
-    "summary": "A group of Andean villagers have filed a new David vs. Goliath lawsuit against a German energy company as they seek its help to protect their city from the threat of a glacial lake flood.",
-    "link": "https://www.dw.com/en/peruvians-target-german-energy-giant-in-new-climate-lawsuit/a-80255430?maca=en-rss-en-all-1573-rdf",
-    "source": "DW",
-    "region": "德国",
-    "field": "气候环境",
-    "date": "2026-12-17T15:14+00:00",
-    "nSources": 2,
-    "regions": [
-     "德国",
-     "英国"
-    ],
-    "score": 5.0,
-    "coverage": [
-     {
-      "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
-      "link": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
-      "source": "The Guardian",
-      "region": "英国"
-     },
-     {
-      "title": "Peruvians target German energy giant in new climate lawsuit",
-      "link": "https://www.dw.com/en/peruvians-target-german-energy-giant-in-new-climate-lawsuit/a-80255430?maca=en-rss-en-all-1573-rdf",
-      "source": "DW",
-      "region": "德国"
-     }
-    ]
-   },
-   {
-    "title": "Gaza: Displaced families struggle to keep their belongings dry",
-    "summary": "Heavy rains continued to flood displacement camps on Thursday 17 December 2026, leaving families struggling to salvage their belongings. Damaged sanitation infrastructure is raising fears of infectious diseases.",
-    "link": "http://www.africanews.com/2026/12/17/gaza-displaced-families-struggle-to-keep-their-belongings-dry/",
-    "source": "Africanews",
-    "region": "非洲",
-    "field": "气候环境",
-    "date": "2026-12-17T18:36+00:00",
-    "nSources": 1,
-    "regions": [
-     "非洲"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Gaza: Displaced families struggle to keep their belongings dry",
-      "link": "http://www.africanews.com/2026/12/17/gaza-displaced-families-struggle-to-keep-their-belongings-dry/",
-      "source": "Africanews",
-      "region": "非洲"
-     }
-    ]
-   },
-   {
-    "title": "Five countries first to receive cash from UN loss and damage climate fund",
-    "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-    "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "region": "英国",
-    "field": "气候环境",
-    "date": "2026-12-17T16:38+00:00",
-    "nSources": 1,
-    "regions": [
-     "英国"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Five countries first to receive cash from UN loss and damage climate fund",
-      "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "region": "英国"
-     },
-     {
-      "title": "Five countries first to receive cash from UN loss and damage climate fund",
-      "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "region": "英国"
-     }
-    ]
-   },
-   {
-    "title": "Pilots were warned of bad weather before fatal Florida jet crash",
-    "summary": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
-    "link": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "region": "英国",
-    "field": "气候环境",
-    "date": "2026-12-17T13:52+00:00",
-    "nSources": 1,
-    "regions": [
-     "英国"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Pilots were warned of bad weather before fatal Florida jet crash",
-      "link": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "region": "英国"
-     }
-    ]
-   },
-   {
-    "title": "Biodiversity: Can Africa Turn Its Natural Wealth into Economic Power? [Business Africa]",
-    "summary": "Can Africa turn its biodiversity into economic wealth? Leaders call for investment in green industries, conservation and inclusive jobs. Meanwhile, Sudan’s war economy deepens as collapsing formal markets push millions towards informal trade and survival networks.",
-    "link": "http://www.africanews.com/2026/12/17/biodiversity-can-africa-turn-its-natural-wealth-into-economic-power-business-africa/",
-    "source": "Africanews",
-    "region": "非洲",
-    "field": "气候环境",
-    "date": "2026-12-17T11:14+00:00",
-    "nSources": 1,
-    "regions": [
-     "非洲"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Biodiversity: Can Africa Turn Its Natural Wealth into Economic Power? [Business Africa]",
-      "link": "http://www.africanews.com/2026/12/17/biodiversity-can-africa-turn-its-natural-wealth-into-economic-power-business-africa/",
-      "source": "Africanews",
-      "region": "非洲"
-     }
-    ]
-   },
-   {
-    "title": "India: Delhi wakes to first fog of winter as cold grips north India",
-    "summary": "A dense fog cut visibility across Delhi, with the weather office warning of dense fog over northwest India for the next four to five days. Meanwhile, PM Modi was welcomed with a chocolate 'India Gate' in Brussels.",
-    "link": "https://www.dw.com/en/india-delhi-wakes-to-first-fog-of-winter-as-cold-grips-north-india/live-80246953?maca=en-rss-en-all-1573-rdf",
-    "source": "DW",
-    "region": "德国",
-    "field": "气候环境",
-    "date": "2026-12-17T07:59+00:00",
-    "nSources": 1,
-    "regions": [
-     "德国"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "India: Delhi wakes to first fog of winter as cold grips north India",
-      "link": "https://www.dw.com/en/india-delhi-wakes-to-first-fog-of-winter-as-cold-grips-north-india/live-80246953?maca=en-rss-en-all-1573-rdf",
-      "source": "DW",
-      "region": "德国"
-     }
-    ]
-   },
-   {
-    "title": "What is Doral Declaration announced at G-20 Miami summit? | Explained",
-    "summary": "G20 summit in Miami announces Doral Declaration minus consensus as Brazil refuses to endorse. The document prioritises energy and market forces, but skips critical areas like peace, conflict resolution and climate change and AI",
-    "link": "https://www.thehindu.com/news/international/doral-declaration-g20-leaders-summit-in-miami/article71826113.ece",
-    "source": "The Hindu",
-    "region": "印度",
-    "field": "气候环境",
-    "date": "2026-12-17T07:16+00:00",
-    "nSources": 1,
-    "regions": [
-     "印度"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "What is Doral Declaration announced at G-20 Miami summit? | Explained",
-      "link": "https://www.thehindu.com/news/international/doral-declaration-g20-leaders-summit-in-miami/article71826113.ece",
-      "source": "The Hindu",
-      "region": "印度"
-     }
-    ]
-   },
-   {
-    "title": "World leaders chart own course, expose rifts with Trump at G-20",
-    "summary": "Canada, Brazil and Mexico announce plans for closer cooperation on trade and critical minerals; leaders criticise G-20 agenda for ignoring climate change; Finland seeks safeguards on AI technology; Trump and Xi hold talks over private dinner",
-    "link": "https://www.thehindu.com/news/international/world-leaders-chart-own-course-expose-rifts-with-trump-at-g-20/article71824411.ece",
-    "source": "The Hindu",
-    "region": "印度",
-    "field": "气候环境",
-    "date": "2026-12-16T17:45+00:00",
-    "nSources": 1,
-    "regions": [
-     "印度"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "World leaders chart own course, expose rifts with Trump at G-20",
-      "link": "https://www.thehindu.com/news/international/world-leaders-chart-own-course-expose-rifts-with-trump-at-g-20/article71824411.ece",
-      "source": "The Hindu",
-      "region": "印度"
-     }
-    ]
-   }
-  ],
-  "文化": [
-   {
-    "title": "Exploring Sydney, from its vibrant neighbourhoods to its iconic shores",
-    "summary": "Browse independent bookshops, savour inventive cuisine, discover the city’s rich Indigenous heritage and soak up spectacular harbour views before hitting the waves at Bondi Beach.",
-    "link": "https://www.channelnewsasia.com/luxury/experiences/sydney-neighbourhoods-beaches-travel-guide-6716966",
-    "source": "CNA",
-    "region": "新加坡",
-    "field": "文化",
-    "date": "2026-12-17T21:13+00:00",
-    "nSources": 1,
-    "regions": [
-     "新加坡"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Exploring Sydney, from its vibrant neighbourhoods to its iconic shores",
-      "link": "https://www.channelnewsasia.com/luxury/experiences/sydney-neighbourhoods-beaches-travel-guide-6716966",
-      "source": "CNA",
-      "region": "新加坡"
-     }
-    ]
-   },
-   {
-    "title": "French actress Sophie Marceau backs Zhenya Berkovich, the Russian theater director jailed for ‘justifying terrorism’ over a play about women who joined Islamists in Syria",
-    "summary": "French actress Sophie Marceau posted on Facebook in support of Zhenya Berkovich, a Russian theater director and poet serving time in a penal colony after being convicted of “justifying terrorism.”",
-    "link": "https://meduza.io/en/news/2026/12/17/french-actress-sophie-marceau-backs-zhenya-berkovich-the-russian-theater-director-jailed-for-justifying-terrorism-over-a-play-about-women-who-joined-islamists-in-syria",
-    "source": "Meduza",
-    "region": "俄罗斯（独立媒体）",
-    "field": "文化",
-    "date": "2026-12-17T19:25+00:00",
-    "nSources": 1,
-    "regions": [
-     "俄罗斯（独立媒体）"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "French actress Sophie Marceau backs Zhenya Berkovich, the Russian theater director jailed for ‘justifying terrorism’ over a play about women who joined Islamists in Syria",
-      "link": "https://meduza.io/en/news/2026/12/17/french-actress-sophie-marceau-backs-zhenya-berkovich-the-russian-theater-director-jailed-for-justifying-terrorism-over-a-play-about-women-who-joined-islamists-in-syria",
-      "source": "Meduza",
-      "region": "俄罗斯（独立媒体）"
-     }
-    ]
-   },
-   {
-    "title": "The store that lost its way: historic Paris emporium BHV facing collapse",
-    "summary": "Decision to let fast-fashion retailer Shein open outlet in store was ‘beginning of the end’ for many shoppers For the last 170 years, the Bazar de l’Hôtel de Ville department store in central Paris has been a trusted purveyor of the capital’s shopping needs: first DIY, hardware a",
-    "link": "https://www.theguardian.com/world/2026/dec/17/bhv-facing-collapse-paris-france",
-    "source": "The Guardian",
-    "region": "英国",
-    "field": "文化",
-    "date": "2026-12-17T15:49+00:00",
-    "nSources": 1,
-    "regions": [
-     "英国"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "The store that lost its way: historic Paris emporium BHV facing collapse",
-      "link": "https://www.theguardian.com/world/2026/dec/17/bhv-facing-collapse-paris-france",
-      "source": "The Guardian",
-      "region": "英国"
-     }
-    ]
-   },
-   {
-    "title": "Not so merrily on high: Spanish city’s ding-dong over Christmas music edict",
-    "summary": "Bars and restaurants relieved as Murcia council says order to play festive-themed tunes only a ‘preference’ – though some anti-noise campaigners fear street party ‘hellscape’ The aim, as one city councillor put it, was to “aspire to that traditional Christmas, that Christian Chri",
-    "link": "https://www.theguardian.com/world/2026/dec/17/spanish-city-murcia-christmas-music-edict",
-    "source": "The Guardian",
-    "region": "英国",
-    "field": "文化",
-    "date": "2026-12-17T15:12+00:00",
-    "nSources": 1,
-    "regions": [
-     "英国"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Not so merrily on high: Spanish city’s ding-dong over Christmas music edict",
-      "link": "https://www.theguardian.com/world/2026/dec/17/spanish-city-murcia-christmas-music-edict",
-      "source": "The Guardian",
-      "region": "英国"
-     }
-    ]
-   },
-   {
-    "title": "Morocco suffers fresh legal setback in AFCON title dispute",
-    "summary": "The decision leaves intact CAS’s November ruling restoring Senegal’s original one-nil victory in the final, overturning CAF’s earlier decision to award Morocco a three-nil win by forfeit.",
-    "link": "http://www.africanews.com/2026/12/17/morocco-suffers-fresh-legal-setback-in-afcon-title-dispute/",
-    "source": "Africanews",
-    "region": "非洲",
-    "field": "文化",
-    "date": "2026-12-17T14:45+00:00",
-    "nSources": 1,
-    "regions": [
-     "非洲"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Morocco suffers fresh legal setback in AFCON title dispute",
-      "link": "http://www.africanews.com/2026/12/17/morocco-suffers-fresh-legal-setback-in-afcon-title-dispute/",
-      "source": "Africanews",
-      "region": "非洲"
-     }
-    ]
-   },
-   {
-    "title": "The art of the invisible by French pastry chef Pierre Hermé",
-    "summary": "Every Christmas, Paris waits to see what he will dream up next. Pierre Hermé, the man dubbed the \"Picasso of pastry\", has turned French pâtisserie into a global language. This year, his holiday collection is called \"Invisible\", a tribute to the circus and to the hidden work behin",
-    "link": "https://www.france24.com/en/tv-shows/entre-nous/20261217-the-art-of-the-invisible-by-french-pastry-chef-pierre-herm%C3%A9",
-    "source": "France 24",
-    "region": "法国",
-    "field": "文化",
-    "date": "2026-12-17T14:36+00:00",
-    "nSources": 1,
-    "regions": [
-     "法国"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "The art of the invisible by French pastry chef Pierre Hermé",
-      "link": "https://www.france24.com/en/tv-shows/entre-nous/20261217-the-art-of-the-invisible-by-french-pastry-chef-pierre-herm%C3%A9",
-      "source": "France 24",
-      "region": "法国"
-     }
-    ]
-   },
-   {
-    "title": "Is modern Russia an empire? Two scholars on the nature of Putin’s regime.",
-    "summary": "This fall, Ilya Budraitskis and Ilya Matveev published a book titled “Russia’s New Imperialism: Capital and Ideology” — about the nature of the current Russian regime and the trajectory it has traveled from cynical neoliberal capitalism to an imperialism driven by conservative id",
-    "link": "https://meduza.io/en/feature/2026/12/17/is-modern-russia-an-empire-two-scholars-on-the-nature-of-putin-s-regime",
-    "source": "Meduza",
-    "region": "俄罗斯（独立媒体）",
-    "field": "文化",
-    "date": "2026-12-17T10:00+00:00",
-    "nSources": 1,
-    "regions": [
-     "俄罗斯（独立媒体）"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Is modern Russia an empire? Two scholars on the nature of Putin’s regime.",
-      "link": "https://meduza.io/en/feature/2026/12/17/is-modern-russia-an-empire-two-scholars-on-the-nature-of-putin-s-regime",
-      "source": "Meduza",
-      "region": "俄罗斯（独立媒体）"
-     }
-    ]
-   },
-   {
-    "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
-    "summary": "Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast Get our breaking news email , free app or daily news podcast The entire length of Australia’s Great Barrier Reef is at risk of suffering severe c",
-    "link": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
-    "source": "The Guardian",
-    "region": "英国",
-    "field": "文化",
-    "date": "2026-12-17T06:45+00:00",
-    "nSources": 1,
-    "regions": [
-     "英国"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
-      "link": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
-      "source": "The Guardian",
-      "region": "英国"
-     }
-    ]
-   }
-  ],
-  "健康": [
-   {
-    "title": "‘We’ve lost honor’: acting FDA head grilled by staff on vaccines and peptides",
-    "summary": "Sara Brenner says measles is spreading ‘around the world, not just the US’ in response to question on US outbreak and vaccines Sara Brenner, the new acting commissioner of the US Food and Drug Administration (FDA), faced difficult questions from staff on Thursday about her histor",
-    "link": "https://www.theguardian.com/us-news/2026/dec/17/sara-brenner-fda-vaccines-measles-staff-meeting",
-    "source": "The Guardian",
-    "region": "英国",
-    "field": "健康",
-    "date": "2026-12-17T21:11+00:00",
-    "nSources": 1,
-    "regions": [
-     "英国"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "‘We’ve lost honor’: acting FDA head grilled by staff on vaccines and peptides",
-      "link": "https://www.theguardian.com/us-news/2026/dec/17/sara-brenner-fda-vaccines-measles-staff-meeting",
-      "source": "The Guardian",
-      "region": "英国"
-     }
-    ]
-   },
-   {
-    "title": "Federal advisory group’s meeting with new members critical of vaccines sparks concern",
-    "summary": "Though meeting was held to fulfill legal obligations, experts voiced reservations over qualifications of some appointees A federal vaccine advisory commission met with a new slate of vaccine-critical members on Thursday. The commission held four meetings in as many hours, attempt",
-    "link": "https://www.theguardian.com/us-news/2026/dec/17/federal-vaccine-advisers-rfk",
-    "source": "The Guardian",
-    "region": "英国",
-    "field": "健康",
-    "date": "2026-12-17T20:14+00:00",
-    "nSources": 1,
-    "regions": [
-     "英国"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Federal advisory group’s meeting with new members critical of vaccines sparks concern",
-      "link": "https://www.theguardian.com/us-news/2026/dec/17/federal-vaccine-advisers-rfk",
-      "source": "The Guardian",
-      "region": "英国"
-     }
-    ]
-   },
-   {
-    "title": "Scammers use teen's cancer videos for fake fundraiser",
-    "summary": "Cybercriminals have reused videos from a legitimate fundraising campaign for a teenager with brain cancer to redirect tens of thousands of dollars in donations to a scam page.",
-    "link": "https://www.abc.net.au/news/2026-12-18/byron-cancer-fraud-victim-scam-fundraiser-gofundme/107498630",
-    "source": "ABC Australia",
-    "region": "澳大利亚",
-    "field": "健康",
-    "date": "2026-12-17T19:36+00:00",
-    "nSources": 1,
-    "regions": [
-     "澳大利亚"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Scammers use teen's cancer videos for fake fundraiser",
-      "link": "https://www.abc.net.au/news/2026-12-18/byron-cancer-fraud-victim-scam-fundraiser-gofundme/107498630",
-      "source": "ABC Australia",
-      "region": "澳大利亚"
-     }
-    ]
-   },
-   {
-    "title": "'Hope dies at the end' — Triumph and heartbreak meet at Ukraine's largest POW exchange",
-    "summary": "CHERNIHIV — Yelyzaveta Kozhukhova shrieked with joy as she stood in front of a hospital in Chernihiv, close to the Belarusian border, after finding out her husband had just returned from 20 months of Russian captivity. \"Finally, the day has come when I can see (my husband) again,",
-    "link": "https://kyivindependent.com/hope-dies-at-the-end-triumph-and-heartbreak-meet-at-ukraines-largest-pow-exchange/",
-    "source": "Kyiv Independent",
-    "region": "乌克兰",
-    "field": "健康",
-    "date": "2026-12-17T18:59+00:00",
-    "nSources": 1,
-    "regions": [
-     "乌克兰"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "'Hope dies at the end' — Triumph and heartbreak meet at Ukraine's largest POW exchange",
-      "link": "https://kyivindependent.com/hope-dies-at-the-end-triumph-and-heartbreak-meet-at-ukraines-largest-pow-exchange/",
-      "source": "Kyiv Independent",
-      "region": "乌克兰"
-     }
-    ]
-   },
-   {
-    "title": "Qatar grant aims to ease Gaza’s fuel crisis",
-    "summary": "Doha will fund 2.7 million litres of fuel for Gaza, which faces severe energy shortages impacting medical care.",
-    "link": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
-    "source": "Al Jazeera",
-    "region": "卡塔尔",
-    "field": "健康",
-    "date": "2026-12-17T18:17+00:00",
-    "nSources": 1,
-    "regions": [
-     "卡塔尔"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Qatar grant aims to ease Gaza’s fuel crisis",
-      "link": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
-      "source": "Al Jazeera",
-      "region": "卡塔尔"
-     }
-    ]
-   },
-   {
-    "title": "Jerusalem Daily: Floodwaters reach Gaza field hospital",
-    "summary": "Heavy rain floods a Gaza field hospital and submerges patients’ beds.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss",
-    "source": "Al Jazeera",
-    "region": "卡塔尔",
-    "field": "健康",
-    "date": "2026-12-17T16:42+00:00",
-    "nSources": 1,
-    "regions": [
-     "卡塔尔"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Jerusalem Daily: Floodwaters reach Gaza field hospital",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss",
-      "source": "Al Jazeera",
-      "region": "卡塔尔"
-     }
-    ]
-   },
-   {
-    "title": "DR Congo: Uvira residents face growing disruption as fighting escalates",
-    "summary": "Fighting in the eastern Democratic Republic of Congo is disrupting daily life. In South Kivu, one of eight provinces affected by the Ebola outbreak, renewed clashes are compounding an already difficult situation. Fighters from the FRN group – formerly known as the M23 – have adva",
-    "link": "https://www.france24.com/en/video/20261217-dr-congo-uvira-residents-face-growing-disruption-as-fighting-escalates",
-    "source": "France 24",
-    "region": "法国",
-    "field": "健康",
-    "date": "2026-12-17T15:51+00:00",
-    "nSources": 1,
-    "regions": [
-     "法国"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "DR Congo: Uvira residents face growing disruption as fighting escalates",
-      "link": "https://www.france24.com/en/video/20261217-dr-congo-uvira-residents-face-growing-disruption-as-fighting-escalates",
-      "source": "France 24",
-      "region": "法国"
-     }
-    ]
-   },
-   {
-    "title": "Queen Mary Hospital to move services to new block from January 11 after lift scandal",
-    "summary": "Hong Kong’s Queen Mary Hospital will move clinical services to a new HK$13.5 billion (US$1.73 billion) block in stages from January 11 next year, about six months after a scandal involving defective lifts at the building in Pok Fu Lam. Libby Lee Ha-yun, the chief executive of the",
-    "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3378523/queen-mary-hospital-move-services-new-block-january-11-after-lift-scandal",
-    "source": "SCMP",
-    "region": "香港",
-    "field": "健康",
-    "date": "2026-12-17T15:10+00:00",
-    "nSources": 1,
-    "regions": [
-     "香港"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Queen Mary Hospital to move services to new block from January 11 after lift scandal",
-      "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3378523/queen-mary-hospital-move-services-new-block-january-11-after-lift-scandal",
-      "source": "SCMP",
-      "region": "香港"
-     }
-    ]
-   }
   ]
  },
  "elsewhere": [
   {
-   "title": "Top headlines in major S. Korean newspapers",
-   "summary": "SEOUL, Dec. 17 (Yonhap) -- The following are the top headlines in major South Ko...",
-   "link": "https://en.yna.co.kr/view/AEN20261217000600320",
-   "source": "Yonhap",
-   "region": "韩国",
-   "field": "科技",
-   "date": "2026-12-17T21:04+00:00",
-   "nSources": 2,
-   "regions": [
-    "美国",
-    "韩国"
-   ],
-   "score": 5.0,
-   "coverage": [
-    {
-     "title": "Top headlines in major S. Korean newspapers",
-     "link": "https://en.yna.co.kr/view/AEN20261217000600320",
-     "source": "Yonhap",
-     "region": "韩国"
-    },
-    {
-     "title": "Treasury yields rise for a second day as stocks recover and oil climbs",
-     "link": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html",
-     "source": "CNBC",
-     "region": "美国"
-    }
-   ]
-  },
-  {
-   "title": "EU values India's Black Sea role, urges New Delhi's push to end Ukraine war",
-   "summary": "Prolonged Russian blockades and port disruptions in the Black Sea have stalled key Ukrainian grain exports, adding pressure to global food prices and vulnerable importing nations, especially in several African and Asian countries",
-   "link": "https://www.thehindu.com/news/international/eu-values-indias-black-sea-role-urges-new-delhis-push-to-end-ukraine-war/article71826425.ece",
+   "title": "China, U.S. will work to extend trade truce: Chinese Ministry",
+   "summary": "U.S. President Donald Trump said he and Chinese President Xi Jinping discussed trade when they ‌met in Miami earlier this week, but gave no details about ‌the trade truce",
+   "link": "https://www.thehindu.com/news/international/china-us-will-work-to-extend-trade-truce-chinese-ministry/article71826772.ece",
    "source": "The Hindu",
    "region": "印度",
-   "field": "国际",
-   "date": "2026-12-17T20:03+00:00",
+   "field": "经济",
+   "date": "2026-12-18T03:33+00:00",
    "nSources": 2,
    "regions": [
-    "乌克兰",
-    "印度"
-   ],
-   "score": 5.0,
-   "coverage": [
-    {
-     "title": "EU values India's Black Sea role, urges New Delhi's push to end Ukraine war",
-     "link": "https://www.thehindu.com/news/international/eu-values-indias-black-sea-role-urges-new-delhis-push-to-end-ukraine-war/article71826425.ece",
-     "source": "The Hindu",
-     "region": "印度"
-    },
-    {
-     "title": "Ukrainian strike disrupts Russian defense order for 250 Iskander missiles, all Yars missiles, General Staff says",
-     "link": "https://kyivindependent.com/ukrainian-strike-disrupts-russian-defense-order-for-250-iskander-missiles-all-yars-missiles-general-staff-says/",
-     "source": "Kyiv Independent",
-     "region": "乌克兰"
-    }
-   ]
-  },
-  {
-   "title": "Iran attacks most tankers in single day since start of war",
-   "summary": "Six ​of the eight tankers struck across the Gulf were carrying crude oil.",
-   "link": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
-   "source": "Al Jazeera",
-   "region": "卡塔尔",
-   "field": "国际",
-   "date": "2026-12-17T19:47+00:00",
-   "nSources": 2,
-   "regions": [
-    "卡塔尔",
-    "美国"
-   ],
-   "score": 5.0,
-   "coverage": [
-    {
-     "title": "Iran attacks most tankers in single day since start of war",
-     "link": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
-     "source": "Al Jazeera",
-     "region": "卡塔尔"
-    },
-    {
-     "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
-     "link": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-     "source": "CNBC",
-     "region": "美国"
-    }
-   ]
-  },
-  {
-   "title": "UNSC deadlock: Why the United Nations has failed to appoint its next leader",
-   "summary": "UN Security Council fails to agree on new UN leader, exposing deep political divisions among its members.",
-   "link": "https://www.aljazeera.com/features/2026/12/17/unsc-deadlock-why-the-united-nations-has-failed-to-appoint-its-next-leader?traffic_source=rss",
-   "source": "Al Jazeera",
-   "region": "卡塔尔",
-   "field": "国际",
-   "date": "2026-12-17T19:37+00:00",
-   "nSources": 2,
-   "regions": [
-    "卡塔尔",
-    "印度"
-   ],
-   "score": 5.0,
-   "coverage": [
-    {
-     "title": "With time running out, UN fails to agree on successor to Antonio Guterres for the 11th time",
-     "link": "https://www.thehindu.com/news/international/with-time-running-out-un-fails-to-agree-on-successor-to-antonio-guterres-for-the-11th-time/article71826054.ece",
-     "source": "The Hindu",
-     "region": "印度"
-    },
-    {
-     "title": "UNSC deadlock: Why the United Nations has failed to appoint its next leader",
-     "link": "https://www.aljazeera.com/features/2026/12/17/unsc-deadlock-why-the-united-nations-has-failed-to-appoint-its-next-leader?traffic_source=rss",
-     "source": "Al Jazeera",
-     "region": "卡塔尔"
-    }
-   ]
-  },
-  {
-   "title": "Russian double-tap strike injures 5 rescue workers in Zaporizhzhia",
-   "summary": "Russia has repeatedly carried out double-tap strikes targeting emergency workers across Ukraine.",
-   "link": "https://kyivindependent.com/russian-double-tap-strike-injures-5-rescue-workers-in-zaporizhzhia/",
-   "source": "Kyiv Independent",
-   "region": "乌克兰",
-   "field": "国际",
-   "date": "2026-12-17T19:26+00:00",
-   "nSources": 2,
-   "regions": [
-    "乌克兰",
-    "俄罗斯（独立媒体）"
-   ],
-   "score": 5.0,
-   "coverage": [
-    {
-     "title": "A Russian strike on a museum in Ukraine destroyed three unique 18th-century warships — among the country’s most valuable historical artifacts",
-     "link": "https://meduza.io/en/feature/2026/12/17/a-russian-strike-on-a-museum-in-ukraine-destroyed-three-unique-18th-century-warships-among-the-country-s-most-valuable-historical-artifacts",
-     "source": "Meduza",
-     "region": "俄罗斯（独立媒体）"
-    },
-    {
-     "title": "Russian double-tap strike injures 5 rescue workers in Zaporizhzhia",
-     "link": "https://kyivindependent.com/russian-double-tap-strike-injures-5-rescue-workers-in-zaporizhzhia/",
-     "source": "Kyiv Independent",
-     "region": "乌克兰"
-    }
-   ]
-  },
-  {
-   "title": "Somalia denounces UAE's appointment of new envoy to Somaliland",
-   "summary": "Somalia condemned on Thursday the appointment of a new United Arab Emirates representative to the breakaway region of Somaliland, calling it a \"flagrant violation\" of its sovereignty.",
-   "link": "http://www.africanews.com/2026/12/17/somalia-denounces-uaes-appointment-of-new-envoy-to-somaliland/",
-   "source": "Africanews",
-   "region": "非洲",
-   "field": "国际",
-   "date": "2026-12-17T18:39+00:00",
-   "nSources": 2,
-   "regions": [
+    "印度",
     "英国",
-    "非洲"
+    "香港"
    ],
-   "score": 5.0,
+   "score": 6.5,
    "coverage": [
     {
-     "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
-     "link": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+     "title": "Beijing ‘distorting’ US position on Taiwan after Trump-Xi meeting, Taipei claims",
+     "link": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims",
      "source": "The Guardian",
      "region": "英国"
     },
     {
-     "title": "Somalia denounces UAE's appointment of new envoy to Somaliland",
-     "link": "http://www.africanews.com/2026/12/17/somalia-denounces-uaes-appointment-of-new-envoy-to-somaliland/",
-     "source": "Africanews",
-     "region": "非洲"
-    }
-   ]
-  },
-  {
-   "title": "Russia and Ukraine exchange 1,000 prisoners in largest swap of nearly five-year war",
-   "summary": "Russia and Ukraine have exchanged 500 prisoners of war each, in the first stage of what both sides have described as the largest prisoner swap of the nearly five-year war.",
-   "link": "http://www.africanews.com/2026/12/16/russia-and-ukraine-exchange-1000-prisoners-in-largest-swap-of-nearly-five-year-war/",
-   "source": "Africanews",
-   "region": "非洲",
-   "field": "国际",
-   "date": "2026-12-17T18:17+00:00",
-   "nSources": 2,
-   "regions": [
-    "俄罗斯（独立媒体）",
-    "非洲"
-   ],
-   "score": 5.0,
-   "coverage": [
-    {
-     "title": "Russia and Ukraine exchange 1,000 prisoners in largest swap of nearly five-year war",
-     "link": "http://www.africanews.com/2026/12/16/russia-and-ukraine-exchange-1000-prisoners-in-largest-swap-of-nearly-five-year-war/",
-     "source": "Africanews",
-     "region": "非洲"
+     "title": "China, U.S. will work to extend trade truce: Chinese Ministry",
+     "link": "https://www.thehindu.com/news/international/china-us-will-work-to-extend-trade-truce-chinese-ministry/article71826772.ece",
+     "source": "The Hindu",
+     "region": "印度"
     },
     {
-     "title": "At the largest prisoner exchange of the war in Ukraine, families waited at the border with portraits of the missing. These photos show who came home.",
-     "link": "https://meduza.io/en/feature/2026/12/17/at-the-largest-prisoner-exchange-of-the-war-in-ukraine-families-waited-at-the-border-with-portraits-of-the-missing-these-photos-show-who-came-home",
-     "source": "Meduza",
-     "region": "俄罗斯（独立媒体）"
+     "title": "US State Department rejects Beijing account of Trump’s Taiwan remarks as ‘inaccurate’",
+     "link": "https://www.scmp.com/news/china/diplomacy/article/3378546/us-state-department-rejects-beijing-account-trumps-taiwan-remarks-inaccurate",
+     "source": "SCMP",
+     "region": "香港"
     }
    ]
   },
   {
-   "title": "EU passes new Russia sanctions package, but the system is showing signs of fatigue",
-   "summary": "BRUSSELS, Belgium — The EU's 22nd package of sanctions against Russia came into force on Dec. 17, but even as it tightens the noose on Moscow, it also points to where the EU is struggling to find new ways to keep increasing the pressure. The 22nd package was",
-   "link": "https://kyivindependent.com/eu-passes-new-russia-sanctions-package-but-the-system-is-showing-signs-of-fatigue/",
-   "source": "Kyiv Independent",
-   "region": "乌克兰",
+   "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+   "summary": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
+   "link": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
+   "source": "Al Jazeera",
+   "region": "卡塔尔",
    "field": "国际",
-   "date": "2026-12-17T17:47+00:00",
+   "date": "2026-12-18T02:02+00:00",
+   "nSources": 3,
+   "regions": [
+    "卡塔尔",
+    "英国"
+   ],
+   "score": 6.0,
+   "coverage": [
+    {
+     "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+     "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+     "source": "The Guardian",
+     "region": "英国"
+    },
+    {
+     "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+     "link": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
+     "source": "Al Jazeera",
+     "region": "卡塔尔"
+    },
+    {
+     "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+     "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "region": "英国"
+    }
+   ]
+  },
+  {
+   "title": "Jewish leaders say disagreement isn't 'licence to demonise Jews'",
+   "summary": "While the antisemitism royal commission's recommendations are \"very promising\", Australian Jews do not yet feel safe, says one of the community's leaders.",
+   "link": "https://www.abc.net.au/news/2026-12-18/jewish-community-reacts-to-antisemitism-royal-commission-report/107516294",
+   "source": "ABC Australia",
+   "region": "澳大利亚",
+   "field": "国际",
+   "date": "2026-12-18T04:46+00:00",
    "nSources": 2,
    "regions": [
-    "乌克兰",
+    "澳大利亚",
     "英国"
    ],
    "score": 5.0,
    "coverage": [
     {
-     "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
-     "link": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
-     "source": "The Guardian",
-     "region": "英国"
+     "title": "Jewish leaders say disagreement isn't 'licence to demonise Jews'",
+     "link": "https://www.abc.net.au/news/2026-12-18/jewish-community-reacts-to-antisemitism-royal-commission-report/107516294",
+     "source": "ABC Australia",
+     "region": "澳大利亚"
     },
     {
-     "title": "EU passes new Russia sanctions package, but the system is showing signs of fatigue",
-     "link": "https://kyivindependent.com/eu-passes-new-russia-sanctions-package-but-the-system-is-showing-signs-of-fatigue/",
-     "source": "Kyiv Independent",
-     "region": "乌克兰"
+     "title": "Angus Taylor says antisemitism royal commission report ‘not good enough’ as peak Jewish group welcomes findings",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/18/angus-taylor-royal-commission-report-antisemitism-social-cohesion-bondi-attack-ntwnfb",
+     "source": "The Guardian",
+     "region": "英国"
     }
    ]
   },
   {
-   "title": "EU court backs sanctions against Russian oligarchs, overturning earlier ruling",
-   "summary": "The Court of Justice of the EU confirmed that Mikhail Fridman and Petr Aven \"benefited from Russian decision-makers responsible for the destabilization of Ukraine.\"",
-   "link": "https://kyivindependent.com/eu-court-backs-sanctions-against-russian-oligarchs-overturning-earlier-ruling/",
-   "source": "Kyiv Independent",
-   "region": "乌克兰",
+   "title": "Lee, Fujimori hold 1st summit in Lima to discuss cooperation",
+   "summary": "LIMA, Dec. 17 (Yonhap) -- South Korean President Lee Jae Myung and his Peruvian ...",
+   "link": "https://en.yna.co.kr/view/AEN20261218000200315",
+   "source": "Yonhap",
+   "region": "韩国",
+   "field": "经济",
+   "date": "2026-12-18T04:20+00:00",
+   "nSources": 2,
+   "regions": [
+    "韩国",
+    "香港"
+   ],
+   "score": 5.0,
+   "coverage": [
+    {
+     "title": "(News Focus) Lee to seek progress on nuclear submarines, OPCON as Trump eyes investment pledges: U.S. experts",
+     "link": "https://en.yna.co.kr/view/AEN20261217002500315",
+     "source": "Yonhap",
+     "region": "韩国"
+    },
+    {
+     "title": "South Korea approves US$7.6 billion for Texas power plant ahead of Trump talks",
+     "link": "https://www.scmp.com/news/asia/east-asia/article/3378559/south-korea-approves-us76-billion-texas-power-plant-ahead-trump-talks",
+     "source": "SCMP",
+     "region": "香港"
+    }
+   ]
+  },
+  {
+   "title": "Bank of Japan hikes interest rates to 31-year high",
+   "summary": "The Bank of Japan signalled further interest rate hikes could follow as a weakening yen, rising energy costs and labour shortages fuel inflation concerns.",
+   "link": "https://www.channelnewsasia.com/east-asia/bank-japan-hikes-interest-rates-31-year-high-6724716",
+   "source": "CNA",
+   "region": "新加坡",
+   "field": "经济",
+   "date": "2026-12-18T03:20+00:00",
+   "nSources": 2,
+   "regions": [
+    "新加坡",
+    "英国"
+   ],
+   "score": 5.0,
+   "coverage": [
+    {
+     "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+     "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "region": "英国"
+    },
+    {
+     "title": "BOJ raises interest rates to 31-year high",
+     "link": "https://www.channelnewsasia.com/business/boj-raises-interest-rates-31-year-high-6724681",
+     "source": "CNA",
+     "region": "新加坡"
+    }
+   ]
+  },
+  {
+   "title": "Live: New Zealand all out for 384 after tailender's half century",
+   "summary": "Tailender Jacob Duffy blazes a vital half century as the Kiwi tail frustrates Australia before being bowled out for 384. Follow live.",
+   "link": "https://www.abc.net.au/news/2026-12-18/australia-vs-new-zealand-second-test-day-two-live-updates/107515822",
+   "source": "ABC Australia",
+   "region": "澳大利亚",
    "field": "国际",
-   "date": "2026-12-17T17:41+00:00",
+   "date": "2026-12-18T02:45+00:00",
+   "nSources": 2,
+   "regions": [
+    "新加坡",
+    "澳大利亚"
+   ],
+   "score": 5.0,
+   "coverage": [
+    {
+     "title": "Live: New Zealand all out for 384 after tailender's half century",
+     "link": "https://www.abc.net.au/news/2026-12-18/australia-vs-new-zealand-second-test-day-two-live-updates/107515822",
+     "source": "ABC Australia",
+     "region": "澳大利亚"
+    },
+    {
+     "title": "New Zealand bowled out for 384 in second test v Australia",
+     "link": "https://www.channelnewsasia.com/sport/new-zealand-bowled-out-384-in-second-test-v-australia-6724646",
+     "source": "CNA",
+     "region": "新加坡"
+    }
+   ]
+  },
+  {
+   "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+   "summary": "In an onstage interview, the Canadian leader warned it was possible to see 'urban centres and others being shut off'.",
+   "link": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
+   "source": "Al Jazeera",
+   "region": "卡塔尔",
+   "field": "科技",
+   "date": "2026-12-18T02:02+00:00",
+   "nSources": 2,
+   "regions": [
+    "卡塔尔",
+    "新加坡"
+   ],
+   "score": 5.0,
+   "coverage": [
+    {
+     "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+     "link": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
+     "source": "Al Jazeera",
+     "region": "卡塔尔"
+    },
+    {
+     "title": "‘AI Commons’, economic integration among Singapore’s priorities as ASEAN chair: PM Wong",
+     "link": "https://www.channelnewsasia.com/singapore/singapore-canada-ai-commons-lawrence-wong-6724516",
+     "source": "CNA",
+     "region": "新加坡"
+    }
+   ]
+  },
+  {
+   "title": "Finland accuses Russian intelligence services of trying to hack officials’ Signal accounts",
+   "summary": "Finland’s Security and Intelligence Service (SUPO) warned that Russian intelligence services are attempting to gain access to the accounts of Finnish officials on the messaging app Signal.",
+   "link": "https://meduza.io/en/news/2026/12/17/finland-accuses-russian-intelligence-services-of-trying-to-hack-officials-signal-accounts",
+   "source": "Meduza",
+   "region": "俄罗斯（独立媒体）",
+   "field": "科技",
+   "date": "2026-12-17T23:59+00:00",
    "nSources": 2,
    "regions": [
     "乌克兰",
@@ -2509,50 +2466,239 @@
    "score": 5.0,
    "coverage": [
     {
-     "title": "EU court rules first sanctions against Russian billionaires Fridman and Aven were lawful",
-     "link": "https://meduza.io/en/news/2026/12/17/eu-court-rules-first-sanctions-against-russian-billionaires-fridman-and-aven-were-lawful",
+     "title": "Finland accuses Russian intelligence services of trying to hack officials’ Signal accounts",
+     "link": "https://meduza.io/en/news/2026/12/17/finland-accuses-russian-intelligence-services-of-trying-to-hack-officials-signal-accounts",
      "source": "Meduza",
      "region": "俄罗斯（独立媒体）"
     },
     {
-     "title": "EU court backs sanctions against Russian oligarchs, overturning earlier ruling",
-     "link": "https://kyivindependent.com/eu-court-backs-sanctions-against-russian-oligarchs-overturning-earlier-ruling/",
+     "title": "Russian agents targeting Finnish government employees in phishing campaign, intelligence service says",
+     "link": "https://kyivindependent.com/russian-agents-targeting-finnish-government-employees-in-phishing-campaign-intelligence-service-says/",
      "source": "Kyiv Independent",
      "region": "乌克兰"
     }
    ]
   },
   {
-   "title": "Ivorian court annuls Tidjane Thiam’s election as PDCI-RDA leader",
-   "summary": "Thiam’s legal team has indicated plans to appeal the decision, setting the stage for a possible new chapter in the political and legal battle over the leadership of the historic opposition party.",
-   "link": "http://www.africanews.com/2026/12/17/ivorian-court-annuls-tidjane-thiams-election-as-pdci-rda-leader/",
-   "source": "Africanews",
-   "region": "非洲",
-   "field": "国际",
-   "date": "2026-12-17T17:32+00:00",
+   "title": "New climate fund approves first tranche of $84m for five countries",
+   "summary": "Funds for Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu meet less than 3 percent of demand, campaigners say.",
+   "link": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
+   "source": "Al Jazeera",
+   "region": "卡塔尔",
+   "field": "气候环境",
+   "date": "2026-12-17T23:59+00:00",
    "nSources": 2,
    "regions": [
-    "法国",
-    "非洲"
+    "卡塔尔",
+    "英国"
    ],
    "score": 5.0,
    "coverage": [
     {
-     "title": "Top French court sets stage for Le Pen appeal ruling before election",
-     "link": "https://www.france24.com/en/video/20261217-top-french-court-sets-stage-for-le-pen-appeal-ruling-before-election",
+     "title": "Five countries first to receive cash from UN loss and damage climate fund",
+     "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "region": "英国"
+    },
+    {
+     "title": "Five countries first to receive cash from UN loss and damage climate fund",
+     "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Science",
+     "region": "英国"
+    },
+    {
+     "title": "New climate fund approves first tranche of $84m for five countries",
+     "link": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
+     "source": "Al Jazeera",
+     "region": "卡塔尔"
+    }
+   ]
+  },
+  {
+   "title": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
+   "summary": "Protests erupted in central Tunis over worsening living conditions and curbed freedoms under President Kais Saied.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
+   "source": "Al Jazeera",
+   "region": "卡塔尔",
+   "field": "国际",
+   "date": "2026-12-17T22:40+00:00",
+   "nSources": 2,
+   "regions": [
+    "卡塔尔",
+    "法国"
+   ],
+   "score": 5.0,
+   "coverage": [
+    {
+     "title": "Tunisians mark uprising's anniversary with protests over deteriorating conditions",
+     "link": "https://www.france24.com/en/tunisians-mark-uprising-s-anniversary-with-protests-over-deteriorating-conditions",
      "source": "France 24",
      "region": "法国"
     },
     {
-     "title": "Ivorian court annuls Tidjane Thiam’s election as PDCI-RDA leader",
-     "link": "http://www.africanews.com/2026/12/17/ivorian-court-annuls-tidjane-thiams-election-as-pdci-rda-leader/",
-     "source": "Africanews",
-     "region": "非洲"
+     "title": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
+     "source": "Al Jazeera",
+     "region": "卡塔尔"
     }
    ]
   }
  ],
  "chinese": [
+  {
+   "title": "美國兩黨罕見聯手推翻愛潑斯坦案否決 對特朗普意味著什麼？",
+   "summary": "美國國會罕見跨黨派反擊，近乎一致推翻特朗普（川普）否決，強制公開更多愛潑斯坦檔案。商務部長盧特尼克也遭兩黨嚴加質詢，凸顯總統權威受不小挑戰。",
+   "link": "https://www.bbc.com/zhongwen/articles/ck9q8832wzpro/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
+   "region": "中文",
+   "field": "国际",
+   "date": "2026-12-18T03:35+00:00",
+   "nSources": 1,
+   "regions": [
+    "中文"
+   ],
+   "score": 2.5,
+   "coverage": [
+    {
+     "title": "美國兩黨罕見聯手推翻愛潑斯坦案否決 對特朗普意味著什麼？",
+     "link": "https://www.bbc.com/zhongwen/articles/ck9q8832wzpro/trad?at_medium=RSS&at_campaign=rss",
+     "source": "BBC 中文",
+     "region": "中文"
+    }
+   ]
+  },
+  {
+   "title": "梁傑財出殯前夕 紐約法官下令釋放15歲女孩",
+   "summary": "該名女孩是梁傑財在紐約市地鐵被毆打致死案件中被起訴的三名青少年之一。",
+   "link": "https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
+   "region": "中文",
+   "field": "国际",
+   "date": "2026-12-18T02:31+00:00",
+   "nSources": 1,
+   "regions": [
+    "中文"
+   ],
+   "score": 2.5,
+   "coverage": [
+    {
+     "title": "梁傑財出殯前夕 紐約法官下令釋放15歲女孩",
+     "link": "https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad?at_medium=RSS&at_campaign=rss",
+     "source": "BBC 中文",
+     "region": "中文"
+    }
+   ]
+  },
+  {
+   "title": "中國企業為何聘請非洲年輕人打電子遊戲「代跑刀」？",
+   "summary": "中國的《三角洲行動》玩家付費聘請非洲年輕玩家，代替他們完成遊戲中枯燥乏味的部分。",
+   "link": "https://www.bbc.com/zhongwen/articles/c5wy44x4lep0o/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
+   "region": "中文",
+   "field": "国际",
+   "date": "2026-12-18T01:21+00:00",
+   "nSources": 1,
+   "regions": [
+    "中文"
+   ],
+   "score": 2.5,
+   "coverage": [
+    {
+     "title": "中國企業為何聘請非洲年輕人打電子遊戲「代跑刀」？",
+     "link": "https://www.bbc.com/zhongwen/articles/c5wy44x4lep0o/trad?at_medium=RSS&at_campaign=rss",
+     "source": "BBC 中文",
+     "region": "中文"
+    }
+   ]
+  },
+  {
+   "title": "在中国，被废弃的数据中心或低负荷运行的数据中心越来越多",
+   "summary": "法国世界报刊出的文章指出，在中国，被废弃的数据中心或 低负荷运行的数据中心越来越多。 文章表示，有些数据中心被废弃，是因为，它们装载的是低端芯片或中端芯片，已无法跟上人工智能（AI）大模型的发展步伐。数十座由市级政府或省级政府建设的数据中心就是属于这种情况。还有一些数据中心项目是因为资金不足而被迫取消了。",
+   "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261217-%E5%9C%A8%E4%B8%AD%E5%9B%BD%EF%BC%8C%E8%A2%AB%E5%BA%9F%E5%BC%83%E7%9A%84%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E6%88%96%E4%BD%8E%E8%B4%9F%E8%8D%B7%E8%BF%90%E8%A1%8C%E7%9A%84%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%9A",
+   "source": "RFI 中文",
+   "region": "中文",
+   "field": "科技",
+   "date": "2026-12-17T23:45+00:00",
+   "nSources": 1,
+   "regions": [
+    "中文"
+   ],
+   "score": 2.5,
+   "coverage": [
+    {
+     "title": "在中国，被废弃的数据中心或低负荷运行的数据中心越来越多",
+     "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261217-%E5%9C%A8%E4%B8%AD%E5%9B%BD%EF%BC%8C%E8%A2%AB%E5%BA%9F%E5%BC%83%E7%9A%84%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E6%88%96%E4%BD%8E%E8%B4%9F%E8%8D%B7%E8%BF%90%E8%A1%8C%E7%9A%84%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%9A",
+     "source": "RFI 中文",
+     "region": "中文"
+    }
+   ]
+  },
+  {
+   "title": "法国酝酿新法案，计划禁止15岁以下未成年人使用部分社交媒体",
+   "summary": "法国政府周四在部长会议上审议了一项新的法案草案，计划禁止15岁以下未成年人使用部分社交媒体平台。与第一版法案不同，新草案并没有提出全面禁止未成年人使用社交媒体。",
+   "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261217-%E6%B3%95%E5%9B%BD%E9%85%9D%E9%85%BF%E6%96%B0%E6%B3%95%E6%A1%88%EF%BC%8C%E8%AE%A1%E5%88%92%E7%A6%81%E6%AD%A215%E5%B2%81%E4%BB%A5%E4%B8%8B%E6%9C%AA%E6%88%90%E5%B9%B4%E4%BA%BA%E4%BD%BF%E7%94%A8%E9%83%A8%E5%88%86%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93",
+   "source": "RFI 中文",
+   "region": "中文",
+   "field": "国际",
+   "date": "2026-12-17T23:42+00:00",
+   "nSources": 1,
+   "regions": [
+    "中文"
+   ],
+   "score": 2.5,
+   "coverage": [
+    {
+     "title": "法国酝酿新法案，计划禁止15岁以下未成年人使用部分社交媒体",
+     "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261217-%E6%B3%95%E5%9B%BD%E9%85%9D%E9%85%BF%E6%96%B0%E6%B3%95%E6%A1%88%EF%BC%8C%E8%AE%A1%E5%88%92%E7%A6%81%E6%AD%A215%E5%B2%81%E4%BB%A5%E4%B8%8B%E6%9C%AA%E6%88%90%E5%B9%B4%E4%BA%BA%E4%BD%BF%E7%94%A8%E9%83%A8%E5%88%86%E7%A4%BE%E4%BA%A4%E5%AA%92%E4%BD%93",
+     "source": "RFI 中文",
+     "region": "中文"
+    }
+   ]
+  },
+  {
+   "title": "为了一个承诺 ——电影《武汉2020–天边》诞生记",
+   "summary": "千呼万唤始出来! 胡雪杨导演与作家严歌苓合作的电影『武汉2020—天边』，即将在文革六十周年岁末推出。",
+   "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E7%89%B9%E5%88%AB%E8%8A%82%E7%9B%AE/20261217-%E4%B8%BA%E4%BA%86%E4%B8%80%E4%B8%AA%E6%89%BF%E8%AF%BA-%E7%94%B5%E5%BD%B1-%E6%AD%A6%E6%B1%892020%E2%80%93%E5%A4%A9%E8%BE%B9-%E8%AF%9E%E7%94%9F%E8%AE%B0",
+   "source": "RFI 中文",
+   "region": "中文",
+   "field": "文化",
+   "date": "2026-12-17T23:25+00:00",
+   "nSources": 1,
+   "regions": [
+    "中文"
+   ],
+   "score": 2.5,
+   "coverage": [
+    {
+     "title": "为了一个承诺 ——电影《武汉2020–天边》诞生记",
+     "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E7%89%B9%E5%88%AB%E8%8A%82%E7%9B%AE/20261217-%E4%B8%BA%E4%BA%86%E4%B8%80%E4%B8%AA%E6%89%BF%E8%AF%BA-%E7%94%B5%E5%BD%B1-%E6%AD%A6%E6%B1%892020%E2%80%93%E5%A4%A9%E8%BE%B9-%E8%AF%9E%E7%94%9F%E8%AE%B0",
+     "source": "RFI 中文",
+     "region": "中文"
+    }
+   ]
+  },
+  {
+   "title": "特朗普的否决被美国国会推翻了",
+   "summary": "美国总统特朗普否决有关公开爱泼斯坦档案法案几小时后，美国参众两院不分党派，以绝对多数推翻总统的否决，由此，该法案正式成法，特朗普遭遇重挫。",
+   "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261217-%E7%89%B9%E6%9C%97%E6%99%AE%E7%9A%84%E5%90%A6%E5%86%B3%E8%A2%AB%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E6%8E%A8%E7%BF%BB%E4%BA%86",
+   "source": "RFI 中文",
+   "region": "中文",
+   "field": "国际",
+   "date": "2026-12-17T22:30+00:00",
+   "nSources": 1,
+   "regions": [
+    "中文"
+   ],
+   "score": 2.5,
+   "coverage": [
+    {
+     "title": "特朗普的否决被美国国会推翻了",
+     "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261217-%E7%89%B9%E6%9C%97%E6%99%AE%E7%9A%84%E5%90%A6%E5%86%B3%E8%A2%AB%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E6%8E%A8%E7%BF%BB%E4%BA%86",
+     "source": "RFI 中文",
+     "region": "中文"
+    }
+   ]
+  },
   {
    "title": "以色列新总理与泽连斯基通电话 双方近期将举行会晤",
    "summary": "以色列新任总理艾森科特周四（12月17日）与乌克兰总统泽连斯基通电话，双方商定于“近期”举行会晤。",
@@ -2614,160 +2760,6 @@
     {
      "title": "美国国会通过法案 禁止中国汽车进入美国市场至少至2042年",
      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261217-%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E9%80%9A%E8%BF%87%E6%B3%95%E6%A1%88-%E7%A6%81%E6%AD%A2%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E8%BF%9B%E5%85%A5%E7%BE%8E%E5%9B%BD%E5%B8%82%E5%9C%BA%E8%87%B3%E5%B0%91%E8%87%B32042%E5%B9%B4",
-     "source": "RFI 中文",
-     "region": "中文"
-    }
-   ]
-  },
-  {
-   "title": "美国国会推翻特朗普对爱泼斯坦案档案公开法案的否决 特朗普遭遇重大挫败",
-   "summary": "美国国会周四（12月17日）以压倒性多数推翻总统特朗普的否决，使一项要求进一步公开爱泼斯坦案档案的法案正式成为法律。这对特朗普而言是一次沉重的政治打击。在国会表决后，特朗普坚称，他在爱泼斯坦案中“没有什么可隐瞒的”。",
-   "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261217-%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E6%8E%A8%E7%BF%BB%E7%89%B9%E6%9C%97%E6%99%AE%E5%AF%B9%E7%88%B1%E6%B3%BC%E6%96%AF%E5%9D%A6%E6%A1%88%E6%B3%95%E6%A1%88%E7%9A%84%E5%90%A6%E5%86%B3-%E7%89%B9%E6%9C%97%E6%99%AE%E9%81%AD%E9%81%87%E9%87%8D%E5%A4%A7%E6%8C%AB%E8%B4%A5",
-   "source": "RFI 中文",
-   "region": "中文",
-   "field": "国际",
-   "date": "2026-12-17T21:37+00:00",
-   "nSources": 1,
-   "regions": [
-    "中文"
-   ],
-   "score": 2.5,
-   "coverage": [
-    {
-     "title": "美国国会推翻特朗普对爱泼斯坦案档案公开法案的否决 特朗普遭遇重大挫败",
-     "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261217-%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E6%8E%A8%E7%BF%BB%E7%89%B9%E6%9C%97%E6%99%AE%E5%AF%B9%E7%88%B1%E6%B3%BC%E6%96%AF%E5%9D%A6%E6%A1%88%E6%B3%95%E6%A1%88%E7%9A%84%E5%90%A6%E5%86%B3-%E7%89%B9%E6%9C%97%E6%99%AE%E9%81%AD%E9%81%87%E9%87%8D%E5%A4%A7%E6%8C%AB%E8%B4%A5",
-     "source": "RFI 中文",
-     "region": "中文"
-    }
-   ]
-  },
-  {
-   "title": "好比老虎机诱人上瘾 欧盟对TikTok开出巨额罚单",
-   "summary": "欧盟周四因TikTok损害用户福祉，对其处以近20亿欧元的创纪录罚款，隶属中国字节跳动集团的这家平台对此处罚提出强烈异议，并表示将提起上诉。",
-   "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261217-%E5%A5%BD%E6%AF%94%E8%80%81%E8%99%8E%E6%9C%BA%E8%AF%B1%E4%BA%BA%E4%B8%8A%E7%98%BE-%E6%AC%A7%E7%9B%9F%E5%AF%B9tiktok%E5%BC%80%E5%87%BA%E5%B7%A8%E9%A2%9D%E7%BD%9A%E5%8D%95",
-   "source": "RFI 中文",
-   "region": "中文",
-   "field": "国际",
-   "date": "2026-12-17T21:37+00:00",
-   "nSources": 1,
-   "regions": [
-    "中文"
-   ],
-   "score": 2.5,
-   "coverage": [
-    {
-     "title": "好比老虎机诱人上瘾 欧盟对TikTok开出巨额罚单",
-     "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261217-%E5%A5%BD%E6%AF%94%E8%80%81%E8%99%8E%E6%9C%BA%E8%AF%B1%E4%BA%BA%E4%B8%8A%E7%98%BE-%E6%AC%A7%E7%9B%9F%E5%AF%B9tiktok%E5%BC%80%E5%87%BA%E5%B7%A8%E9%A2%9D%E7%BD%9A%E5%8D%95",
-     "source": "RFI 中文",
-     "region": "中文"
-    }
-   ]
-  },
-  {
-   "title": "美CECC报告指中国加强打压少数民族及民间组织 吁限制中国海产进口",
-   "summary": "美国国会及行政部门中国问题委员会（Congressional-Executive Commission on China，CECC）发布2026年度报告，指中国过去一年进一步加强对社会及少数民族的控制，透过法律和行政措施限制言论、宗教及公民社会活动，并将部分打压措施延伸至海外。报告警告，中国的人权问题已不只影响境内民众，也可能威胁美国社区、企业及市场，尤其是强迫劳动商品进入美国供应链，以及中国当局对海外批评人士施加压力等问题。",
-   "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261217-%E7%BE%8Ececc%E6%8A%A5%E5%91%8A%E6%8C%87%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%BC%BA%E6%89%93%E5%8E%8B%E5%B0%91%E6%95%B0%E6%B0%91%E6%97%8F%E5%8F%8A%E6%B0%91%E9%97%B4%E7%BB%84%E7%BB%87-%E5%90%81%E9%99%90%E5%88%B6%E4%B8%AD%E5%9B%BD%E6%B5%B7%E4%BA%A7%E8%BF%9B%E5%8F%A3",
-   "source": "RFI 中文",
-   "region": "中文",
-   "field": "国际",
-   "date": "2026-12-17T21:32+00:00",
-   "nSources": 1,
-   "regions": [
-    "中文"
-   ],
-   "score": 2.5,
-   "coverage": [
-    {
-     "title": "美CECC报告指中国加强打压少数民族及民间组织 吁限制中国海产进口",
-     "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261217-%E7%BE%8Ececc%E6%8A%A5%E5%91%8A%E6%8C%87%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%BC%BA%E6%89%93%E5%8E%8B%E5%B0%91%E6%95%B0%E6%B0%91%E6%97%8F%E5%8F%8A%E6%B0%91%E9%97%B4%E7%BB%84%E7%BB%87-%E5%90%81%E9%99%90%E5%88%B6%E4%B8%AD%E5%9B%BD%E6%B5%B7%E4%BA%A7%E8%BF%9B%E5%8F%A3",
-     "source": "RFI 中文",
-     "region": "中文"
-    }
-   ]
-  },
-  {
-   "title": "卢特尼克就对华芯片出口监管问题推责 引发国会两党不满",
-   "summary": "美国商务部长卢特尼克周四（12月17日）在国会听证会上，将备受争议的对华芯片出口监管问题归咎于英伟达公司及特朗普政府其他高官，引发两党参议员强烈不满，部分议员甚至要求他辞职。",
-   "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261217-%E5%8D%A2%E7%89%B9%E5%B0%BC%E5%85%8B%E5%B0%B1%E5%AF%B9%E5%8D%8E%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%9B%91%E7%AE%A1%E9%97%AE%E9%A2%98%E6%8E%A8%E8%B4%A3-%E5%BC%95%E5%8F%91%E5%9B%BD%E4%BC%9A%E4%B8%A4%E5%85%9A%E4%B8%8D%E6%BB%A1",
-   "source": "RFI 中文",
-   "region": "中文",
-   "field": "科技",
-   "date": "2026-12-17T21:26+00:00",
-   "nSources": 1,
-   "regions": [
-    "中文"
-   ],
-   "score": 2.5,
-   "coverage": [
-    {
-     "title": "卢特尼克就对华芯片出口监管问题推责 引发国会两党不满",
-     "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261217-%E5%8D%A2%E7%89%B9%E5%B0%BC%E5%85%8B%E5%B0%B1%E5%AF%B9%E5%8D%8E%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%9B%91%E7%AE%A1%E9%97%AE%E9%A2%98%E6%8E%A8%E8%B4%A3-%E5%BC%95%E5%8F%91%E5%9B%BD%E4%BC%9A%E4%B8%A4%E5%85%9A%E4%B8%8D%E6%BB%A1",
-     "source": "RFI 中文",
-     "region": "中文"
-    }
-   ]
-  },
-  {
-   "title": "美商务部长在国会否认监管不力指控，并称黄乐预计“很快”受到刑事起诉",
-   "summary": "美国商务部长卢特尼克周四在国会就英伟达丑闻接受听证时，否认自己在国家安全问题上存在“监管不力”的情况。卢特尼克态度强硬，并宣布黄乐预计将“很快、很快”受到刑事起诉。",
-   "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261217-%E7%BE%8E%E5%95%86%E5%8A%A1%E9%83%A8%E9%95%BF%E5%9C%A8%E5%9B%BD%E4%BC%9A%E5%90%A6%E8%AE%A4%E7%9B%91%E7%AE%A1%E4%B8%8D%E5%8A%9B%E6%8C%87%E6%8E%A7%EF%BC%8C%E5%B9%B6%E7%A7%B0%E9%BB%84%E4%B9%90%E9%A2%84%E8%AE%A1-%E5%BE%88%E5%BF%AB-%E5%8F%97%E5%88%B0%E5%88%91%E4%BA%8B%E8%B5%B7%E8%AF%89",
-   "source": "RFI 中文",
-   "region": "中文",
-   "field": "国际",
-   "date": "2026-12-17T15:55+00:00",
-   "nSources": 1,
-   "regions": [
-    "中文"
-   ],
-   "score": 2.5,
-   "coverage": [
-    {
-     "title": "美商务部长在国会否认监管不力指控，并称黄乐预计“很快”受到刑事起诉",
-     "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261217-%E7%BE%8E%E5%95%86%E5%8A%A1%E9%83%A8%E9%95%BF%E5%9C%A8%E5%9B%BD%E4%BC%9A%E5%90%A6%E8%AE%A4%E7%9B%91%E7%AE%A1%E4%B8%8D%E5%8A%9B%E6%8C%87%E6%8E%A7%EF%BC%8C%E5%B9%B6%E7%A7%B0%E9%BB%84%E4%B9%90%E9%A2%84%E8%AE%A1-%E5%BE%88%E5%BF%AB-%E5%8F%97%E5%88%B0%E5%88%91%E4%BA%8B%E8%B5%B7%E8%AF%89",
-     "source": "RFI 中文",
-     "region": "中文"
-    }
-   ]
-  },
-  {
-   "title": "因涉華提問威脅殺掉記者 新西蘭市長將接受衝突解決培訓",
-   "summary": "奧克蘭市長韋恩·布朗（Wayne Brown）事發時向提問記者連番爆粗，並發出死亡威脅。",
-   "link": "https://www.bbc.com/zhongwen/articles/cw4gnn562v56o/trad?at_medium=RSS&at_campaign=rss",
-   "source": "BBC 中文",
-   "region": "中文",
-   "field": "国际",
-   "date": "2026-12-17T15:53+00:00",
-   "nSources": 1,
-   "regions": [
-    "中文"
-   ],
-   "score": 2.5,
-   "coverage": [
-    {
-     "title": "因涉華提問威脅殺掉記者 新西蘭市長將接受衝突解決培訓",
-     "link": "https://www.bbc.com/zhongwen/articles/cw4gnn562v56o/trad?at_medium=RSS&at_campaign=rss",
-     "source": "BBC 中文",
-     "region": "中文"
-    }
-   ]
-  },
-  {
-   "title": "美参议院拟传唤英伟达董事会成员作证：若拒绝出席，或采取强制措施",
-   "summary": "据路透社报导，美国参议院银行委员会主席蒂姆·斯科特（Tim Scott）周四上午表示，如果英伟达董事会主席哈维·琼斯（Harvey Jones）和总法律顾问蒂姆·泰特（Tim Teter）拒绝自愿出席听证会，该委员会领导层将采取强制措施，要求两人作证。据悉，这是斯科特第二次公开要求泰特出席听证会作证。今年12月初，泰特曾在一次闭门问询中回答美国众议院两个委员会提出的问题。",
-   "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261217-%E7%BE%8E%E5%8F%82%E8%AE%AE%E9%99%A2%E6%8B%9F%E4%BC%A0%E5%94%A4%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%91%A3%E4%BA%8B%E4%BC%9A%E6%88%90%E5%91%98%E4%BD%9C%E8%AF%81-%E8%8B%A5%E6%8B%92%E7%BB%9D%E5%87%BA%E5%B8%AD%EF%BC%8C%E6%88%96%E9%87%87%E5%8F%96%E5%BC%BA%E5%88%B6%E6%8E%AA%E6%96%BD",
-   "source": "RFI 中文",
-   "region": "中文",
-   "field": "国际",
-   "date": "2026-12-17T15:14+00:00",
-   "nSources": 1,
-   "regions": [
-    "中文"
-   ],
-   "score": 2.5,
-   "coverage": [
-    {
-     "title": "美参议院拟传唤英伟达董事会成员作证：若拒绝出席，或采取强制措施",
-     "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261217-%E7%BE%8E%E5%8F%82%E8%AE%AE%E9%99%A2%E6%8B%9F%E4%BC%A0%E5%94%A4%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%91%A3%E4%BA%8B%E4%BC%9A%E6%88%90%E5%91%98%E4%BD%9C%E8%AF%81-%E8%8B%A5%E6%8B%92%E7%BB%9D%E5%87%BA%E5%B8%AD%EF%BC%8C%E6%88%96%E9%87%87%E5%8F%96%E5%BC%BA%E5%88%B6%E6%8E%AA%E6%96%BD",
      "source": "RFI 中文",
      "region": "中文"
     }
@@ -2909,10 +2901,11 @@
   }
  ],
  "counts": {
-  "headlines": 672,
-  "stories": 466
+  "headlines": 705,
+  "stories": 477
  },
  "errors": [
-  "Times of Israel: HTTPError"
+  "Times of Israel: HTTPError",
+  "UN News: ParseError"
  ]
 }
