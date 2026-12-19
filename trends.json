@@ -1,16 +1,28 @@
 {
- "updated": "2026-12-18T12:46+00:00",
+ "updated": "2026-12-19T12:09+00:00",
  "motifs": [
   {
    "label": "礼服 gown",
+   "n": 3
+  },
+  {
+   "label": "透纱 sheer",
    "n": 2
   },
   {
-   "label": "红 / 酒红 red",
+   "label": "婚纱 bridal",
    "n": 2
   },
   {
-   "label": "花朵 floral",
+   "label": "黄油黄 butter yellow",
+   "n": 1
+  },
+  {
+   "label": "波点 polka dot",
+   "n": 1
+  },
+  {
+   "label": "粉色 pink",
    "n": 1
   },
   {
@@ -20,16 +32,36 @@
   {
    "label": "格纹 check",
    "n": 1
+  },
+  {
+   "label": "红 / 酒红 red",
+   "n": 1
   }
  ],
  "items": [
   {
-   "title": "Zendaya Adds a Brown Leather Zimmermann Ensemble to Her Dune Wardrobe",
-   "link": "https://www.harpersbazaar.com/celebrity/latest/a74708458/zendaya-brown-leather-zimmermann-cape-outfit-dune-part-three-press-photos-nyc/",
-   "source": "Harper's Bazaar",
-   "date": "2026-12-15T15:41+00:00",
-   "summary": "Some heroes do wear capes",
-   "image": "https://hips.hearstapps.com/hmg-prod/images/113565d5-5476-4e8a-9fde-d3edf169f648.jpeg",
+   "title": "Inde Navarrette’s Lacy Chloe Dress Goes Sheer for The Hollywood Reporter",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSkhTdTVBUXllZGpTSkU4ZW94UnMxMGJnNWNaTWtCMXFvR0dVLUhUZUEybU9RWEtWcVd3aEdOb0lPcHppWlRLUGQ5OThJZmRYX1BrWEU1Znd1bFhPb3NhNzVfYUVmVnRFbm9ESkRKS2VlSWRZTVo1aFFpT2lCbmROMi02OG9DMElucG5pNHhIcDEzV3RRa01jdXQ0RzBaRGJFb3JtcXhmTFpSczJKNjgzLTNsUzRna2RqVlV4U19lNGhscVg5NGU3N3RnVXI?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "date": "2026-12-17T10:05+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "chloe"
+   ],
+   "motifs": [
+    "透纱 sheer"
+   ],
+   "kind": "style",
+   "score": 7.5
+  },
+  {
+   "title": "Zendaya Turns Zimmermann Micro Minidress Into Top for ‘Dune: Part Three’",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRWxCdUdZRFRZMWRMMEZCVGtRNXdwM2NudDZoaXVyVWNQT2Q0VDh3M2tGVG9zTVRCZXZhRzQ3TEFHRHZjWUJZYnd6MnNKeWhkZzFNanlFUHNMVll4amVNbldOR2pVQ3RSN0kwMjhCelpoS0praUJTR3JPX0hjSHRFX0Z0MW8zUmplOGIycFJSVQ?oc=5",
+   "source": "AOL.co.uk",
+   "date": "2026-12-14T06:15+00:00",
+   "summary": "",
+   "image": null,
    "brands": [
     "zimmermann"
    ],
@@ -38,10 +70,145 @@
    "score": 7.0
   },
   {
+   "title": "I'm a 2027 Bride and Stylist—17 Nontraditional \"Wedding Dresses\" I'd Get Married In",
+   "link": "https://www.whowhatwear.com/living/wedding/stylist-rae-harrison-non-traditional-bridal-looks",
+   "source": "Who What Wear",
+   "date": "2026-12-19T12:00+00:00",
+   "summary": "From a yellow Dior midi dress to a polka-dot Carolina Herrera gown.",
+   "image": "https://cdn.mos.cms.futurecdn.net/AC8DyyEfXGUPDhaXV5DdC8-1920-80.png",
+   "brands": [
+    "dior"
+   ],
+   "motifs": [
+    "黄油黄 butter yellow",
+    "礼服 gown",
+    "婚纱 bridal",
+    "波点 polka dot"
+   ],
+   "kind": "style",
+   "score": 6.0
+  },
+  {
+   "title": "Zimmermann opens first boutique in the Netherlands",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcjhfd1pWVjFUa1RaUW50a2dXM2pyZHJyNF84NWlONDJsT1FCdEpOODVKLWZNX1JCdlRRcV94b3VqVnJleU1YSzEyd2FSdUJOcE9KeVpSZDJWUFc1ZGVRY3ZvcFVkZkpwdkRvdE9oVi1VV0lKMnF3Q3kwTWM3VkhBellJMnhwWFBmTHUxbHBZRThaUG9ZTGVQVWtGS0dTdG40cDYyMw?oc=5",
+   "source": "fashionunited.uk",
+   "date": "2026-12-18T08:51+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "zimmermann"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 6.0
+  },
+  {
+   "title": "Zimmermann",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqaWlSUll2V0VlT1VOZG8zQ1VuaFJmZ2ZiQndFOE1yMWlfRlB3a2FPYlREUUdQaGhManVIM3d2aTZESkpmS3N5Y2dhRWZHd1lqMExIeS1DLUJiZWlYNTF1bi1QRDRnY3I0bWZpR25wUGVjQ0YxTm5Zam42TQ?oc=5",
+   "source": "FashionNetwork France",
+   "date": "2026-12-18T01:32+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "zimmermann"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 6.0
+  },
+  {
+   "title": "Untitled 05 (2011) by Peter Zimmermann",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vektnRHRBSE94OU9DSWlMTFNQRGlWOG1vdU5vNGxWTllwQmZIaW5VTHVnZXVtSzdQZU54Vm8tU1ZBakRHc2VIa2l6NU5tdHBvNm44SDdsYl9OdHRWaEVBWklvU19wZGp6OGc?oc=5",
+   "source": "Artsy",
+   "date": "2026-12-16T22:14+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "zimmermann"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 6.0
+  },
+  {
+   "title": "Zendaya Wears Zimmermann Leather Look for Dune Tour",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwOUREV2RYa1BjRkltY0JCekhqS3ZZVjlZS3IyZEwyY2NzZEFJWFdCZi1qLWFlWWtkOEl5MDQyWU1UOG5hQU9KeEt4M2hLMnZVQ1UyRUQ0cEpsWlQ2a3ZxZmRSNTQxTTFjWDNtZFZfV09xcG9YaVpZ?oc=5",
+   "source": "www.suaralandak.co.id",
+   "date": "2026-12-15T16:31+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "zimmermann"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 6.0
+  },
+  {
+   "title": "Zendaya Sports Zimmermann’s Supple Leather During ‘Dune: Part Three’ Press",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONFNnSGxvUXlJOGtPTGZLTk1haWJjMENQR0V3WWhCdEhnRklORXc1OVZYelpTMHA2ajZVM1FtSnpobzl4X2hnS2otUXNtVG43bllBTGQzc3BVazl2cjRZZjFKUW9fQ2ZPNDBqZ1JHS3o1czRrZm4yYWFJVlVIQTRJcDVQZE1OU1QwTUdQcDVta0VsMUpPSUFhRnZpQ3JOc29rNzRLNE04QVJyUQ?oc=5",
+   "source": "WWD",
+   "date": "2026-12-14T16:47+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "zimmermann"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 6.0
+  },
+  {
+   "title": "Stella McCartney, Bottega Veneta and Vivienne Westwood named as winners of PETA Fashion Awards",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWm8wTGRzZEZNT2tvdTAzUmk5Mk9Sel9FdFkxTm82MGZDOTVQcjI5YmlxNUtMeU11bm82NE91dHJNZ2hWZ3cyN1NXV2xpelZmSndGLVlFR2NNeGpZMGxZUHRvSkJlYlhDU25yUDJFclZseHllYmxrNV9PSW1xcEQwNUtDc2FrOUxXMTRYLXlXVldjLXk5MWtYX3ppVnFCQnVlVVRZN2p4LWd2ODllT1dJZ19RbGJpcVl3Q2pUT0JIamhyNWxWekpHbTNrNU5RMWJ6WEs5Q0JzMm4zakdxdGc?oc=5",
+   "source": "FashionUnited UK",
+   "date": "2026-12-14T10:38+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "westwood"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 6.0
+  },
+  {
+   "title": "Vivienne Westwood Brings British Punk And Mexican Craftsmanship Together In Mexico City",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSU92SVIxM3ZuQnFpTi12YU9kSEwyMVJ6NTB2bXpMUmkyZUNPei1aZEdwUUU2Zmx3MEt5ZXo4d2JocUVjbDcyaFl2cU9ROEdXSFM5R2dKYzJDdFRRU3RTTkhIcnZVNzJQaFI4cDBMUUZ0MXgzNzJwY2l2YUdnakxPOWJOV2pvRnpEcGpwcGJ0ZzRlV3hBRXJBMmItVUJRdXNaeVBOX2FWdGZ1SVJTcGJBV1pVdHBOSW03MU1WZGFQRmZxS3kyOEdkaXNQZ0Y?oc=5",
+   "source": "BusinessToday Malaysia",
+   "date": "2026-12-13T15:38+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "westwood"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 6.0
+  },
+  {
+   "title": "This Art Historian Bride Said “I Do” To The (Pink) Bralette Trend",
+   "link": "https://www.vogue.co.uk/gallery/rebecca-birrell-louis-klee-wedding",
+   "source": "British Vogue",
+   "date": "2026-12-18T14:53+00:00",
+   "summary": "For her Cambridge wedding, Rebecca Birrell’s unconventional approach to bridalwear involved a sheer Simone Rocha dress, a colourful bra and, come the reception, a pair of bejewelled Crocs.",
+   "image": "https://media.vogue.co.uk/photos/6b253f50190022779393d55d/master/pass/DR-181226-Film%20Edit-263_websize.jpg",
+   "brands": [
+    "rocha"
+   ],
+   "motifs": [
+    "粉色 pink",
+    "透纱 sheer",
+    "婚纱 bridal"
+   ],
+   "kind": "style",
+   "score": 5.5
+  },
+  {
    "title": "Valentino: Alessandro Michele Denies He’s Leaving, but the Couture Show Is Postponed to July 2027",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOalZnNUdKMnp1Y21XbVBySVZwX3l0Q2RNZDBHZi1IS3VYT0R0dWJsa056NzFEWENUTUozbnl2UDYtdU9qV3Q4UExRTEVFTkZManIyakM4R081bEFNSlJnejY3VVpCNnVWV3NlTlhSaHFYVjlYUjdlOUozV21GeWNhWUpyNjBPdEozOTRqQ0lHcjJlU3doazlRSlBYSUFOcFZWcUxyVEczQmdSeTI1T3ZpeFZHS2daUTRrRF9BLVBrSQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcW5GN3J1QlAtNFVKZzZ4TmlweUdyQnlGV0hNRFkyRklBV1NZbmpDLXlpMktzUmloUjRKZjlMMlN4UXRqYkpyOV9OTEloOEF3OHo0TUdOQVhkdGNyaFNWcmpOM1FrTVZrbm1iZW1zdkFKcklNY3c1WmduVC11UzBmQ29rVjQ1REs2VFNPWjR5LXVPT1ZfMzA5d1VhaXhvSjhCRGRZcmN2U0xoTGhQeVU2VDJoZGZNcUJUd0E?oc=5",
    "source": "Whoopsee",
-   "date": "2026-12-16T21:48+00:00",
+   "date": "2026-12-16T16:31+00:00",
    "summary": "",
    "image": null,
    "brands": [
@@ -66,12 +233,12 @@
    "score": 4.5
   },
   {
-   "title": "The Paris Men’s and Haute Couture Calendars Are Here",
-   "link": "https://www.vogue.com/article/the-paris-mens-and-haute-couture-calendars-are-here",
-   "source": "Vogue",
-   "date": "2026-12-18T11:00+00:00",
-   "summary": "Grace Wales Bonner’s debut at Hermès, Pieter Mulier’s first collection for Atelier Versace, and Nadège Vanhée’s inaugural couture show for Hermès are among the key moments to watch during the upcoming Paris men’s and haute couture weeks.",
-   "image": "https://assets.vogue.com/photos/6b240b1896e54e1d8d423b91/master/pass/-story%20-%202026-12-17T161637.970.jpg",
+   "title": "Here's the Paris Haute Couture Week Spring 2027 Provisional Calendar",
+   "link": "https://fashionista.com/2026/12/paris-haute-couture-week-january-2027-schedule",
+   "source": "Fashionista",
+   "date": "2026-12-18T16:15+00:00",
+   "summary": "Following Paris Fashion Week Men's, the high-fashion runways will take place from Jan. 25-28.",
+   "image": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODExMjAw/georges-hobeika-runway-paris-fashion-week-haute-couture-fall-winter-2026-2027.jpg?profile=rss&x=50&y=17",
    "brands": [],
    "motifs": [],
    "kind": "couture",
@@ -108,15 +275,159 @@
    "score": 3.5
   },
   {
-   "title": "The Most-Read Vogue Runway Stories of 2026",
-   "link": "https://www.vogue.com/article/the-most-read-vogue-runway-stories-of-2026",
+   "title": "By Malene Birger Pre-Fall 2027",
+   "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/by-malene-birger",
    "source": "Vogue",
-   "date": "2026-12-18T11:00+00:00",
-   "summary": "2026 was the year of vintage. Why are Vogue Runway readers choosing archival over new? It might be the thrill of hunting for fashion with a backstory.",
-   "image": "https://assets.vogue.com/photos/6b240fdf4dd138ec40dff029/master/pass/Nicole_12_17.jpg",
+   "date": "2026-12-19T12:07+00:00",
+   "summary": "",
+   "image": "https://assets.vogue.com/photos/6afd77137cef98fe8a89a41b/master/pass/00001-by-malene-birger-pre-fall-2027-credit-brand.jpg",
    "brands": [],
    "motifs": [],
    "kind": "runway",
+   "score": 3.0
+  },
+  {
+   "title": "Elisabetta Franchi Pre-Fall 2027",
+   "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/elisabetta-franchi",
+   "source": "Vogue",
+   "date": "2026-12-19T12:07+00:00",
+   "summary": "",
+   "image": "https://assets.vogue.com/photos/6b212ae4b75ac8e5bc9d5b52/master/pass/00001-elisabetta-franchi-pre-fall-2027-credit-brand.jpg",
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 3.0
+  },
+  {
+   "title": "Ermanno Scervino Resort 2027",
+   "link": "https://www.vogue.com/fashion-shows/resort-2027/ermanno-scervino",
+   "source": "Vogue",
+   "date": "2026-12-19T12:07+00:00",
+   "summary": "",
+   "image": "https://assets.vogue.com/photos/6b041bd2069e6233bc384673/master/pass/00001-ermanno-scervino-resort-2027-credit-brand.jpg",
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 3.0
+  },
+  {
+   "title": "Maria McManus Pre-Fall 2027",
+   "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/maria-mcmanus",
+   "source": "Vogue",
+   "date": "2026-12-19T12:07+00:00",
+   "summary": "",
+   "image": "https://assets.vogue.com/photos/6b23e0994a1636ebd03c537a/master/pass/00001-maria-mcmanus-pre-fall-2027-credit-brand.jpg",
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 3.0
+  },
+  {
+   "title": "Ferrari Pre-Fall 2027",
+   "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/ferrari",
+   "source": "Vogue",
+   "date": "2026-12-19T12:07+00:00",
+   "summary": "",
+   "image": "https://assets.vogue.com/photos/6b22a3c0877030fbe9051d95/master/pass/00001-ferrari-pre-fall-2027-credit-brand.jpg",
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 3.0
+  },
+  {
+   "title": "What Emily Should Actually Wear in Paris, According to the Street-Style Set",
+   "link": "https://www.vogue.com/article/what-emily-should-actually-wear-in-paris-according-to-the-street-style-set",
+   "source": "Vogue",
+   "date": "2026-12-19T11:00+00:00",
+   "summary": "Emily in Paris is coming to an end. Here, some cues she could take from the locals.",
+   "image": "https://assets.vogue.com/photos/6a4ee110438d3b33f984fa0d/master/pass/PARISCOUTUREFW26_STREETSTYLE_DAY3_PHILOH_26.jpg",
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 3.0
+  },
+  {
+   "title": "Paris Fashion Week 2027: Hermès, Atelier Versace & Big Debuts | Couture",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQMHRwNmtOWEdzY2ZxVDg4SkNoWDBzMWtxMzYyY1dEMm9yRlQ5ZWNNaWVsb25LaUlWZzhQQ2VwbE5KSWdUOTVla3ItNmo1c2hCSzVhalNyR0REQlROSk5aZVc4VllqRzAzX01Pc2h2UUVFRHlfWkpjZzJFUzN6bnlpMWg3aVZ2cHlhOV9qMEEzR1d1X0h4cVJpYnBtaGhTdURlaktyUkJwYkV0Qm9VSDVITGxCOVEtUU5PQ2pnanJYMWlSTVpoaVdYX1FQejJwOGY0S3QzVUtNR1hERlFHZFVrUW1peGgzaUVTR2pkZTRGLVVDM29uempBR3djRFNOWFMwTFBWd1kzekdkSjlVS2F0eDZWSXAzQQ?oc=5",
+   "source": "t2ONLINE",
+   "date": "2026-12-19T06:26+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "couture",
+   "score": 3.0
+  },
+  {
+   "title": "Everything to Know About Paris Haute Couture Week Spring/Summer 2027",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONTRuZ2RKQTJPRktTeFp4SVowVkc3MHQzS0NUcUxEVFoyYTBoRG52Mll4Q0ZkRnRRb1MyWlgxTHZrV2RKWW1tM05NNHE3QXFjQzBic2UyUXdORE1LblVvdmpna2tyQXBuckRlck1jWjloQlY0SnNvQzlLZlFIMmdxYWxNbHlXYVpFbUk5ZW9KaTltV3ctY081TkR5STJSMURqMzlxazdQRnVyVFlSdlF0M3o4ZGFhNnI3OENuYmxCYVJackRaNEp2ZEdCUnpabGZSLXBnT0xLWndTZ0hpQ3dyZFB5bERDcjA?oc=5",
+   "source": "L'OFFICIEL USA",
+   "date": "2026-12-18T23:27+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "couture",
+   "score": 3.0
+  },
+  {
+   "title": "2018 Fall Couture",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91REl4VjdTWkhqN055SXhDUndNRlVTQk1wbjdXWEdaZjZ3M3BOczBRQTBTcktESU5zcWxvSkh0YjFZLXpGXzZkZkt6eU5SaF9BOF9R?oc=5",
+   "source": "WWD",
+   "date": "2026-12-18T17:30+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "couture",
+   "score": 3.0
+  },
+  {
+   "title": "Paris Haute Couture Week Spring/Summer 2027: Official Schedule and Lineup",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZFlLN0hVcVdtSXYxRzFrSEI2VFh2Q0ZZelJkZVJ4SGlSWlNUUHdwd3dMNUpteXlIekZ1S2stTkZQQUhtM3VrZG04VEhUYzlKMWx2YWphVG5CUUVOMDY1dGhUNWlHWVI3X3otOHl6WXB3TS1zX1U2M2xqU1prWEQyZWRHbmxrTFlDNUxLcUZqWjN0N0JF?oc=5",
+   "source": "Oui Speak Fashion",
+   "date": "2026-12-18T16:16+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "couture",
+   "score": 3.0
+  },
+  {
+   "title": "Hermès, Atelier Versace to feature on January 2027 Paris Haute Couture Week calendar - FashionNetwork",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWDZnYlZhSm50eUw0ZFAtQm51V0JhbXUwZ09LblhXUXliWGRwdW5yLU5MeGhMSEdpcTk1UmwteV9rYnFQSWxvdTRhdlIzZzk2TWlRT2UwOUtnX182cE9QUGtOUjh6bnVQVmRpOEtYclB0a2lTdVZUbUg0b3FMNjl2WTFUN2VnaEd4RkxDLTdSOTQxWHRmWkl3X3dtYkh2bFN3czVHOFdiVnVnNW1YQXl6aW5lcmhJSFZsWnRUUGxmcGJ6bjlETVV1Z2FLVQ?oc=5",
+   "source": "The World's Fashion Business News",
+   "date": "2026-12-18T15:00+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "couture",
+   "score": 3.0
+  },
+  {
+   "title": "A celebration of timeless elegance, creativity and couture! ✨ Get ready to witness the finest fashion as Aslam Khan presents his exclusive collection at Zee Media Fashion Week 2026, in association with Bhandari Traders. Where craftsmanship meets contemporary style, and every creation tells a story. Get ready for a spectacular runway experience! 📅 19–20 December 2026 📍 The Grand, Vasant Kunj, New Delhi Get ready for a grand celebration of fashion and talent -In association with MyDream Global -Co-partnered by Rai Films -Supported by our Talent Partner DAN Entertainment Inc. #ZeeMediaFashionWeek #AslamKhan #AslamKhanCouture #FashionWeek2026 #IndianFashion #RunwayShow #FashionAndStyle",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUG5YUTF3UHZ3U3RjTVdfSGQxM2dPWkg3NFNmaS1CbXN0dm5Ub0RVMldVODdlOEtTWEpjdE1Jb3JaQlhMYzRaQ2FQdnkxenQ4Q2lpeTJKWXpZbHQtRVZQOGtUX0FkX3dWc3dvMXhQemdHaGdCWjlWdTV1V3dZZWtvbzc4dWVxejJTSzYzV2s5TWQ5SkJwdE92OExDbVpjcXowY2k0bXhqdWxfOXc4TndXZ2M5NE1nN2VLTHN1bW5mSnVQX204bjczeHJtZGt0eWRGWEhGNldaWWNSZw?oc=5",
+   "source": "Facebook",
+   "date": "2026-12-18T14:43+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "couture",
+   "score": 3.0
+  },
+  {
+   "title": "The Paris Men’s and Haute Couture Calendars Are Here",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYmgyT1pjSzk3T0RWY2lNRVBsU1g4MUFxS1YzdnMzWXo1b1A1RjNkNGpqWTdhTXh5R29RLVNPaVYtRjJWQmpVRWV4SkgzUUtUWWJ3N0ljRUNIN3N1dFZFUlpOV0hOWFZzQWxOV2EtLTVZeGNHUDZQblE3aGw3ek1Sa1RJZkliUGtw?oc=5",
+   "source": "Vogue",
+   "date": "2026-12-18T11:00+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "couture",
    "score": 3.0
   },
   {
@@ -184,18 +495,15 @@
    "score": 3.0
   },
   {
-   "title": "Philippine Leroy-Beaulieu Looks Magnificent in a Red, Floral Conner Ives Dress",
-   "link": "https://www.harpersbazaar.com/celebrity/latest/a74708888/philippine-leroy-beaulieu-conner-ives-dress-emily-in-paris-season-six-premiere/",
-   "source": "Harper's Bazaar",
-   "date": "2026-12-15T15:57+00:00",
-   "summary": "The Emily in Paris star continues to steal the show, six seasons in",
-   "image": "https://hips.hearstapps.com/hmg-prod/images/ba161c21-744f-4ae8-90bb-dfe728993ea6.jpeg",
+   "title": "Pieter Mulier Makes His Debut at Versace at Paris Couture",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLV9NdWFiR0xNU3FfOXpneXlieDhYbzlOME9Bb2FPV3VzLS0xX2hPaWJMRkVNYjVoYUlNdkxhX3BwVW1xZEJxZDl5WnRjWmx6M1RnM2ZHbGpObTB2NUpyVjlFT2JneUZVejc5aGdaU2ctXzNIc1dVQTByVmJfRkZwNUJaOGpvM3JyQlE3aU9sRk5LUm94T1lNcDR0aUZGN2RCQ3c?oc=5",
+   "source": "nss magazine",
+   "date": "2026-12-15T12:17+00:00",
+   "summary": "",
+   "image": null,
    "brands": [],
-   "motifs": [
-    "花朵 floral",
-    "红 / 酒红 red"
-   ],
-   "kind": "style",
+   "motifs": [],
+   "kind": "couture",
    "score": 3.0
   },
   {
@@ -267,58 +575,6 @@
    "motifs": [],
    "kind": "runway",
    "score": 2.0
-  },
-  {
-   "title": "LoveShackFancy Pre-Fall 2027 Fashion Show",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUV8wUzd5SHBFRFh6THE4YTRGYnFmRUVrd0tyVWZLemp1SkFYS2loODdWOU13UHpNazRfUC1SbmdDOVYyc1RpcEtoeFNxdXREZlVraGthcVVGdmpMa1BCXzM5MUxSVk42OTNZVTF5cnFLVFUweVlTWTRLODRXT3hQdG9WX0dOaVFqaG12ZWZB?oc=5",
-   "source": "Vogue",
-   "date": "2026-12-12T00:11+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [
-    "loveshackfancy"
-   ],
-   "motifs": [],
-   "kind": "runway",
-   "score": 2.0
-  },
-  {
-   "title": "LoveShackFancy Pre-Fall 2027 Collection",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4TGlxN2pwOGM1WG9QWTMzVHM2OGlFSjlobThlbjc2NHE1TlZIQjFjYmJ0cjRhNTlSVzFoUUUwbkhRUmNYdXpOS1lOajBRaXB2WGh4d09Ha0lrSlZkdWU1UVpOS2V6anQxS3pRc2ZHTFY0QQ?oc=5",
-   "source": "Vogue",
-   "date": "2026-12-11T17:02+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [
-    "loveshackfancy"
-   ],
-   "motifs": [],
-   "kind": "runway",
-   "score": 2.0
-  },
-  {
-   "title": "In History-Making McQueen, Zendaya Teaches Another Runway History Lesson",
-   "link": "https://www.elle.com/fashion/celebrity-style/a74655114/zendaya-archival-mcqueen-dress-dune-three-premiere-london/",
-   "source": "ELLE",
-   "date": "2026-12-09T20:55+00:00",
-   "summary": "Her ultra-rare archival minidress and “Armadillo” boots are futuristic marvels.",
-   "image": "https://hips.hearstapps.com/hmg-prod/images/18962767-2e75-46d4-878a-590a4502b9c3.jpeg",
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 2.0
-  },
-  {
-   "title": "Fashion Never Fell Out of Love With Faye Wong",
-   "link": "https://www.vogue.com/article/fashion-never-fell-out-of-love-with-faye-wong",
-   "source": "Vogue",
-   "date": "2026-12-17T18:42+00:00",
-   "summary": "As Cantopop icon Faye Wong releases her first collection of new music in 23 years, we revisit the style that captivates designers, collectors, and obsessives.",
-   "image": "https://assets.vogue.com/photos/6b242ac4fe781bf724f0603f/master/pass/Faye%20Wong%201993%20Hong%20Kong%20performance.jpeg",
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 1.0
   },
   {
    "title": "London Fashion Week's Fall 2027 Schedule Has Arrived",
@@ -393,6 +649,18 @@
    "score": 1.0
   },
   {
+   "title": "Century-old textiles and homegrown talent: Inside the 2026 edition of Africa Fashion Week Nigeria",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWC1uX2dZdnkwNFhIZ3NnRG9FUWc2QlZBX29EWHdHTlBXa2hRRk44ZWlhb2tZS24zM3FUOUY3TFhwNzc0UllWWlU1LUdfUzJyMzVxYjhNLWpKV2RDeTZobzlpTmd0UkJEWEZWc3d3MXRPVlFUS0ZzYzVNLUo4SmVEb2JRdWRGUmJWUEF2UDBtME5zb3VPdEp4MnhxUkR2cldETHlSU2xMZ3BqMGM3REg4Y3VRSDdOU1NpeV9pNmxCRUt0cl9GZ09hX3NhR09IdzVsVmZBYno1QWo?oc=5",
+   "source": "Business News Nigeria",
+   "date": "2026-12-19T04:17+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 0.0
+  },
+  {
    "title": "Aishwarya Rai Set To Walk Paris Fashion Week 2026 Runway For L’Oréal Paris",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb3Y3NTVzS0NkeTlvX2RMUTZ0TXFXUnpzSHZ6QVRqeEU1c3pYMmdyNEh6MVBKaTlMSjNWWWlOMmcxamJ2N2JoRzdRaUJZZWhqY1V5SFRoU0ctYS0xMXNtb2tEYmVGYVAyeTBGekxRb3d6MWdFWTNEdngwSXI3Tk4xMTB6cklrRUhndUc1T1Rwc1VtemM2QWdwbTdhSElnNnM?oc=5",
    "source": "Pragativadi",
@@ -465,6 +733,18 @@
    "score": 0.0
   },
   {
+   "title": "Dolce & Gabbana | Domenico, Stefano, Biographies, History, Collections, & Facts",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsSzhteU02N2pSN01nYUd3R05xQi1Ua1d3N3NZeVJCWl9KeDFGd1ItR0lVSC1jeTMxTkwxUlEtODcyRFFLQXlxREU4alVIS0hrQ2pNdjVra1pneTdXd0Nr?oc=5",
+   "source": "Britannica",
+   "date": "2026-12-16T08:00+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 0.0
+  },
+  {
    "title": "The lights are ready, the runway is set, and the excitement is building✨ Get ready to witness a grand celebration of fashion, creativity, glamour and style at Zee Media Fashion Week 2026. Two days of stunning designs, dazzling personalities and unforgettable runway moments await 📅 19–20 December 2026 📍 The Grand, Vasant Kunj, New Delhi -In association with MyDream Global -co-partnered by Rai Films -supported by our Talent Partner DANJ ntertainment Inc. The runway awaits. Stay tuned ✨ #ZeeMediaFashionWeek2026 #ZMFW2026 #DelhiFashionWeek #RunwayAwaits #RunwayGlamour",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVU0zUUM1T1RndHpMS1FsZVNxUEFjXzVUZ2ZPS0hXVnh3VkVNZFlPTjcwdFlhOTNuY0JqdVFKTl8wNFZ1V2VSLUwzeHNZTDEwY2s2cFZsdV9jQ0ZDVHdSREM2Y1NoMlZkazlKNmptTDFKb3JMYWNvNVg4d09WWld0eXhmdlIzTW03R2NhTFh0MFIyMkRGTGtqLXhnNmY5MEhMeDREU0MyZFBaMzlSNWZZSi1qMnNKLXNsV1o1d1JTRkcxUGQwb28xZWZXUTZrUjlsTmN2ZXVkakRUTjA?oc=5",
    "source": "Facebook",
@@ -501,34 +781,22 @@
    "score": 0.0
   },
   {
+   "title": "Zendaya wore a leather outfit from the Gareth Pugh Spring 2012 collection to Dune: Part Three photocall in London",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOWh4SEd5dzF4Q0Y0aXFObVRVUWhJNG9qejAwenpDNXlNbEdfSWFVZTM1amJ5aXNxLVVqMVh0Zmw1cVpwUEdxTE5pX21qLTZ3ai1fVXhoeTRDMkJEbXVUVHdWdlBndmtsUHZOeGozMlZYRWE2TFFUSENiR3d2X1pvWXJyUnFfXzhyMVZlM25QMzdYa3REaUgyeHRB?oc=5",
+   "source": "HELLO!",
+   "date": "2026-12-15T12:45+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 0.0
+  },
+  {
    "title": "A little message, a lot of excitement Our Show Director Vahbiz Mehta is all set to bring the magic of fashion, glamour and unforgettable runway moments to Zee Media Fashion Week 2026. Get ready, Delhi! The fashion extravaganza is almost here 19–20 December 2026 | New Delhi -In association with MyDream Global -co-partnered by Rai Films -supported by our Talent Partner DANJ #ZeeMediaFashionWeek2026 #ZMFW2026 #VahbizMehta #FashionExtravaganza #RunwayReady #NewDelhi @raifilms.in @mydreamtvusa @danjentertainmen",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWXJYZUhyWDA3N0xESTJwQmxudFA3QU1CTTUzSkkzb2xTLUlDMkphR0ROVEJSUHUtQXFMS0tFdHc0MV9GNHBlM0VYWlNGeTFaTGIwY2FUdnRuZkVhM1NFUWNHdDFNZGFBOGVHR3lKN1NiVG1WNkZSdXJueEtxcS1xVFp0aFZVbWJuZXdLdnlZbnBOb29wYnItMi15V1Z0UGhfamVCMHYxaTRNaGtJYmhiSElWeHBjbVd2M0djTXNSZ2ZnZWZtMlFIUmFxVENOdFo4U0VRblBuQUhBME0?oc=5",
    "source": "Facebook",
    "date": "2026-12-15T06:32+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 0.0
-  },
-  {
-   "title": "EXCLUSIVE: Rains Returning to Copenhagen Fashion Week",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNkZOMEExNEhkMUhabGJicmV3WVRqcnFHUXlaLWFWbmd1MzhFMnVxOVdVNUlIa3g1bTBPczlmcUlyRV8tYmNGNmdIaUhXTEZwVEYzRkN1ZjhKZHVhUlRaRXV6VWhWbkxYMVpNQVVMdHlXUWlmajA2TzkxZGhhdEdHTkNwRU5TTDdTOWp5OFB3?oc=5",
-   "source": "WWD",
-   "date": "2026-12-15T06:01+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 0.0
-  },
-  {
-   "title": "To Mars, with love: Zang Toi shoots for the stars with his Fall/Winter collection",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSk1fNzVEbGlHM3Y0ZUxCLTBNV3ZZX1lYdVlkUkRNckRwcEoxa2RRTS1BYnlIbFNBNkxZYXZUaG91eGFVenVxOU1lOE5YcktWRlcwWlQyRk9NMnVCY2s5VWUxMFhieGIzQUI2RGRBNTFkdUtVbFRaazVoRW12elVTSTFzUzNZTTZfX3lfYklrdGFKbmNsbnc4RnBIV1ZfYzFhbGlad0I1ZVZjQ0VQQjNGc3N2WlhwcXNPeDVvag?oc=5",
-   "source": "Prestige Online Singapore",
-   "date": "2026-12-15T02:20+00:00",
    "summary": "",
    "image": null,
    "brands": [],
@@ -547,71 +815,9 @@
    "motifs": [],
    "kind": "runway",
    "score": 0.0
-  },
-  {
-   "title": "Kivu Fashion Week brings calls for peace and Ebola awareness to the runway in eastern Congo",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaXpLS042bXlGX0pwdFJFb3ExQjlaYnZ5TmtpeEZLeUR6QmJ2Ums2UmJWMjJmRGxXV3dxcFlmaXFvalMzbHVld2w5SGZldWxrUjBqR2VvM3NtZjdJVmotU001QUtKREtwYkE3TzIyV0lLc0tva2prTXVhM2wwbnBvalE0dlhXa2daMk9qTThwUkpKall0UVJMQ2cyLTMwN2dXRi1NZ2xkaUtmVFBaWGxJR29ubWN6RkZEZ2lmZko4X0FHWXNjeVFmMi0ycmpmRmRzZ08xZTF3d1I4LTQ?oc=5",
-   "source": "巴士的報",
-   "date": "2026-12-14T10:45+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 0.0
-  },
-  {
-   "title": "Heartbroken designer turns Kivu Fashion Week runway into an urgent Ebola warning",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdVV3NXp6aE01MHlpRWJ3MzliWk5XN2Z0QThWRGduT0YzQzBtQUZ6M0JfaGsxREJGeDlWVFRsaGdiUWV1LXB3ZC1vb0pRRkhkUHR1eEpGcXpFN2JLQW9jTXZxTlNScVJaS1NocXJlY0VZN0lFdXdobThoY0NOdkVyYm43LXlZSzNoOUZDelBVUGZiV2Jrei1qSmdLTzgtN1I2SEl0eDlIdE82bmtQd1FieEt2UF9ET1Z2RTVheDBGM1pTVm9RY284blNSWU5kRmswVHdZTw?oc=5",
-   "source": "AP News",
-   "date": "2026-12-14T09:44+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 0.0
-  },
-  {
-   "title": "On the runway and backstage at Congo's Kivu Fashion Week, in photos",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdF8xOFUwVnZnZFN4ZnprVWFObndqUW5BWnpIVUxhNXF6dHBJOVFiN2JSWldFLXYtWXluYkNUU3k1MV90SDlOb0tvWXBnbGpxY2xORVRrTmFPck5yYVQwY0l3RWF5VjdZSzV2UFlWRlBrS002T2c2RGx0OXhacjJUMjZ1NTVidUFKdnc?oc=5",
-   "source": "AOL.co.uk",
-   "date": "2026-12-14T08:41+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 0.0
-  },
-  {
-   "title": "Designer turns DR Congo's Kivu Fashion Week runway into Ebola warning",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUndXVTdxNFc0NXV2ZGxIbjdKTG8tVnRkMkpHVl8yc0xhQS02eS1yTzFuYWZaeFZQUmRXR2RjVU4zcTdBSHVfNVFsdUJVRmg5Mldlc0xuZGZJMlpTcXpNUXJIeVo2WGVxUkdPNmhsVXNkRGtLajFFWGE3SWtwblptSGVMM2ZJYXNlVGlHVEt0OC1qTkljZ2pRWEVSZlF1RllGeDRCOUNNbXJDWHfSAbABQVVfeXFMT1dSQVJkNUZaNWhRdFFFSldxWG9renI5OUFhb1hETGtYc2w5aGduTFBSRExWLUYxNm5pUTgtUlF0ZjBUV1hvT3dBeDVBbWxra1o1Y20waEgxN3dZcUlvbVBacklGejQwUU1SMVNfMjI4RTBybHI2MGUyam0yZUJHNGF5MFAwOExZUlVVWHZWVU5xamRsZ2dCY19RRjBqYm8yZWx4bHNHNmZuUUFIcy1HU0g?oc=5",
-   "source": "Africanews",
-   "date": "2026-12-14T07:04+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 0.0
-  },
-  {
-   "title": "Chocolate Brown Is Everywhere at Fashion Week—Here’s How to Make It Look Expensive",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSnp3NU8tTkVNbFMwMy1WWUhJc0Y1REExbEF3dTYtTDNEdG51WVZiZnNtNTMtM2pNOEx1Uk5YbFA5SXA2OXVSQ28tbGhqbndUa2lmekZYVHFFaHRzSWF0ZElBR0EwR0dwdVc1VEVaY3VXU0t0WUxtZG9uLU1FTU52Y2EzOGNHUG15ZS1PTXpHUTBLeGtyMTRCSUxaV0RBa3BBYXV6NDJGZw?oc=5",
-   "source": "E! News",
-   "date": "2026-12-14T04:17+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 0.0
   }
  ],
  "errors": [
-  "BoF: HTTP Error 403: Forbidden",
-  "Google News Zimmermann OR Chloé OR \"Vivienne Westwood\" collection: HTTP Error 429: Too Many Requests",
-  "Google News \"House of CB\" OR \"Selkie\" dress: HTTP Error 429: Too Many Requests"
+  "BoF: HTTP Error 403: Forbidden"
  ]
 }
