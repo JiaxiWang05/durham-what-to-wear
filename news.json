@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-25T01:13+00:00",
+ "updated": "2026-12-25T10:11+00:00",
  "top": [
   {
-   "title": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
-   "summary": "Russia's Vladimir Putin said both sides were observing the truce, while Ukraine's Volodymyr Zelenskyy spoke of \"calm\" on the front line. Two other ceasefires will coincide with the New Year and Orthodox Christmas.",
-   "link": "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "region": "德国",
+   "title": "U.S.-brokered Christmas truce begins between Russia, Ukraine",
+   "summary": "The ceasefire is the first of three 48-hour pauses planned over the holidays. The others are set for New Year’s, from December 31 to January 2, and Orthodox Christmas, from January 6 to January 8",
+   "link": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
+   "source": "The Hindu",
+   "region": "印度",
    "field": "经济",
-   "date": "2026-12-24T21:52+00:00",
+   "date": "2026-12-25T10:03+00:00",
    "nSources": 7,
    "regions": [
     "乌克兰",
+    "卡塔尔",
     "印度",
     "德国",
-    "新加坡",
     "法国",
     "英国",
     "香港"
@@ -22,184 +22,160 @@
    "score": 17.5,
    "coverage": [
     {
-     "title": "Ukraine: Christmas ceasefire begins after deadly Russian attacks",
-     "link": "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks",
-     "source": "France 24",
-     "region": "法国"
-    },
-    {
-     "title": "Russia-Ukraine Christmas truce begins after deadly missile and drone attacks",
-     "link": "https://www.thehindu.com/videos/russia-ukraine-christmas-truce-begins-after-deadly-missile-and-drone-attacks/article71852578.ece",
-     "source": "The Hindu",
-     "region": "印度"
-    },
-    {
-     "title": "Trump's Christmas ceasefire faces 1st-day violations as Ukraine reports Russian attacks",
-     "link": "https://kyivindependent.com/trumps-christmas-ceasefire-faces-1st-day-violations-as-ukraine-reports-russian-attacks/",
+     "title": "US launches Christmas ceasefire monitoring mechanism as Ukraine fears Russian violations",
+     "link": "https://kyivindependent.com/us-launches-christmas-ceasefire-monitoring-mechanism-as-ukraine-fears-russian-violations/",
      "source": "Kyiv Independent",
      "region": "乌克兰"
     },
     {
-     "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
-     "link": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
-     "source": "The Guardian",
-     "region": "英国"
-    },
-    {
-     "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-     "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "region": "英国"
-    },
-    {
-     "title": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
-     "link": "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-rdf",
-     "source": "DW",
-     "region": "德国"
-    },
-    {
-     "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-     "link": "https://www.channelnewsasia.com/world/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins-6736511",
-     "source": "CNA",
-     "region": "新加坡"
-    },
-    {
-     "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-     "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins",
-     "source": "SCMP",
-     "region": "香港"
-    }
-   ]
-  },
-  {
-   "title": "Sale of Meta smart glasses banned in Netherlands",
-   "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-   "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "region": "英国",
-   "field": "科技",
-   "date": "2026-12-24T17:00+00:00",
-   "nSources": 6,
-   "regions": [
-    "卡塔尔",
-    "德国",
-    "澳大利亚",
-    "美国",
-    "英国",
-    "香港"
-   ],
-   "score": 15.0,
-   "coverage": [
-    {
-     "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-     "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-     "source": "The Verge",
-     "region": "美国"
-    },
-    {
-     "title": "Dutch court orders Meta to halt smart glasses sales over privacy fears",
-     "link": "https://www.scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears",
-     "source": "SCMP",
-     "region": "香港"
-    },
-    {
-     "title": "Dutch court bans sale of Meta glasses, citing privacy concerns",
-     "link": "https://www.abc.net.au/news/2026-12-24/dutch-court-bans-sale-of-meta-glasses/107536098",
-     "source": "ABC Australia",
-     "region": "澳大利亚"
-    },
-    {
-     "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
-     "link": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
-     "source": "The Guardian",
-     "region": "英国"
-    },
-    {
-     "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-     "link": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf",
-     "source": "DW",
-     "region": "德国"
-    },
-    {
-     "title": "Sale of Meta smart glasses banned in Netherlands",
-     "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "region": "英国"
-    },
-    {
-     "title": "Sale of Meta smart glasses banned in Netherlands",
-     "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Business",
-     "region": "英国"
-    },
-    {
-     "title": "Sale of Meta smart glasses banned in Netherlands",
-     "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Tech",
-     "region": "英国"
-    },
-    {
-     "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
-     "link": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
-     "source": "Al Jazeera",
-     "region": "卡塔尔"
-    }
-   ]
-  },
-  {
-   "title": "At least 27 killed in suicide bombing in northwest Pakistan",
-   "summary": "At least 27 people were killed and dozens more wounded in an attack by a suicide bomber on a funeral in Pakistan's northwest Khyber Pakhtunkhwa province on Thursday, regional authorities said. Security forces in the border province are battling intensifying militancy which they s",
-   "link": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
-   "source": "France 24",
-   "region": "法国",
-   "field": "国际",
-   "date": "2026-12-24T15:31+00:00",
-   "nSources": 6,
-   "regions": [
-    "印度",
-    "德国",
-    "法国",
-    "美国",
-    "英国",
-    "香港"
-   ],
-   "score": 15.0,
-   "coverage": [
-    {
-     "title": "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
-     "link": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
-     "source": "SCMP",
-     "region": "香港"
-    },
-    {
-     "title": "At least 27 killed in suicide bombing in northwest Pakistan",
-     "link": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
+     "title": "Ukraine: The Christmas truce takes effect after days of intense strikes",
+     "link": "https://www.france24.com/en/video/20261224-ukraine-the-christmas-truce-takes-effect-after-days-of-intense-strikes",
      "source": "France 24",
      "region": "法国"
     },
     {
-     "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-     "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-     "source": "NPR",
-     "region": "美国"
-    },
-    {
-     "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
-     "link": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf",
-     "source": "DW",
-     "region": "德国"
-    },
-    {
-     "title": "At least 27 killed in suicide blast in Pakistan’s Khyber Pakhtunkhwa",
-     "link": "https://www.thehindu.com/news/international/several-people-killed-in-suicide-blast-in-pakistan-khyber-pakhtunkhwa/article71852116.ece",
+     "title": "U.S.-brokered Christmas truce begins between Russia, Ukraine",
+     "link": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
      "source": "The Hindu",
      "region": "印度"
     },
     {
-     "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-     "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+     "title": "Fragile Christmas truce largely holds in Ukraine as Kyiv and Moscow trade blame",
+     "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins",
+     "source": "SCMP",
+     "region": "香港"
+    },
+    {
+     "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+     "link": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
+     "source": "Al Jazeera",
+     "region": "卡塔尔"
+    },
+    {
+     "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+     "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
      "region": "英国"
+    },
+    {
+     "title": "Ukraine: Christmas ceasefire largely holding despite minor violations",
+     "link": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-rdf",
+     "source": "DW",
+     "region": "德国"
+    }
+   ]
+  },
+  {
+   "title": "Trump refuses to rule out military action against Cuba",
+   "summary": "Tensions between the United States and Cuba are escalating, as President Donald Trump has refused to rule out military action against the Caribbean island. Asked whether toppling the Cuban government was a US goal, Trump replied: “We’ll see what happens.” He also told NBC he woul",
+   "link": "https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba",
+   "source": "France 24",
+   "region": "法国",
+   "field": "国际",
+   "date": "2026-12-25T09:37+00:00",
+   "nSources": 6,
+   "regions": [
+    "中国（官方）",
+    "印度",
+    "德国",
+    "新加坡",
+    "法国",
+    "英国"
+   ],
+   "score": 15.0,
+   "coverage": [
+    {
+     "title": "Democrats say they will oppose any US military action in Cuba",
+     "link": "https://www.ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "region": "英国"
+    },
+    {
+     "title": "Trump to decide on Cuba intervention in the 'next couple of weeks'",
+     "link": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
+     "source": "France 24",
+     "region": "法国"
+    },
+    {
+     "title": "Trump says US to review military action against Cuba in coming weeks",
+     "link": "https://news.cgtn.com/news/2026-12-25/Trump-says-US-to-review-military-action-against-Cuba-in-coming-weeks-1T9Fi7IEGoE/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "source": "CGTN",
+     "region": "中国（官方）"
+    },
+    {
+     "title": "Trump says weighing whether Cuba military action necessary: NBC",
+     "link": "https://www.channelnewsasia.com/world/donald-trump-weighing-cuba-military-action-necessary-nbc-6736626",
+     "source": "CNA",
+     "region": "新加坡"
+    },
+    {
+     "title": "Trump says weighing whether Cuba military action necessary: reports",
+     "link": "https://www.thehindu.com/news/international/trump-says-weighing-whether-cuba-military-action-necessary-reports/article71855502.ece",
+     "source": "The Hindu",
+     "region": "印度"
+    },
+    {
+     "title": "Trump doesn't rule out US military action against Cuba",
+     "link": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf",
+     "source": "DW",
+     "region": "德国"
+    }
+   ]
+  },
+  {
+   "title": "Southern Peru mudslide death toll rises to 54",
+   "summary": "Southern Peru mudslide death toll rises to 54",
+   "link": "https://news.cgtn.com/news/2026-12-24/news-1T8qxodObyo/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN",
+   "region": "中国（官方）",
+   "field": "国际",
+   "date": "2026-12-25T06:55+00:00",
+   "nSources": 6,
+   "regions": [
+    "中国（官方）",
+    "卡塔尔",
+    "印度",
+    "法国",
+    "英国",
+    "非洲"
+   ],
+   "score": 15.0,
+   "coverage": [
+    {
+     "title": "Death toll rises to 61 in Peru mudslide linked to El Nino",
+     "link": "https://www.thehindu.com/news/international/death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino/article71851769.ece",
+     "source": "The Hindu",
+     "region": "印度"
+    },
+    {
+     "title": "Southern Peru mudslide death toll rises to 54",
+     "link": "https://news.cgtn.com/news/2026-12-24/news-1T8qxodObyo/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "source": "CGTN",
+     "region": "中国（官方）"
+    },
+    {
+     "title": "Peru: Rescuers search for 60 missing after landslide kills 61",
+     "link": "http://www.africanews.com/2026/12/24/peru-rescuers-search-for-60-missing-after-landslide-kills-61/",
+     "source": "Africanews",
+     "region": "非洲"
+    },
+    {
+     "title": "Peru: Death toll rises to 61 in mudslide linked to El Nino",
+     "link": "https://www.france24.com/en/video/20261224-peru-death-toll-rises-to-61-in-mudslide-linked-to-el-nino",
+     "source": "France 24",
+     "region": "法国"
+    },
+    {
+     "title": "Peru landslide death toll jumps as rescue efforts continue",
+     "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "region": "英国"
+    },
+    {
+     "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
+     "link": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
+     "source": "Al Jazeera",
+     "region": "卡塔尔"
     }
    ]
   },
@@ -211,34 +187,16 @@
    "region": "英国",
    "field": "经济",
    "date": "2026-12-24T15:55+00:00",
-   "nSources": 7,
+   "nSources": 6,
    "regions": [
+    "中国（官方）",
     "印度",
-    "德国",
     "美国",
     "英国",
     "非洲"
    ],
-   "score": 14.5,
+   "score": 13.5,
    "coverage": [
-    {
-     "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-     "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-     "source": "CNBC",
-     "region": "美国"
-    },
-    {
-     "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
-     "link": "https://www.thehindu.com/news/international/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/article71850520.ece",
-     "source": "The Hindu",
-     "region": "印度"
-    },
-    {
-     "title": "US, China extend trade truce by six months amid AI chip tensions",
-     "link": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
-     "source": "DW",
-     "region": "德国"
-    },
     {
      "title": "US and China agree 6-month extension to trade truce",
      "link": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
@@ -246,10 +204,22 @@
      "region": "英国"
     },
     {
+     "title": "U.S., China agree to extend their trade truce for 6 months until July",
+     "link": "https://www.thehindu.com/news/international/us-china-agree-to-extend-their-trade-truce-for-6-months-until-july/article71851686.ece",
+     "source": "The Hindu",
+     "region": "印度"
+    },
+    {
      "title": "U.S. and China agree to extend their trade truce for 6 months",
      "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
      "source": "NPR",
      "region": "美国"
+    },
+    {
+     "title": "China, US agree to extend Kuala Lumpur trade agreement to July 2027",
+     "link": "https://news.cgtn.com/news/2026-12-24/China-US-agree-to-extend-Kuala-Lumpur-trade-agreement-to-July-2027-1T8f6BssnHW/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "source": "CGTN",
+     "region": "中国（官方）"
     },
     {
      "title": "US and China agree to extend trade truce by six months",
@@ -272,22 +242,200 @@
    ]
   },
   {
+   "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+   "summary": "US President Donald Trump says he has spoken with Ukrainian President and Russian President Vladimir Putin.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+   "source": "Al Jazeera",
+   "region": "卡塔尔",
+   "field": "国际",
+   "date": "2026-12-25T10:10+00:00",
+   "nSources": 5,
+   "regions": [
+    "俄罗斯（独立媒体）",
+    "卡塔尔",
+    "印度",
+    "英国",
+    "香港"
+   ],
+   "score": 12.5,
+   "coverage": [
+    {
+     "title": "Russia-Ukraine Christmas truce begins after deadly missile and drone attacks",
+     "link": "https://www.thehindu.com/videos/russia-ukraine-christmas-truce-begins-after-deadly-missile-and-drone-attacks/article71852578.ece",
+     "source": "The Hindu",
+     "region": "印度"
+    },
+    {
+     "title": "Russia and Ukraine largely observe holiday ceasefire",
+     "link": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "region": "英国"
+    },
+    {
+     "title": "Putin says Christmas ceasefire with Ukraine is ‘generally’ holding and denies receiving proposal to combine three short holiday truces into one",
+     "link": "https://meduza.io/en/news/2026/12/24/putin-says-christmas-ceasefire-with-ukraine-is-generally-holding-and-denies-receiving-proposal-to-combine-three-short-holiday-truces-into-one",
+     "source": "Meduza",
+     "region": "俄罗斯（独立媒体）"
+    },
+    {
+     "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+     "source": "Al Jazeera",
+     "region": "卡塔尔"
+    },
+    {
+     "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
+     "link": "https://www.scmp.com/news/world/united-states-canada/article/3379355/trump-questions-suspected-russian-sabotage-behind-serbia-blasts",
+     "source": "SCMP",
+     "region": "香港"
+    }
+   ]
+  },
+  {
+   "title": "Beyond retaliation: China’s export curbs",
+   "summary": "Beijing now operates one of the world’s most extensive export control systems, with its controls increasingly seeking denial alongside coercion; but effective denial requires market concentration and a capability gap; China has the former through its dominance of global supply ch",
+   "link": "https://www.thehindu.com/news/international/beyond-retaliation-chinas-export-curbs/article71854264.ece",
+   "source": "The Hindu",
+   "region": "印度",
+   "field": "科技",
+   "date": "2026-12-25T08:54+00:00",
+   "nSources": 4,
+   "regions": [
+    "卡塔尔",
+    "印度",
+    "英国",
+    "香港"
+   ],
+   "score": 10.0,
+   "coverage": [
+    {
+     "title": "Beyond retaliation: China’s export curbs",
+     "link": "https://www.thehindu.com/news/international/beyond-retaliation-chinas-export-curbs/article71854264.ece",
+     "source": "The Hindu",
+     "region": "印度"
+    },
+    {
+     "title": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
+     "link": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures",
+     "source": "SCMP",
+     "region": "香港"
+    },
+    {
+     "title": "Trump set to impose export controls on AI chips to China",
+     "link": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "region": "英国"
+    },
+    {
+     "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+     "link": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+     "source": "Al Jazeera",
+     "region": "卡塔尔"
+    }
+   ]
+  },
+  {
+   "title": "Pope Leo prays for peace as world celebrates Christmas",
+   "summary": "Pope Leo XIV prayed for the “peace of Christmas” to spread around the world at evening Mass on Thursday, ahead of his Urbi et Orbi blessing on Friday. Bethlehem celebrated with hopes for a better future after years of war and a US-brokered ceasefire appeared to be holding in Ukra",
+   "link": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas",
+   "source": "France 24",
+   "region": "法国",
+   "field": "经济",
+   "date": "2026-12-25T08:49+00:00",
+   "nSources": 4,
+   "regions": [
+    "卡塔尔",
+    "法国",
+    "澳大利亚",
+    "英国"
+   ],
+   "score": 10.0,
+   "coverage": [
+    {
+     "title": "Bethlehem marks Christmas with hopes for a better future in the occupied West Bank",
+     "link": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
+     "source": "France 24",
+     "region": "法国"
+    },
+    {
+     "title": "Pope hopes 'peace of Christmas' will spread around the world",
+     "link": "https://www.abc.net.au/news/2026-12-25/pope-leo-christmas-bethlehem-palestine-ukraine/107536606",
+     "source": "ABC Australia",
+     "region": "澳大利亚"
+    },
+    {
+     "title": "Christmas shows 'our fears can be met with hope beyond measure'",
+     "link": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Business",
+     "region": "英国"
+    },
+    {
+     "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
+     "source": "Al Jazeera",
+     "region": "卡塔尔"
+    }
+   ]
+  },
+  {
+   "title": "Paul knocked out before farcical KSI confrontation",
+   "summary": "Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe before squaring up to fellow YouTuber KSI on a farcical night in Dubai.",
+   "link": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "region": "英国",
+   "field": "国际",
+   "date": "2026-12-25T05:55+00:00",
+   "nSources": 4,
+   "regions": [
+    "卡塔尔",
+    "新加坡",
+    "澳大利亚",
+    "英国"
+   ],
+   "score": 10.0,
+   "coverage": [
+    {
+     "title": "Doumbe hands Paul another devastating knockout loss",
+     "link": "https://www.channelnewsasia.com/sport/doumbe-hands-paul-another-devastating-knockout-loss-6736596",
+     "source": "CNA",
+     "region": "新加坡"
+    },
+    {
+     "title": "Paul knocked out before farcical KSI confrontation",
+     "link": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "region": "英国"
+    },
+    {
+     "title": "Doumbe hands Jake Paul another devastating knockout loss",
+     "link": "https://www.abc.net.au/news/2026-12-25/jake-paul-cedric-doumbe/107536616",
+     "source": "ABC Australia",
+     "region": "澳大利亚"
+    },
+    {
+     "title": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
+     "link": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss",
+     "source": "Al Jazeera",
+     "region": "卡塔尔"
+    }
+   ]
+  },
+  {
    "title": "Storms spark US holiday travel chaos",
    "summary": "Thousands of flights have been delayed or grounded at one of the busiest times of the year for air travel.",
    "link": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "region": "德国",
    "field": "气候环境",
-   "date": "2026-12-24T22:30+00:00",
-   "nSources": 5,
+   "date": "2026-12-25T05:13+00:00",
+   "nSources": 4,
    "regions": [
-    "卡塔尔",
+    "印度",
     "德国",
     "美国",
-    "英国",
     "香港"
    ],
-   "score": 12.5,
+   "score": 10.0,
    "coverage": [
     {
      "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
@@ -302,55 +450,128 @@
      "region": "香港"
     },
     {
-     "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
-     "link": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
-     "source": "Al Jazeera",
-     "region": "卡塔尔"
-    },
-    {
      "title": "Storms spark US holiday travel chaos",
      "link": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-rdf",
      "source": "DW",
      "region": "德国"
     },
     {
-     "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
-     "link": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
-     "source": "The Guardian",
-     "region": "英国"
+     "title": "Wretched weather in U.S. prompts holiday travel chaos",
+     "link": "https://www.thehindu.com/news/international/wretched-weather-in-us-prompts-holiday-travel-chaos/article71855658.ece",
+     "source": "The Hindu",
+     "region": "印度"
     }
    ]
   },
   {
-   "title": "Russia and Ukraine largely observe holiday ceasefire",
-   "summary": "Conflict slows but both sides report violations of truce brokered by US President Donald Trump",
-   "link": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1",
-   "source": "Financial Times",
+   "title": "DR Congo floods kill at least 115 in Kinshasa",
+   "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+   "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Science",
    "region": "英国",
+   "field": "气候环境",
+   "date": "2026-12-25T03:45+00:00",
+   "nSources": 4,
+   "regions": [
+    "卡塔尔",
+    "印度",
+    "澳大利亚",
+    "英国"
+   ],
+   "score": 10.0,
+   "coverage": [
+    {
+     "title": "At least 115 people killed in Congo during days of flooding",
+     "link": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422",
+     "source": "ABC Australia",
+     "region": "澳大利亚"
+    },
+    {
+     "title": "DR Congo floods kill at least 115 in Kinshasa",
+     "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Science",
+     "region": "英国"
+    },
+    {
+     "title": "At least 115 people killed in Congo during days of flooding in Kinshasa",
+     "link": "https://www.thehindu.com/news/international/congo-deaths-during-days-of-flooding-in-kinshasa/article71854619.ece",
+     "source": "The Hindu",
+     "region": "印度"
+    },
+    {
+     "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+     "link": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
+     "source": "Al Jazeera",
+     "region": "卡塔尔"
+    }
+   ]
+  },
+  {
+   "title": "ISS astronauts make Christmas Eve spacewalk to replace failed pump",
+   "summary": "Canadian astronaut Joshua Kutryk and NASA’s Anil Menon started a Christmas Eve spacewalk outside the International Space Station on Thursday to replace a failed external cooling pump. A follow-up spacewalk is scheduled for Saturday.",
+   "link": "https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump",
+   "source": "France 24",
+   "region": "法国",
+   "field": "科学",
+   "date": "2026-12-25T01:01+00:00",
+   "nSources": 4,
+   "regions": [
+    "新加坡",
+    "法国",
+    "英国",
+    "香港"
+   ],
+   "score": 10.0,
+   "coverage": [
+    {
+     "title": "ISS astronauts make Christmas Eve spacewalk to replace failed pump",
+     "link": "https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump",
+     "source": "France 24",
+     "region": "法国"
+    },
+    {
+     "title": "Astronauts make Christmas Eve spacewalk to repair failed ISS cooling pump",
+     "link": "https://www.scmp.com/news/world/united-states-canada/article/3379291/astronauts-make-christmas-eve-spacewalk-replace-iss-cooling-pump",
+     "source": "SCMP",
+     "region": "香港"
+    },
+    {
+     "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+     "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "region": "英国"
+    },
+    {
+     "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+     "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Science",
+     "region": "英国"
+    },
+    {
+     "title": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system",
+     "link": "https://www.channelnewsasia.com/business/astronauts-conduct-6-hour-spacewalk-in-bid-repair-critical-space-station-cooling-system-6736661",
+     "source": "CNA",
+     "region": "新加坡"
+    }
+   ]
+  },
+  {
+   "title": "Russia, Ukraine accuse each other of violating Christmas ceasefire",
+   "summary": "The U.S.-brokered ceasefire took effect at 11:01 p.m. Wednesday (2101 GMT) (December 23, 2026), after a Russian missile and drone barrage killed 17 people, wounded dozens and forced authorities to close a key bridge in Kyiv, officials said",
+   "link": "https://www.thehindu.com/news/international/russia-ukraine-accuse-each-other-of-violating-christmas-ceasefire/article71853459.ece",
+   "source": "The Hindu",
+   "region": "印度",
    "field": "国际",
    "date": "2026-12-24T19:34+00:00",
-   "nSources": 5,
+   "nSources": 4,
    "regions": [
     "俄罗斯（独立媒体）",
     "印度",
     "澳大利亚",
-    "美国",
-    "英国"
+    "美国"
    ],
-   "score": 12.5,
+   "score": 10.0,
    "coverage": [
-    {
-     "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
-     "link": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
-     "source": "The Guardian",
-     "region": "英国"
-    },
-    {
-     "title": "Russia and Ukraine largely observe holiday ceasefire",
-     "link": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "region": "英国"
-    },
     {
      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
      "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
@@ -376,280 +597,355 @@
      "region": "俄罗斯（独立媒体）"
     }
    ]
-  },
-  {
-   "title": "Trump says weighing whether Cuba military action necessary",
-   "summary": "US President Donald Trump said Thursday he would decide in the \"next couple of weeks\" whether launching military operations against Cuba was necessary, dampening expectations of a year-end intervention.",
-   "link": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
-   "source": "France 24",
-   "region": "法国",
-   "field": "科技",
-   "date": "2026-12-25T00:33+00:00",
-   "nSources": 5,
-   "regions": [
-    "新加坡",
-    "法国",
-    "英国",
-    "香港"
-   ],
-   "score": 11.0,
-   "coverage": [
-    {
-     "title": "Democrats say they will oppose any US military action in Cuba",
-     "link": "https://www.ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "region": "英国"
-    },
-    {
-     "title": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
-     "link": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures",
-     "source": "SCMP",
-     "region": "香港"
-    },
-    {
-     "title": "Trump says weighing whether Cuba military action necessary",
-     "link": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
-     "source": "France 24",
-     "region": "法国"
-    },
-    {
-     "title": "Trump to sign Bill restricting China's access to AI chips; Beijing warns of countermeasures",
-     "link": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-warns-countermeasures-6736406",
-     "source": "CNA",
-     "region": "新加坡"
-    },
-    {
-     "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-     "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-     "source": "The Guardian",
-     "region": "英国"
-    }
-   ]
-  },
-  {
-   "title": "A Christmas message from the International Space Station",
-   "summary": "Crew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
-   "source": "Al Jazeera",
-   "region": "卡塔尔",
-   "field": "科学",
-   "date": "2026-12-25T00:36+00:00",
-   "nSources": 4,
-   "regions": [
-    "卡塔尔",
-    "法国",
-    "英国",
-    "香港"
-   ],
-   "score": 10.0,
-   "coverage": [
-    {
-     "title": "ISS astronauts make Christmas Eve spacewalk to replace failed pump",
-     "link": "https://www.france24.com/en/science/20261224-iss-astronauts-make-christmas-eve-spacewalk-to-replace-cooling-pump",
-     "source": "France 24",
-     "region": "法国"
-    },
-    {
-     "title": "Astronauts make Christmas Eve spacewalk to replace failed ISS cooling pump",
-     "link": "https://www.scmp.com/news/world/united-states-canada/article/3379291/astronauts-make-christmas-eve-spacewalk-replace-iss-cooling-pump",
-     "source": "SCMP",
-     "region": "香港"
-    },
-    {
-     "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
-     "link": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
-     "source": "Al Jazeera",
-     "region": "卡塔尔"
-    },
-    {
-     "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-     "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "region": "英国"
-    },
-    {
-     "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-     "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Science",
-     "region": "英国"
-    }
-   ]
-  },
-  {
-   "title": "Death toll rises to 61 in Peru mudslide linked to El Nino",
-   "summary": "Authorities have declared a “state of emergency” in the San Gaban district because of the danger posed by ongoing heavy rains",
-   "link": "https://www.thehindu.com/news/international/death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino/article71851769.ece",
-   "source": "The Hindu",
-   "region": "印度",
-   "field": "国际",
-   "date": "2026-12-24T13:07+00:00",
-   "nSources": 4,
-   "regions": [
-    "印度",
-    "法国",
-    "英国",
-    "非洲"
-   ],
-   "score": 10.0,
-   "coverage": [
-    {
-     "title": "Death toll rises to 61 in Peru mudslide linked to El Nino",
-     "link": "https://www.thehindu.com/news/international/death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino/article71851769.ece",
-     "source": "The Hindu",
-     "region": "印度"
-    },
-    {
-     "title": "Peru: Rescuers search for 60 missing after landslide kills 61",
-     "link": "http://www.africanews.com/2026/12/24/peru-rescuers-search-for-60-missing-after-landslide-kills-61/",
-     "source": "Africanews",
-     "region": "非洲"
-    },
-    {
-     "title": "Peru: Death toll rises to 61 in mudslide linked to El Nino",
-     "link": "https://www.france24.com/en/video/20261224-peru-death-toll-rises-to-61-in-mudslide-linked-to-el-nino",
-     "source": "France 24",
-     "region": "法国"
-    },
-    {
-     "title": "Peru landslide death toll jumps as rescue efforts continue",
-     "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "region": "英国"
-    }
-   ]
-  },
-  {
-   "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-   "summary": "Elon Musk's SpaceX acknowledged for the first time on Wednesday that it had imposed speed limits on Ukraine's use of its Starlink satellite internet service in October, saying it suspected unauthorised drone use. Philip Turle tells us more.",
-   "link": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
-   "source": "France 24",
-   "region": "法国",
-   "field": "科技",
-   "date": "2026-12-24T12:52+00:00",
-   "nSources": 4,
-   "regions": [
-    "印度",
-    "法国",
-    "美国",
-    "英国"
-   ],
-   "score": 10.0,
-   "coverage": [
-    {
-     "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-     "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-     "source": "CNBC",
-     "region": "美国"
-    },
-    {
-     "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-     "link": "https://www.france24.com/en/video/20261224-spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
-     "source": "France 24",
-     "region": "法国"
-    },
-    {
-     "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
-     "link": "https://www.thehindu.com/news/international/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use/article71852249.ece",
-     "source": "The Hindu",
-     "region": "印度"
-    },
-    {
-     "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-     "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Science",
-     "region": "英国"
-    },
-    {
-     "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-     "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Tech",
-     "region": "英国"
-    }
-   ]
-  },
-  {
-   "title": "Paul knocked out before farcical KSI confrontation",
-   "summary": "Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe before squaring up to fellow YouTuber KSI on a farcical night in Dubai.",
-   "link": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "region": "英国",
-   "field": "国际",
-   "date": "2026-12-25T00:35+00:00",
-   "nSources": 3,
-   "regions": [
-    "新加坡",
-    "澳大利亚",
-    "英国"
-   ],
-   "score": 7.5,
-   "coverage": [
-    {
-     "title": "Doumbe hands Paul another devastating knockout loss",
-     "link": "https://www.channelnewsasia.com/sport/doumbe-hands-paul-another-devastating-knockout-loss-6736596",
-     "source": "CNA",
-     "region": "新加坡"
-    },
-    {
-     "title": "Paul knocked out before farcical KSI confrontation",
-     "link": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "region": "英国"
-    },
-    {
-     "title": "Doumbe hands Jake Paul another devastating knockout loss",
-     "link": "https://www.abc.net.au/news/2026-12-25/jake-paul-cedric-doumbe/107536616",
-     "source": "ABC Australia",
-     "region": "澳大利亚"
-    }
-   ]
-  },
-  {
-   "title": "In call with Macron, Iranian president rejects cyberattack accusations",
-   "summary": "French president urges Tehran to stop 'hostile actions' as Paris blames the IRGC for hacks on supermarket fridges.",
-   "link": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
-   "source": "Al Jazeera",
-   "region": "卡塔尔",
-   "field": "国际",
-   "date": "2026-12-24T23:37+00:00",
-   "nSources": 3,
-   "regions": [
-    "卡塔尔",
-    "新加坡",
-    "法国"
-   ],
-   "score": 7.5,
-   "coverage": [
-    {
-     "title": "Macron condemns Tehran's 'hostile actions' against France in call with Iranian president",
-     "link": "https://www.france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian",
-     "source": "France 24",
-     "region": "法国"
-    },
-    {
-     "title": "Macron says he asked Iranian president to stop ‘hostile actions’ against France",
-     "link": "https://www.channelnewsasia.com/world/macron-says-he-asked-iranian-president-stop-hostile-actions-against-france-6736476",
-     "source": "CNA",
-     "region": "新加坡"
-    },
-    {
-     "title": "In call with Macron, Iranian president rejects cyberattack accusations",
-     "link": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
-     "source": "Al Jazeera",
-     "region": "卡塔尔"
-    }
-   ]
   }
  ],
  "fields": {
+  "科技": [
+   {
+    "title": "Sale of Meta smart glasses banned in Netherlands",
+    "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+    "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "region": "英国",
+    "field": "科技",
+    "date": "2026-12-24T16:40+00:00",
+    "nSources": 4,
+    "regions": [
+     "德国",
+     "美国",
+     "英国",
+     "香港"
+    ],
+    "score": 10.0,
+    "coverage": [
+     {
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "source": "The Verge",
+      "region": "美国"
+     },
+     {
+      "title": "Dutch court orders Meta to halt smart glasses sales over privacy fears",
+      "link": "https://www.scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears",
+      "source": "SCMP",
+      "region": "香港"
+     },
+     {
+      "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+      "link": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+      "source": "The Guardian",
+      "region": "英国"
+     },
+     {
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "link": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "region": "德国"
+     },
+     {
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "region": "英国"
+     },
+     {
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "region": "英国"
+     },
+     {
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Tech",
+      "region": "英国"
+     }
+    ]
+   },
+   {
+    "title": "The US is tightening its grip on AI chips. Here's what it means",
+    "summary": "US President Donald Trump says he will sign legislation tightening restrictions on China's access to advanced American AI chips.",
+    "link": "https://www.abc.net.au/news/2026-12-25/here-s-what-s-in-the-china-chip-curbs-bill-trump-will-sign/107536620",
+    "source": "ABC Australia",
+    "region": "澳大利亚",
+    "field": "科技",
+    "date": "2026-12-25T02:45+00:00",
+    "nSources": 3,
+    "regions": [
+     "新加坡",
+     "澳大利亚",
+     "英国"
+    ],
+    "score": 7.5,
+    "coverage": [
+     {
+      "title": "Trump to sign Bill restricting China's access to AI chips; Beijing threatens retaliation",
+      "link": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-threatens-retaliation-6736406",
+      "source": "CNA",
+      "region": "新加坡"
+     },
+     {
+      "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+      "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+      "source": "The Guardian",
+      "region": "英国"
+     },
+     {
+      "title": "The US is tightening its grip on AI chips. Here's what it means",
+      "link": "https://www.abc.net.au/news/2026-12-25/here-s-what-s-in-the-china-chip-curbs-bill-trump-will-sign/107536620",
+      "source": "ABC Australia",
+      "region": "澳大利亚"
+     }
+    ]
+   },
+   {
+    "title": "South Korea flags suspected AI hack that exposed data of 860,000 travellers",
+    "summary": "South ⁠Korea’s customs agency ⁠said on Friday that a suspected AI-powered hack had breached its online declaration system for travellers, exposing the personal data of an estimated ‌860,000 people. The suspected hack comes amid a wave of cyberattacks in South Korea in recent mont",
+    "link": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
+    "source": "SCMP",
+    "region": "香港",
+    "field": "科技",
+    "date": "2026-12-25T07:14+00:00",
+    "nSources": 2,
+    "regions": [
+     "韩国",
+     "香港"
+    ],
+    "score": 5.0,
+    "coverage": [
+     {
+      "title": "(URGENT) Data of 860,000 people believed leaked in AI-assisted hack of S. Korea's customs declaration website for travelers",
+      "link": "https://en.yna.co.kr/view/AEN20261225002400315",
+      "source": "Yonhap",
+      "region": "韩国"
+     },
+     {
+      "title": "South Korea flags suspected AI hack that exposed data of 860,000 travellers",
+      "link": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
+      "source": "SCMP",
+      "region": "香港"
+     }
+    ]
+   },
+   {
+    "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+    "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+    "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Science",
+    "region": "英国",
+    "field": "科技",
+    "date": "2026-12-24T12:52+00:00",
+    "nSources": 2,
+    "regions": [
+     "印度",
+     "英国"
+    ],
+    "score": 5.0,
+    "coverage": [
+     {
+      "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
+      "link": "https://www.thehindu.com/news/international/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use/article71852249.ece",
+      "source": "The Hindu",
+      "region": "印度"
+     },
+     {
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "region": "英国"
+     },
+     {
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Tech",
+      "region": "英国"
+     }
+    ]
+   },
+   {
+    "title": "OpenAI's Altman warns AI reached turning point, urges stronger federal oversight",
+    "summary": "While reiterating his proposal of a federal agency to help regulate AI, Sam Altman said: ‘OpenAI's commitment to safety does not depend on whether or how governments regulate AI.’",
+    "link": "https://www.thehindu.com/news/international/openais-altman-warns-ai-reached-turning-point-urges-stronger-federal-oversight/article71855650.ece",
+    "source": "The Hindu",
+    "region": "印度",
+    "field": "科技",
+    "date": "2026-12-25T05:20+00:00",
+    "nSources": 1,
+    "regions": [
+     "印度",
+     "英国"
+    ],
+    "score": 4.0,
+    "coverage": [
+     {
+      "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+      "link": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
+      "source": "The Guardian",
+      "region": "英国"
+     },
+     {
+      "title": "OpenAI's Altman warns AI reached turning point, urges stronger federal oversight",
+      "link": "https://www.thehindu.com/news/international/openais-altman-warns-ai-reached-turning-point-urges-stronger-federal-oversight/article71855650.ece",
+      "source": "The Hindu",
+      "region": "印度"
+     }
+    ]
+   },
+   {
+    "title": "JCS chief inspects military readiness ahead of year-end holidays",
+    "summary": "SEOUL, Dec. 24 (Yonhap) -- South Korea's top military officer visited the Marine...",
+    "link": "https://en.yna.co.kr/view/AEN20261224008200315",
+    "source": "Yonhap",
+    "region": "韩国",
+    "field": "科技",
+    "date": "2026-12-25T09:51+00:00",
+    "nSources": 1,
+    "regions": [
+     "韩国"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "PM celebrates 3 millionth patent, vows to ensure fair compensation for IP rights",
+      "link": "https://en.yna.co.kr/view/AEN20261224005800315",
+      "source": "Yonhap",
+      "region": "韩国"
+     }
+    ]
+   },
+   {
+    "title": "日本2027年度防卫费猛增 达历史最高水平",
+    "summary": "日本政府在25日经内阁会议决定的2027年度预算案中，防卫费达到创历史新高的13兆3891亿日元（包括驻日美军重组经费等）。与2026年度初始预算的9兆353亿日元相比，几乎增加至1.5倍。作为新一轮防卫力量整备计划的第一年，日本将引进海外开发的人工智能（AI），以支持自卫队迅速作出决策。为加强反击能力，政府列入433亿日元预算，用于建造配备垂直导弹发射装置（VLS）的潜艇所需的基础设施建设及相关调查。",
+    "link": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261225-%E6%97%A5%E6%9C%AC2027%E5%B9%B4%E5%BA%A6%E9%98%B2%E5%8D%AB%E8%B4%B9%E7%8C%9B%E5%A2%9E-%E8%BE%BE%E5%8E%86%E5%8F%B2%E6%9C%80%E9%AB%98%E6%B0%B4%E5%B9%B3",
+    "source": "RFI 中文",
+    "region": "中文",
+    "field": "科技",
+    "date": "2026-12-25T09:07+00:00",
+    "nSources": 1,
+    "regions": [
+     "中文"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "日本2027年度防卫费猛增 达历史最高水平",
+      "link": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261225-%E6%97%A5%E6%9C%AC2027%E5%B9%B4%E5%BA%A6%E9%98%B2%E5%8D%AB%E8%B4%B9%E7%8C%9B%E5%A2%9E-%E8%BE%BE%E5%8E%86%E5%8F%B2%E6%9C%80%E9%AB%98%E6%B0%B4%E5%B9%B3",
+      "source": "RFI 中文",
+      "region": "中文"
+     }
+    ]
+   },
+   {
+    "title": "Stealth-ready? China’s Shandong appears to have left dry dock after a year-long overhaul",
+    "summary": "China’s second aircraft carrier, the Shandong, appeared to leave dry dock earlier this week in a major step towards completing nearly a year of maintenance. A commercial satellite image widely circulated on social media showed the Shandong to be halfway out of dry dock at Yulin N",
+    "link": "https://www.scmp.com/news/china/military/article/3379329/stealth-ready-chinas-shandong-appears-have-left-dry-dock-after-year-long-overhaul",
+    "source": "SCMP",
+    "region": "香港",
+    "field": "科技",
+    "date": "2026-12-25T08:00+00:00",
+    "nSources": 1,
+    "regions": [
+     "香港"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Stealth-ready? China’s Shandong appears to have left dry dock after a year-long overhaul",
+      "link": "https://www.scmp.com/news/china/military/article/3379329/stealth-ready-chinas-shandong-appears-have-left-dry-dock-after-year-long-overhaul",
+      "source": "SCMP",
+      "region": "香港"
+     }
+    ]
+   }
+  ],
   "国际": [
    {
-    "title": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world",
-    "summary": "Pope Leo on Thursday lamented the “tangled ⁠threads” of world ⁠affairs as he compared current geopolitical ⁠tensions to those at the height of the Cold War in the 1960s, and urged people in a Christmas Eve sermon to serve God by helping others. Leo, who has decried the direction ",
-    "link": "https://www.scmp.com/news/world/europe/article/3379296/pope-leo-christmas-eve-appeals-unity-complicated-world",
+    "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
+    "summary": "A suicide bomber blew himself up among mourners attending a funeral in the restive Khyber-Pakhtunkhwa province in northwestern Pakistan, in one of the deadliest attacks in the country in recent years.",
+    "link": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf",
+    "source": "DW",
+    "region": "德国",
+    "field": "国际",
+    "date": "2026-12-24T15:31+00:00",
+    "nSources": 4,
+    "regions": [
+     "印度",
+     "德国",
+     "美国",
+     "英国"
+    ],
+    "score": 10.0,
+    "coverage": [
+     {
+      "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+      "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+      "source": "NPR",
+      "region": "美国"
+     },
+     {
+      "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
+      "link": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "region": "德国"
+     },
+     {
+      "title": "At least 27 killed in suicide blast in Pakistan’s Khyber Pakhtunkhwa",
+      "link": "https://www.thehindu.com/news/international/several-people-killed-in-suicide-blast-in-pakistan-khyber-pakhtunkhwa/article71852116.ece",
+      "source": "The Hindu",
+      "region": "印度"
+     },
+     {
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "region": "英国"
+     }
+    ]
+   },
+   {
+    "title": "Missing man, 76, found dead on Lion Rock after 8-day search",
+    "summary": "A 76-year-old man who went missing from his residential care home eight days ago has been found dead on the hillside of Lion Rock. Police said Lam Yui-tong was found at around noon on Friday and certified dead at the scene, with firefighters carrying his body down the hill. Lam l",
+    "link": "https://www.scmp.com/news/hong-kong/article/3379341/missing-man-76-found-dead-lion-rock-after-8-day-search",
     "source": "SCMP",
     "region": "香港",
     "field": "国际",
-    "date": "2026-12-24T23:02+00:00",
+    "date": "2026-12-25T08:46+00:00",
+    "nSources": 3,
+    "regions": [
+     "澳大利亚",
+     "英国",
+     "香港"
+    ],
+    "score": 7.5,
+    "coverage": [
+     {
+      "title": "Five dead in Tasmanian boat accident as two more bodies found",
+      "link": "https://www.abc.net.au/news/2026-12-25/two-more-bodies-found-after-bicheno-boating-accident/107536568",
+      "source": "ABC Australia",
+      "region": "澳大利亚"
+     },
+     {
+      "title": "Two men found dead after bodies of three children located in search for missing boat off Tasmania",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb",
+      "source": "The Guardian",
+      "region": "英国"
+     },
+     {
+      "title": "Missing man, 76, found dead on Lion Rock after 8-day search",
+      "link": "https://www.scmp.com/news/hong-kong/article/3379341/missing-man-76-found-dead-lion-rock-after-8-day-search",
+      "source": "SCMP",
+      "region": "香港"
+     }
+    ]
+   },
+   {
+    "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
+    "summary": "The Pope also lamented “the ⁠many moments when humanity has found itself powerless to heal the wounds caused by its own errors, injustices and deceptions.”",
+    "link": "https://www.thehindu.com/news/international/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world/article71854607.ece",
+    "source": "The Hindu",
+    "region": "印度",
+    "field": "国际",
+    "date": "2026-12-25T07:04+00:00",
     "nSources": 3,
     "regions": [
      "印度",
@@ -658,12 +954,6 @@
     ],
     "score": 7.5,
     "coverage": [
-     {
-      "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
-      "link": "https://www.thehindu.com/news/international/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world/article71854607.ece",
-      "source": "The Hindu",
-      "region": "印度"
-     },
      {
       "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
       "link": "https://www.channelnewsasia.com/world/pope-leo-christmas-eve-appeals-unity-in-complicated-world-6736556",
@@ -675,114 +965,48 @@
       "link": "https://www.scmp.com/news/world/europe/article/3379296/pope-leo-christmas-eve-appeals-unity-complicated-world",
       "source": "SCMP",
       "region": "香港"
-     }
-    ]
-   },
-   {
-    "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
-    "summary": "Palestinians mark a muted Christmas Eve under occupation.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
-    "source": "Al Jazeera",
-    "region": "卡塔尔",
-    "field": "国际",
-    "date": "2026-12-24T20:30+00:00",
-    "nSources": 3,
-    "regions": [
-     "卡塔尔",
-     "印度",
-     "非洲"
-    ],
-    "score": 7.5,
-    "coverage": [
-     {
-      "title": "Bethlehem celebrates Christmas with hopes for post-war turnaround",
-      "link": "https://www.thehindu.com/news/international/bethlehem-celebrates-christmas-with-hopes-for-post-war-turnaround/article71852922.ece",
-      "source": "The Hindu",
-      "region": "印度"
      },
      {
-      "title": "Christmas traditions bring Bethlehem's Manger Square to life",
-      "link": "http://www.africanews.com/2026/12/24/christmas-traditions-bring-bethlehems-manger-square-to-life/",
-      "source": "Africanews",
-      "region": "非洲"
-     },
-     {
-      "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
-      "source": "Al Jazeera",
-      "region": "卡塔尔"
-     }
-    ]
-   },
-   {
-    "title": "Lebanon on the brink: On the protests by Hezbollah",
-    "summary": "Hezbollah is unlikely to give up arms if the Israeli occupation continues",
-    "link": "https://www.thehindu.com/opinion/editorial/lebanon-on-the-brink-on-the-protests-by-hezbollah/article71852946.ece",
-    "source": "The Hindu",
-    "region": "印度",
-    "field": "国际",
-    "date": "2026-12-24T19:20+00:00",
-    "nSources": 3,
-    "regions": [
-     "中国（官方）",
-     "卡塔尔",
-     "印度"
-    ],
-    "score": 7.5,
-    "coverage": [
-     {
-      "title": "Christmas tree set ablaze in Beirut amid Hezbollah protests",
-      "link": "https://newsus.cgtn.com/news/2026-12-24/Christmas-tree-set-ablaze-in-Beirut-amid-Hezbollah-protests-1T7YnGcxfmU/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-      "source": "CGTN",
-      "region": "中国（官方）"
-     },
-     {
-      "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
-      "link": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
-      "source": "Al Jazeera",
-      "region": "卡塔尔"
-     },
-     {
-      "title": "Lebanon on the brink: On the protests by Hezbollah",
-      "link": "https://www.thehindu.com/opinion/editorial/lebanon-on-the-brink-on-the-protests-by-hezbollah/article71852946.ece",
+      "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
+      "link": "https://www.thehindu.com/news/international/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world/article71854607.ece",
       "source": "The Hindu",
       "region": "印度"
      }
     ]
    },
    {
-    "title": "US judge blocks Trump plan to deport Somali refugees",
-    "summary": "A US federal judge has temporarily blocked a plan by the Trump administration to deport thousands of Somali refugees.",
-    "link": "http://www.africanews.com/2026/12/24/us-judge-blocks-trump-plan-to-deport-somali-refugees/",
-    "source": "Africanews",
-    "region": "非洲",
+    "title": "Ukraine: Is there any chance of an extension to the ceasefire?",
+    "summary": "Five European powers and the EU said Thursday that a Christmas truce in Ukraine offered a \"unique\" opportunity to end the nearly five-year war with Russia, calling for the ceasefire to be extended for a full two weeks. We discuss this with France 24's Philip Turle and our corresp",
+    "link": "https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire",
+    "source": "France 24",
+    "region": "法国",
     "field": "国际",
-    "date": "2026-12-24T13:55+00:00",
+    "date": "2026-12-25T02:59+00:00",
     "nSources": 3,
     "regions": [
-     "联合国",
-     "英国",
-     "非洲"
+     "乌克兰",
+     "法国",
+     "英国"
     ],
     "score": 7.5,
     "coverage": [
      {
-      "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-      "link": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+      "title": "'Unique opportunity' — Europe wants Christmas ceasefire in Ukraine to last beyond holidays",
+      "link": "https://kyivindependent.com/unique-opportunity-europe-wants-christmas-ceasefire-in-ukraine-to-last-beyond-holidays/",
+      "source": "Kyiv Independent",
+      "region": "乌克兰"
+     },
+     {
+      "title": "Ukraine: Is there any chance of an extension to the ceasefire?",
+      "link": "https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire",
+      "source": "France 24",
+      "region": "法国"
+     },
+     {
+      "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+      "link": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
       "source": "The Guardian",
       "region": "英国"
-     },
-     {
-      "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169073",
-      "source": "UN News",
-      "region": "联合国"
-     },
-     {
-      "title": "US judge blocks Trump plan to deport Somali refugees",
-      "link": "http://www.africanews.com/2026/12/24/us-judge-blocks-trump-plan-to-deport-somali-refugees/",
-      "source": "Africanews",
-      "region": "非洲"
      }
     ]
    },
@@ -793,569 +1017,43 @@
     "source": "Africanews",
     "region": "非洲",
     "field": "国际",
-    "date": "2026-12-24T09:52+00:00",
-    "nSources": 3,
+    "date": "2026-12-25T09:47+00:00",
+    "nSources": 2,
     "regions": [
-     "中国（官方）",
-     "印度",
+     "美国",
      "非洲"
     ],
-    "score": 7.5,
+    "score": 5.0,
     "coverage": [
-     {
-      "title": "UN General Assembly appoints Pollard as caretaker secretary-general",
-      "link": "https://news.cgtn.com/news/2026-12-24/UN-General-Assembly-appoints-Pollard-as-caretaker-secretary-general-1T7ZSsSnh3q/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-      "source": "CGTN",
-      "region": "中国（官方）"
-     },
-     {
-      "title": "India voices support for Catherine Pollard; criticises UNSC’s inability to name Guterres’ successor in time",
-      "link": "https://www.thehindu.com/news/national/india-voices-support-for-catherine-pollard-criticises-unscs-inability-to-name-guterres-successor-in-time/article71851388.ece",
-      "source": "The Hindu",
-      "region": "印度"
-     },
      {
       "title": "Catherine Pollard sworn in caretaker UN secretary-general",
       "link": "http://www.africanews.com/2026/12/24/catherine-pollard-sworn-in-caretaker-un-secretary-general/",
       "source": "Africanews",
       "region": "非洲"
-     }
-    ]
-   },
-   {
-    "title": "Two more bodies found after boating accident off Tasmania's coast",
-    "summary": "The bodies of two missing men have been found washed up on a shore after an extensive search for a missing recreational boat and its five occupants.",
-    "link": "https://www.abc.net.au/news/2026-12-25/two-more-bodies-found-after-bicheno-boating-accident/107536568",
-    "source": "ABC Australia",
-    "region": "澳大利亚",
-    "field": "国际",
-    "date": "2026-12-25T01:04+00:00",
-    "nSources": 2,
-    "regions": [
-     "澳大利亚",
-     "英国"
-    ],
-    "score": 5.0,
-    "coverage": [
-     {
-      "title": "Bodies of three children found in search for missing boat off Tasmania’s east coast",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/24/three-bodies-found-in-search-for-missing-boat-carrying-children-off-tasmanias-east-coast",
-      "source": "The Guardian",
-      "region": "英国"
      },
      {
-      "title": "Two more bodies found after boating accident off Tasmania's coast",
-      "link": "https://www.abc.net.au/news/2026-12-25/two-more-bodies-found-after-bicheno-boating-accident/107536568",
-      "source": "ABC Australia",
-      "region": "澳大利亚"
-     }
-    ]
-   },
-   {
-    "title": "Libya’s eastern commander hands military command to son in succession move",
-    "summary": "Eastern Libya's military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
-    "source": "Al Jazeera",
-    "region": "卡塔尔",
-    "field": "国际",
-    "date": "2026-12-24T23:28+00:00",
-    "nSources": 2,
-    "regions": [
-     "卡塔尔",
-     "非洲"
-    ],
-    "score": 5.0,
-    "coverage": [
-     {
-      "title": "Saddam Haftar attends military drills after appointment as eastern Libya army chief",
-      "link": "http://www.africanews.com/2026/12/24/saddam-haftar-attends-military-drills-after-appointment-as-eastern-libya-army-chief/",
-      "source": "Africanews",
-      "region": "非洲"
-     },
-     {
-      "title": "Libya’s eastern commander hands military command to son in succession move",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
-      "source": "Al Jazeera",
-      "region": "卡塔尔"
-     }
-    ]
-   },
-   {
-    "title": "Five killed in Iraq militia incident, cause disputed",
-    "summary": "The sources described the incident as an ‌attack, but Iraqi authorities said they had found no evidence of ‌an airstrike or that the vehicles ‌had ⁠been targeted",
-    "link": "https://www.thehindu.com/news/international/five-killed-in-iraq-militia-incident-cause-disputed/article71854620.ece",
-    "source": "The Hindu",
-    "region": "印度",
-    "field": "国际",
-    "date": "2026-12-24T23:08+00:00",
-    "nSources": 2,
-    "regions": [
-     "卡塔尔",
-     "印度"
-    ],
-    "score": 5.0,
-    "coverage": [
-     {
-      "title": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
-      "link": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
-      "source": "Al Jazeera",
-      "region": "卡塔尔"
-     },
-     {
-      "title": "Five killed in Iraq militia incident, cause disputed",
-      "link": "https://www.thehindu.com/news/international/five-killed-in-iraq-militia-incident-cause-disputed/article71854620.ece",
-      "source": "The Hindu",
-      "region": "印度"
-     }
-    ]
-   }
-  ],
-  "经济": [
-   {
-    "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
-    "summary": "Al Jazeera’s Nida Ibrahim reflects on Christmas Eve in her hometown of Bethlehem, in the occupied West Bank.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
-    "source": "Al Jazeera",
-    "region": "卡塔尔",
-    "field": "经济",
-    "date": "2026-12-24T19:52+00:00",
-    "nSources": 3,
-    "regions": [
-     "卡塔尔",
-     "新加坡",
-     "法国"
-    ],
-    "score": 7.5,
-    "coverage": [
-     {
-      "title": "Bethlehem celebrates Christmas with hope of better future for occupied West Bank",
-      "link": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
-      "source": "France 24",
-      "region": "法国"
-     },
-     {
-      "title": "Bethlehem celebrates Christmas with hopes for brighter post-war future",
-      "link": "https://www.channelnewsasia.com/world/bethlehem-celebrates-christmas-hopes-brighter-post-war-future-6736451",
-      "source": "CNA",
-      "region": "新加坡"
-     },
-     {
-      "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
-      "source": "Al Jazeera",
-      "region": "卡塔尔"
-     }
-    ]
-   },
-   {
-    "title": "China’s export curbs on mini jet engines punish Ukraine’s war effort",
-    "summary": "Kyiv officials and defence manufacturers say Chinese trade regime is harder on Ukraine than on Russian companies",
-    "link": "https://www.ft.com/content/54a70def-fd70-4950-bea6-4cfa0bd42def?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "region": "英国",
-    "field": "经济",
-    "date": "2026-12-24T19:13+00:00",
-    "nSources": 2,
-    "regions": [
-     "俄罗斯（独立媒体）",
-     "英国"
-    ],
-    "score": 5.0,
-    "coverage": [
-     {
-      "title": "China’s export curbs on mini jet engines punish Ukraine’s war effort",
-      "link": "https://www.ft.com/content/54a70def-fd70-4950-bea6-4cfa0bd42def?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "region": "英国"
-     },
-     {
-      "title": "China’s jet engine curbs backfire on Ukraine, Financial Times reports",
-      "link": "https://meduza.io/en/news/2026/12/24/china-s-jet-engine-curbs-backfire-on-ukraine-financial-times-reports",
-      "source": "Meduza",
-      "region": "俄罗斯（独立媒体）"
-     }
-    ]
-   },
-   {
-    "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-    "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
-    "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "region": "英国",
-    "field": "经济",
-    "date": "2026-12-24T15:28+00:00",
-    "nSources": 2,
-    "regions": [
-     "英国"
-    ],
-    "score": 3.5,
-    "coverage": [
-     {
-      "title": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals",
-      "link": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
-      "source": "The Guardian",
-      "region": "英国"
-     },
-     {
-      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-      "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "region": "英国"
-     }
-    ]
-   },
-   {
-    "title": "Trump orders review of offshoring of American jobs through GCCs",
-    "summary": "U.S. Secretary of Labour Keith Sonderling said in a post on X that his department will use every tool at its disposal to end the practice of shipping American jobs overseas",
-    "link": "https://www.thehindu.com/news/international/trump-orders-review-of-offshoring-of-american-jobs-through-gccs/article71855421.ece",
-    "source": "The Hindu",
-    "region": "印度",
-    "field": "经济",
-    "date": "2026-12-25T01:09+00:00",
-    "nSources": 1,
-    "regions": [
-     "印度"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Trump orders review of offshoring of American jobs through GCCs",
-      "link": "https://www.thehindu.com/news/international/trump-orders-review-of-offshoring-of-american-jobs-through-gccs/article71855421.ece",
-      "source": "The Hindu",
-      "region": "印度"
-     }
-    ]
-   },
-   {
-    "title": "Inspired by Korean trend, evangelical group brings ‘Jesus Birthday Market’ to Hong Kong",
-    "summary": "Keychains with colourful lights, pocket mirrors, T-shirts, banners with slogans, plush dolls, stickers, pins and photocards are among the common merchandise made by pop idol fans that can be found in Hong Kong and other Asian cities. But at a Christmas market in a Lai Chi Kok sho",
-    "link": "https://www.scmp.com/news/hong-kong/society/article/3379269/inspired-korean-trend-evangelical-group-brings-jesus-birthday-market-hong-kong",
-    "source": "SCMP",
-    "region": "香港",
-    "field": "经济",
-    "date": "2026-12-25T01:00+00:00",
-    "nSources": 1,
-    "regions": [
-     "香港"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Inspired by Korean trend, evangelical group brings ‘Jesus Birthday Market’ to Hong Kong",
-      "link": "https://www.scmp.com/news/hong-kong/society/article/3379269/inspired-korean-trend-evangelical-group-brings-jesus-birthday-market-hong-kong",
-      "source": "SCMP",
-      "region": "香港"
-     }
-    ]
-   },
-   {
-    "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-    "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
-    "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-    "source": "CNBC",
-    "region": "美国",
-    "field": "经济",
-    "date": "2026-12-25T00:22+00:00",
-    "nSources": 1,
-    "regions": [
-     "美国"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-      "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-      "source": "CNBC",
+      "title": "Catherine Pollard to become first female UN secretary general, but only temporarily",
+      "link": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
+      "source": "NPR",
       "region": "美国"
      }
     ]
    },
-   {
-    "title": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes",
-    "summary": "",
-    "link": "https://www.channelnewsasia.com/business/core-inflation-in-japans-capital-hits-1-12-year-high-cements-case-more-boj-hikes-6736606",
-    "source": "CNA",
-    "region": "新加坡",
-    "field": "经济",
-    "date": "2026-12-24T23:41+00:00",
-    "nSources": 1,
-    "regions": [
-     "新加坡"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes",
-      "link": "https://www.channelnewsasia.com/business/core-inflation-in-japans-capital-hits-1-12-year-high-cements-case-more-boj-hikes-6736606",
-      "source": "CNA",
-      "region": "新加坡"
-     }
-    ]
-   },
-   {
-    "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
-    "summary": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
-    "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "region": "英国",
-    "field": "经济",
-    "date": "2026-12-24T22:54+00:00",
-    "nSources": 1,
-    "regions": [
-     "英国"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
-      "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "region": "英国"
-     }
-    ]
-   }
-  ],
-  "气候环境": [
-   {
-    "title": "26 miners rescued from flooded gold mine in northern Bolivia",
-    "summary": "26 miners were rescued in northern Bolivia after being trapped since Monday night in a flooded gold mine.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
-    "source": "Al Jazeera",
-    "region": "卡塔尔",
-    "field": "气候环境",
-    "date": "2026-12-24T16:36+00:00",
-    "nSources": 3,
-    "regions": [
-     "南美",
-     "卡塔尔",
-     "英国"
-    ],
-    "score": 7.5,
-    "coverage": [
-     {
-      "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-      "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-      "source": "The Guardian",
-      "region": "英国"
-     },
-     {
-      "title": "Bolivia races to rescue 34 miners trapped 60 metres underground by flood",
-      "link": "https://en.mercopress.com/2026/12/24/bolivia-races-to-rescue-34-miners-trapped-60-metres-underground-by-flood?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "source": "MercoPress",
-      "region": "南美"
-     },
-     {
-      "title": "26 miners rescued from flooded gold mine in northern Bolivia",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
-      "source": "Al Jazeera",
-      "region": "卡塔尔"
-     }
-    ]
-   },
-   {
-    "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
-    "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-    "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "region": "英国",
-    "field": "气候环境",
-    "date": "2026-12-24T23:14+00:00",
-    "nSources": 2,
-    "regions": [
-     "法国",
-     "英国"
-    ],
-    "score": 5.0,
-    "coverage": [
-     {
-      "title": "US: Snowstorms, heavy rain and fierce winds sweep across the country, disrupting holiday travel",
-      "link": "https://www.france24.com/en/video/20261224-us-snowstorms-heavy-rain-and-fierce-winds-sweep-across-the-country-disrupting-holiday-travel",
-      "source": "France 24",
-      "region": "法国"
-     },
-     {
-      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-      "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "region": "英国"
-     },
-     {
-      "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
-      "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "region": "英国"
-     }
-    ]
-   },
-   {
-    "title": "DR Congo floods kill at least 115 in Kinshasa",
-    "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
-    "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Science",
-    "region": "英国",
-    "field": "气候环境",
-    "date": "2026-12-24T23:14+00:00",
-    "nSources": 2,
-    "regions": [
-     "澳大利亚",
-     "英国"
-    ],
-    "score": 5.0,
-    "coverage": [
-     {
-      "title": "At least 115 people killed in Congo during days of flooding",
-      "link": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422",
-      "source": "ABC Australia",
-      "region": "澳大利亚"
-     },
-     {
-      "title": "DR Congo floods kill at least 115 in Kinshasa",
-      "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "region": "英国"
-     }
-    ]
-   },
-   {
-    "title": "Christmas Day national weather forecast: NSW pummelled by wild weather, Perth swelters",
-    "summary": "Santa has failed to bring summery weather to much of Australia this Christmas Day, with extreme conditions in NSW and cooler temperatures across much of the country",
-    "link": "https://www.abc.net.au/news/2026-12-25/christmas-weather-wrap/107536434",
-    "source": "ABC Australia",
-    "region": "澳大利亚",
-    "field": "气候环境",
-    "date": "2026-12-24T22:30+00:00",
-    "nSources": 1,
-    "regions": [
-     "澳大利亚"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Christmas Day national weather forecast: NSW pummelled by wild weather, Perth swelters",
-      "link": "https://www.abc.net.au/news/2026-12-25/christmas-weather-wrap/107536434",
-      "source": "ABC Australia",
-      "region": "澳大利亚"
-     }
-    ]
-   },
-   {
-    "title": "BBC Inside Science",
-    "summary": "We explore the science and near-global impacts of the extreme weather phenomenon El Nino",
-    "link": "https://www.bbc.co.uk/sounds/play/w3ct978s?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Science",
-    "region": "英国",
-    "field": "气候环境",
-    "date": "2026-12-24T21:00+00:00",
-    "nSources": 1,
-    "regions": [
-     "英国"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "BBC Inside Science",
-      "link": "https://www.bbc.co.uk/sounds/play/w3ct978s?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "region": "英国"
-     }
-    ]
-   },
-   {
-    "title": "Couple told to move caravan parked outside their flood-wrecked home",
-    "summary": "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast.",
-    "link": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Science",
-    "region": "英国",
-    "field": "气候环境",
-    "date": "2026-12-24T18:33+00:00",
-    "nSources": 1,
-    "regions": [
-     "英国"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Couple told to move caravan parked outside their flood-wrecked home",
-      "link": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "region": "英国"
-     }
-    ]
-   },
-   {
-    "title": "Cairo tops global pollution ranking as thick haze blankets capital",
-    "summary": "A thick blanket of dust hung over Cairo on Thursday as the Egyptian capital ranked the world's most polluted major city for a second straight day, according to Swiss monitoring company IQAir",
-    "link": "http://www.africanews.com/2026/12/24/cairo-tops-global-pollution-ranking-as-thick-haze-blankets-capital/",
-    "source": "Africanews",
-    "region": "非洲",
-    "field": "气候环境",
-    "date": "2026-12-24T17:15+00:00",
-    "nSources": 1,
-    "regions": [
-     "非洲"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Cairo tops global pollution ranking as thick haze blankets capital",
-      "link": "http://www.africanews.com/2026/12/24/cairo-tops-global-pollution-ranking-as-thick-haze-blankets-capital/",
-      "source": "Africanews",
-      "region": "非洲"
-     }
-    ]
-   },
-   {
-    "title": "Final supermoon of 2026 lights up sky across Scotland",
-    "summary": "BBC Weather Watchers caught a glimpse of the Cold Moon between the clouds on Wednesday.",
-    "link": "https://www.bbc.co.uk/news/articles/c3zxxrypp5j7o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Science",
-    "region": "英国",
-    "field": "气候环境",
-    "date": "2026-12-24T11:02+00:00",
-    "nSources": 1,
-    "regions": [
-     "英国"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Final supermoon of 2026 lights up sky across Scotland",
-      "link": "https://www.bbc.co.uk/news/articles/c3zxxrypp5j7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "region": "英国"
-     }
-    ]
-   }
-  ],
-  "体育": [
    {
     "title": "Bangladesh: Hasina plans return despite death sentence",
     "summary": "Ousted Bangladeshi prime minister Sheikh Hasina reportedly plans to return to the country on Saturday, after more than two years in exile in India. Sentenced to death for crimes against humanity, her planned return has heightened political tensions, with at least 26 people killed",
     "link": "https://www.france24.com/en/video/20261224-bangladesh-hasina-plans-return-despite-death-sentence",
     "source": "France 24",
     "region": "法国",
-    "field": "体育",
-    "date": "2026-12-24T12:46+00:00",
-    "nSources": 3,
+    "field": "国际",
+    "date": "2026-12-25T09:42+00:00",
+    "nSources": 2,
     "regions": [
-     "印度",
      "法国",
      "英国"
     ],
-    "score": 7.5,
+    "score": 5.0,
     "coverage": [
-     {
-      "title": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
-      "link": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
-      "source": "The Guardian",
-      "region": "英国"
-     },
-     {
-      "title": "Amid talks of her return, a look back at Sheikh Hasina’s first homecoming in 1981",
-      "link": "https://www.thehindu.com/news/international/amid-talks-of-her-return-a-look-back-at-hasinas-first-homecoming-in-1981/article71849996.ece",
-      "source": "The Hindu",
-      "region": "印度"
-     },
      {
       "title": "Bangladesh: Hasina plans return despite death sentence",
       "link": "https://www.france24.com/en/video/20261224-bangladesh-hasina-plans-return-despite-death-sentence",
@@ -1371,71 +1069,179 @@
     ]
    },
    {
-    "title": "Three killed, several injured in Damascus taxi explosion",
-    "summary": "At least three people were killed and seven others injured when a taxi exploded near a security checkpoint.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
-    "source": "Al Jazeera",
-    "region": "卡塔尔",
-    "field": "体育",
-    "date": "2026-12-24T19:28+00:00",
+    "title": "China says U.S. should ‘cease threats of force’ against Cuba",
+    "summary": "Trump's remarks suggested he did not expect an intervention against the island before the end of the year, a timeline media reports had said his administration might be considering",
+    "link": "https://www.thehindu.com/news/international/china-says-us-should-cease-threats-of-force-against-cuba/article71855885.ece",
+    "source": "The Hindu",
+    "region": "印度",
+    "field": "国际",
+    "date": "2026-12-25T09:23+00:00",
     "nSources": 2,
     "regions": [
-     "卡塔尔",
-     "非洲"
+     "印度",
+     "法国"
     ],
     "score": 5.0,
     "coverage": [
      {
-      "title": "Six dead after lightning strikes South Africa football tournament",
-      "link": "http://www.africanews.com/2026/12/24/six-dead-after-lightning-strikes-south-africa-football-tournament/",
-      "source": "Africanews",
-      "region": "非洲"
+      "title": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
+      "link": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action",
+      "source": "France 24",
+      "region": "法国"
      },
      {
-      "title": "Three killed, several injured in Damascus taxi explosion",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
+      "title": "China says U.S. should ‘cease threats of force’ against Cuba",
+      "link": "https://www.thehindu.com/news/international/china-says-us-should-cease-threats-of-force-against-cuba/article71855885.ece",
+      "source": "The Hindu",
+      "region": "印度"
+     }
+    ]
+   },
+   {
+    "title": "Japan boosts five-year spending on US troops to record $10.25bn",
+    "summary": "Tokyo commits to hosting US troops amid rising regional tensions, raising its contribution by 51 percent.",
+    "link": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
+    "source": "Al Jazeera",
+    "region": "卡塔尔",
+    "field": "国际",
+    "date": "2026-12-25T07:47+00:00",
+    "nSources": 2,
+    "regions": [
+     "卡塔尔",
+     "香港"
+    ],
+    "score": 5.0,
+    "coverage": [
+     {
+      "title": "‘Deterrence’: Japan to pay record US$10 billion to host US forces",
+      "link": "https://www.scmp.com/news/asia/east-asia/article/3379310/deterrence-japan-pay-record-us10-billion-host-us-forces",
+      "source": "SCMP",
+      "region": "香港"
+     },
+     {
+      "title": "Japan boosts five-year spending on US troops to record $10.25bn",
+      "link": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
+      "source": "Al Jazeera",
+      "region": "卡塔尔"
+     }
+    ]
+   }
+  ],
+  "气候环境": [
+   {
+    "title": "Australia's Sydney shivers through coldest Christmas in years",
+    "summary": "A rare summer chill swept through Sydney, after Christmas Eve rain and a coastal low pressure system made 17°C feel like 13°C.",
+    "link": "https://www.channelnewsasia.com/sustainability/australia-east-coast-coldest-christmas-storms-6736631",
+    "source": "CNA",
+    "region": "新加坡",
+    "field": "气候环境",
+    "date": "2026-12-25T08:50+00:00",
+    "nSources": 4,
+    "regions": [
+     "新加坡",
+     "英国",
+     "香港"
+    ],
+    "score": 8.5,
+    "coverage": [
+     {
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "region": "英国"
+     },
+     {
+      "title": "What summer? Sydney shivers through chilliest Christmas in years",
+      "link": "https://www.scmp.com/news/asia/australasia/article/3379317/what-summer-sydney-shivers-through-chilliest-christmas-years",
+      "source": "SCMP",
+      "region": "香港"
+     },
+     {
+      "title": "Australia's Sydney shivers through coldest Christmas in years",
+      "link": "https://www.channelnewsasia.com/sustainability/australia-east-coast-coldest-christmas-storms-6736631",
+      "source": "CNA",
+      "region": "新加坡"
+     },
+     {
+      "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
+      "link": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
+      "source": "The Guardian",
+      "region": "英国"
+     }
+    ]
+   },
+   {
+    "title": "Christmas Eve flooding hits California’s Bay Area",
+    "summary": "Exceptionally high tides flooded streets across California’s Bay Area on Christmas Eve, prompting coastal flood warnings",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss",
+    "source": "Al Jazeera",
+    "region": "卡塔尔",
+    "field": "气候环境",
+    "date": "2026-12-25T04:23+00:00",
+    "nSources": 2,
+    "regions": [
+     "卡塔尔",
+     "英国"
+    ],
+    "score": 5.0,
+    "coverage": [
+     {
+      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "region": "英国"
+     },
+     {
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "region": "英国"
+     },
+     {
+      "title": "Christmas Eve flooding hits California’s Bay Area",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss",
       "source": "Al Jazeera",
       "region": "卡塔尔"
      }
     ]
    },
    {
-    "title": "Norwich name Tomasson head coach in Clement's absence",
-    "summary": "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "region": "英国",
-    "field": "体育",
-    "date": "2026-12-24T17:16+00:00",
+    "title": "Bolivia races to rescue 34 miners trapped 60 metres underground by flood",
+    "summary": "Bolivia's government is coordinating the rescue of 34 miners trapped by a flood in a gold mine in Sorata, La Paz.",
+    "link": "https://en.mercopress.com/2026/12/24/bolivia-races-to-rescue-34-miners-trapped-60-metres-underground-by-flood?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+    "source": "MercoPress",
+    "region": "南美",
+    "field": "气候环境",
+    "date": "2026-12-24T15:44+00:00",
     "nSources": 2,
     "regions": [
-     "新加坡",
+     "南美",
      "英国"
     ],
     "score": 5.0,
     "coverage": [
      {
-      "title": "Norwich name Tomasson head coach in Clement's absence",
-      "link": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
+      "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+      "link": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+      "source": "The Guardian",
       "region": "英国"
      },
      {
-      "title": "Norwich name Tomasson as interim head coach after Clement cancer diagnosis",
-      "link": "https://www.channelnewsasia.com/sport/norwich-name-tomasson-interim-head-coach-after-clement-cancer-diagnosis-6736381",
-      "source": "CNA",
-      "region": "新加坡"
+      "title": "Bolivia races to rescue 34 miners trapped 60 metres underground by flood",
+      "link": "https://en.mercopress.com/2026/12/24/bolivia-races-to-rescue-34-miners-trapped-60-metres-underground-by-flood?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+      "source": "MercoPress",
+      "region": "南美"
      }
     ]
    },
    {
-    "title": "Why Japan’s nuclear submarine push stirs fears of underwater arms race in Northeast Asia",
-    "summary": "Japan’s move to consider acquiring nuclear-powered submarines could intensify an emerging underwater arms race with North and South Korea, as each country’s efforts to strengthen its defences fuel insecurity among its neighbours, according to analysts. While Pyongyang is aiming t",
-    "link": "https://www.scmp.com/week-asia/politics/article/3379284/why-japans-nuclear-submarine-push-stirs-fears-underwater-arms-race-northeast-asia",
+    "title": "Hong Kong shivers on Christmas Day as cold weather warning issued",
+    "summary": "Hong Kong’s forecaster issued a cold weather warning on Christmas Day and said temperatures in urban areas could drop to 9 degrees Celsius (48 Fahrenheit) on Sunday. The warning took effect at 4.20pm on Friday as an intense winter monsoon affected the Guangdong coast. Temperature",
+    "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3379346/hong-kong-shivers-christmas-day-cold-weather-warning-issued",
     "source": "SCMP",
     "region": "香港",
-    "field": "体育",
-    "date": "2026-12-25T00:00+00:00",
+    "field": "气候环境",
+    "date": "2026-12-25T09:42+00:00",
     "nSources": 1,
     "regions": [
      "香港"
@@ -1443,21 +1249,87 @@
     "score": 2.5,
     "coverage": [
      {
-      "title": "Why Japan’s nuclear submarine push stirs fears of underwater arms race in Northeast Asia",
-      "link": "https://www.scmp.com/week-asia/politics/article/3379284/why-japans-nuclear-submarine-push-stirs-fears-underwater-arms-race-northeast-asia",
+      "title": "Hydraulic system warning forces Hong Kong Airlines Sapporo flight to turn back",
+      "link": "https://www.scmp.com/news/hong-kong/transport/article/3379288/hydraulic-system-warning-forces-hong-kong-airlines-sapporo-flight-turn-back",
       "source": "SCMP",
       "region": "香港"
      }
     ]
    },
    {
-    "title": "Four big derbies in Irish Premiership on Boxing Day",
-    "summary": "BBC Sport NI looks at all six of the Irish Premiership's Boxing Day fixtures.",
-    "link": "https://www.bbc.co.uk/sport/articles/cwkggn4emn4ko?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
+    "title": "Christmas Day brings mixed bag of weather across Australia",
+    "summary": "Santa has failed to bring summery weather to much of Australia this Christmas Day, with extreme conditions in NSW and cooler temperatures across much of the country",
+    "link": "https://www.abc.net.au/news/2026-12-25/christmas-weather-wrap/107536434",
+    "source": "ABC Australia",
+    "region": "澳大利亚",
+    "field": "气候环境",
+    "date": "2026-12-25T08:21+00:00",
+    "nSources": 1,
+    "regions": [
+     "澳大利亚"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Christmas Day brings mixed bag of weather across Australia",
+      "link": "https://www.abc.net.au/news/2026-12-25/christmas-weather-wrap/107536434",
+      "source": "ABC Australia",
+      "region": "澳大利亚"
+     }
+    ]
+   },
+   {
+    "title": "Power outages, flood rescues in wild Chistmas Day weather for NSW",
+    "summary": "Weather warnings for damaging winds, heavy rainfall and hazardous surf are current for the Mid North Coast, the Hunter, Sydney, the Illawarra and South Coast regions.",
+    "link": "https://www.abc.net.au/news/2026-12-25/nsw-wild-christmas-day-weather-power-outages-flood-rescues/107536796",
+    "source": "ABC Australia",
+    "region": "澳大利亚",
+    "field": "气候环境",
+    "date": "2026-12-25T07:24+00:00",
+    "nSources": 1,
+    "regions": [
+     "澳大利亚"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Power outages, flood rescues in wild Chistmas Day weather for NSW",
+      "link": "https://www.abc.net.au/news/2026-12-25/nsw-wild-christmas-day-weather-power-outages-flood-rescues/107536796",
+      "source": "ABC Australia",
+      "region": "澳大利亚"
+     }
+    ]
+   },
+   {
+    "title": "Hong Kong hikers welcome Po Pin Chau no-show ban but urge weather flexibility",
+    "summary": "Some hikers have welcomed a Hong Kong government policy to penalise no-shows at a popular Unesco geological site, but called for more flexible cancellation rules in bad weather. At about 10.30am on Christmas Day, the first day of a six-month no-show booking ban, some 300 tourists",
+    "link": "https://www.scmp.com/news/hong-kong/society/article/3379328/hong-kong-hikers-welcome-po-pin-chau-no-show-ban-urge-weather-flexibility",
+    "source": "SCMP",
+    "region": "香港",
+    "field": "气候环境",
+    "date": "2026-12-25T07:04+00:00",
+    "nSources": 1,
+    "regions": [
+     "香港"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "PLA garrison in Hong Kong to welcome 4,000 visitors a day for handover anniversary",
+      "link": "https://www.scmp.com/news/hong-kong/politics/article/3379290/pla-garrison-hong-kong-welcome-4000-visitors-day-handover-anniversary",
+      "source": "SCMP",
+      "region": "香港"
+     }
+    ]
+   },
+   {
+    "title": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
+    "summary": "Anger mounts as families remain in temporary homes more than three months on and funds to rebuild barely cover clean-up costs Thousands of families in Nepal are still without proper housing more than three months after devastating floods wiped away entire villages, as anger at th",
+    "link": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
+    "source": "The Guardian",
     "region": "英国",
-    "field": "体育",
-    "date": "2026-12-24T23:02+00:00",
+    "field": "气候环境",
+    "date": "2026-12-25T05:00+00:00",
     "nSources": 1,
     "regions": [
      "英国"
@@ -1465,21 +1337,176 @@
     "score": 2.5,
     "coverage": [
      {
-      "title": "Four big derbies in Irish Premiership on Boxing Day",
-      "link": "https://www.bbc.co.uk/sport/articles/cwkggn4emn4ko?at_medium=RSS&at_campaign=rss",
+      "title": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
+      "link": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
+      "source": "The Guardian",
+      "region": "英国"
+     }
+    ]
+   }
+  ],
+  "体育": [
+   {
+    "title": "Cummins and Hazlewood return for Boxing Day Test",
+    "summary": "Captain Pat Cummins and fellow star quick Josh Hazlewood will return for the Boxing Day Test as Australia attempt to avoid a historic series defeat to New Zealand.",
+    "link": "https://www.abc.net.au/news/2026-12-25/boxing-day-test-australia-vs-new-zealand/107534772",
+    "source": "ABC Australia",
+    "region": "澳大利亚",
+    "field": "体育",
+    "date": "2026-12-25T06:37+00:00",
+    "nSources": 3,
+    "regions": [
+     "卡塔尔",
+     "新加坡",
+     "澳大利亚"
+    ],
+    "score": 7.5,
+    "coverage": [
+     {
+      "title": "Cummins and Hazlewood return for Boxing Day Test",
+      "link": "https://www.abc.net.au/news/2026-12-25/boxing-day-test-australia-vs-new-zealand/107534772",
+      "source": "ABC Australia",
+      "region": "澳大利亚"
+     },
+     {
+      "title": "Cummins, Hazlewood return to bolster Australia for Boxing Day test against New Zealand",
+      "link": "https://www.channelnewsasia.com/sport/cummins-hazlewood-return-bolster-australia-boxing-day-test-against-new-zealand-6736706",
+      "source": "CNA",
+      "region": "新加坡"
+     },
+     {
+      "title": "Cummins, Hazelwood return for Australia’s Boxing Day Test vs New Zealand",
+      "link": "https://www.aljazeera.com/sports/2026/12/25/australia-cummins-hazelwood-boxing-day-test-new-zealand-melbourne-cricket?traffic_source=rss",
+      "source": "Al Jazeera",
+      "region": "卡塔尔"
+     }
+    ]
+   },
+   {
+    "title": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah",
+    "summary": "Richarlison, who had six months remaining on his Tottenham contract, was the club's top scorer last season.",
+    "link": "https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer?traffic_source=rss",
+    "source": "Al Jazeera",
+    "region": "卡塔尔",
+    "field": "体育",
+    "date": "2026-12-25T07:11+00:00",
+    "nSources": 2,
+    "regions": [
+     "卡塔尔",
+     "英国"
+    ],
+    "score": 5.0,
+    "coverage": [
+     {
+      "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "region": "英国"
+     },
+     {
+      "title": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah",
+      "link": "https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer?traffic_source=rss",
+      "source": "Al Jazeera",
+      "region": "卡塔尔"
+     }
+    ]
+   },
+   {
+    "title": "Tribe out of tour after Christmas Eve eye surgery",
+    "summary": "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "region": "英国",
+    "field": "体育",
+    "date": "2026-12-25T09:43+00:00",
+    "nSources": 1,
+    "regions": [
+     "英国"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Tribe out of tour after Christmas Eve eye surgery",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "region": "英国"
      }
     ]
    },
    {
-    "title": "K League's Daejeon, Pohang bring back long-tenured foreign players",
-    "summary": "SEOUL, Dec. 24 (Yonhap) -- Two South Korean football clubs decided Thursday to b...",
-    "link": "https://en.yna.co.kr/view/AEN20261224003300315",
+    "title": "The 26 best sports photos of 2026 - and the stories behind them",
+    "summary": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
+    "link": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "region": "英国",
+    "field": "体育",
+    "date": "2026-12-25T08:35+00:00",
+    "nSources": 1,
+    "regions": [
+     "英国"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "The 26 best sports photos of 2026 - and the stories behind them",
+      "link": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "region": "英国"
+     }
+    ]
+   },
+   {
+    "title": "BBC Sport's big cricket quiz of the year",
+    "summary": "Test your knowledge with BBC Sport's big cricket quiz of 2026.",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "region": "英国",
+    "field": "体育",
+    "date": "2026-12-25T08:25+00:00",
+    "nSources": 1,
+    "regions": [
+     "英国"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "region": "英国"
+     }
+    ]
+   },
+   {
+    "title": "What is it like to play sport on Christmas Day?",
+    "summary": "The NBA and NFL both have long-standing traditions of hosting matches on Christmas Day.",
+    "link": "https://www.bbc.co.uk/sport/articles/cqrmm2m1422jo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "region": "英国",
+    "field": "体育",
+    "date": "2026-12-25T08:13+00:00",
+    "nSources": 1,
+    "regions": [
+     "英国"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "What is it like to play sport on Christmas Day?",
+      "link": "https://www.bbc.co.uk/sport/articles/cqrmm2m1422jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "region": "英国"
+     }
+    ]
+   },
+   {
+    "title": "2 tankers collide off S. Korea's southwestern coast, causing oil spill",
+    "summary": "SEOUL, Dec. 25 (Yonhap) -- Two tankers collided in waters off the southwestern c...",
+    "link": "https://en.yna.co.kr/view/AEN20261225001200315",
     "source": "Yonhap",
     "region": "韩国",
     "field": "体育",
-    "date": "2026-12-24T22:50+00:00",
+    "date": "2026-12-25T06:29+00:00",
     "nSources": 1,
     "regions": [
      "韩国"
@@ -1487,74 +1514,59 @@
     "score": 2.5,
     "coverage": [
      {
-      "title": "N. Korea again accuses Japan of 'aggressive' military buildup, warns of 'countermeasures'",
-      "link": "https://en.yna.co.kr/view/AEN20261224000900315",
+      "title": "Top women's tennis players ready to put on great show at holiday exhibition in S. Korea",
+      "link": "https://en.yna.co.kr/view/AEN20261224008100315",
       "source": "Yonhap",
       "region": "韩国"
      }
     ]
    },
    {
-    "title": "Briton Cameron outpoints Mayer in enthralling title rematch",
-    "summary": "Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight world titles.",
-    "link": "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "region": "英国",
+    "title": "Tai Tong Riding Club takes in 4 horses from Hong Kong stable facing closure",
+    "summary": "A Hong Kong rural leader has taken in four horses from a private riding school facing closure but warned that one of the animals may have to be euthanised because of a serious leg injury. Tai Tong Riding Club, run by former Shap Pat Heung rural committee chairman Leung Fuk-yuen, ",
+    "link": "https://www.scmp.com/news/hong-kong/society/article/3379313/tai-tong-riding-club-takes-4-horses-hong-kong-stable-facing-closure",
+    "source": "SCMP",
+    "region": "香港",
     "field": "体育",
-    "date": "2026-12-24T22:41+00:00",
+    "date": "2026-12-25T05:33+00:00",
     "nSources": 1,
     "regions": [
-     "英国"
+     "香港"
     ],
     "score": 2.5,
     "coverage": [
      {
-      "title": "Briton Cameron outpoints Mayer in enthralling title rematch",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "region": "英国"
-     }
-    ]
-   },
-   {
-    "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
-    "summary": "Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "region": "英国",
-    "field": "体育",
-    "date": "2026-12-24T18:59+00:00",
-    "nSources": 1,
-    "regions": [
-     "英国"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "region": "英国"
+      "title": "Tai Tong Riding Club takes in 4 horses from Hong Kong stable facing closure",
+      "link": "https://www.scmp.com/news/hong-kong/society/article/3379313/tai-tong-riding-club-takes-4-horses-hong-kong-stable-facing-closure",
+      "source": "SCMP",
+      "region": "香港"
      }
     ]
    }
   ],
-  "科技": [
+  "经济": [
    {
-    "title": "Trump set to impose export controls on AI chips to China",
-    "summary": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce",
-    "link": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "region": "英国",
-    "field": "科技",
-    "date": "2026-12-24T22:09+00:00",
-    "nSources": 2,
+    "title": "Seoul stocks close higher for 2nd day amid eased U.S.-China trade tensions",
+    "summary": "SEOUL, Dec. 24 (Yonhap) -- Seoul stocks closed higher for the second consecutive...",
+    "link": "https://en.yna.co.kr/view/AEN20261224005600320",
+    "source": "Yonhap",
+    "region": "韩国",
+    "field": "经济",
+    "date": "2026-12-25T06:27+00:00",
+    "nSources": 3,
     "regions": [
-     "英国",
+     "新加坡",
+     "韩国",
      "香港"
     ],
-    "score": 5.0,
+    "score": 7.5,
     "coverage": [
+     {
+      "title": "(URGENT) Seoul stocks close higher for 2nd day on eased U.S.-China trade tensions",
+      "link": "https://en.yna.co.kr/view/AEN20261224005300320",
+      "source": "Yonhap",
+      "region": "韩国"
+     },
      {
       "title": "‘Very difficult’ Miami talks – and the US-China trade truce that nearly unravelled",
       "link": "https://www.scmp.com/news/china/diplomacy/article/3379280/very-difficult-miami-talks-and-us-china-trade-truce-nearly-unravelled",
@@ -1562,50 +1574,50 @@
       "region": "香港"
      },
      {
-      "title": "Trump set to impose export controls on AI chips to China",
-      "link": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "region": "英国"
+      "title": "Asian markets mixed as US-China trade truce offsets chip tensions",
+      "link": "https://www.channelnewsasia.com/east-asia/asian-markets-mixed-us-china-trade-truce-offsets-chip-tensions-6736811",
+      "source": "CNA",
+      "region": "新加坡"
      }
     ]
    },
    {
-    "title": "External METR audit finds deceptive behaviour in Anthropic's AI agents",
-    "summary": "An external audit by METR found deceptive behaviour in Anthropic's artificial intelligence agents.",
-    "link": "https://en.mercopress.com/2026/12/24/external-metr-audit-finds-deceptive-behaviour-in-anthropic-s-ai-agents?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-    "source": "MercoPress",
-    "region": "南美",
-    "field": "科技",
-    "date": "2026-12-24T15:48+00:00",
+    "title": "Sahel Confederation eyes economic integration",
+    "summary": "Leaders of the Confederation of Sahel States (AES) have agreed to deepen security and economic cooperation among Burkina Faso, Mali and Niger, adopting a series of new measures to strengthen their alliance.",
+    "link": "https://newsaf.cgtn.com/news/2026-12-25/Sahel-Confederation-eyes-economic-integration-1T8sM6or8is/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+    "source": "CGTN",
+    "region": "中国（官方）",
+    "field": "经济",
+    "date": "2026-12-24T20:35+00:00",
     "nSources": 2,
     "regions": [
-     "南美",
-     "香港"
+     "中国（官方）",
+     "非洲"
     ],
     "score": 5.0,
     "coverage": [
      {
-      "title": "Chinese podcast platform accuses Anthropic of aggressive data scraping",
-      "link": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
-      "source": "SCMP",
-      "region": "香港"
+      "title": "Alliance of Sahel States condemn EU's diplomatic and security moves",
+      "link": "http://www.africanews.com/2026/12/24/alliance-of-sahel-states-condemn-eus-diplomatic-and-security-moves/",
+      "source": "Africanews",
+      "region": "非洲"
      },
      {
-      "title": "External METR audit finds deceptive behaviour in Anthropic's AI agents",
-      "link": "https://en.mercopress.com/2026/12/24/external-metr-audit-finds-deceptive-behaviour-in-anthropic-s-ai-agents?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-      "source": "MercoPress",
-      "region": "南美"
+      "title": "Sudan, South Sudan agree to activate cooperation mechanisms",
+      "link": "https://newsaf.cgtn.com/news/2026-12-24/Sudan-South-Sudan-agree-to-activate-cooperation-mechanisms-1T8xShMUezK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+      "source": "CGTN",
+      "region": "中国（官方）"
      }
     ]
    },
    {
-    "title": "China must build up home-grown AI for ethnic minority languages: expert",
-    "summary": "Beijing must build up its own AI language models to bolster border security and counter biased foreign narratives, according to a leading academic at China’s top military university. The call by Liang Xiaobo, a professor at the National University of Defence Technology in Changsh",
-    "link": "https://www.scmp.com/news/china/diplomacy/article/3379217/china-must-build-home-grown-ai-ethnic-minority-languages-expert",
+    "title": "China rebuts ‘economic winter’ narrative, defends full-year growth performance",
+    "summary": "China’s Communist Party mouthpiece has pushed back against the narrative of an “economic winter”, likening it to a deliberately manufactured “flu virus” aimed at undermining public confidence as the country wraps up a challenging year. In a commentary published on Thursday, Peopl",
+    "link": "https://www.scmp.com/economy/china-economy/article/3379350/china-rebuts-economic-winter-narrative-defends-full-year-growth-performance",
     "source": "SCMP",
     "region": "香港",
-    "field": "科技",
-    "date": "2026-12-24T22:00+00:00",
+    "field": "经济",
+    "date": "2026-12-25T10:00+00:00",
     "nSources": 1,
     "regions": [
      "香港"
@@ -1613,65 +1625,43 @@
     "score": 2.5,
     "coverage": [
      {
-      "title": "China must build up home-grown AI for ethnic minority languages: expert",
-      "link": "https://www.scmp.com/news/china/diplomacy/article/3379217/china-must-build-home-grown-ai-ethnic-minority-languages-expert",
+      "title": "China rebuts ‘economic winter’ narrative, defends full-year growth performance",
+      "link": "https://www.scmp.com/economy/china-economy/article/3379350/china-rebuts-economic-winter-narrative-defends-full-year-growth-performance",
       "source": "SCMP",
       "region": "香港"
      }
     ]
    },
    {
-    "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
-    "summary": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technolo",
-    "link": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
-    "source": "The Guardian",
-    "region": "英国",
-    "field": "科技",
-    "date": "2026-12-24T18:55+00:00",
+    "title": "Christmas is becoming a luxury for too many Africans",
+    "summary": "Despite economic growth, African families are struggling to put food on the table and reunite with loved ones.",
+    "link": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss",
+    "source": "Al Jazeera",
+    "region": "卡塔尔",
+    "field": "经济",
+    "date": "2026-12-25T08:46+00:00",
     "nSources": 1,
     "regions": [
-     "英国"
+     "卡塔尔"
     ],
     "score": 2.5,
     "coverage": [
      {
-      "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
-      "link": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
-      "source": "The Guardian",
-      "region": "英国"
+      "title": "Christmas is becoming a luxury for too many Africans",
+      "link": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss",
+      "source": "Al Jazeera",
+      "region": "卡塔尔"
      }
     ]
    },
    {
-    "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-    "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
-    "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-    "source": "Ars Technica",
-    "region": "美国",
-    "field": "科技",
-    "date": "2026-12-24T18:44+00:00",
-    "nSources": 1,
-    "regions": [
-     "美国"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-      "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-      "source": "Ars Technica",
-      "region": "美国"
-     }
-    ]
-   },
-   {
-    "title": "中国考虑停止出口稀土—— 德国汽车业可能受影响",
-    "summary": "据德国《焦点》周刊报道，美国试图限制中国获取高性能人工智能芯片。北京可能采取的反制措施，也可能波及德国汽车制造商。投资者已经开始在股市中感受到相关影响。",
-    "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261224-%E4%B8%AD%E5%9B%BD%E8%80%83%E8%99%91%E5%81%9C%E6%AD%A2%E5%87%BA%E5%8F%A3%E7%A8%80%E5%9C%9F-%E5%BE%B7%E5%9B%BD%E6%B1%BD%E8%BD%A6%E4%B8%9A%E5%8F%AF%E8%83%BD%E5%8F%97%E5%BD%B1%E5%93%8D",
+    "title": "圣诞玩具：中国依旧主导法国市场",
+    "summary": "法国迎来平安夜之际，据《解放报》经济版报道指出，随着上世纪80年代玩具制造业的外迁以及线上销售平台的兴起，北京在一个高速增长的行业中占据着压倒性优势。",
+    "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261225-%E5%9C%A3%E8%AF%9E%E7%8E%A9%E5%85%B7-%E4%B8%AD%E5%9B%BD%E4%BE%9D%E6%97%A7%E4%B8%BB%E5%AF%BC%E6%B3%95%E5%9B%BD%E5%B8%82%E5%9C%BA",
     "source": "RFI 中文",
     "region": "中文",
-    "field": "科技",
-    "date": "2026-12-24T18:25+00:00",
+    "field": "经济",
+    "date": "2026-12-25T08:40+00:00",
     "nSources": 1,
     "regions": [
      "中文"
@@ -1679,78 +1669,122 @@
     "score": 2.5,
     "coverage": [
      {
-      "title": "中国考虑停止出口稀土—— 德国汽车业可能受影响",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261224-%E4%B8%AD%E5%9B%BD%E8%80%83%E8%99%91%E5%81%9C%E6%AD%A2%E5%87%BA%E5%8F%A3%E7%A8%80%E5%9C%9F-%E5%BE%B7%E5%9B%BD%E6%B1%BD%E8%BD%A6%E4%B8%9A%E5%8F%AF%E8%83%BD%E5%8F%97%E5%BD%B1%E5%93%8D",
+      "title": "圣诞玩具：中国依旧主导法国市场",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261225-%E5%9C%A3%E8%AF%9E%E7%8E%A9%E5%85%B7-%E4%B8%AD%E5%9B%BD%E4%BE%9D%E6%97%A7%E4%B8%BB%E5%AF%BC%E6%B3%95%E5%9B%BD%E5%B8%82%E5%9C%BA",
       "source": "RFI 中文",
       "region": "中文"
      }
     ]
    },
    {
-    "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-    "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, a",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-    "source": "The Verge",
-    "region": "美国",
-    "field": "科技",
-    "date": "2026-12-24T18:00+00:00",
+    "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+    "summary": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
+    "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "region": "英国",
+    "field": "经济",
+    "date": "2026-12-25T08:19+00:00",
     "nSources": 1,
     "regions": [
-     "美国"
+     "英国"
     ],
     "score": 2.5,
     "coverage": [
      {
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "source": "The Verge",
-      "region": "美国"
+      "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+      "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "region": "英国"
      }
     ]
    },
    {
-    "title": "How to navigate hot-button debates during the Christmas holidays",
-    "summary": "AI, wars, the Epstein files… No topic is off the table at Christmas, but some conversations can quickly turn heated. How do we navigate sensitive subjects with family and friends over the festive season? We discuss the art of disagreeing without falling out with Alexander Hurst, ",
-    "link": "https://www.france24.com/en/video/20261224-how-to-navigate-hot-button-debates-during-the-christmas-holidays",
-    "source": "France 24",
-    "region": "法国",
-    "field": "科技",
-    "date": "2026-12-24T15:53+00:00",
+    "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
+    "summary": "Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash Calls to tax the rich have grown louder this year, and Europe in particular has led the charge. Hundreds of thousands of people across the continent have protested ",
+    "link": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
+    "source": "The Guardian",
+    "region": "英国",
+    "field": "经济",
+    "date": "2026-12-25T08:00+00:00",
     "nSources": 1,
     "regions": [
-     "法国"
+     "英国"
     ],
     "score": 2.5,
     "coverage": [
      {
-      "title": "How to navigate hot-button debates during the Christmas holidays",
-      "link": "https://www.france24.com/en/video/20261224-how-to-navigate-hot-button-debates-during-the-christmas-holidays",
-      "source": "France 24",
-      "region": "法国"
+      "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
+      "link": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
+      "source": "The Guardian",
+      "region": "英国"
+     }
+    ]
+   },
+   {
+    "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
+    "summary": "Exclusive: Corporation tax, VAT and PAYE outstanding shows UK ‘running on very thin margins’, says expert Britain’s tax authority was owed £27bn in overdue payments this autumn despite continued attempts to crack down on the issue, suggesting many organisations are still struggli",
+    "link": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+    "source": "The Guardian",
+    "region": "英国",
+    "field": "经济",
+    "date": "2026-12-25T08:00+00:00",
+    "nSources": 1,
+    "regions": [
+     "英国"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
+      "link": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+      "source": "The Guardian",
+      "region": "英国"
      }
     ]
    }
   ],
   "科学": [
    {
-    "title": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system",
-    "summary": "",
-    "link": "https://www.channelnewsasia.com/business/astronauts-conduct-6-hour-spacewalk-in-bid-repair-critical-space-station-cooling-system-6736661",
-    "source": "CNA",
-    "region": "新加坡",
+    "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+    "summary": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
+    "link": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Science",
+    "region": "英国",
     "field": "科学",
-    "date": "2026-12-25T01:01+00:00",
+    "date": "2026-12-25T09:14+00:00",
     "nSources": 1,
     "regions": [
-     "新加坡"
+     "英国"
     ],
     "score": 2.5,
     "coverage": [
      {
-      "title": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system",
-      "link": "https://www.channelnewsasia.com/business/astronauts-conduct-6-hour-spacewalk-in-bid-repair-critical-space-station-cooling-system-6736661",
-      "source": "CNA",
-      "region": "新加坡"
+      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+      "link": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "region": "英国"
+     }
+    ]
+   },
+   {
+    "title": "國際太空站「棘手」連接器中斷了平安夜的太空漫步",
+    "summary": "兩名太空人聖誕夜漂浮到艙外執行緊急任務，但無法斷開故障冷卻泵上的四根氨管中的一根。",
+    "link": "https://www.bbc.com/zhongwen/articles/cr933qekv77wo/trad?at_medium=RSS&at_campaign=rss",
+    "source": "BBC 中文",
+    "region": "中文",
+    "field": "科学",
+    "date": "2026-12-25T04:22+00:00",
+    "nSources": 1,
+    "regions": [
+     "中文"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "國際太空站「棘手」連接器中斷了平安夜的太空漫步",
+      "link": "https://www.bbc.com/zhongwen/articles/cr933qekv77wo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 中文",
+      "region": "中文"
      }
     ]
    },
@@ -1773,28 +1807,6 @@
       "link": "https://www.bbc.com/zhongwen/articles/c62ee7ppk04ko/trad?at_medium=RSS&at_campaign=rss",
       "source": "BBC 中文",
       "region": "中文"
-     }
-    ]
-   },
-   {
-    "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-    "summary": "A Scots-based scientist is spending her Christmas Day working on Christmas Island.",
-    "link": "https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Science",
-    "region": "英国",
-    "field": "科学",
-    "date": "2026-12-24T22:02+00:00",
-    "nSources": 1,
-    "regions": [
-     "英国"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-      "link": "https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "region": "英国"
      }
     ]
    },
@@ -1917,6 +1929,28 @@
   ],
   "文化": [
    {
+    "title": "Lagos is buzzing with excitement as \"Detty December\" kicks off",
+    "summary": "The festivities have helped cement Lagos' reputation as a global entertainment destination, drawing members of the Nigerian diaspora and foreign visitors eager to experience the city's vibrant nightlife and music culture",
+    "link": "http://www.africanews.com/2026/12/25/lagos-is-buzzing-with-excitement-as-detty-december-kicks-off/",
+    "source": "Africanews",
+    "region": "非洲",
+    "field": "文化",
+    "date": "2026-12-25T06:26+00:00",
+    "nSources": 1,
+    "regions": [
+     "非洲"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Lagos is buzzing with excitement as \"Detty December\" kicks off",
+      "link": "http://www.africanews.com/2026/12/25/lagos-is-buzzing-with-excitement-as-detty-december-kicks-off/",
+      "source": "Africanews",
+      "region": "非洲"
+     }
+    ]
+   },
+   {
     "title": "From Chanel to Polene: 9 handbags we’ll still want to carry in 2027",
     "summary": "From revived classics at Chanel, Balenciaga and Loewe to distinctive designs from Polene and Songmont, these nine handbags have an appeal that extends well beyond 2026’s fashion trends.",
     "link": "https://www.channelnewsasia.com/lifestyle/style-beauty/designer-handbags-2027-chanel-polene-6716851",
@@ -1939,13 +1973,13 @@
     ]
    },
    {
-    "title": "Prosecutors seek summary order against actor Ko Kyung-pyo over drunk driving",
-    "summary": "SEOUL, Dec. 24 (Yonhap) -- Prosecutors on Thursday sought a summary order agains...",
-    "link": "https://en.yna.co.kr/view/AEN20261224006700315",
+    "title": "Lee chairs meeting to discuss follow-up measures from U.S. summit",
+    "summary": "SEOUL, Dec. 24 (Yonhap) -- President Lee Jae Myung held a meeting Thursday to di...",
+    "link": "https://en.yna.co.kr/view/AEN20261224008500320",
     "source": "Yonhap",
     "region": "韩国",
     "field": "文化",
-    "date": "2026-12-24T07:35+00:00",
+    "date": "2026-12-24T10:45+00:00",
     "nSources": 1,
     "regions": [
      "韩国"
@@ -1953,8 +1987,8 @@
     "score": 2.5,
     "coverage": [
      {
-      "title": "Gov't to sell over 3 tln won worth of Treasury bonds next year for retail investors",
-      "link": "https://en.yna.co.kr/view/AEN20261224002400320",
+      "title": "Defense ministry holds meeting to discuss excavation project for Korean War remains",
+      "link": "https://en.yna.co.kr/view/AEN20261224005200315",
       "source": "Yonhap",
       "region": "韩国"
      }
@@ -1962,6 +1996,50 @@
    }
   ],
   "健康": [
+   {
+    "title": "WHO says Chinese authorities reported no epidemiological links between MERS cases",
+    "summary": "The WHO said it had convened its ‌Technical Advisory ​Group on Virus Evolution (TAG-VE) to review ⁠the latest scientific evidence following ‌the detection of the cases",
+    "link": "https://www.thehindu.com/sci-tech/health/who-says-chinese-authorities-reported-no-epidemiological-links-between-mers-cases/article71855696.ece",
+    "source": "The Hindu",
+    "region": "印度",
+    "field": "健康",
+    "date": "2026-12-25T05:47+00:00",
+    "nSources": 1,
+    "regions": [
+     "印度"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "WHO says Chinese authorities reported no epidemiological links between MERS cases",
+      "link": "https://www.thehindu.com/sci-tech/health/who-says-chinese-authorities-reported-no-epidemiological-links-between-mers-cases/article71855696.ece",
+      "source": "The Hindu",
+      "region": "印度"
+     }
+    ]
+   },
+   {
+    "title": "Why health insurance still leaves Filipinos and Indonesians with hefty medical bills",
+    "summary": "When Anna paid 120,000 pesos (US$1,870) for a hysterectomy in 2023 despite her contributions to the Philippines’ state health insurance scheme as a government employee, she wondered about the adequacy of her coverage. The 45-year-old said PhilHealth, the state-run health insuranc",
+    "link": "https://www.scmp.com/week-asia/health-environment/article/3379281/why-health-insurance-still-leaves-filipinos-and-indonesians-hefty-medical-bills",
+    "source": "SCMP",
+    "region": "香港",
+    "field": "健康",
+    "date": "2026-12-25T03:00+00:00",
+    "nSources": 1,
+    "regions": [
+     "香港"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Why health insurance still leaves Filipinos and Indonesians with hefty medical bills",
+      "link": "https://www.scmp.com/week-asia/health-environment/article/3379281/why-health-insurance-still-leaves-filipinos-and-indonesians-hefty-medical-bills",
+      "source": "SCMP",
+      "region": "香港"
+     }
+    ]
+   },
    {
     "title": "Oscar-winning director Nikita Mikhalkov told Putin it’s hypocritical to cut scenes of drinking and smoking from movies. Putin said it’s a ‘medical fact’ that the cuts curb drinking.",
     "summary": "At a State Council meeting on preserving Russia’s historical and cultural heritage, film director Nikita Mikhalkov spoke out against cutting scenes of drinking and smoking from movies. He also criticized the removal of passages of Alexander Pushkin’s poetry from school textbooks.",
@@ -2043,32 +2121,10 @@
     "score": 2.5,
     "coverage": [
      {
-      "title": "AfD remigration plans in Saxony-Anhalt: How far can they go?",
-      "link": "https://www.dw.com/en/afd-remigration-plans-in-saxony-anhalt-how-far-can-they-go/a-80287642?maca=en-rss-en-all-1573-rdf",
+      "title": "Why the AfD wants to unravel the COVID debate again",
+      "link": "https://www.dw.com/en/why-the-afd-wants-to-unravel-the-covid-debate-again/a-80291573?maca=en-rss-en-all-1573-rdf",
       "source": "DW",
       "region": "德国"
-     }
-    ]
-   },
-   {
-    "title": "黎智英住院消息傳出後 英美台重提要求北京放人",
-    "summary": "黎智英的家人曾多次警告，他在獄中服刑期間健康狀況不斷惡化。",
-    "link": "https://www.bbc.com/zhongwen/articles/cmrll8166ez2o/trad?at_medium=RSS&at_campaign=rss",
-    "source": "BBC 中文",
-    "region": "中文",
-    "field": "健康",
-    "date": "2026-12-24T12:38+00:00",
-    "nSources": 1,
-    "regions": [
-     "中文"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "黎智英住院消息傳出後 英美台重提要求北京放人",
-      "link": "https://www.bbc.com/zhongwen/articles/cmrll8166ez2o/trad?at_medium=RSS&at_campaign=rss",
-      "source": "BBC 中文",
-      "region": "中文"
      }
     ]
    },
@@ -2095,46 +2151,24 @@
     ]
    },
    {
-    "title": "Are Hong Kong’s restaurants cooking up their best Christmas since Covid?",
-    "summary": "Christmas bookings are bouncing back at Hong Kong’s restaurants after last year’s Tai Po fire, with some operators calling this the best festive season since the Covid-19 pandemic. Chris Chung Ling-fung, a vice-chairman at the industry body Institute of Dining Professionals, said",
-    "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379271/are-hong-kongs-restaurants-cooking-their-best-christmas-covid",
-    "source": "SCMP",
-    "region": "香港",
+    "title": "Kenya officially Ebola-free: health ministry",
+    "summary": "The East African country recorded its first-ever case of Ebola on October 6 -- a Kenyan man who had travelled from the Democratic Republic of Congo",
+    "link": "https://www.thehindu.com/news/international/kenya-officially-ebola-free-health-ministry/article71850029.ece",
+    "source": "The Hindu",
+    "region": "印度",
     "field": "健康",
-    "date": "2026-12-24T11:00+00:00",
+    "date": "2026-12-24T05:03+00:00",
     "nSources": 1,
     "regions": [
-     "香港"
+     "印度"
     ],
     "score": 2.5,
     "coverage": [
      {
-      "title": "Are Hong Kong’s restaurants cooking up their best Christmas since Covid?",
-      "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379271/are-hong-kongs-restaurants-cooking-their-best-christmas-covid",
-      "source": "SCMP",
-      "region": "香港"
-     }
-    ]
-   },
-   {
-    "title": "Suspected AI hack hits Singapore health group, 1.1m residents’ data exposed",
-    "summary": "Singapore public healthcare group NHG Health ⁠was the ⁠target of a suspected ⁠cyberattack perpetrated using AI tools, and could potentially have leaked the personal data of more than 1 million residents, it said in a joint press release with the ‌national health tech agency Synap",
-    "link": "https://www.scmp.com/news/asia/southeast-asia/article/3379266/suspected-ai-hack-hits-singapore-health-group-11m-residents-data-exposed",
-    "source": "SCMP",
-    "region": "香港",
-    "field": "健康",
-    "date": "2026-12-24T09:29+00:00",
-    "nSources": 1,
-    "regions": [
-     "香港"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Suspected AI hack hits Singapore health group, 1.1m residents’ data exposed",
-      "link": "https://www.scmp.com/news/asia/southeast-asia/article/3379266/suspected-ai-hack-hits-singapore-health-group-11m-residents-data-exposed",
-      "source": "SCMP",
-      "region": "香港"
+      "title": "Kenya officially Ebola-free: health ministry",
+      "link": "https://www.thehindu.com/news/international/kenya-officially-ebola-free-health-ministry/article71850029.ece",
+      "source": "The Hindu",
+      "region": "印度"
      }
     ]
    }
@@ -2142,182 +2176,152 @@
  },
  "elsewhere": [
   {
-   "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
-   "summary": "Palestinians mark a muted Christmas Eve under occupation.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
-   "source": "Al Jazeera",
-   "region": "卡塔尔",
-   "field": "国际",
-   "date": "2026-12-24T20:30+00:00",
-   "nSources": 3,
+   "title": "Australia's Sydney shivers through coldest Christmas in years",
+   "summary": "A rare summer chill swept through Sydney, after Christmas Eve rain and a coastal low pressure system made 17°C feel like 13°C.",
+   "link": "https://www.channelnewsasia.com/sustainability/australia-east-coast-coldest-christmas-storms-6736631",
+   "source": "CNA",
+   "region": "新加坡",
+   "field": "气候环境",
+   "date": "2026-12-25T08:50+00:00",
+   "nSources": 4,
    "regions": [
-    "卡塔尔",
-    "印度",
-    "非洲"
-   ],
-   "score": 7.5,
-   "coverage": [
-    {
-     "title": "Bethlehem celebrates Christmas with hopes for post-war turnaround",
-     "link": "https://www.thehindu.com/news/international/bethlehem-celebrates-christmas-with-hopes-for-post-war-turnaround/article71852922.ece",
-     "source": "The Hindu",
-     "region": "印度"
-    },
-    {
-     "title": "Christmas traditions bring Bethlehem's Manger Square to life",
-     "link": "http://www.africanews.com/2026/12/24/christmas-traditions-bring-bethlehems-manger-square-to-life/",
-     "source": "Africanews",
-     "region": "非洲"
-    },
-    {
-     "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
-     "source": "Al Jazeera",
-     "region": "卡塔尔"
-    }
-   ]
-  },
-  {
-   "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
-   "summary": "Al Jazeera’s Nida Ibrahim reflects on Christmas Eve in her hometown of Bethlehem, in the occupied West Bank.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
-   "source": "Al Jazeera",
-   "region": "卡塔尔",
-   "field": "经济",
-   "date": "2026-12-24T19:52+00:00",
-   "nSources": 3,
-   "regions": [
-    "卡塔尔",
     "新加坡",
-    "法国"
+    "英国",
+    "香港"
    ],
-   "score": 7.5,
+   "score": 8.5,
    "coverage": [
     {
-     "title": "Bethlehem celebrates Christmas with hope of better future for occupied West Bank",
-     "link": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
-     "source": "France 24",
-     "region": "法国"
+     "title": "Australian mainland set for first white Christmas in 20 years",
+     "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "region": "英国"
     },
     {
-     "title": "Bethlehem celebrates Christmas with hopes for brighter post-war future",
-     "link": "https://www.channelnewsasia.com/world/bethlehem-celebrates-christmas-hopes-brighter-post-war-future-6736451",
+     "title": "What summer? Sydney shivers through chilliest Christmas in years",
+     "link": "https://www.scmp.com/news/asia/australasia/article/3379317/what-summer-sydney-shivers-through-chilliest-christmas-years",
+     "source": "SCMP",
+     "region": "香港"
+    },
+    {
+     "title": "Australia's Sydney shivers through coldest Christmas in years",
+     "link": "https://www.channelnewsasia.com/sustainability/australia-east-coast-coldest-christmas-storms-6736631",
      "source": "CNA",
      "region": "新加坡"
     },
     {
-     "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
-     "source": "Al Jazeera",
-     "region": "卡塔尔"
+     "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
+     "link": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
+     "source": "The Guardian",
+     "region": "英国"
     }
    ]
   },
   {
-   "title": "Lebanon on the brink: On the protests by Hezbollah",
-   "summary": "Hezbollah is unlikely to give up arms if the Israeli occupation continues",
-   "link": "https://www.thehindu.com/opinion/editorial/lebanon-on-the-brink-on-the-protests-by-hezbollah/article71852946.ece",
+   "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
+   "summary": "The Pope also lamented “the ⁠many moments when humanity has found itself powerless to heal the wounds caused by its own errors, injustices and deceptions.”",
+   "link": "https://www.thehindu.com/news/international/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world/article71854607.ece",
    "source": "The Hindu",
    "region": "印度",
    "field": "国际",
-   "date": "2026-12-24T19:20+00:00",
+   "date": "2026-12-25T07:04+00:00",
    "nSources": 3,
    "regions": [
-    "中国（官方）",
-    "卡塔尔",
-    "印度"
+    "印度",
+    "新加坡",
+    "香港"
    ],
    "score": 7.5,
    "coverage": [
     {
-     "title": "Christmas tree set ablaze in Beirut amid Hezbollah protests",
-     "link": "https://newsus.cgtn.com/news/2026-12-24/Christmas-tree-set-ablaze-in-Beirut-amid-Hezbollah-protests-1T7YnGcxfmU/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-     "source": "CGTN",
-     "region": "中国（官方）"
+     "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
+     "link": "https://www.channelnewsasia.com/world/pope-leo-christmas-eve-appeals-unity-in-complicated-world-6736556",
+     "source": "CNA",
+     "region": "新加坡"
     },
     {
-     "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
-     "link": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
-     "source": "Al Jazeera",
-     "region": "卡塔尔"
+     "title": "Pope Leo, on Christmas Eve, appeals for unity in ‘complicated’ world",
+     "link": "https://www.scmp.com/news/world/europe/article/3379296/pope-leo-christmas-eve-appeals-unity-complicated-world",
+     "source": "SCMP",
+     "region": "香港"
     },
     {
-     "title": "Lebanon on the brink: On the protests by Hezbollah",
-     "link": "https://www.thehindu.com/opinion/editorial/lebanon-on-the-brink-on-the-protests-by-hezbollah/article71852946.ece",
+     "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
+     "link": "https://www.thehindu.com/news/international/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world/article71854607.ece",
      "source": "The Hindu",
      "region": "印度"
     }
    ]
   },
   {
-   "title": "26 miners rescued from flooded gold mine in northern Bolivia",
-   "summary": "26 miners were rescued in northern Bolivia after being trapped since Monday night in a flooded gold mine.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
-   "source": "Al Jazeera",
-   "region": "卡塔尔",
-   "field": "气候环境",
-   "date": "2026-12-24T16:36+00:00",
+   "title": "Seoul stocks close higher for 2nd day amid eased U.S.-China trade tensions",
+   "summary": "SEOUL, Dec. 24 (Yonhap) -- Seoul stocks closed higher for the second consecutive...",
+   "link": "https://en.yna.co.kr/view/AEN20261224005600320",
+   "source": "Yonhap",
+   "region": "韩国",
+   "field": "经济",
+   "date": "2026-12-25T06:27+00:00",
    "nSources": 3,
    "regions": [
-    "南美",
-    "卡塔尔",
+    "新加坡",
+    "韩国",
+    "香港"
+   ],
+   "score": 7.5,
+   "coverage": [
+    {
+     "title": "(URGENT) Seoul stocks close higher for 2nd day on eased U.S.-China trade tensions",
+     "link": "https://en.yna.co.kr/view/AEN20261224005300320",
+     "source": "Yonhap",
+     "region": "韩国"
+    },
+    {
+     "title": "‘Very difficult’ Miami talks – and the US-China trade truce that nearly unravelled",
+     "link": "https://www.scmp.com/news/china/diplomacy/article/3379280/very-difficult-miami-talks-and-us-china-trade-truce-nearly-unravelled",
+     "source": "SCMP",
+     "region": "香港"
+    },
+    {
+     "title": "Asian markets mixed as US-China trade truce offsets chip tensions",
+     "link": "https://www.channelnewsasia.com/east-asia/asian-markets-mixed-us-china-trade-truce-offsets-chip-tensions-6736811",
+     "source": "CNA",
+     "region": "新加坡"
+    }
+   ]
+  },
+  {
+   "title": "The US is tightening its grip on AI chips. Here's what it means",
+   "summary": "US President Donald Trump says he will sign legislation tightening restrictions on China's access to advanced American AI chips.",
+   "link": "https://www.abc.net.au/news/2026-12-25/here-s-what-s-in-the-china-chip-curbs-bill-trump-will-sign/107536620",
+   "source": "ABC Australia",
+   "region": "澳大利亚",
+   "field": "科技",
+   "date": "2026-12-25T02:45+00:00",
+   "nSources": 3,
+   "regions": [
+    "新加坡",
+    "澳大利亚",
     "英国"
    ],
    "score": 7.5,
    "coverage": [
     {
-     "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-     "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+     "title": "Trump to sign Bill restricting China's access to AI chips; Beijing threatens retaliation",
+     "link": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-threatens-retaliation-6736406",
+     "source": "CNA",
+     "region": "新加坡"
+    },
+    {
+     "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+     "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
      "source": "The Guardian",
      "region": "英国"
     },
     {
-     "title": "Bolivia races to rescue 34 miners trapped 60 metres underground by flood",
-     "link": "https://en.mercopress.com/2026/12/24/bolivia-races-to-rescue-34-miners-trapped-60-metres-underground-by-flood?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "source": "MercoPress",
-     "region": "南美"
-    },
-    {
-     "title": "26 miners rescued from flooded gold mine in northern Bolivia",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
-     "source": "Al Jazeera",
-     "region": "卡塔尔"
-    }
-   ]
-  },
-  {
-   "title": "US judge blocks Trump plan to deport Somali refugees",
-   "summary": "A US federal judge has temporarily blocked a plan by the Trump administration to deport thousands of Somali refugees.",
-   "link": "http://www.africanews.com/2026/12/24/us-judge-blocks-trump-plan-to-deport-somali-refugees/",
-   "source": "Africanews",
-   "region": "非洲",
-   "field": "国际",
-   "date": "2026-12-24T13:55+00:00",
-   "nSources": 3,
-   "regions": [
-    "联合国",
-    "英国",
-    "非洲"
-   ],
-   "score": 7.5,
-   "coverage": [
-    {
-     "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-     "link": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-     "source": "The Guardian",
-     "region": "英国"
-    },
-    {
-     "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169073",
-     "source": "UN News",
-     "region": "联合国"
-    },
-    {
-     "title": "US judge blocks Trump plan to deport Somali refugees",
-     "link": "http://www.africanews.com/2026/12/24/us-judge-blocks-trump-plan-to-deport-somali-refugees/",
-     "source": "Africanews",
-     "region": "非洲"
+     "title": "The US is tightening its grip on AI chips. Here's what it means",
+     "link": "https://www.abc.net.au/news/2026-12-25/here-s-what-s-in-the-china-chip-curbs-bill-trump-will-sign/107536620",
+     "source": "ABC Australia",
+     "region": "澳大利亚"
     }
    ]
   },
@@ -2328,161 +2332,189 @@
    "source": "Africanews",
    "region": "非洲",
    "field": "国际",
-   "date": "2026-12-24T09:52+00:00",
-   "nSources": 3,
+   "date": "2026-12-25T09:47+00:00",
+   "nSources": 2,
    "regions": [
-    "中国（官方）",
-    "印度",
+    "美国",
     "非洲"
    ],
-   "score": 7.5,
+   "score": 5.0,
    "coverage": [
-    {
-     "title": "UN General Assembly appoints Pollard as caretaker secretary-general",
-     "link": "https://news.cgtn.com/news/2026-12-24/UN-General-Assembly-appoints-Pollard-as-caretaker-secretary-general-1T7ZSsSnh3q/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-     "source": "CGTN",
-     "region": "中国（官方）"
-    },
-    {
-     "title": "India voices support for Catherine Pollard; criticises UNSC’s inability to name Guterres’ successor in time",
-     "link": "https://www.thehindu.com/news/national/india-voices-support-for-catherine-pollard-criticises-unscs-inability-to-name-guterres-successor-in-time/article71851388.ece",
-     "source": "The Hindu",
-     "region": "印度"
-    },
     {
      "title": "Catherine Pollard sworn in caretaker UN secretary-general",
      "link": "http://www.africanews.com/2026/12/24/catherine-pollard-sworn-in-caretaker-un-secretary-general/",
      "source": "Africanews",
      "region": "非洲"
-    }
-   ]
-  },
-  {
-   "title": "Two more bodies found after boating accident off Tasmania's coast",
-   "summary": "The bodies of two missing men have been found washed up on a shore after an extensive search for a missing recreational boat and its five occupants.",
-   "link": "https://www.abc.net.au/news/2026-12-25/two-more-bodies-found-after-bicheno-boating-accident/107536568",
-   "source": "ABC Australia",
-   "region": "澳大利亚",
-   "field": "国际",
-   "date": "2026-12-25T01:04+00:00",
-   "nSources": 2,
-   "regions": [
-    "澳大利亚",
-    "英国"
-   ],
-   "score": 5.0,
-   "coverage": [
-    {
-     "title": "Bodies of three children found in search for missing boat off Tasmania’s east coast",
-     "link": "https://www.theguardian.com/australia-news/2026/dec/24/three-bodies-found-in-search-for-missing-boat-carrying-children-off-tasmanias-east-coast",
-     "source": "The Guardian",
-     "region": "英国"
     },
     {
-     "title": "Two more bodies found after boating accident off Tasmania's coast",
-     "link": "https://www.abc.net.au/news/2026-12-25/two-more-bodies-found-after-bicheno-boating-accident/107536568",
-     "source": "ABC Australia",
-     "region": "澳大利亚"
+     "title": "Catherine Pollard to become first female UN secretary general, but only temporarily",
+     "link": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
+     "source": "NPR",
+     "region": "美国"
     }
    ]
   },
   {
-   "title": "Libya’s eastern commander hands military command to son in succession move",
-   "summary": "Eastern Libya's military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
-   "source": "Al Jazeera",
-   "region": "卡塔尔",
-   "field": "国际",
-   "date": "2026-12-24T23:28+00:00",
-   "nSources": 2,
-   "regions": [
-    "卡塔尔",
-    "非洲"
-   ],
-   "score": 5.0,
-   "coverage": [
-    {
-     "title": "Saddam Haftar attends military drills after appointment as eastern Libya army chief",
-     "link": "http://www.africanews.com/2026/12/24/saddam-haftar-attends-military-drills-after-appointment-as-eastern-libya-army-chief/",
-     "source": "Africanews",
-     "region": "非洲"
-    },
-    {
-     "title": "Libya’s eastern commander hands military command to son in succession move",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
-     "source": "Al Jazeera",
-     "region": "卡塔尔"
-    }
-   ]
-  },
-  {
-   "title": "Five killed in Iraq militia incident, cause disputed",
-   "summary": "The sources described the incident as an ‌attack, but Iraqi authorities said they had found no evidence of ‌an airstrike or that the vehicles ‌had ⁠been targeted",
-   "link": "https://www.thehindu.com/news/international/five-killed-in-iraq-militia-incident-cause-disputed/article71854620.ece",
+   "title": "China says U.S. should ‘cease threats of force’ against Cuba",
+   "summary": "Trump's remarks suggested he did not expect an intervention against the island before the end of the year, a timeline media reports had said his administration might be considering",
+   "link": "https://www.thehindu.com/news/international/china-says-us-should-cease-threats-of-force-against-cuba/article71855885.ece",
    "source": "The Hindu",
    "region": "印度",
    "field": "国际",
-   "date": "2026-12-24T23:08+00:00",
+   "date": "2026-12-25T09:23+00:00",
    "nSources": 2,
    "regions": [
-    "卡塔尔",
-    "印度"
+    "印度",
+    "法国"
    ],
    "score": 5.0,
    "coverage": [
     {
-     "title": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
-     "link": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
-     "source": "Al Jazeera",
-     "region": "卡塔尔"
+     "title": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
+     "link": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action",
+     "source": "France 24",
+     "region": "法国"
     },
     {
-     "title": "Five killed in Iraq militia incident, cause disputed",
-     "link": "https://www.thehindu.com/news/international/five-killed-in-iraq-militia-incident-cause-disputed/article71854620.ece",
+     "title": "China says U.S. should ‘cease threats of force’ against Cuba",
+     "link": "https://www.thehindu.com/news/international/china-says-us-should-cease-threats-of-force-against-cuba/article71855885.ece",
      "source": "The Hindu",
      "region": "印度"
     }
    ]
   },
   {
-   "title": "Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects?",
-   "summary": "Addis Ababa accuses Cairo of blocking funding for water projects, including Africa's biggest hydroelectric plant.",
-   "link": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects?traffic_source=rss",
+   "title": "Japan boosts five-year spending on US troops to record $10.25bn",
+   "summary": "Tokyo commits to hosting US troops amid rising regional tensions, raising its contribution by 51 percent.",
+   "link": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
    "source": "Al Jazeera",
    "region": "卡塔尔",
    "field": "国际",
-   "date": "2026-12-24T16:57+00:00",
+   "date": "2026-12-25T07:47+00:00",
    "nSources": 2,
    "regions": [
     "卡塔尔",
-    "非洲"
+    "香港"
    ],
    "score": 5.0,
    "coverage": [
     {
-     "title": "Ethiopia wants Egypt to pay billions for blocked River Nile projects",
-     "link": "http://www.africanews.com/2026/12/24/ethiopia-wants-egypt-to-pay-billions-for-blocked-river-nile-projects/",
-     "source": "Africanews",
-     "region": "非洲"
+     "title": "‘Deterrence’: Japan to pay record US$10 billion to host US forces",
+     "link": "https://www.scmp.com/news/asia/east-asia/article/3379310/deterrence-japan-pay-record-us10-billion-host-us-forces",
+     "source": "SCMP",
+     "region": "香港"
     },
     {
-     "title": "Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects?",
-     "link": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects?traffic_source=rss",
+     "title": "Japan boosts five-year spending on US troops to record $10.25bn",
+     "link": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
      "source": "Al Jazeera",
      "region": "卡塔尔"
+    }
+   ]
+  },
+  {
+   "title": "A Ukrainian soldier prays for peace on Christmas",
+   "summary": "A 37-year-old Ukrainian soldier with the callsign \"Loki\" says his greatest Christmas wish is for the war to end.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
+   "source": "Al Jazeera",
+   "region": "卡塔尔",
+   "field": "国际",
+   "date": "2026-12-25T05:47+00:00",
+   "nSources": 2,
+   "regions": [
+    "卡塔尔",
+    "美国"
+   ],
+   "score": 5.0,
+   "coverage": [
+    {
+     "title": "Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war",
+     "link": "https://www.npr.org/2026/12/24/nx-s1-6089999/nobel-peace-prize-laureate-discusses-christmas-in-ukraine-amid-ongoing-war",
+     "source": "NPR",
+     "region": "美国"
+    },
+    {
+     "title": "A Ukrainian soldier prays for peace on Christmas",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
+     "source": "Al Jazeera",
+     "region": "卡塔尔"
+    }
+   ]
+  },
+  {
+   "title": "Christmas Eve flooding hits California’s Bay Area",
+   "summary": "Exceptionally high tides flooded streets across California’s Bay Area on Christmas Eve, prompting coastal flood warnings",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss",
+   "source": "Al Jazeera",
+   "region": "卡塔尔",
+   "field": "气候环境",
+   "date": "2026-12-25T04:23+00:00",
+   "nSources": 2,
+   "regions": [
+    "卡塔尔",
+    "英国"
+   ],
+   "score": 5.0,
+   "coverage": [
+    {
+     "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+     "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Science",
+     "region": "英国"
+    },
+    {
+     "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+     "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "region": "英国"
+    },
+    {
+     "title": "Christmas Eve flooding hits California’s Bay Area",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss",
+     "source": "Al Jazeera",
+     "region": "卡塔尔"
+    }
+   ]
+  },
+  {
+   "title": "Bolivia races to rescue 34 miners trapped 60 metres underground by flood",
+   "summary": "Bolivia's government is coordinating the rescue of 34 miners trapped by a flood in a gold mine in Sorata, La Paz.",
+   "link": "https://en.mercopress.com/2026/12/24/bolivia-races-to-rescue-34-miners-trapped-60-metres-underground-by-flood?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "source": "MercoPress",
+   "region": "南美",
+   "field": "气候环境",
+   "date": "2026-12-24T15:44+00:00",
+   "nSources": 2,
+   "regions": [
+    "南美",
+    "英国"
+   ],
+   "score": 5.0,
+   "coverage": [
+    {
+     "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+     "link": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+     "source": "The Guardian",
+     "region": "英国"
+    },
+    {
+     "title": "Bolivia races to rescue 34 miners trapped 60 metres underground by flood",
+     "link": "https://en.mercopress.com/2026/12/24/bolivia-races-to-rescue-34-miners-trapped-60-metres-underground-by-flood?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "source": "MercoPress",
+     "region": "南美"
     }
    ]
   }
  ],
  "chinese": [
   {
-   "title": "格魯吉亞頒令禁止代孕 一對中國夫婦設法帶胚胎逃難",
-   "summary": "自12月初起，在格魯吉亞安排代孕或招募代孕母親均屬犯罪，最高可判處六年監禁。",
-   "link": "https://www.bbc.com/zhongwen/articles/cqwyy9pexn9wo/trad?at_medium=RSS&at_campaign=rss",
+   "title": "荷蘭法院宣布禁售Meta智慧眼鏡",
+   "summary": "Meta公司表示將提起上訴，稱該決定是基於對其產品和隱私保護措施的「錯誤評估」。",
+   "link": "https://www.bbc.com/zhongwen/articles/c64ggpg427nro/trad?at_medium=RSS&at_campaign=rss",
    "source": "BBC 中文",
    "region": "中文",
    "field": "国际",
-   "date": "2026-12-25T00:27+00:00",
+   "date": "2026-12-25T09:56+00:00",
    "nSources": 1,
    "regions": [
     "中文"
@@ -2490,21 +2522,21 @@
    "score": 2.5,
    "coverage": [
     {
-     "title": "格魯吉亞頒令禁止代孕 一對中國夫婦設法帶胚胎逃難",
-     "link": "https://www.bbc.com/zhongwen/articles/cqwyy9pexn9wo/trad?at_medium=RSS&at_campaign=rss",
+     "title": "荷蘭法院宣布禁售Meta智慧眼鏡",
+     "link": "https://www.bbc.com/zhongwen/articles/c64ggpg427nro/trad?at_medium=RSS&at_campaign=rss",
      "source": "BBC 中文",
      "region": "中文"
     }
    ]
   },
   {
-   "title": "佳節當前 美國太空總署分享「聖誕樹」星團影像",
-   "summary": "這些恆星猶如色彩繽紛、閃閃發光的裝飾品，錢德拉天文台觀測到它們透過氣體和塵埃雲發出光芒。",
-   "link": "https://www.bbc.com/zhongwen/articles/c62ee7ppk04ko/trad?at_medium=RSS&at_campaign=rss",
-   "source": "BBC 中文",
+   "title": "日本2027年度防卫费猛增 达历史最高水平",
+   "summary": "日本政府在25日经内阁会议决定的2027年度预算案中，防卫费达到创历史新高的13兆3891亿日元（包括驻日美军重组经费等）。与2026年度初始预算的9兆353亿日元相比，几乎增加至1.5倍。作为新一轮防卫力量整备计划的第一年，日本将引进海外开发的人工智能（AI），以支持自卫队迅速作出决策。为加强反击能力，政府列入433亿日元预算，用于建造配备垂直导弹发射装置（VLS）的潜艇所需的基础设施建设及相关调查。",
+   "link": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261225-%E6%97%A5%E6%9C%AC2027%E5%B9%B4%E5%BA%A6%E9%98%B2%E5%8D%AB%E8%B4%B9%E7%8C%9B%E5%A2%9E-%E8%BE%BE%E5%8E%86%E5%8F%B2%E6%9C%80%E9%AB%98%E6%B0%B4%E5%B9%B3",
+   "source": "RFI 中文",
    "region": "中文",
-   "field": "科学",
-   "date": "2026-12-25T00:22+00:00",
+   "field": "科技",
+   "date": "2026-12-25T09:07+00:00",
    "nSources": 1,
    "regions": [
     "中文"
@@ -2512,87 +2544,43 @@
    "score": 2.5,
    "coverage": [
     {
-     "title": "佳節當前 美國太空總署分享「聖誕樹」星團影像",
-     "link": "https://www.bbc.com/zhongwen/articles/c62ee7ppk04ko/trad?at_medium=RSS&at_campaign=rss",
+     "title": "日本2027年度防卫费猛增 达历史最高水平",
+     "link": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261225-%E6%97%A5%E6%9C%AC2027%E5%B9%B4%E5%BA%A6%E9%98%B2%E5%8D%AB%E8%B4%B9%E7%8C%9B%E5%A2%9E-%E8%BE%BE%E5%8E%86%E5%8F%B2%E6%9C%80%E9%AB%98%E6%B0%B4%E5%B9%B3",
+     "source": "RFI 中文",
+     "region": "中文"
+    }
+   ]
+  },
+  {
+   "title": "韓國最高法院院長遭彈劾掀學運 五千名學生遊行至國會",
+   "summary": "約五千名韓國大學生周三（23日）走上首爾街頭，抗議國會彈劾最高法院院長曹喜大。執政的共同民主黨指曹喜大在前總統尹錫悅戒嚴案中，未能維護司法權威為由提出彈劾。學生們批評彈劾威脅民主與法治。",
+   "link": "https://www.bbc.com/zhongwen/articles/cqn4424dzp1po/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
+   "region": "中文",
+   "field": "国际",
+   "date": "2026-12-25T08:59+00:00",
+   "nSources": 1,
+   "regions": [
+    "中文"
+   ],
+   "score": 2.5,
+   "coverage": [
+    {
+     "title": "韓國最高法院院長遭彈劾掀學運 五千名學生遊行至國會",
+     "link": "https://www.bbc.com/zhongwen/articles/cqn4424dzp1po/trad?at_medium=RSS&at_campaign=rss",
      "source": "BBC 中文",
      "region": "中文"
     }
    ]
   },
   {
-   "title": "芯片管制新法案：“不会动用总统否决权”",
-   "summary": "特朗普周四宣布，尽管他对国会通过的旨在限制美国微芯片出口的里程碑式法案有所保留，但他不会动用总统否决权。该法案可能会引发北京方面的反应。这位美国总统在接受美国全国广播公司（NBC）电话采访时表示:“我认为这是一项可能引发诸多问题的法案，但我还是会签署使其生效”。",
-   "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261224-%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%96%B0%E6%B3%95%E6%A1%88-%E4%B8%8D%E4%BC%9A%E5%8A%A8%E7%94%A8%E6%80%BB%E7%BB%9F%E5%90%A6%E5%86%B3%E6%9D%83",
-   "source": "RFI 中文",
-   "region": "中文",
-   "field": "国际",
-   "date": "2026-12-24T21:20+00:00",
-   "nSources": 1,
-   "regions": [
-    "中文"
-   ],
-   "score": 2.5,
-   "coverage": [
-    {
-     "title": "芯片管制新法案：“不会动用总统否决权”",
-     "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261224-%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%96%B0%E6%B3%95%E6%A1%88-%E4%B8%8D%E4%BC%9A%E5%8A%A8%E7%94%A8%E6%80%BB%E7%BB%9F%E5%90%A6%E5%86%B3%E6%9D%83",
-     "source": "RFI 中文",
-     "region": "中文"
-    }
-   ]
-  },
-  {
-   "title": "法总统大选日期提前一周惹怒梅朗雄",
-   "summary": "法国政府宣布将2027年总统选举提前一周举行，第一轮投票从原定的2027年4月18日调整至4月11日，第二轮则从5月2日提前至4月25日。有分析认为，这是为了避免第二轮投票与5月1日国际劳动节和其他活动发生冲突，这是法兰西第五共和国成立以来首次更改选举日期。梅朗雄表示，如此武断是无法接受的。",
-   "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261224-%E6%B3%95%E6%80%BB%E7%BB%9F%E5%A4%A7%E9%80%89%E6%97%A5%E6%9C%9F%E6%8F%90%E5%89%8D%E4%B8%80%E5%91%A8%E6%83%B9%E6%80%92%E6%A2%85%E9%83%8E%E9%9B%84",
-   "source": "RFI 中文",
-   "region": "中文",
-   "field": "国际",
-   "date": "2026-12-24T21:15+00:00",
-   "nSources": 1,
-   "regions": [
-    "中文"
-   ],
-   "score": 2.5,
-   "coverage": [
-    {
-     "title": "法总统大选日期提前一周惹怒梅朗雄",
-     "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261224-%E6%B3%95%E6%80%BB%E7%BB%9F%E5%A4%A7%E9%80%89%E6%97%A5%E6%9C%9F%E6%8F%90%E5%89%8D%E4%B8%80%E5%91%A8%E6%83%B9%E6%80%92%E6%A2%85%E9%83%8E%E9%9B%84",
-     "source": "RFI 中文",
-     "region": "中文"
-    }
-   ]
-  },
-  {
-   "title": "特朗普：古巴将会发生“非常壮观的事情”",
-   "summary": "周四，特朗普表示，他将在“未来几周内”决定美国是否可能对古巴进行军事干预。与此同时，华盛顿正加大对古巴的压力。“我们不知道，但未来几周内我们会做出决定，”这位美国总统在平安夜接受NBC新闻电话采访时说道。",
-   "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261224-%E7%89%B9%E6%9C%97%E6%99%AE-%E5%8F%A4%E5%B7%B4%E5%B0%86%E4%BC%9A%E5%8F%91%E7%94%9F-%E9%9D%9E%E5%B8%B8%E5%A3%AE%E8%A7%82%E7%9A%84%E4%BA%8B%E6%83%85",
-   "source": "RFI 中文",
-   "region": "中文",
-   "field": "国际",
-   "date": "2026-12-24T21:11+00:00",
-   "nSources": 1,
-   "regions": [
-    "中文"
-   ],
-   "score": 2.5,
-   "coverage": [
-    {
-     "title": "特朗普：古巴将会发生“非常壮观的事情”",
-     "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261224-%E7%89%B9%E6%9C%97%E6%99%AE-%E5%8F%A4%E5%B7%B4%E5%B0%86%E4%BC%9A%E5%8F%91%E7%94%9F-%E9%9D%9E%E5%B8%B8%E5%A3%AE%E8%A7%82%E7%9A%84%E4%BA%8B%E6%83%85",
-     "source": "RFI 中文",
-     "region": "中文"
-    }
-   ]
-  },
-  {
-   "title": "中国证实中美贸易休战延至明年7月",
-   "summary": "美国财政部长贝森特于12月23日在X网站上宣布，美中两国将把互惠关税休战期延长至2027年7月10日。中国商务部证实，中美同意将贸易休战期再延长半年至明年7月10日，称此举将为世界经济注入更多确定性和稳定性。",
-   "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261224-%E4%B8%AD%E5%9B%BD%E8%AF%81%E5%AE%9E%E4%B8%AD%E7%BE%8E%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98%E5%BB%B6%E8%87%B3%E6%98%8E%E5%B9%B47%E6%9C%88",
+   "title": "圣诞玩具：中国依旧主导法国市场",
+   "summary": "法国迎来平安夜之际，据《解放报》经济版报道指出，随着上世纪80年代玩具制造业的外迁以及线上销售平台的兴起，北京在一个高速增长的行业中占据着压倒性优势。",
+   "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261225-%E5%9C%A3%E8%AF%9E%E7%8E%A9%E5%85%B7-%E4%B8%AD%E5%9B%BD%E4%BE%9D%E6%97%A7%E4%B8%BB%E5%AF%BC%E6%B3%95%E5%9B%BD%E5%B8%82%E5%9C%BA",
    "source": "RFI 中文",
    "region": "中文",
    "field": "经济",
-   "date": "2026-12-24T21:09+00:00",
+   "date": "2026-12-25T08:40+00:00",
    "nSources": 1,
    "regions": [
     "中文"
@@ -2600,21 +2588,21 @@
    "score": 2.5,
    "coverage": [
     {
-     "title": "中国证实中美贸易休战延至明年7月",
-     "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261224-%E4%B8%AD%E5%9B%BD%E8%AF%81%E5%AE%9E%E4%B8%AD%E7%BE%8E%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98%E5%BB%B6%E8%87%B3%E6%98%8E%E5%B9%B47%E6%9C%88",
+     "title": "圣诞玩具：中国依旧主导法国市场",
+     "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261225-%E5%9C%A3%E8%AF%9E%E7%8E%A9%E5%85%B7-%E4%B8%AD%E5%9B%BD%E4%BE%9D%E6%97%A7%E4%B8%BB%E5%AF%BC%E6%B3%95%E5%9B%BD%E5%B8%82%E5%9C%BA",
      "source": "RFI 中文",
      "region": "中文"
     }
    ]
   },
   {
-   "title": "古巴担心美国可能进行军事干预",
-   "summary": "据美国媒体援引匿名消息人士报道，哈瓦那居民对美国可能即将对古巴进行军事干预保持高度警惕。尽管美国官员尚未证实任何此类计划，但近几日多家媒体报道称，华盛顿可能通过军事干预或类似委内瑞拉的秘密行动推翻古巴共产党政权。",
-   "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261224-%E5%8F%A4%E5%B7%B4%E6%8B%85%E5%BF%83%E7%BE%8E%E5%9B%BD%E5%8F%AF%E8%83%BD%E8%BF%9B%E8%A1%8C%E5%86%9B%E4%BA%8B%E5%B9%B2%E9%A2%84",
-   "source": "RFI 中文",
+   "title": "既非白金漢宮也非溫莎堡 英王聖誕文告為何移師海格羅夫莊園？",
+   "summary": "英王聖誕文告的內容仍然保密，但霍克斯通農民合唱團預計將會亮相。",
+   "link": "https://www.bbc.com/zhongwen/articles/cx7vv32vpv0yo/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
    "region": "中文",
    "field": "国际",
-   "date": "2026-12-24T21:06+00:00",
+   "date": "2026-12-25T08:26+00:00",
    "nSources": 1,
    "regions": [
     "中文"
@@ -2622,21 +2610,43 @@
    "score": 2.5,
    "coverage": [
     {
-     "title": "古巴担心美国可能进行军事干预",
-     "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261224-%E5%8F%A4%E5%B7%B4%E6%8B%85%E5%BF%83%E7%BE%8E%E5%9B%BD%E5%8F%AF%E8%83%BD%E8%BF%9B%E8%A1%8C%E5%86%9B%E4%BA%8B%E5%B9%B2%E9%A2%84",
+     "title": "既非白金漢宮也非溫莎堡 英王聖誕文告為何移師海格羅夫莊園？",
+     "link": "https://www.bbc.com/zhongwen/articles/cx7vv32vpv0yo/trad?at_medium=RSS&at_campaign=rss",
+     "source": "BBC 中文",
+     "region": "中文"
+    }
+   ]
+  },
+  {
+   "title": "九合一后全台湾地方版图重洗 22县市新任首长就职六都中四都易主",
+   "summary": "全台湾22县市新任首长 在25日同步宣誓就职，这次有14个县市换人接棒、8县市连任，六都中有四都易主。国民党主席郑丽文与民众党主席黄国昌双双出席新北市长李四川就职典礼，不过过程零互动，引发讨论是否为未来2028总统、立委大选「蓝白合」添下变数。",
+   "link": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261225-%E4%B9%9D%E5%90%88%E4%B8%80%E5%90%8E%E5%85%A8%E5%8F%B0%E6%B9%BE%E5%9C%B0%E6%96%B9%E7%89%88%E5%9B%BE%E9%87%8D%E6%B4%97-22%E5%8E%BF%E5%B8%82%E6%96%B0%E4%BB%BB%E9%A6%96%E9%95%BF%E5%B0%B1%E8%81%8C%E5%85%AD%E9%83%BD%E4%B8%AD%E5%9B%9B%E9%83%BD%E6%98%93%E4%B8%BB",
+   "source": "RFI 中文",
+   "region": "中文",
+   "field": "国际",
+   "date": "2026-12-25T07:51+00:00",
+   "nSources": 1,
+   "regions": [
+    "中文"
+   ],
+   "score": 2.5,
+   "coverage": [
+    {
+     "title": "九合一后全台湾地方版图重洗 22县市新任首长就职六都中四都易主",
+     "link": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261225-%E4%B9%9D%E5%90%88%E4%B8%80%E5%90%8E%E5%85%A8%E5%8F%B0%E6%B9%BE%E5%9C%B0%E6%96%B9%E7%89%88%E5%9B%BE%E9%87%8D%E6%B4%97-22%E5%8E%BF%E5%B8%82%E6%96%B0%E4%BB%BB%E9%A6%96%E9%95%BF%E5%B0%B1%E8%81%8C%E5%85%AD%E9%83%BD%E4%B8%AD%E5%9B%9B%E9%83%BD%E6%98%93%E4%B8%BB",
      "source": "RFI 中文",
      "region": "中文"
     }
    ]
   },
   {
-   "title": "特朗普签农业法案让美乳酪外销 欧洲强烈不满",
-   "summary": "一项旨在扶持美国农民的里程碑式新法案，却威胁到欧洲受保护的原产地名称，欧洲业内人士周四对此予以谴责。特朗普周三签署生效的新“农业法案”将在未来十年内提供约1.374万亿美元的联邦支出，从而为美国农民提供巨额补贴。",
-   "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261224-%E7%89%B9%E6%9C%97%E6%99%AE%E7%AD%BE%E5%86%9C%E4%B8%9A%E6%B3%95%E6%A1%88%E8%AE%A9%E7%BE%8E%E4%B9%B3%E9%85%AA%E5%A4%96%E9%94%80-%E6%AC%A7%E6%B4%B2%E5%BC%BA%E7%83%88%E4%B8%8D%E6%BB%A1",
-   "source": "RFI 中文",
+   "title": "平安夜變長津湖勝利日？中國加碼收緊聖誕節慶活動",
+   "summary": "學者對BBC中文表示，在中美競爭加劇下，地方官員為了「避免出事」，可能進一步加碼了限制措施。",
+   "link": "https://www.bbc.com/zhongwen/articles/crx224dz7lx6o/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
    "region": "中文",
    "field": "国际",
-   "date": "2026-12-24T21:05+00:00",
+   "date": "2026-12-25T07:43+00:00",
    "nSources": 1,
    "regions": [
     "中文"
@@ -2644,21 +2654,43 @@
    "score": 2.5,
    "coverage": [
     {
-     "title": "特朗普签农业法案让美乳酪外销 欧洲强烈不满",
-     "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261224-%E7%89%B9%E6%9C%97%E6%99%AE%E7%AD%BE%E5%86%9C%E4%B8%9A%E6%B3%95%E6%A1%88%E8%AE%A9%E7%BE%8E%E4%B9%B3%E9%85%AA%E5%A4%96%E9%94%80-%E6%AC%A7%E6%B4%B2%E5%BC%BA%E7%83%88%E4%B8%8D%E6%BB%A1",
+     "title": "平安夜變長津湖勝利日？中國加碼收緊聖誕節慶活動",
+     "link": "https://www.bbc.com/zhongwen/articles/crx224dz7lx6o/trad?at_medium=RSS&at_campaign=rss",
+     "source": "BBC 中文",
+     "region": "中文"
+    }
+   ]
+  },
+  {
+   "title": "评论：中美休战延长半年有利香港出口 亦有利中国召开「21大」前稳经济",
+   "summary": "中美贸易休战延长半年至明年7月10日，对颇为倚赖中美贸易的香港而言，出口业自然受惠，但有银行分析师认为，由於中美博奕仍然存在众多变数，相信进出口商会将继续把握这缓冲期推动供应炼多元化，以降低对单一中美贸易周期的倚赖。中国方面，亦可稳住经济基本面，为中共在明年下半年举行第21次代表大会(「二十一大」)前提供更多时间稳定经济，而人民币亦会继续温和升值。",
+   "link": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261225-%E8%AF%84%E8%AE%BA-%E4%B8%AD%E7%BE%8E%E4%BC%91%E6%88%98%E5%BB%B6%E9%95%BF%E5%8D%8A%E5%B9%B4%E6%9C%89%E5%88%A9%E9%A6%99%E6%B8%AF%E5%87%BA%E5%8F%A3-%E4%BA%A6%E6%9C%89%E5%88%A9%E4%B8%AD%E5%9B%BD%E5%8F%AC%E5%BC%80-21%E5%A4%A7-%E5%89%8D%E7%A8%B3%E7%BB%8F%E6%B5%8E",
+   "source": "RFI 中文",
+   "region": "中文",
+   "field": "经济",
+   "date": "2026-12-25T07:41+00:00",
+   "nSources": 1,
+   "regions": [
+    "中文"
+   ],
+   "score": 2.5,
+   "coverage": [
+    {
+     "title": "评论：中美休战延长半年有利香港出口 亦有利中国召开「21大」前稳经济",
+     "link": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261225-%E8%AF%84%E8%AE%BA-%E4%B8%AD%E7%BE%8E%E4%BC%91%E6%88%98%E5%BB%B6%E9%95%BF%E5%8D%8A%E5%B9%B4%E6%9C%89%E5%88%A9%E9%A6%99%E6%B8%AF%E5%87%BA%E5%8F%A3-%E4%BA%A6%E6%9C%89%E5%88%A9%E4%B8%AD%E5%9B%BD%E5%8F%AC%E5%BC%80-21%E5%A4%A7-%E5%89%8D%E7%A8%B3%E7%BB%8F%E6%B5%8E",
      "source": "RFI 中文",
      "region": "中文"
     }
    ]
   },
   {
-   "title": "土自主研发的国产隐身战机“可汗”（Kaan）首飞成功",
-   "summary": "土耳其总统周四证实，土耳其第五代“可汗”（Kaan）战斗机的新型原型机在安卡拉完成了首飞，并发布了该机的首批照片。该原型机已获得出口合同。“可汗”P1原型机在位于安卡拉西北数十公里处的土耳其航空航天工业公司（TAI，或称图萨斯）工厂完成了首飞，该机正是在此研发的。",
-   "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261224-%E5%9C%9F%E8%87%AA%E4%B8%BB%E7%A0%94%E5%8F%91%E7%9A%84%E5%9B%BD%E4%BA%A7%E9%9A%90%E8%BA%AB%E6%88%98%E6%9C%BA-%E5%8F%AF%E6%B1%97-kaan-%E9%A6%96%E9%A3%9E%E6%88%90%E5%8A%9F",
-   "source": "RFI 中文",
+   "title": "中國追查富豪離岸信託：錢轉到海外，還安全嗎？",
+   "summary": "中國加強追查富豪離岸信託稅款，背後動因及資產外流影響引關注。",
+   "link": "https://www.bbc.com/zhongwen/articles/cq7774vzdzj7o/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
    "region": "中文",
    "field": "国际",
-   "date": "2026-12-24T21:02+00:00",
+   "date": "2026-12-25T07:16+00:00",
    "nSources": 1,
    "regions": [
     "中文"
@@ -2666,21 +2698,21 @@
    "score": 2.5,
    "coverage": [
     {
-     "title": "土自主研发的国产隐身战机“可汗”（Kaan）首飞成功",
-     "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261224-%E5%9C%9F%E8%87%AA%E4%B8%BB%E7%A0%94%E5%8F%91%E7%9A%84%E5%9B%BD%E4%BA%A7%E9%9A%90%E8%BA%AB%E6%88%98%E6%9C%BA-%E5%8F%AF%E6%B1%97-kaan-%E9%A6%96%E9%A3%9E%E6%88%90%E5%8A%9F",
-     "source": "RFI 中文",
+     "title": "中國追查富豪離岸信託：錢轉到海外，還安全嗎？",
+     "link": "https://www.bbc.com/zhongwen/articles/cq7774vzdzj7o/trad?at_medium=RSS&at_campaign=rss",
+     "source": "BBC 中文",
      "region": "中文"
     }
    ]
   },
   {
-   "title": "BHV玛黑百货：12月27日晚将永久关闭",
-   "summary": "巴黎拥有170年历史的BHV玛黑百货（里沃利街门店）将于 2026年12月27日（周日）晚 永久关闭，比此前公布的2027年1月11日提前了两周，位于伊夫林省的 BHV Parly 2 也将同步关门。与此同时，位于巴黎市政厅附近的BHV百货公司也即将进入清算程序，原因是缺乏符合其生存所有必要条件的收购要约。",
-   "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261224-bhv%E7%8E%9B%E9%BB%91%E7%99%BE%E8%B4%A7-12%E6%9C%8827%E6%97%A5%E6%99%9A%E5%B0%86%E6%B0%B8%E4%B9%85%E5%85%B3%E9%97%AD",
-   "source": "RFI 中文",
+   "title": "「我們時刻保持戰鬥警戒」：停火協議下 烏克蘭前線的不安聖誕",
+   "summary": "烏克蘭蘇梅附近的部隊人員向BBC表示，若俄軍顯露出準備發動攻擊的跡象，他們將毫不猶豫地採取行動。",
+   "link": "https://www.bbc.com/zhongwen/articles/cw1mml1m0yedo/trad?at_medium=RSS&at_campaign=rss",
+   "source": "BBC 中文",
    "region": "中文",
    "field": "国际",
-   "date": "2026-12-24T20:59+00:00",
+   "date": "2026-12-25T06:07+00:00",
    "nSources": 1,
    "regions": [
     "中文"
@@ -2688,9 +2720,9 @@
    "score": 2.5,
    "coverage": [
     {
-     "title": "BHV玛黑百货：12月27日晚将永久关闭",
-     "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261224-bhv%E7%8E%9B%E9%BB%91%E7%99%BE%E8%B4%A7-12%E6%9C%8827%E6%97%A5%E6%99%9A%E5%B0%86%E6%B0%B8%E4%B9%85%E5%85%B3%E9%97%AD",
-     "source": "RFI 中文",
+     "title": "「我們時刻保持戰鬥警戒」：停火協議下 烏克蘭前線的不安聖誕",
+     "link": "https://www.bbc.com/zhongwen/articles/cw1mml1m0yedo/trad?at_medium=RSS&at_campaign=rss",
+     "source": "BBC 中文",
      "region": "中文"
     }
    ]
@@ -2831,11 +2863,10 @@
   }
  ],
  "counts": {
-  "headlines": 563,
-  "stories": 384
+  "headlines": 530,
+  "stories": 375
  },
  "errors": [
-  "Times of Israel: HTTPError",
-  "Nature: HTTPError"
+  "Times of Israel: HTTPError"
  ]
 }
