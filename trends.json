@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-25T13:47+00:00",
+ "updated": "2026-12-26T13:04+00:00",
  "motifs": [
   {
    "label": "红 / 酒红 red",
-   "n": 3
+   "n": 5
   },
   {
    "label": "礼服 gown",
    "n": 2
   },
   {
-   "label": "婚纱 bridal",
+   "label": "白 / 奶油 white & cream",
    "n": 2
   },
   {
@@ -18,7 +18,7 @@
    "n": 1
   },
   {
-   "label": "白 / 奶油 white & cream",
+   "label": "蕾丝 lace",
    "n": 1
   }
  ],
@@ -36,6 +36,46 @@
    "motifs": [],
    "kind": "style",
    "score": 7.0
+  },
+  {
+   "title": "Atelier Versace Fall 1995 Couture",
+   "link": "https://www.vogue.com/fashion-shows/fall-1995-couture/atelier-versace",
+   "source": "Vogue",
+   "date": "2026-12-26T13:01+00:00",
+   "summary": "",
+   "image": "https://assets.vogue.com/photos/6b2264e6a285ef28aa304580/master/pass/00052-atelier-versace-fall-1995-couture-CN10078256-kate-moss.jpg",
+   "brands": [],
+   "motifs": [],
+   "kind": "couture",
+   "score": 6.0
+  },
+  {
+   "title": "Moshe Zimmermann, the historian who made us squirm in our seats",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tRkRseXFCa1ZmWGlSMG1YLVdWNlZHUzY1ZU02QUNlZ1pHMHliMEFsMkhGbGY1MFlfTGJNaWlmUkpRWXhGdl95RERVUURhZC14eFFDWEFoekdONE9xVnpyNw?oc=5",
+   "source": "Ynetnews",
+   "date": "2026-12-25T19:41+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "zimmermann"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 6.0
+  },
+  {
+   "title": "Zimmermann",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Lb3BDQTdIZ2JXZW9GUUxGbG1kaTlIODdtZ0EzUmFOaTNKRmJRdjlpd3g1RS1FRS1sZkFMXzA1dXZZN1BoXzNUemtZb1VfYy1FeW1Ud3prdGRMWnpLQzA2V1hTT3FjTVpnenU3bG9FUmlzOTNQUXBuejNvdw?oc=5",
+   "source": "FashionNetwork France",
+   "date": "2026-12-24T23:00+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "zimmermann"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 6.0
   },
   {
    "title": "Andreas Kronthaler For Vivienne Westwood",
@@ -63,6 +103,20 @@
    ],
    "motifs": [],
    "kind": "runway",
+   "score": 6.0
+  },
+  {
+   "title": "David Boreanaz Pitched Chloé Zhao a “Quite Different” Idea for Buffy and Angel",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNclhvbVhuN2J3YXNibHVPeTBIblZSX1I5SWsxcEZNYlY4SFZtQzIydlVtUkpFYnNnN19wYVJNSW1LWkxUTHFMaUdkR2gwM2JRWm5sN1pKeUFVOVJtbElmbkFCNmhuRU9oYjdwMlFRVVk0dEFNdVA2bWdkSFdiaU5xZnZrQ2hzZ1RXSVBpNndwdWpPanU4Sl9xUzBXSUhYU1ZNUTBMNEZ3?oc=5",
+   "source": "Creepy Catalog",
+   "date": "2026-12-24T05:35+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [
+    "chloe"
+   ],
+   "motifs": [],
+   "kind": "style",
    "score": 6.0
   },
   {
@@ -116,20 +170,6 @@
    "image": null,
    "brands": [
     "chloe"
-   ],
-   "motifs": [],
-   "kind": "style",
-   "score": 6.0
-  },
-  {
-   "title": "Zimmermann",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KSXp1dm1SM3oxWk9yNi1qTkFWVUgwTWdxeFVZdDJ5M1czc3N0WDlBWmQ2a1JzN1hBcklpSU1zdjRtZklPaFlNZ0lxd2FVZDhiX3ZzaEk2TTZMTDQzb3FXNEtjWGNGOFBVRS1NbHJIX0ktQ0ZIZTRiZHdDMA?oc=5",
-   "source": "FashionNetwork France",
-   "date": "2026-12-19T22:03+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [
-    "zimmermann"
    ],
    "motifs": [],
    "kind": "style",
@@ -209,38 +249,10 @@
    "score": 3.5
   },
   {
-   "title": "Star power takes over HUM Bridal Couture Week finale",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZjl5RnRBV0REUndzSDhYOS1iUWt2djdUbWZ6TGl0dWw0STdhbjFNMk5FUDUwQWlKTDhBZmdnOVN0V0ZvYkF1ZjBYRGRKXzFyREk0dXVMbjV0SEVzYmpoMHJoNC1GOGNEd1I4QzI5cjN4b194TldDZDhyMk51N3RQLTBWOEpQV3ZkeTBEdGZ1MjZFdw?oc=5",
-   "source": "Minute Mirror",
-   "date": "2026-12-21T04:06+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [
-    "婚纱 bridal"
-   ],
-   "kind": "couture",
-   "score": 3.5
-  },
-  {
-   "title": "Asia Album: Heritage meets runway art at Pakistan's Hum Bridal Couture Week",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTnVDSmJWdzlDMEZSMUVrUUhySlRTVG4wT0xHVWM0T2V5R1pSWnZrLWk3bmRQZFRCQldfVHZuUTZOOTZHb2NmbkZUc3NzQ2dWQWhNNTFidEZ4OE1rcVlyS2l4QmhNWTdJT3pnOTFyVDYtMlplNGcxNTVKTTJNeEhXdlVNUWs4U3NGNVZoeEtfSENDNDdmY19JZ2s5MXd4UHZJc19GZEdTWWZlS2NfQXZNS3BMd2hyWjBVM2c?oc=5",
-   "source": "Big News Network.com",
-   "date": "2026-12-19T14:48+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [
-    "婚纱 bridal"
-   ],
-   "kind": "couture",
-   "score": 3.5
-  },
-  {
    "title": "Romeo Gigli Spring 1999 Ready-to-Wear",
    "link": "https://www.vogue.com/fashion-shows/spring-1999-ready-to-wear/romeo-gigli",
    "source": "Vogue",
-   "date": "2026-12-25T13:41+00:00",
+   "date": "2026-12-26T13:01+00:00",
    "summary": "",
    "image": "https://assets.vogue.com/photos/6b23afc9a9a6ddfe68b26883/master/pass/00001-romeo-gigli-spring-1999-ready-to-wear-CN10074071.jpg",
    "brands": [],
@@ -249,15 +261,27 @@
    "score": 3.0
   },
   {
-   "title": "Romeo Gigli Spring 1996 Ready-to-Wear",
-   "link": "https://www.vogue.com/fashion-shows/spring-1996-ready-to-wear/romeo-gigli",
+   "title": "Sparkle Sparkle: Some Glittery, Shimmery Street Style Outfits to Inspire Your New Year’s Eve Outfit",
+   "link": "https://www.vogue.com/article/street-styles-most-sparkling-looks-to-inspire-your-holiday-dressing",
    "source": "Vogue",
-   "date": "2026-12-25T13:41+00:00",
-   "summary": "",
-   "image": "https://assets.vogue.com/photos/6b25120831fbcb3e440c1e47/master/pass/00008-romeo-gigli-spring-1996-ready-to-wear-CN10074053.jpg",
+   "date": "2026-12-26T11:00+00:00",
+   "summary": "How to be the brightest star in the room this NYE? Wear something that glitters.",
+   "image": "https://assets.vogue.com/photos/679ba92f35ce7c93e5511142/master/pass/PARIS%20COUTURE_FW25_Streetstyle_DAY3phil%20oh30.jpg",
    "brands": [],
    "motifs": [],
    "kind": "runway",
+   "score": 3.0
+  },
+  {
+   "title": "What does couture owe its wearer?",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOelRfVDFvYVJOZWQxU2hGNGRmak1BWjRNNGU5QkNxZ2JDa1JDd2gyZ0RqN0xyd0UxR0tlbm1lWWRkaTlsNHNWVWxQam03elZlVk9zVWxFLXEtcWtMSHZFdXNZbVhIVXZqN0QzeGN0TmNCNFM2cmMtODd5M1NuRU43N3VneDhfbklq?oc=5",
+   "source": "Mumbai Mirror",
+   "date": "2026-12-25T23:03+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "couture",
    "score": 3.0
   },
   {
@@ -339,18 +363,6 @@
    "score": 3.0
   },
   {
-   "title": "What does couture owe its wearer?",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOelRfVDFvYVJOZWQxU2hGNGRmak1BWjRNNGU5QkNxZ2JDa1JDd2gyZ0RqN0xyd0UxR0tlbm1lWWRkaTlsNHNWVWxQam03elZlVk9zVWxFLXEtcWtMSHZFdXNZbVhIVXZqN0QzeGN0TmNCNFM2cmMtODd5M1NuRU43N3VneDhfbklq?oc=5",
-   "source": "Mumbai Mirror",
-   "date": "2026-12-24T07:17+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "couture",
-   "score": 3.0
-  },
-  {
    "title": "First LAAM Couture Weekend set for Jan, 2027",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWWlOQTd5VVBvOTR3VXk5alVoN1YwTnZOeDNsYVhEYVN5dDY4ZmtuSWF6VWFncUxoWmNlaHdvZVZVS2pkOFRtaEN2M2FLRk9EQkdCNVBxNHJtZ0huYTJuZDRWQjE1WUU3Mk53cjFlOFJ4bVR3Qi1LSzFaVUlidDJzTWMzc1F2QTTSAY8BQVVfeXFMT3duaHRBVEEzcmFvNTZwYW05ek9OeDBIem1mQ3F0aUlqRHlEdTE2czJqdDFJclFnQ00tSk1QMmFWNURoa2hjYUhFME1Kbmp0NWRub0EzR0NKQ0c3Wm40WFBpT0lmbmVOR1VyVHpkWVotOU43Tk5BX3U4S0ZCTzlLUEI5WDEzb1BaT2pkVzc5aFk?oc=5",
    "source": "The Express Tribune",
@@ -399,42 +411,6 @@
    "score": 3.0
   },
   {
-   "title": "Paris Fashion Week 2027: Hermès, Atelier Versace & Big Debuts | Couture",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQMHRwNmtOWEdzY2ZxVDg4SkNoWDBzMWtxMzYyY1dEMm9yRlQ5ZWNNaWVsb25LaUlWZzhQQ2VwbE5KSWdUOTVla3ItNmo1c2hCSzVhalNyR0REQlROSk5aZVc4VllqRzAzX01Pc2h2UUVFRHlfWkpjZzJFUzN6bnlpMWg3aVZ2cHlhOV9qMEEzR1d1X0h4cVJpYnBtaGhTdURlaktyUkJwYkV0Qm9VSDVITGxCOVEtUU5PQ2pnanJYMWlSTVpoaVdYX1FQejJwOGY0S3QzVUtNR1hERlFHZFVrUW1peGgzaUVTR2pkZTRGLVVDM29uempBR3djRFNOWFMwTFBWd1kzekdkSjlVS2F0eDZWSXAzQQ?oc=5",
-   "source": "t2ONLINE",
-   "date": "2026-12-19T06:26+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "couture",
-   "score": 3.0
-  },
-  {
-   "title": "Everything to Know About Paris Haute Couture Week Spring/Summer 2027",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONTRuZ2RKQTJPRktTeFp4SVowVkc3MHQzS0NUcUxEVFoyYTBoRG52Mll4Q0ZkRnRRb1MyWlgxTHZrV2RKWW1tM05NNHE3QXFjQzBic2UyUXdORE1LblVvdmpna2tyQXBuckRlck1jWjloQlY0SnNvQzlLZlFIMmdxYWxNbHlXYVpFbUk5ZW9KaTltV3ctY081TkR5STJSMURqMzlxazdQRnVyVFlSdlF0M3o4ZGFhNnI3OENuYmxCYVJackRaNEp2ZEdCUnpabGZSLXBnT0xLWndTZ0hpQ3dyZFB5bERDcjA?oc=5",
-   "source": "L'OFFICIEL USA",
-   "date": "2026-12-18T23:27+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "couture",
-   "score": 3.0
-  },
-  {
-   "title": "2018 Fall Couture",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91REl4VjdTWkhqN055SXhDUndNRlVTQk1wbjdXWEdaZjZ3M3BOczBRQTBTcktESU5zcWxvSkh0YjFZLXpGXzZkZkt6eU5SaF9BOF9R?oc=5",
-   "source": "WWD",
-   "date": "2026-12-18T17:30+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "couture",
-   "score": 3.0
-  },
-  {
    "title": "Celia Rowlson-Hall on Her Video Game-Inspired Miu Miu Short Film",
    "link": "https://www.elle.com/fashion/trend-reports/a74713569/miu-miu-celia-rowlson-hall-short-film-interview-2026/",
    "source": "ELLE",
@@ -447,6 +423,22 @@
    "motifs": [],
    "kind": "style",
    "score": 3.0
+  },
+  {
+   "title": "Katrina Kaif Ditches Christmas Red For A Rs 1.5 Lakh White Lace Dress",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTTFIQWhSOW9GOG8ySnBRMzVNbTRhOElhN3RadlRabUVETXF6YWFxVkptYmRnOW1ILTh5QnEzYm4ydDhhaVZTRktJcENFNjZtWnpEXzg3U01laThYREc2SzRDVks2bThqNTh3RFQtTGZPaUdMaHB5aVltVnd4OTVXZjltUnZzN2F6RFh6MXhsZXlHNXUzMFoxcThWbEo1YWVpdmkyQnNMNVN5YzUyWFHSAbYBQVVfeXFMTWxtRENTV0RSbENRQVpSV1RpUnJXcEhtMFlNRDQ1V1pORk1Cdmt3OWdSUjN2TnJuZnR6QklxZVZOclBSYllxeTlLRTVUSkdOWGlkMGRPYUV6S3o5MDBXczVsRjFSZTB2blNUaXlvZUpZRUVITmxXZFhEY1pVUk9CekZGQTIyekxmX3Z0MDhXUzFVNXBDdGZzeUQtVmJCUmtweC0xY2ZJUF90dTN0RnFnLUF1cEViNkE?oc=5",
+   "source": "NDTV",
+   "date": "2026-12-26T04:38+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [
+    "蕾丝 lace",
+    "红 / 酒红 red",
+    "白 / 奶油 white & cream"
+   ],
+   "kind": "style",
+   "score": 2.5
   },
   {
    "title": "Duchess Meghan’s Best Fashion Moments of 2026",
@@ -503,28 +495,18 @@
    "score": 1.0
   },
   {
-   "title": "How to Actually Wear a Skirt Suit",
-   "link": "https://www.elle.com/fashion/trend-reports/a74689779/how-to-style-skirt-suits-winter-outfits/",
-   "source": "ELLE",
-   "date": "2026-12-15T15:00+00:00",
-   "summary": "The look was surprisingly one of the runway’s favorite silhouettes for winter.",
-   "image": "https://hips.hearstapps.com/hmg-prod/images/759c9fec-5ca2-443e-b308-91fc12269dec.jpeg",
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 1.0
-  },
-  {
-   "title": "The 2026 fashion recap: From Bangladesh to the global runway",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX2U5bzQ0RjUtZDR3MmtRVmVaNG1Ydm02RkRXQXJiSlRjNVZfcVkycHl0QUI4UTREVDVwRzdJOFJrMm5Hd3kxbHkwZFdCcUpQOVVfNFowWWlWRUFHRVh4SWM2SjJ4M2dIWHVUdDViRmlKcG52QjhxaDVFRmMwUGpySEhLS3pYdEJEYlpJVWEwWmt5QmpwNzE1d2YwM1owX3QxcVdFM3dqZHhZNXl3SFlvaHA2dlJCbkdkdVhXMw?oc=5",
-   "source": "The Daily Star",
-   "date": "2026-12-25T03:24+00:00",
+   "title": "Red carpets, weddings, runways, and 10 of the most memorable fashion events of 2026.",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT3lpSUZpZlE5OElhUlluZFh1SmR5UjNCc1ktM192ekpZY01GblhKNVhhZlhKSGdCRDJRc2xTNEdlVDN5TEFYTF8tSmhyaWNNamVEU0FldVg4MHEwWmhNa1dhYU0zUW16NE5pZ2tUcS1iWlV6aDdTbVFQdzJmTkVKQ0pHeVZLTy1CZmRZV1R2Vk85TGZVUjlCWFJXTEtUSTQ?oc=5",
+   "source": "Vietnam.vn",
+   "date": "2026-12-25T08:10+00:00",
    "summary": "",
    "image": null,
    "brands": [],
-   "motifs": [],
+   "motifs": [
+    "红 / 酒红 red"
+   ],
    "kind": "runway",
-   "score": 0.0
+   "score": 0.5
   },
   {
    "title": "What Makes a Good New Year’s Eve Look?",
@@ -563,54 +545,6 @@
    "score": 0.0
   },
   {
-   "title": "Let the 2027 Pre-Fall Collections Inspire Your Next Holiday ’Fit",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM3k4Mm9IbFFuamdCUEJDalJTQ0lVVWZLam5GSkJaa0NDUVlYS29ZU2lobHB5UjltUWdNQlFmVEpWTlRkVXF6Skx5YUJ3OTNiTDdVMmpXaTFBOHppaGV1Z25WQWtteGJDRjFkelRmYVlTdm9UbTBlM0RkOVNPb0JJSlpEM05BdTBJNzVBREtOd09yNlVnUU5yZw?oc=5",
-   "source": "Vogue",
-   "date": "2026-12-23T12:00+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 0.0
-  },
-  {
-   "title": "Dolce & Gabbana | Domenico, Stefano, Biographies, History, Collections, & Facts",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsSzhteU02N2pSN01nYUd3R05xQi1Ua1d3N3NZeVJCWl9KeDFGd1ItR0lVSC1jeTMxTkwxUlEtODcyRFFLQXlxREU4alVIS0hrQ2pNdjVra1pneTdXd0Nr?oc=5",
-   "source": "Britannica",
-   "date": "2026-12-23T08:00+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 0.0
-  },
-  {
-   "title": "I went to Onitsuka Tiger’s Milan Fashion Week show, and these are the looks I can’t stop thinking about",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVk9QVHoyQmVVRlc2M3BpZVZZNFh3aXlMODdodDhNbTFkMWs3bTM1VTg2Ui1YZHBsWmNtbzZZNFBuRUV0VTVaMWJ6YnZtOG1QWHk2RHhfQ3B6RGxkUmhrdGI1cjNTZmJBMG5kQUo0ZkpGNFFhcUlkVVRDbXpwVzlXVUotc0pfRmxBMmlLYXBJTW1RN0hKSjFYT0NSallpVllhS3R2VGN4SVZONWpxa0FBZTcwbmNQY01rN3BsTWJLY3IwZw?oc=5",
-   "source": "Her World Singapore",
-   "date": "2026-12-23T01:02+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 0.0
-  },
-  {
-   "title": "Australian Fashion Week 2027: Dates, venue and what's new",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40VG1NdDZoU01BNXBSaUNERUxBU1VaMkxHTnMtRWdya0FTMGRReHpPZ2RiWkwzTTA2eTd6N0ltVTlnZGwzUEtwajhDRFlhbUxqenFEbS1qRjJ1enE1RnA5VHJrd3FnS1F1S0E?oc=5",
-   "source": "Harper's Bazaar Australia",
-   "date": "2026-12-22T23:17+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 0.0
-  },
-  {
    "title": "Orange Cat Walks The Christmas Runway Like a True Feline Fashionista",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRjl0WDJPczJ5aXlHMlpRbDRoM1FoOVdNSWVnUjc4ODVfTVpoLVdlM0huLWYwVElGVmluSndNWHp3MGVrcUJoWS1tWGJkem1lNTVjV3lYd3ZETFBKbG1VeHdxRy0xZ0NKU2RyWmlXSzM3dzVCbFlrQXp4QTlEZGxDaDNPSQ?oc=5",
    "source": "AOL.com",
@@ -627,42 +561,6 @@
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNkJuWmk0ZTh1bjRMblZKOUM0OGZMUXZlZ09LNmVTVU80SngydVphT3lnQzNNN3ZqcWhNTTZyMmtHMWgxdFNHY1l3NTQwRDFIX3ViOXBpSmV4dDFWWlJOOWpVTldHZ2VpOXVGYUlHQlN1eUl4cW5SRE5RWjJycU1VOGVNSUE?oc=5",
    "source": "FashionNetwork France",
    "date": "2026-12-22T18:45+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 0.0
-  },
-  {
-   "title": "Everything That Happened on Project Runway Canada Season Two This Week",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNWRqcDdtcC1UNlR0NFliVHB1ZzQyUlJYOUNuQmo2UDRMQzFvMTR6N0ROVmloa3BocDhvTHNSWERHNDNOSXUxSkNhcDZCTUg1OHlMc0xjUEZpUjdOS2lLT3JkUHVHQm9LM0lWYzZIWEpnREN3bW8zbVd2QzhyWG5Hb3dJSEtkUmRlQlQ2aE9qUVVyWVdnaDdaZ052UkJYUU9lbVVoSVNfdTBxN2RsQ3FTSUl1dnFMcm9Jamt3?oc=5",
-   "source": "Elle Canada",
-   "date": "2026-12-21T14:30+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 0.0
-  },
-  {
-   "title": "The ‘Wrong Coat Theory’ Is the Runway-Approved Trick for Better Winter Outfits",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMGVBN0VjaHRTVWZLSnBCeE5QSVR1MDdIVnZkaF9Qcl9MNG5mUmVnRWFTWG9LeEdycUo0MjA0V3dfRWRqd3J0NDRyYUZTbnJBbm9Bb29rQzRONmkySkNHUjBOUGN4T2Z3RlNyMFJ4N1llNUZ0dlBQZmpEM2kwRTFva1Nhaw?oc=5",
-   "source": "ELLE",
-   "date": "2026-12-21T14:04+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 0.0
-  },
-  {
-   "title": "Kim Kyungwook’s alter ego walks Seoul Fashion Week runway as senior model",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPekx6UkpsRGVvTXVzLXBLQVpnQWc0TmN3YWN1c1hDaGdKVW9DMWVpbUFMeGVsTHdaM19LNDljSGVDa2JNSEdUZXdQTTRXQkJ0bVN1NGpLbjhOZVNXOE45WFdmWUxoeU9GOUhadUZVTkphM2FhTnpLNlNSTE5zQkpXSUZpRjZndUFf0gGcAUFVX3lxTE50Ty0xdVJERzRqb0M1SklESmJEVXMwWGRmaG1BVUFiVHJ5cVpOVTRjakNZeE9DUGY0VTFGUTdseDNIQTdhU1pYVnFzRlF0dVRJUFYzYnJWTlB1bjhMY0ptOHd3YzVydlJna05JVkpXSk5LU05WdHNFd3J4RUhzeExKSlpuT2xsQlJaWm1kOXpqYjlBY09vUUU2cnVMNg?oc=5",
-   "source": "Chosunbiz",
-   "date": "2026-12-21T10:20+00:00",
    "summary": "",
    "image": null,
    "brands": [],
@@ -705,33 +603,10 @@
    "motifs": [],
    "kind": "runway",
    "score": 0.0
-  },
-  {
-   "title": "Nigerian fashion in 2026, on and off the runway",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YclR1b2RtU1JqdUV1bVRYYlFoYXl6NnBrbmFGNlN0Z0xtQklfZ3BhdGtjbUtwdnpOOENTX2hRSnlFZ25DZGtiU2xmWGtvTmNNQjdhd0pmWGp2SW9iRUZMQ2pvV3NZMlBjaF9yNTVra3kxbDJhbmpfaHFnMmo?oc=5",
-   "source": "The Guardian Nigeria News",
-   "date": "2026-12-19T13:50+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 0.0
-  },
-  {
-   "title": "Century-old textiles and homegrown talent: Inside the 2026 edition of Africa Fashion Week Nigeria",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWC1uX2dZdnkwNFhIZ3NnRG9FUWc2QlZBX29EWHdHTlBXa2hRRk44ZWlhb2tZS24zM3FUOUY3TFhwNzc0UllWWlU1LUdfUzJyMzVxYjhNLWpKV2RDeTZobzlpTmd0UkJEWEZWc3d3MXRPVlFUS0ZzYzVNLUo4SmVEb2JRdWRGUmJWUEF2UDBtME5zb3VPdEp4MnhxUkR2cldETHlSU2xMZ3BqMGM3REg4Y3VRSDdOU1NpeV9pNmxCRUt0cl9GZ09hX3NhR09IdzVsVmZBYno1QWo?oc=5",
-   "source": "Business News Nigeria",
-   "date": "2026-12-19T04:47+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 0.0
   }
  ],
  "errors": [
-  "BoF: HTTP Error 403: Forbidden"
+  "BoF: HTTP Error 403: Forbidden",
+  "Google News \"fashion week\" runway dresses: HTTP Error 429: Too Many Requests"
  ]
 }
