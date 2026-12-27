@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:04+00:00",
+ "updated": "2026-12-27T13:18+00:00",
  "motifs": [
   {
    "label": "红 / 酒红 red",
@@ -24,24 +24,10 @@
  ],
  "items": [
   {
-   "title": "On the Podcast: Club Kid, Jane Austen Adaptations, Dudamania, and More Cultural Highlights of 2026",
-   "link": "https://www.vogue.com/article/on-the-podcast-the-best-in-2026-culture-club-kid-jane-austen-adaptations-dudamania-and-more",
-   "source": "Vogue",
-   "date": "2026-12-24T11:30+00:00",
-   "summary": "With just a few days left in the year, Chloe gathered two of Vogue’s most cultured writers and editors, Marley Marius and Emma Specter, to look back on the best films, shows, albums, and other happenings of 2026.",
-   "image": "https://assets.vogue.com/photos/6b2cb2097fac8a09ec00b399/master/pass/P&P_Episodic_Image_91.jpg",
-   "brands": [
-    "chloe"
-   ],
-   "motifs": [],
-   "kind": "style",
-   "score": 7.0
-  },
-  {
    "title": "Atelier Versace Fall 1995 Couture",
    "link": "https://www.vogue.com/fashion-shows/fall-1995-couture/atelier-versace",
    "source": "Vogue",
-   "date": "2026-12-26T13:01+00:00",
+   "date": "2026-12-27T13:15+00:00",
    "summary": "",
    "image": "https://assets.vogue.com/photos/6b2264e6a285ef28aa304580/master/pass/00052-atelier-versace-fall-1995-couture-CN10078256-kate-moss.jpg",
    "brands": [],
@@ -162,20 +148,6 @@
    "score": 6.0
   },
   {
-   "title": "Chloé",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fdVh5VFQ4TlcwZmFNdG04QXJkWTFsOFZOYkhicVk5RkNaZVVyVkZORWtubHlGSGo2a3VhSjMzRVpUSzFTOXBhaC1sREVaaHBXaW44?oc=5",
-   "source": "The Impression",
-   "date": "2026-12-20T08:09+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [
-    "chloe"
-   ],
-   "motifs": [],
-   "kind": "style",
-   "score": 6.0
-  },
-  {
    "title": "Every Outfit Kate Middleton Has Worn on Christmas Day",
    "link": "https://www.vogue.com/slideshow/kate-middleton-christmas-day-looks",
    "source": "Vogue",
@@ -207,6 +179,32 @@
    ],
    "kind": "style",
    "score": 4.5
+  },
+  {
+   "title": "Basic Black Tights Are Fine, But These 7 Styles Are So Much Chicer With Skirts and Dresses",
+   "link": "https://www.whowhatwear.com/fashion/winter/winter-tights-trends-for-2026",
+   "source": "Who What Wear",
+   "date": "2026-12-26T23:00+00:00",
+   "summary": "Take it from Valentino.",
+   "image": "https://cdn.mos.cms.futurecdn.net/JaGErgESew9MNLVp5oj8qY-1920-80.png",
+   "brands": [
+    "valentino"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 4.0
+  },
+  {
+   "title": "The 2027 Way to Do Cocktail Attire Is Here, and Zero Dresses Are Involved",
+   "link": "https://www.whowhatwear.com/fashion/runway/tuxedo-dressing-trend-fall-winter-2026",
+   "source": "Who What Wear",
+   "date": "2026-12-26T15:00+00:00",
+   "summary": "Cosigned by Saint Laurent, The Row, and Khaite.",
+   "image": "https://cdn.mos.cms.futurecdn.net/vb8TwZJBt8hJFd8Vig4x2G-1920-80.jpg",
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 4.0
   },
   {
    "title": "My Sunday Ski: A London-Based, Fashion-Forward Skiwear Brand",
@@ -249,13 +247,51 @@
    "score": 3.5
   },
   {
+   "title": "Gucci Spring 1997 Ready-to-Wear",
+   "link": "https://www.vogue.com/fashion-shows/spring-1997-ready-to-wear/gucci",
+   "source": "Vogue",
+   "date": "2026-12-27T13:15+00:00",
+   "summary": "",
+   "image": "https://assets.vogue.com/photos/6b252fd7a3d3ed12ba1c1579/master/pass/00039-gucci-spring-1997-ready-to-wear-CN10078131-georgina-grenville.jpg",
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 3.0
+  },
+  {
    "title": "Romeo Gigli Spring 1999 Ready-to-Wear",
    "link": "https://www.vogue.com/fashion-shows/spring-1999-ready-to-wear/romeo-gigli",
    "source": "Vogue",
-   "date": "2026-12-26T13:01+00:00",
+   "date": "2026-12-27T13:15+00:00",
    "summary": "",
    "image": "https://assets.vogue.com/photos/6b23afc9a9a6ddfe68b26883/master/pass/00001-romeo-gigli-spring-1999-ready-to-wear-CN10074071.jpg",
    "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 3.0
+  },
+  {
+   "title": "What does couture owe its wearer?",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOelRfVDFvYVJOZWQxU2hGNGRmak1BWjRNNGU5QkNxZ2JDa1JDd2gyZ0RqN0xyd0UxR0tlbm1lWWRkaTlsNHNWVWxQam03elZlVk9zVWxFLXEtcWtMSHZFdXNZbVhIVXZqN0QzeGN0TmNCNFM2cmMtODd5M1NuRU43N3VneDhfbklq?oc=5",
+   "source": "Mumbai Mirror",
+   "date": "2026-12-26T22:35+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "couture",
+   "score": 3.0
+  },
+  {
+   "title": "Kendall Jenner Wears a Cobalt-Blue Schiaparelli Jacket for Christmas Eve",
+   "link": "https://www.harpersbazaar.com/celebrity/latest/a74796160/kendall-jenner-cobalt-blue-schiaparelli-spring-2027-jacket-christmas-eve-photos/",
+   "source": "Harper's Bazaar",
+   "date": "2026-12-26T17:35+00:00",
+   "summary": "She was the latest star to wear the runway style",
+   "image": "https://hips.hearstapps.com/hmg-prod/images/1781e188-865e-4a0f-ba25-a492930b65c3.jpeg",
+   "brands": [
+    "schiaparelli"
+   ],
    "motifs": [],
    "kind": "runway",
    "score": 3.0
@@ -270,18 +306,6 @@
    "brands": [],
    "motifs": [],
    "kind": "runway",
-   "score": 3.0
-  },
-  {
-   "title": "What does couture owe its wearer?",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOelRfVDFvYVJOZWQxU2hGNGRmak1BWjRNNGU5QkNxZ2JDa1JDd2gyZ0RqN0xyd0UxR0tlbm1lWWRkaTlsNHNWVWxQam03elZlVk9zVWxFLXEtcWtMSHZFdXNZbVhIVXZqN0QzeGN0TmNCNFM2cmMtODd5M1NuRU43N3VneDhfbklq?oc=5",
-   "source": "Mumbai Mirror",
-   "date": "2026-12-25T23:03+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "couture",
    "score": 3.0
   },
   {
@@ -339,46 +363,10 @@
    "score": 3.0
   },
   {
-   "title": "Ten Books That Inspired the 2026 Runways to Read This Holiday Break",
-   "link": "https://www.vogue.com/article/ten-books-that-inspired-the-2026-runways-to-read-this-holiday-break",
-   "source": "Vogue",
-   "date": "2026-12-24T13:00+00:00",
-   "summary": "Take it fresh from the runways: sometimes a designer's moodboard is the perfect place to find your next holiday read.",
-   "image": "https://assets.vogue.com/photos/6b22e55d33c85ec872eb24f3/master/pass/Alex_Books.jpg",
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 3.0
-  },
-  {
-   "title": "Predicting What Taylor Swift Will Wear to Her First Oscars",
-   "link": "https://www.whowhatwear.com/fashion/runway/taylor-swift-oscars-red-carpet-dress-prediction",
-   "source": "Who What Wear",
-   "date": "2026-12-24T09:45+00:00",
-   "summary": "Will she be bejeweled?",
-   "image": "https://cdn.mos.cms.futurecdn.net/SMnABCzJABjaRekp8JAxyH-1920-80.jpg",
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 3.0
-  },
-  {
    "title": "First LAAM Couture Weekend set for Jan, 2027",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWWlOQTd5VVBvOTR3VXk5alVoN1YwTnZOeDNsYVhEYVN5dDY4ZmtuSWF6VWFncUxoWmNlaHdvZVZVS2pkOFRtaEN2M2FLRk9EQkdCNVBxNHJtZ0huYTJuZDRWQjE1WUU3Mk53cjFlOFJ4bVR3Qi1LSzFaVUlidDJzTWMzc1F2QTTSAY8BQVVfeXFMT3duaHRBVEEzcmFvNTZwYW05ek9OeDBIem1mQ3F0aUlqRHlEdTE2czJqdDFJclFnQ00tSk1QMmFWNURoa2hjYUhFME1Kbmp0NWRub0EzR0NKQ0c3Wm40WFBpT0lmbmVOR1VyVHpkWVotOU43Tk5BX3U4S0ZCTzlLUEI5WDEzb1BaT2pkVzc5aFk?oc=5",
    "source": "The Express Tribune",
    "date": "2026-12-23T00:32+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "couture",
-   "score": 3.0
-  },
-  {
-   "title": "Paris Haute Couture Week SS27 Confirms Its Show Calendar",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUWZoWjBOZkdnN2ZaYTd1YW80Vng5QXBfZHVNcklBMi1nLWJ5TW9kR1V5OXNQeDF6b2I2dnRIdHFNbzkxUVNPa1ZmamlJa1A2bWcybFlJZlQ0LVJ4NTlSLU5Qb2duSm0yNnI4WE1Qc3NiNjJzWDlhcWJhWnplZThlUUstSURtZw?oc=5",
-   "source": "dscene magazine",
-   "date": "2026-12-21T20:14+00:00",
    "summary": "",
    "image": null,
    "brands": [],
@@ -509,6 +497,30 @@
    "score": 0.5
   },
   {
+   "title": "Arab Designers On Paris Runways",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX0VLM0NleHEtd3ZPREV5MzVyNFBBSHZQU0xBalFqNlZ2YkFPdjk2UnowNEhXNzhRWEFTcUc5SldWR1N3Zm1fM1J1cXJXMm1UQW1hMUNHUkUzTjFkX29JSFl6NlFVaGp6b29NMWpsbEZycEhkcnozUjdkYzZHQ3ZVVlFMVmJ3dUtKWmc?oc=5",
+   "source": "Forbes Middle East",
+   "date": "2026-12-27T08:31+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 0.0
+  },
+  {
+   "title": "Australian Fashion Week 2027: Dates, venue and what's new",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40VG1NdDZoU01BNXBSaUNERUxBU1VaMkxHTnMtRWdya0FTMGRReHpPZ2RiWkwzTTA2eTd6N0ltVTlnZGwzUEtwajhDRFlhbUxqenFEbS1qRjJ1enE1RnA5VHJrd3FnS1F1S0E?oc=5",
+   "source": "Harper's Bazaar Australia",
+   "date": "2026-12-26T07:50+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 0.0
+  },
+  {
    "title": "What Makes a Good New Year’s Eve Look?",
    "link": "https://www.harpersbazaar.com/fashion/a74782605/nye-2026-outfit-ideas-runway/",
    "source": "Harper's Bazaar",
@@ -533,10 +545,22 @@
    "score": 0.0
   },
   {
-   "title": "Gucci's Mariah Carey Collaboration Faces Backlash as Critics Say the Butterfly-Themed Collection Lacks Authenticity",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSlZaSGw1bmFHLUF5djNON1RQYkdEQ210NGZuRl9PdDdMWnpjWFh5S0FUODh5bWlMMWFWaEgzYjVUVHN2SHc0MHByaDFNVHFUeXZZb3lJeXlLYnQydVA1U3R2eHdRbHdhTzB0eVJ5RkJERE1RTl91Vkxia216MTJwc3dVX1ljM25pZWJVNEUydElEdw?oc=5",
-   "source": "Fashion Times UK",
-   "date": "2026-12-23T12:57+00:00",
+   "title": "Let the 2027 Pre-Fall Collections Inspire Your Next Holiday ’Fit",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM3k4Mm9IbFFuamdCUEJDalJTQ0lVVWZLam5GSkJaa0NDUVlYS29ZU2lobHB5UjltUWdNQlFmVEpWTlRkVXF6Skx5YUJ3OTNiTDdVMmpXaTFBOHppaGV1Z25WQWtteGJDRjFkelRmYVlTdm9UbTBlM0RkOVNPb0JJSlpEM05BdTBJNzVBREtOd09yNlVnUU5yZw?oc=5",
+   "source": "Vogue",
+   "date": "2026-12-23T12:00+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 0.0
+  },
+  {
+   "title": "Dolce & Gabbana | Domenico, Stefano, Biographies, History, Collections, & Facts",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsSzhteU02N2pSN01nYUd3R05xQi1Ua1d3N3NZeVJCWl9KeDFGd1ItR0lVSC1jeTMxTkwxUlEtODcyRFFLQXlxREU4alVIS0hrQ2pNdjVra1pneTdXd0Nr?oc=5",
+   "source": "Britannica",
+   "date": "2026-12-23T08:00+00:00",
    "summary": "",
    "image": null,
    "brands": [],
@@ -546,8 +570,8 @@
   },
   {
    "title": "Orange Cat Walks The Christmas Runway Like a True Feline Fashionista",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRjl0WDJPczJ5aXlHMlpRbDRoM1FoOVdNSWVnUjc4ODVfTVpoLVdlM0huLWYwVElGVmluSndNWHp3MGVrcUJoWS1tWGJkem1lNTVjV3lYd3ZETFBKbG1VeHdxRy0xZ0NKU2RyWmlXSzM3dzVCbFlrQXp4QTlEZGxDaDNPSQ?oc=5",
-   "source": "AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZm93QVVUUUlvZjU2dHNpck1WQkdHRU1jMllWUFRWTC1QUWFlZWY5TFlfQ0pPQkVEcElXU0FDbzdEV0pnZ3RabEZNb3RhWmdhTFNnMW9mTnJHcW5UcURqRldGZmRxamFQeXFQQ2VDTExIelpwNUJGcXlDRWZvNTVialJodTFydw?oc=5",
+   "source": "AOL.co.uk",
    "date": "2026-12-22T23:15+00:00",
    "summary": "",
    "image": null,
@@ -561,6 +585,42 @@
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNkJuWmk0ZTh1bjRMblZKOUM0OGZMUXZlZ09LNmVTVU80SngydVphT3lnQzNNN3ZqcWhNTTZyMmtHMWgxdFNHY1l3NTQwRDFIX3ViOXBpSmV4dDFWWlJOOWpVTldHZ2VpOXVGYUlHQlN1eUl4cW5SRE5RWjJycU1VOGVNSUE?oc=5",
    "source": "FashionNetwork France",
    "date": "2026-12-22T18:45+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 0.0
+  },
+  {
+   "title": "Everything That Happened on Project Runway Canada Season Two This Week",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNWRqcDdtcC1UNlR0NFliVHB1ZzQyUlJYOUNuQmo2UDRMQzFvMTR6N0ROVmloa3BocDhvTHNSWERHNDNOSXUxSkNhcDZCTUg1OHlMc0xjUEZpUjdOS2lLT3JkUHVHQm9LM0lWYzZIWEpnREN3bW8zbVd2QzhyWG5Hb3dJSEtkUmRlQlQ2aE9qUVVyWVdnaDdaZ052UkJYUU9lbVVoSVNfdTBxN2RsQ3FTSUl1dnFMcm9Jamt3?oc=5",
+   "source": "Elle Canada",
+   "date": "2026-12-21T14:30+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 0.0
+  },
+  {
+   "title": "7 Street Style Trends We're Taking Straight From Copenhagen Fashion Week",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc3k5Q3lDdEU1MmJyNnpmRlNtWE1wcEdpeFVieEUzYkNBUllKbmdtbTRzcDhINWxnRmhxVGxHLTY1V3AyUTVZMW1BeExWZzJNR2tzMjFQZ1FlUjlCRmk3aDhVRFIzUGtvUFlGZk5Qd3lfN2syUmtLb1dvTTZsQ0xfVHFucE95b1Q2Ymc?oc=5",
+   "source": "Fashion Times UK",
+   "date": "2026-12-21T13:17+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 0.0
+  },
+  {
+   "title": "Kim Kyungwook’s alter ego walks Seoul Fashion Week runway as senior model",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPekx6UkpsRGVvTXVzLXBLQVpnQWc0TmN3YWN1c1hDaGdKVW9DMWVpbUFMeGVsTHdaM19LNDljSGVDa2JNSEdUZXdQTTRXQkJ0bVN1NGpLbjhOZVNXOE45WFdmWUxoeU9GOUhadUZVTkphM2FhTnpLNlNSTE5zQkpXSUZpRjZndUFf0gGcAUFVX3lxTE50Ty0xdVJERzRqb0M1SklESmJEVXMwWGRmaG1BVUFiVHJ5cVpOVTRjakNZeE9DUGY0VTFGUTdseDNIQTdhU1pYVnFzRlF0dVRJUFYzYnJWTlB1bjhMY0ptOHd3YzVydlJna05JVkpXSk5LU05WdHNFd3J4RUhzeExKSlpuT2xsQlJaWm1kOXpqYjlBY09vUUU2cnVMNg?oc=5",
+   "source": "Chosunbiz",
+   "date": "2026-12-21T10:20+00:00",
    "summary": "",
    "image": null,
    "brands": [],
@@ -606,7 +666,6 @@
   }
  ],
  "errors": [
-  "BoF: HTTP Error 403: Forbidden",
-  "Google News \"fashion week\" runway dresses: HTTP Error 429: Too Many Requests"
+  "BoF: HTTP Error 403: Forbidden"
  ]
 }
