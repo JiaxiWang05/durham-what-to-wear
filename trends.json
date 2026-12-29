@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-28T16:40+00:00",
+ "updated": "2026-12-29T15:01+00:00",
  "motifs": [
   {
    "label": "红 / 酒红 red",
-   "n": 4
+   "n": 5
   },
   {
    "label": "格纹 check",
-   "n": 1
+   "n": 2
   },
   {
    "label": "礼服 gown",
@@ -24,15 +24,17 @@
  ],
  "items": [
   {
-   "title": "Atelier Versace Fall 1995 Couture",
-   "link": "https://www.vogue.com/fashion-shows/fall-1995-couture/atelier-versace",
-   "source": "Vogue",
-   "date": "2026-12-28T16:36+00:00",
+   "title": "Zimmermann",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB5cER3YzVwRjlYbXd4a0I3aE5CYW44OE9kWHNNNzV5NzA0MHVpRUZDZ0tUdG5FTW5wMDJYcTNuRXRLUk8zaXJ0dlg5TWFOQUlVYzNFTkdFSnpLU1ppRFNuM0ZTckEtbFJCU29LV2pkVlh6Q0N3bDhZa2E4WQ?oc=5",
+   "source": "FashionNetwork France",
+   "date": "2026-12-28T01:09+00:00",
    "summary": "",
-   "image": "https://assets.vogue.com/photos/6b2264e6a285ef28aa304580/master/pass/00052-atelier-versace-fall-1995-couture-CN10078256-kate-moss.jpg",
-   "brands": [],
+   "image": null,
+   "brands": [
+    "zimmermann"
+   ],
    "motifs": [],
-   "kind": "couture",
+   "kind": "style",
    "score": 6.0
   },
   {
@@ -64,20 +66,6 @@
    "score": 6.0
   },
   {
-   "title": "Zimmermann",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Lb3BDQTdIZ2JXZW9GUUxGbG1kaTlIODdtZ0EzUmFOaTNKRmJRdjlpd3g1RS1FRS1sZkFMXzA1dXZZN1BoXzNUemtZb1VfYy1FeW1Ud3prdGRMWnpLQzA2V1hTT3FjTVpnenU3bG9FUmlzOTNQUXBuejNvdw?oc=5",
-   "source": "FashionNetwork France",
-   "date": "2026-12-24T23:00+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [
-    "zimmermann"
-   ],
-   "motifs": [],
-   "kind": "style",
-   "score": 6.0
-  },
-  {
    "title": "Andreas Kronthaler For Vivienne Westwood",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWUNlbTlOeVFLMFRCUVFUQVdNSDU5bTRYcERQeWl1NXRtbVJRUExld2Eybm5YNGhUcUh0UkUwRGVsRDVxaDRXc2VXc3ZORHRJbFViREFFWkxpQnJjTWdwNUhsQURvVmpwNVZXU2ZPNFNXN01DenpCWUJEVFEyRVBGd0VGNzNKRVhBWUlIT1VuejZrbXl3ZVNneV9sLTZTd21IWGpj?oc=5",
    "source": "FashionNetwork France",
@@ -89,20 +77,6 @@
    ],
    "motifs": [],
    "kind": "style",
-   "score": 6.0
-  },
-  {
-   "title": "Zimmermann - Modeshows - Collectie - Dameskleding - Cruise Collection 2025 - New York",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9keWdXYWtIQWYzT2NTT3pfLW82OU5qcmtYdnAxUDktaGhseWttM1BmTTcyR3RhRnN2TDhyQmV0RzVhNjRKamNFWWFrYkhCakxCQkhQaXR5TnpPWnFUOFR1ZTgwN2RhR1NDU3VUakNPamtOVkd3MHRQM01RTQ?oc=5",
-   "source": "FashionNetwork France",
-   "date": "2026-12-24T11:31+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [
-    "zimmermann"
-   ],
-   "motifs": [],
-   "kind": "runway",
    "score": 6.0
   },
   {
@@ -128,20 +102,6 @@
    "image": null,
    "brands": [
     "zimmermann"
-   ],
-   "motifs": [],
-   "kind": "style",
-   "score": 6.0
-  },
-  {
-   "title": "Vivienne Westwood Puts Its Orb on Ladurée Cookies for Valentine’s Day",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZEFyZVpqMWNqeXUxWV9OTVJMMmxVYm02RGF3X3RJT3RwRTFHZ3lSa2oxN05CZV9hbFVNTXV2dGxWVFRndEY4V1JNUm1DWkJVZGd6UFZJQkVXUXFDVDFZbHdOZkk0YzFUSElTa2pldWJHT3IteWJVb3RQOTZNeWRzbTQ5cW9qTW9TTnBEU09YR0pBeEE?oc=5",
-   "source": "Hypebeast",
-   "date": "2026-12-23T12:52+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [
-    "westwood"
    ],
    "motifs": [],
    "kind": "style",
@@ -179,6 +139,22 @@
    "score": 5.0
   },
   {
+   "title": "Attention, Inde Navarrette: 8 Dress Ideas for Your First Oscars Red Carpet",
+   "link": "https://www.whowhatwear.com/fashion/red-carpet/inde-navarrette-oscars-dress-predictions",
+   "source": "Who What Wear",
+   "date": "2026-12-29T09:30+00:00",
+   "summary": "Schiaparelli or Blumarine?",
+   "image": "https://cdn.mos.cms.futurecdn.net/34YQe4e7CmJBEc95PKAJUU-1920-80.jpg",
+   "brands": [
+    "schiaparelli"
+   ],
+   "motifs": [
+    "红 / 酒红 red"
+   ],
+   "kind": "style",
+   "score": 4.5
+  },
+  {
    "title": "The 13 Fashion Moments That Defined 2026",
    "link": "https://www.elle.com/fashion/a74722648/best-fashion-moments-2026/",
    "source": "ELLE",
@@ -195,29 +171,15 @@
    "score": 4.5
   },
   {
-   "title": "Basic Black Tights Are Fine, But These 7 Styles Are So Much Chicer With Skirts and Dresses",
-   "link": "https://www.whowhatwear.com/fashion/winter/winter-tights-trends-for-2026",
-   "source": "Who What Wear",
-   "date": "2026-12-26T23:00+00:00",
-   "summary": "Take it from Valentino.",
-   "image": "https://cdn.mos.cms.futurecdn.net/JaGErgESew9MNLVp5oj8qY-1920-80.png",
-   "brands": [
-    "valentino"
-   ],
-   "motifs": [],
-   "kind": "style",
-   "score": 4.0
-  },
-  {
-   "title": "The 2027 Way to Do Cocktail Attire Is Here, and Zero Dresses Are Involved",
-   "link": "https://www.whowhatwear.com/fashion/runway/tuxedo-dressing-trend-fall-winter-2026",
-   "source": "Who What Wear",
-   "date": "2026-12-26T15:00+00:00",
-   "summary": "Cosigned by Saint Laurent, The Row, and Khaite.",
-   "image": "https://cdn.mos.cms.futurecdn.net/vb8TwZJBt8hJFd8Vig4x2G-1920-80.jpg",
+   "title": "Is The Future of Fashion Weeks… Sweat? (Best of 2026)",
+   "link": "https://fashionista.com/2026/12/fashion-week-heatwaves-climate-change-2026-2",
+   "source": "Fashionista",
+   "date": "2026-12-29T15:00+00:00",
+   "summary": "Record heat during Paris' Men's and Couture weeks exposed the fragility of a fashion calendar built for a climate that no longer exists, and New York may be next.",
+   "image": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwNzg5NjYz/untitled.jpg?profile=rss",
    "brands": [],
    "motifs": [],
-   "kind": "runway",
+   "kind": "couture",
    "score": 4.0
   },
   {
@@ -245,10 +207,36 @@
    "score": 4.0
   },
   {
+   "title": "This Year’s Five Smallest Styling Tricks With the Biggest Impact",
+   "link": "https://www.vogue.com/article/this-years-five-smallest-styling-tricks-with-the-biggest-impact",
+   "source": "Vogue",
+   "date": "2026-12-29T13:00+00:00",
+   "summary": "New year, new you? Don't scrap the closet completely—sometimes all your wardrobe needs is a subtle styling trick. Check out our favorite trends we hope to take into 2027.",
+   "image": "https://assets.vogue.com/photos/6b219c5aac8f1e97f664776a/master/pass/Alex_Collage%20(1).jpg",
+   "brands": [],
+   "motifs": [
+    "格纹 check"
+   ],
+   "kind": "runway",
+   "score": 3.5
+  },
+  {
+   "title": "Ralph Lauren Fall 1995 Ready-to-Wear",
+   "link": "https://www.vogue.com/fashion-shows/fall-1995-ready-to-wear/ralph-lauren",
+   "source": "Vogue",
+   "date": "2026-12-29T14:59+00:00",
+   "summary": "",
+   "image": "https://assets.vogue.com/photos/6b2414fb96e54e1d8d4240bb/master/pass/00001-ralph-lauren-fall-1995-ready-to-wear-CN10074434-ingrid-seynhaeve.jpg",
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 3.0
+  },
+  {
    "title": "Gucci Fall 1997 Ready-to-Wear",
    "link": "https://www.vogue.com/fashion-shows/fall-1997-ready-to-wear/gucci",
    "source": "Vogue",
-   "date": "2026-12-28T16:36+00:00",
+   "date": "2026-12-29T14:59+00:00",
    "summary": "",
    "image": "https://assets.vogue.com/photos/6b21206fbc8a25e0ff1f1c5e/master/pass/00001-gucci-fall-1997-ready-to-wear-CN10074827-stella-tennant.jpg",
    "brands": [],
@@ -257,58 +245,10 @@
    "score": 3.0
   },
   {
-   "title": "Gucci Spring 1997 Ready-to-Wear",
-   "link": "https://www.vogue.com/fashion-shows/spring-1997-ready-to-wear/gucci",
-   "source": "Vogue",
-   "date": "2026-12-28T16:36+00:00",
-   "summary": "",
-   "image": "https://assets.vogue.com/photos/6b252fd7a3d3ed12ba1c1579/master/pass/00039-gucci-spring-1997-ready-to-wear-CN10078131-georgina-grenville.jpg",
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 3.0
-  },
-  {
-   "title": "Hermès Haute Couture Debut: Paris SS27 Couture Calendar",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbEhjUzFHWG9OMXlaZ3RzNDFLbEVoa2d1WkJJT1g3X2RyZTVxZThPcW85VEF4OHNuNU4xVThUUW8wS2JiX0pTQTgxNWVSbGN2M3o1cDVzUE1IOU5UcExORllsdkRkdWlqUGRwRWppZkpsSzhBWjluVnItbHR6SkVGSVJieExDYjVZVk5RQUwxOA?oc=5",
-   "source": "Haute Living",
-   "date": "2026-12-28T16:04+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "couture",
-   "score": 3.0
-  },
-  {
    "title": "Everything to look forward to in fashion in 2027, from Hermès haute couture to an ‘extraordinary’ Met Gala",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS25tS3o1emxiMk1ZbnQyczR2cWM1ZDlWSmlZNmFsYW9FcDRRMVFLeVkyV1JQaVBxbTdrUlByQ1hHY0l5aE1ibW5xcUJsTXIxelFHOE1wcHJiLUlBMnRUbEhNQkF6RkNHLWJ5eHI3bVZJcXJPY0F0Ym9sMVppaGVjaGN5a1JkUkdOOXNz?oc=5",
    "source": "Wallpaper*",
    "date": "2026-12-28T08:00+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "couture",
-   "score": 3.0
-  },
-  {
-   "title": "Viktor&Rolf Bring 30 Years of Surrealist Haute Couture to Paris",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUnZOTjBpMEFUQ3Nib2tZbmFwdUgwaHZvaF9GQWdGUGZOSFRBVW95ZF9LbUhCWmFxaEJ6ZllzZUJCRGp6Wm93YUxEN1FXbXN0RVJOSEVYQUVhRG5IN2hnYUhPbEpZTVpiMUtGdF9EQUtpMldJcFlOZ3NxVnZGWG9qZjg5MG81NUtsV0FnaUlEVjVENGdwa0s0QWRwT2dsUU5ya0dZSGdsazhtdw?oc=5",
-   "source": "Hypebeast",
-   "date": "2026-12-28T06:00+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "couture",
-   "score": 3.0
-  },
-  {
-   "title": "What does couture owe its wearer?",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOelRfVDFvYVJOZWQxU2hGNGRmak1BWjRNNGU5QkNxZ2JDa1JDd2gyZ0RqN0xyd0UxR0tlbm1lWWRkaTlsNHNWVWxQam03elZlVk9zVWxFLXEtcWtMSHZFdXNZbVhIVXZqN0QzeGN0TmNCNFM2cmMtODd5M1NuRU43N3VneDhfbklq?oc=5",
-   "source": "Mumbai Mirror",
-   "date": "2026-12-27T22:01+00:00",
    "summary": "",
    "image": null,
    "brands": [],
@@ -326,30 +266,6 @@
    "brands": [
     "schiaparelli"
    ],
-   "motifs": [],
-   "kind": "runway",
-   "score": 3.0
-  },
-  {
-   "title": "Atelier Versace Fall 1995 Couture Collection",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9BWGY0c3ZNTkN0dkZxemNSRkpaS01lem9tMjZpMklOWHlsQ1VXb3hwNVZNQmtvNGJmcHNQa244THlxckZydmNWSjQzc2s3cWRBeEttNWVwdUJPQzRZaHVMVnFYUjEzbzBpcmhPY2VEMGhndnZRMDJBVQ?oc=5",
-   "source": "Vogue",
-   "date": "2026-12-26T11:03+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "couture",
-   "score": 3.0
-  },
-  {
-   "title": "Sparkle Sparkle: Some Glittery, Shimmery Street Style Outfits to Inspire Your New Year’s Eve Outfit",
-   "link": "https://www.vogue.com/article/street-styles-most-sparkling-looks-to-inspire-your-holiday-dressing",
-   "source": "Vogue",
-   "date": "2026-12-26T11:00+00:00",
-   "summary": "How to be the brightest star in the room this NYE? Wear something that glitters.",
-   "image": "https://assets.vogue.com/photos/679ba92f35ce7c93e5511142/master/pass/PARIS%20COUTURE_FW25_Streetstyle_DAY3phil%20oh30.jpg",
-   "brands": [],
    "motifs": [],
    "kind": "runway",
    "score": 3.0
@@ -383,30 +299,18 @@
    "score": 3.0
   },
   {
-   "title": "First LAAM Couture Weekend set for Jan, 2027",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWWlOQTd5VVBvOTR3VXk5alVoN1YwTnZOeDNsYVhEYVN5dDY4ZmtuSWF6VWFncUxoWmNlaHdvZVZVS2pkOFRtaEN2M2FLRk9EQkdCNVBxNHJtZ0huYTJuZDRWQjE1WUU3Mk53cjFlOFJ4bVR3Qi1LSzFaVUlidDJzTWMzc1F2QTTSAY8BQVVfeXFMT3duaHRBVEEzcmFvNTZwYW05ek9OeDBIem1mQ3F0aUlqRHlEdTE2czJqdDFJclFnQ00tSk1QMmFWNURoa2hjYUhFME1Kbmp0NWRub0EzR0NKQ0c3Wm40WFBpT0lmbmVOR1VyVHpkWVotOU43Tk5BX3U4S0ZCTzlLUEI5WDEzb1BaT2pkVzc5aFk?oc=5",
-   "source": "The Express Tribune",
-   "date": "2026-12-23T00:32+00:00",
-   "summary": "",
-   "image": null,
+   "title": "The 10 Best-Dressed Films Of 2026",
+   "link": "https://www.vogue.co.uk/article/best-dressed-films-of-2026",
+   "source": "British Vogue",
+   "date": "2026-12-29T07:00+00:00",
+   "summary": "From Margot Robbie’s blood-red latex in ‘Wuthering Heights’ to Zendaya’s Jin Sander-packed wardrobe in ‘The Drama’, these are the on-screen wardrobes from 2026 we’d most like to raid.",
+   "image": "https://media.vogue.co.uk/photos/6b118318f1e73320bc3df46f/master/pass/3DNYB0E.jpg",
    "brands": [],
-   "motifs": [],
-   "kind": "couture",
-   "score": 3.0
-  },
-  {
-   "title": "Celia Rowlson-Hall on Her Video Game-Inspired Miu Miu Short Film",
-   "link": "https://www.elle.com/fashion/trend-reports/a74713569/miu-miu-celia-rowlson-hall-short-film-interview-2026/",
-   "source": "ELLE",
-   "date": "2026-12-16T15:00+00:00",
-   "summary": "Grand Theft Auto and social media inspired the Miu Miu collaborator’s latest short.",
-   "image": "https://hips.hearstapps.com/hmg-prod/images/412d6040-6f94-4128-956e-8e1605791180.jpeg",
-   "brands": [
-    "miumiu"
+   "motifs": [
+    "红 / 酒红 red"
    ],
-   "motifs": [],
    "kind": "style",
-   "score": 3.0
+   "score": 2.5
   },
   {
    "title": "All the Looks From the 2026 Kardashian-Jenner Christmas Party",
@@ -451,18 +355,30 @@
    "score": 2.0
   },
   {
-   "title": "Global retail brand partners with Cecilie Bahnsen for 2026 F/W Collection | Lifestyleverse",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPV2VGN0ItaENVYkZjSkZ4TFpieDBhdEUtLUdxdi1CY0pMVVV0SVJBcThORXNoMmxYM1VfZmJLRGhfVXZsdld2UFRIX2pGMWFRXzg0NGJWeXp4THEyNFN1MUlNdU5VVUdsMVJ2T1IwbV9teGMtS09LWFBGLTZ5SkQ1NU5ZZVdmeGh6ek5wOVlGZUQyUUpmbTZ4OS1Ucm9QVHFwNFdpOHJZb2h4cVFFTWtvem9Da1VjckZ4UW1CdHhZcXlIbzVmQ1dxSzJkaFBzRXp2MUJWcXNDWHhCcDRXZGxweUc5VTVRc3M?oc=5",
-   "source": "GMA Network",
-   "date": "2026-12-22T12:05+00:00",
+   "title": "Who Won the Day? Miu Miu Serves a ‘Breakfast at Tiffany’s’ LBD With a Sassy Twist at Paris Fashion Week",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15a1hPQ0wtbVJXU1RPdXYzSDRaV1JuS0doUVFDVmsxNnNyTDdfR3BDMWU3ZEU2c0hlQVVaWHN6QkU5SlZzQTl3UXRpdDI0WkgzY1FILXBkdmo4QjVhOWk2dFhvZjlaWC0yYnhpcXdxbVlFLXc?oc=5",
+   "source": "WWD",
+   "date": "2026-12-24T04:52+00:00",
    "summary": "",
    "image": null,
    "brands": [
-    "bahnsen"
+    "miumiu"
    ],
    "motifs": [],
    "kind": "runway",
    "score": 2.0
+  },
+  {
+   "title": "He dreamed of becoming dressmaker at 4 and made it to Paris Fashion Week at 10. Meet American boy Max...",
+   "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPeHBIRFJjVTl4SlNybWc2RlRfVTZZbG80NTFkZHFIYlRqQTFHUndZWm96QXNLM004NkE0ZlZabXRGa1I0bUhVX0R4aDJudnJCZ210SExxMFM0c3g3SEVDZ2RFeDJJbXZ0Zm41OU03RUFfakhCQ1FOVC0xd2lPUW1aT3dEX3N0VkRIMUJ0aThlRkwtTURoWkR2LVlOdGpuaUFiM0dNLW5XMTVfZldaeHJySjRqUHkxVm5sbVNNdGs1RlV2THQ2b3ZXc01YWDl5NWlBaVdSNEkwcFh0RlVkUjhsN1NkT1lEN04wbGFXWGNCRDFlcWw1TmtvRWx2V255TjA4bXpSNVEwbVQwRUpob1pTam8wOWp6U0hxa2gxNXpSektGZk9OTjdua1pSOGVfTWxYa0E1UU0wcXc5c3h4cUc0OWUwQ1lvTmtmTldESUk0ZEllUGFvVEdhTjk5SFhjNGJKWnBRbEpONVk1Y2psS2fSAfMCQVVfeXFMUDg4SE5tY0R4YlJqRDZyV1dFSTBVVUxXR3BseGhPYjlibVBuc0hRa0EtamF1OG9Qb2luTlloWnR6bmZZdEJla0ZoNEtSdnh0R2toYUlDLWIwVlB1TjNsR1Q3aEFtdTBrdWhLRzBFSnRmUmdGMFJFZ2pEei1YOWlrS2ZRRDNJclBWT0o3b0daQ000cHdhQlRtZVo2VUVHMVBJRkE2TERmbTFiSGt1NUdBMV9VMXRsWWRzUXdTYXVaZ0N6cVM5cTZKRkswUWM2a091LWhCVElHVVNDWGxTbTZXSUhzektRcF9nVVB1T1dyU2gweWtkZUpxNDFyWExmR0w4WFI2S0NMemdablpwYWpuV29BUkswN19TVGV3bVBsWlgxQW1JMnZSRGdyRnF0cHpQeGRBdXFaWWtYdmZ6N09sQ1J1RFBodzZMVXVOSkdqekN1VnJLR0hMeFdZRTJYT2drSkh3QjhySE1fdGx1RTFkY0dSU3c?oc=5",
+   "source": "Moneycontrol.com",
+   "date": "2026-12-29T07:01+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 1.0
   },
   {
    "title": "These 8 Pre-Fall 2027 Trends Reveal What Fashion Will Look Like Next Year",
@@ -489,18 +405,64 @@
    "score": 1.0
   },
   {
-   "title": "Red carpets, weddings, runways, and 10 of the most memorable fashion events of 2026.",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT3lpSUZpZlE5OElhUlluZFh1SmR5UjNCc1ktM192ekpZY01GblhKNVhhZlhKSGdCRDJRc2xTNEdlVDN5TEFYTF8tSmhyaWNNamVEU0FldVg4MHEwWmhNa1dhYU0zUW16NE5pZ2tUcS1iWlV6aDdTbVFQdzJmTkVKQ0pHeVZLTy1CZmRZV1R2Vk85TGZVUjlCWFJXTEtUSTQ?oc=5",
-   "source": "Vietnam.vn",
-   "date": "2026-12-25T08:10+00:00",
+   "title": "Jason Wu Spring 2026 Collection: The Rauschenberg Collage Runway, Priced and Explained",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbm9zWVJ0Ym1laGh4Qml0NDdFRG95X1RXWUJfc0xmLXhDM0pySFczeldLQWVHZWt2YVl2ZFhrQkxPRjZ0YjBsYXFRSzBPbUNjcDZhVk1Yd3RuMDYwM0lTaDVrcUlEV2xLVVZIcm9obExVMXdxbWpRRjNXRC1UWVJXckdIdzZZZDhwREhUY0Q2bjJuclNybXN3Y1pxSkhXRFJQYjBGVU5JR21wV0dwN1FETlpnaUlaY1M1?oc=5",
+   "source": "stupidDOPE",
+   "date": "2026-12-29T13:41+00:00",
    "summary": "",
    "image": null,
    "brands": [],
-   "motifs": [
-    "红 / 酒红 red"
-   ],
+   "motifs": [],
    "kind": "runway",
-   "score": 0.5
+   "score": 0.0
+  },
+  {
+   "title": "FashionGhana awards return at Accra Fashion Week",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1vWHFkOW5FLXVtRWNkV1hLTm5QaG53WEJjbVdEZkNsMmJjZnhRLWRzR2dFUV8yOHF6QlFhdFRxLXVWQ3pXYlNGYXl5UFpGaEw0amoyYTR6STlmOXgzX3d2cmNjY3RLbGlQb3JkMTFoUVJXejRRWEE1MQ?oc=5",
+   "source": "NewsGhana",
+   "date": "2026-12-29T08:43+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 0.0
+  },
+  {
+   "title": "Best of October 2026 : Bourse de Commerce – Pinault Collection : Remember Me",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaHA5ZEtCZU91bEE0YVh3ZTJ3WDdDaWFkdXpELUMzbDF5Y3dqYXpDVGFqbS1KQlVVM1FFcGNOTVlTWlBYa3NPLWtrNDczYms3UXFFUUVRWW5ZOC1uV2lwTGhpN2FFVkRDeWlmekQxRl9KZmhVUnVKeXJvU1FTdElPWUVwYVF2UTFmMERHQXdkZXRSNEUwV240Q2VFNUdHcjJka1o0eFFrUW4wNjIy?oc=5",
+   "source": "The Eye of Photography",
+   "date": "2026-12-29T07:09+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 0.0
+  },
+  {
+   "title": "Caribbean International Fashion Week ’27",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jN2tyYXdIVXBRNHRwbHRsd1ZJc25KR2ZLRnl1eHI0Vkd6LWNBWWwwbFdCRDhQTkhudmw4b3QzVVNWTk9tQXFvbVh1VktmdjV3Vmh6VEpPUlE5RWhROUpXRURZZWIxSUdiWkNRb1RvODdNbnlET0E?oc=5",
+   "source": "St. Lucia News Now",
+   "date": "2026-12-28T21:21+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 0.0
+  },
+  {
+   "title": "Fashion Makeover: Design & Runway",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMFVTaGU3TUVVOHVBZDNXS0toMHJ1NEdTcW1IYzlrendZbkFVa2VOZ0J4QkNJT0JYOTNPdmRrV21lY2Nhc1RtUEduMDNENExaU3p2VEtqX3Fia29NUWF3S0RsXzhUOXhtQy1ZbTNNTW92YjdsVUdNcWRidUZ1aVlLS2tyUQ?oc=5",
+   "source": "Microsoft",
+   "date": "2026-12-28T17:49+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 0.0
   },
   {
    "title": "Arab Designers On Paris Runways",
@@ -573,57 +535,10 @@
    "motifs": [],
    "kind": "runway",
    "score": 0.0
-  },
-  {
-   "title": "7 Runway-Approved Ways to Wear Denim Right Now",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1OdVYzOEpmbjRsTWdXZkVuRzdfMmI5SFF5b1ZhTmVPYzJ1ZWoyaHJoNXU2RG5SM0NlN0ZJT3pGdWRCTGNOaHlLTzZHOUhVaDJPaWU0dmJlcnMtLWVYVFdGd0VjZ2djUFVrMFlxZm9kUmJCT1A5YlQzV01neWN3QdIBgwFBVV95cUxNaU84cVE4bUJ3QlFpTnNMZEdHSC1XbG5MYnk4U1RZbGFjSW5meVo3cmFEcmJnUlpzSVRlS0x4VmtUaUlJQ2lmWUliM0RaTlRrVklDbE9WdUdqZ29HbWQ0c2NmUXR2RXhoUTdvNVZIczVza2dnc2l2eF9aVXE3N1BydEUzRQ?oc=5",
-   "source": "The Kit",
-   "date": "2026-12-23T08:00+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 0.0
-  },
-  {
-   "title": "Dolce & Gabbana | Domenico, Stefano, Biographies, History, Collections, & Facts",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsSzhteU02N2pSN01nYUd3R05xQi1Ua1d3N3NZeVJCWl9KeDFGd1ItR0lVSC1jeTMxTkwxUlEtODcyRFFLQXlxREU4alVIS0hrQ2pNdjVra1pneTdXd0Nr?oc=5",
-   "source": "Britannica",
-   "date": "2026-12-23T08:00+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 0.0
-  },
-  {
-   "title": "I went to Onitsuka Tiger’s Milan Fashion Week show, and these are the looks I can’t stop thinking about",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVk9QVHoyQmVVRlc2M3BpZVZZNFh3aXlMODdodDhNbTFkMWs3bTM1VTg2Ui1YZHBsWmNtbzZZNFBuRUV0VTVaMWJ6YnZtOG1QWHk2RHhfQ3B6RGxkUmhrdGI1cjNTZmJBMG5kQUo0ZkpGNFFhcUlkVVRDbXpwVzlXVUotc0pfRmxBMmlLYXBJTW1RN0hKSjFYT0NSallpVllhS3R2VGN4SVZONWpxa0FBZTcwbmNQY01rN3BsTWJLY3IwZw?oc=5",
-   "source": "Her World Singapore",
-   "date": "2026-12-23T01:02+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 0.0
-  },
-  {
-   "title": "Orange Cat Walks The Christmas Runway Like a True Feline Fashionista",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZm93QVVUUUlvZjU2dHNpck1WQkdHRU1jMllWUFRWTC1QUWFlZWY5TFlfQ0pPQkVEcElXU0FDbzdEV0pnZ3RabEZNb3RhWmdhTFNnMW9mTnJHcW5UcURqRldGZmRxamFQeXFQQ2VDTExIelpwNUJGcXlDRWZvNTVialJodTFydw?oc=5",
-   "source": "AOL.co.uk",
-   "date": "2026-12-22T23:15+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 0.0
   }
  ],
  "errors": [
-  "BoF: HTTP Error 403: Forbidden"
+  "BoF: HTTP Error 403: Forbidden",
+  "Google News haute couture runway: HTTP Error 429: Too Many Requests"
  ]
 }
