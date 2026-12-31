@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-30T14:20+00:00",
+ "updated": "2026-12-31T14:33+00:00",
  "motifs": [
   {
    "label": "红 / 酒红 red",
-   "n": 6
+   "n": 4
   },
   {
    "label": "格纹 check",
@@ -81,9 +81,9 @@
   },
   {
    "title": "Raquel Zimmermann Proves She’s The Best in the Business on Harper’s Bazaar Italia’s Cover",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPS3c1T0lpZjJZNWRVZVA2NG9xRmQ4clRud3lCQS1KMGQ3YVlGT1VrY0puV0xTdTdCcmVON2VkV2NpdV9hdnJpZFZ2X1FsVUs1TjhqSnV3NUc5Y2VoN1p2MzhhN0RmcUZKQnRHMk93Mjhyek9qWktYc3hjN05mQ2Ztc2Z1MzZTUQ?oc=5",
-   "source": "AOL.co.uk",
-   "date": "2026-12-23T21:09+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSU9ScTBsc1A5QjhRR25NbTlicnBPVEE5dGhTZjJXM1d6elVQV0ZySWcwYlFLNUZUZS0xNkN5aEdXbHQxaVZoekRsa0MxSE9STV9RT2pKRkxWOVFCT192TDRTOWR5YlZObDVGTmh1ZXc0dURpN2xGNWJEYm93UU1NM0VXc25DYlNGZXkzZXBiS0pIeXFtTEtSYUp3dkE3bV9xdFY0aVVSS2k2WHMtWG1Fdmk4OXZvYUtHbGlKcE42N19hOHJwaERjOTBUNDZra0Q0NVpPRjNoLTAyOHhhVGtQeXVpbGpIRmdYSUstVQ?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "date": "2026-12-24T22:35+00:00",
    "summary": "",
    "image": null,
    "brands": [
@@ -94,14 +94,14 @@
    "score": 6.0
   },
   {
-   "title": "From Horse Girls at Stella McCartney to John Galliano at Dior: These Are the Best Backstage Photos of 2026",
-   "link": "https://www.vogue.com/slideshow/the-best-backstage-photos-of-2026",
+   "title": "Our Favorite Celebrity Runway Cameos of 2026",
+   "link": "https://www.vogue.com/article/2026-best-celebrity-runway-cameos",
    "source": "Vogue",
-   "date": "2026-12-28T11:00+00:00",
-   "summary": "Our favorite backstage photos from 2026.",
-   "image": "https://assets.vogue.com/photos/697791004a1fdbb8b3607a29/master/pass/Dior_ParisMensFW26_backstage_acielle_12.jpg",
+   "date": "2026-12-31T13:00+00:00",
+   "summary": "From Tom Brady in Times Square for Gucci to Chloë Sevigny at Miu Miu, a look back at our favorite celebrity runway cameos of the year.",
+   "image": "https://assets.vogue.com/photos/6b244e72a3d3ed12ba1c044a/master/pass/Alex_12.17.jpg",
    "brands": [
-    "dior"
+    "miumiu"
    ],
    "motifs": [],
    "kind": "runway",
@@ -123,22 +123,6 @@
    ],
    "kind": "style",
    "score": 5.0
-  },
-  {
-   "title": "Attention, Inde Navarrette: 8 Dress Ideas for Your First Oscars Red Carpet",
-   "link": "https://www.whowhatwear.com/fashion/red-carpet/inde-navarrette-oscars-dress-predictions",
-   "source": "Who What Wear",
-   "date": "2026-12-29T09:30+00:00",
-   "summary": "Schiaparelli or Blumarine?",
-   "image": "https://cdn.mos.cms.futurecdn.net/34YQe4e7CmJBEc95PKAJUU-1920-80.jpg",
-   "brands": [
-    "schiaparelli"
-   ],
-   "motifs": [
-    "红 / 酒红 red"
-   ],
-   "kind": "style",
-   "score": 4.5
   },
   {
    "title": "The 13 Fashion Moments That Defined 2026",
@@ -219,10 +203,22 @@
    "score": 3.5
   },
   {
+   "title": "Balenciaga Fall 1999 Ready-to-Wear",
+   "link": "https://www.vogue.com/fashion-shows/fall-1999-ready-to-wear/balenciaga",
+   "source": "Vogue",
+   "date": "2026-12-31T14:29+00:00",
+   "summary": "",
+   "image": "https://assets.vogue.com/photos/6b29030501590cc99007d668/master/pass/00012-balenciaga-fall-1999-ready-to-wear-CN10078409-anne-catherine-lacroix.jpg",
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 3.0
+  },
+  {
    "title": "Ralph Lauren Fall 1999 Ready-to-Wear",
    "link": "https://www.vogue.com/fashion-shows/fall-1999-ready-to-wear/ralph-lauren",
    "source": "Vogue",
-   "date": "2026-12-30T14:16+00:00",
+   "date": "2026-12-31T14:29+00:00",
    "summary": "",
    "image": "https://assets.vogue.com/photos/6b23cbeea22d6b50aec40e8f/master/pass/00044-ralph-lauren-fall-1999-ready-to-wear-CN10074348-teresa-lourenco.jpg",
    "brands": [],
@@ -231,22 +227,22 @@
    "score": 3.0
   },
   {
-   "title": "Ralph Lauren Fall 1995 Ready-to-Wear",
-   "link": "https://www.vogue.com/fashion-shows/fall-1995-ready-to-wear/ralph-lauren",
+   "title": "“It Was for Real Life, but With Some Drama”—Michael Kors on His Favorite Fashion Collection",
+   "link": "https://www.vogue.com/article/michael-kors-favorite-fashion-collection",
    "source": "Vogue",
-   "date": "2026-12-30T14:16+00:00",
-   "summary": "",
-   "image": "https://assets.vogue.com/photos/6b2414fb96e54e1d8d4240bb/master/pass/00001-ralph-lauren-fall-1995-ready-to-wear-CN10074434-ingrid-seynhaeve.jpg",
+   "date": "2026-12-31T13:00+00:00",
+   "summary": "Michael Kors on why this 1975 collection by Halston remains a touchstone.",
+   "image": "https://assets.vogue.com/photos/6b29607f3de0cf7793507137/master/pass/GettyImages-1939562970.jpg",
    "brands": [],
    "motifs": [],
    "kind": "runway",
    "score": 3.0
   },
   {
-   "title": "What does couture owe its wearer?",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOelRfVDFvYVJOZWQxU2hGNGRmak1BWjRNNGU5QkNxZ2JDa1JDd2gyZ0RqN0xyd0UxR0tlbm1lWWRkaTlsNHNWVWxQam03elZlVk9zVWxFLXEtcWtMSHZFdXNZbVhIVXZqN0QzeGN0TmNCNFM2cmMtODd5M1NuRU43N3VneDhfbklq?oc=5",
-   "source": "Mumbai Mirror",
-   "date": "2026-12-29T22:46+00:00",
+   "title": "Naples Gala Blends Couture, Opera, Turkish Cuisine",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRTV2ZGxPV0EyemlXd010b1l5NVB0RFR6NllTMmdNdjU0c1BxMS1RRWNfTGVtWXI0TEt4NDBpVDItazQ0WFVMX2lXeTN3dU9NX1AzS0NaUi1QSzlyX0M4cHVzM3FoZEtIeEJta0M2QUtpWGlraWVLU1FBbXc2UjRuOEk1VmdwYzMzR01EekFmNkVWakdQSDVYTHJTUkZ5T25OMzZiVFZfQnY?oc=5",
+   "source": "Hoodline",
+   "date": "2026-12-30T19:08+00:00",
    "summary": "",
    "image": null,
    "brands": [],
@@ -255,10 +251,24 @@
    "score": 3.0
   },
   {
+   "title": "Dior’s Festive Metallic Accessories for Holiday and New Year’s Eve",
+   "link": "https://www.harpersbazaar.com/promotions-all-access/a74564612/diors-festive-metallic-accessories-for-holiday-and-new-years-eve/",
+   "source": "Harper's Bazaar",
+   "date": "2026-12-30T15:00+00:00",
+   "summary": "A little shine goes a long way",
+   "image": "https://hips.hearstapps.com/hmg-prod/images/0ee3324c-b993-489a-9126-860f2ffec708.jpeg",
+   "brands": [
+    "dior"
+   ],
+   "motifs": [],
+   "kind": "style",
+   "score": 3.0
+  },
+  {
    "title": "theFashionSpot Awards: The 2026 Haute Couture Collection of the Year Is…",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZDdLN1VYcmdJV0RPTDZRZlRfaTJmNkhrSEhaY1hiTDktQmMzc1BlQnZiMDFqX0RGeUxMM2NSd0NEX2lqdWZvMFBrNU9DYzlpOGV4czFrd1pqalhPcXgzblV1ZDZ0VTRjOHVVWnVobzFpX2NUb09lWUpIQUg4LVJOVk5nekg2QVhjdDNORExzZjVnb05hRVZWNjF4MThXQU5CTzJuUmtFUl9hc195VTgtNUFNNXMxZURJQ1g3SnVPZG84VVlBdDU5d1VFajVMQk9MRERZ?oc=5",
    "source": "NewsBreak: Local News & Alerts",
-   "date": "2026-12-28T22:33+00:00",
+   "date": "2026-12-29T07:55+00:00",
    "summary": "",
    "image": null,
    "brands": [],
@@ -403,6 +413,18 @@
    "score": 2.5
   },
   {
+   "title": "How to Layer Necklines This Winter, According to the Runways",
+   "link": "https://www.elle.com/fashion/trend-reports/a74804719/how-to-style-layered-necklines-outfits/",
+   "source": "ELLE",
+   "date": "2026-12-30T16:00+00:00",
+   "summary": "From scarf tops to textured layers, these runway ideas refresh cold-weather dressing.",
+   "image": "https://hips.hearstapps.com/hmg-prod/images/a6c36e40-a715-437f-bebc-95822c6cbdb5.jpg",
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 2.0
+  },
+  {
    "title": "The Best Beach Cover-Ups for Pool Days, Resort Lounging, and Sunny Escapes",
    "link": "https://www.elle.com/fashion/shopping/a74749960/best-beach-cover-ups-women/",
    "source": "ELLE",
@@ -415,18 +437,28 @@
    "score": 2.0
   },
   {
-   "title": "Who Won the Day? Miu Miu Serves a ‘Breakfast at Tiffany’s’ LBD With a Sassy Twist at Paris Fashion Week",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15a1hPQ0wtbVJXU1RPdXYzSDRaV1JuS0doUVFDVmsxNnNyTDdfR3BDMWU3ZEU2c0hlQVVaWHN6QkU5SlZzQTl3UXRpdDI0WkgzY1FILXBkdmo4QjVhOWk2dFhvZjlaWC0yYnhpcXdxbVlFLXc?oc=5",
-   "source": "WWD",
-   "date": "2026-12-24T04:52+00:00",
-   "summary": "",
-   "image": null,
-   "brands": [
-    "miumiu"
-   ],
+   "title": "Levi’s 501s Are a Denim Classic—Here’s How to Style Them Like the Runway",
+   "link": "https://www.elle.com/fashion/shopping/a74791346/how-to-style-levis-501s-outfits/",
+   "source": "ELLE",
+   "date": "2026-12-31T12:38+00:00",
+   "summary": "Denim’s luxury moment is here—here’s how to make the classic cut feel runway-ready.",
+   "image": "https://hips.hearstapps.com/hmg-prod/images/1a4b31d6-5d7a-498e-a7fb-5eafdef10f77.jpg",
+   "brands": [],
    "motifs": [],
    "kind": "runway",
-   "score": 2.0
+   "score": 1.0
+  },
+  {
+   "title": "Lauren Sánchez Bezos Adds a Fluffy, Feathery Statement Coat to Her Collection",
+   "link": "https://www.harpersbazaar.com/celebrity/latest/a74817663/lauren-sanchez-bezos-statement-coat-aspen-dinner-date-jeff-bezos-photos/",
+   "source": "Harper's Bazaar",
+   "date": "2026-12-30T16:13+00:00",
+   "summary": "She stepped out for dinner in Aspen with Jeff Bezos",
+   "image": "https://hips.hearstapps.com/hmg-prod/images/83366fc0-3168-4083-9e3f-c4c8299e7358.jpg",
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 1.0
   },
   {
    "title": "He dreamed of becoming dressmaker at 4 and made it to Paris Fashion Week at 10. Meet American boy Max...",
@@ -465,18 +497,16 @@
    "score": 1.0
   },
   {
-   "title": "Red carpets, weddings, runways, and 10 of the most memorable fashion events of 2026.",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT3lpSUZpZlE5OElhUlluZFh1SmR5UjNCc1ktM192ekpZY01GblhKNVhhZlhKSGdCRDJRc2xTNEdlVDN5TEFYTF8tSmhyaWNNamVEU0FldVg4MHEwWmhNa1dhYU0zUW16NE5pZ2tUcS1iWlV6aDdTbVFQdzJmTkVKQ0pHeVZLTy1CZmRZV1R2Vk85TGZVUjlCWFJXTEtUSTQ?oc=5",
-   "source": "Vietnam.vn",
-   "date": "2026-12-25T08:10+00:00",
+   "title": "Dunnes Stores reveals Paul Costelloe Holy Communion collection for 2027",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNREEtZUhwN2UzYjlaU25TeGs5TVlpZV9sS29ZaEFlaDA4SkphMXhmRHZvUU5IRi0tQy1SYUc4QWJ5VkZDRXowOWlaYkhLQk0wMmk0MlFHRTNYZHpZWVZkVXBqaVVoV2EwdmxtMEwxeVA2VXZBdnBIblFBVHBySllxSA?oc=5",
+   "source": "Irish Examiner",
+   "date": "2026-12-30T15:18+00:00",
    "summary": "",
    "image": null,
    "brands": [],
-   "motifs": [
-    "红 / 酒红 red"
-   ],
+   "motifs": [],
    "kind": "runway",
-   "score": 0.5
+   "score": 0.0
   },
   {
    "title": "Africa’s longest-running fashion week celebrates a quarter of a century",
@@ -551,10 +581,22 @@
    "score": 0.0
   },
   {
+   "title": "Kendall🤍 was amazing for L’Oréal Paris at Paris Fashion Week 2025 #kendalljenner",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxON1UzTV9KY3JKMEc1cW1BTENuVm1hUmRFbkR1dVZNeEdBN1MteVdldmZtZklaS0ZHUkFQWHdJWU5zUjdpV1pHd1RyTVkwLXNSWFRtZDZfOW8tOEpRN2pRSk5pX0lmei1aNmVKLXdkTTBFNHFJOWM1RlkyZDFEV2RKYmZ5WE52QWttOHhTaU05RVg3Tl95cWFOM0QzNm1FWW95dGFfeXFhdm9QYUg0OW5vTVB6djlMbVcwMzA4Tk85RlhUdWRkMmxnZF85eFYyQTBXektFQUtQMjA?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "date": "2026-12-27T14:14+00:00",
+   "summary": "",
+   "image": null,
+   "brands": [],
+   "motifs": [],
+   "kind": "runway",
+   "score": 0.0
+  },
+  {
    "title": "Arab Designers On Paris Runways",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX0VLM0NleHEtd3ZPREV5MzVyNFBBSHZQU0xBalFqNlZ2YkFPdjk2UnowNEhXNzhRWEFTcUc5SldWR1N3Zm1fM1J1cXJXMm1UQW1hMUNHUkUzTjFkX29JSFl6NlFVaGp6b29NMWpsbEZycEhkcnozUjdkYzZHQ3ZVVlFMVmJ3dUtKWmc?oc=5",
    "source": "Forbes Middle East",
-   "date": "2026-12-27T08:31+00:00",
+   "date": "2026-12-27T08:37+00:00",
    "summary": "",
    "image": null,
    "brands": [],
@@ -604,18 +646,6 @@
    "source": "Harper's Bazaar",
    "date": "2026-12-24T20:30+00:00",
    "summary": "Break the rules and let the runways inspire your outfit",
-   "image": null,
-   "brands": [],
-   "motifs": [],
-   "kind": "runway",
-   "score": 0.0
-  },
-  {
-   "title": "Contemporary Brands Take Prints on a Trip for Pre-Fall 2027",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcmN6Zjl0a05ZbVZzZV9qTUdOQ2tlLXpVdlRLVVFZUEs4ekhZWl8tMlVXdzVuYllTVFJWeFFQTXRPVmx4N2hlNE5KazlFOE16ejhYOWRVUXRwdnZtUlg5QlNvRl9fYkV3TXZWcGhmWnJVWkhqMXNOTGswZUphSEVPRTFDMW1FRGVkQi03a2owV0VhQQ?oc=5",
-   "source": "WWD",
-   "date": "2026-12-23T18:51+00:00",
-   "summary": "",
    "image": null,
    "brands": [],
    "motifs": [],
