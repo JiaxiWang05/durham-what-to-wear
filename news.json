@@ -1,187 +1,306 @@
 {
- "updated": "2027-01-02T05:51+00:00",
+ "updated": "2027-01-02T13:28+00:00",
  "top": [
   {
-   "title": "Russia, Ukraine accuse each other of ceasefire violations",
-   "summary": "Ukraine and Russia have accused each other of violating a US-mediated New Year ceasefire, casting further doubt over the fragile truce. Kyiv says Russian attacks have killed six civilians since the 48-hour ceasefire came into effect, while Moscow claims Ukraine has committed more",
-   "link": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
-   "source": "France 24",
-   "region": "法国",
+   "title": "US and Israel launch new strikes on Iran",
+   "summary": "US President Donald Trump says the attack on Iran is not finished by a long shot.",
+   "link": "https://news.cgtn.com/news/2027-01-02/news-1TmMHESnrCU/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+   "source": "CGTN",
+   "region": "中国（官方）",
    "field": "国际",
-   "date": "2027-01-02T05:08+00:00",
-   "nSources": 6,
+   "date": "2027-01-02T13:16+00:00",
+   "nSources": 12,
    "regions": [
+    "中国（官方）",
     "乌克兰",
-    "俄罗斯（独立媒体）",
     "卡塔尔",
     "印度",
-    "新加坡",
-    "法国",
-    "英国"
-   ],
-   "score": 16.5,
-   "coverage": [
-    {
-     "title": "Moscow violates New Year ceasefire over 5,000 times as Russian attacks kill at least 6, injure 15 across Ukraine over past day",
-     "link": "https://kyivindependent.com/moscow-violates-new-year-ceasefire-over-5-000-times-as-russian-attacks-kill-at-least-6-injure-15-across-ukraine-over-past-day/",
-     "source": "Kyiv Independent",
-     "region": "乌克兰"
-    },
-    {
-     "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
-     "link": "https://www.thehindu.com/news/international/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations/article71879908.ece",
-     "source": "The Hindu",
-     "region": "印度"
-    },
-    {
-     "title": "Russia violated new year ceasefire killing six people, says Ukraine",
-     "link": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
-     "source": "The Guardian",
-     "region": "英国"
-    },
-    {
-     "title": "The U.S. military has recorded no long-range strikes during Russia and Ukraine’s New Year’s truce, but Kyiv says Russian attacks have still killed six civilians",
-     "link": "https://meduza.io/en/feature/2027/01/01/the-u-s-military-has-recorded-no-long-range-strikes-during-russia-and-ukraine-s-new-year-s-truce-but-kyiv-says-russian-attacks-have-still-killed-six-civilians",
-     "source": "Meduza",
-     "region": "俄罗斯（独立媒体）"
-    },
-    {
-     "title": "Russia, Ukraine accuse each other of ceasefire violations",
-     "link": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
-     "source": "France 24",
-     "region": "法国"
-    },
-    {
-     "title": "Russia, Ukraine accuse each other of thousands of New Year truce violations",
-     "link": "https://www.channelnewsasia.com/world/russia-ukraine-accuse-each-other-thousands-new-year-truce-violations-6745686",
-     "source": "CNA",
-     "region": "新加坡"
-    },
-    {
-     "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
-     "link": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
-     "source": "Al Jazeera",
-     "region": "卡塔尔"
-    }
-   ]
-  },
-  {
-   "title": "Kashmir avalanches kill at least 72 people",
-   "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
-   "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Science",
-   "region": "英国",
-   "field": "体育",
-   "date": "2027-01-02T01:41+00:00",
-   "nSources": 7,
-   "regions": [
     "德国",
     "新加坡",
     "法国",
+    "澳大利亚",
     "美国",
     "英国",
+    "非洲",
     "香港"
    ],
-   "score": 16.0,
+   "score": 30.0,
    "coverage": [
     {
-     "title": "India news: Race to find dozens missing under snow in Kashmir",
-     "link": "https://www.dw.com/en/india-news-race-to-find-dozens-missing-under-snow-in-kashmir/live-80329519?maca=en-rss-en-all-1573-rdf",
-     "source": "DW",
-     "region": "德国"
+     "title": "US and Israel launch new strikes on Iran",
+     "link": "https://news.cgtn.com/news/2027-01-02/news-1TmMHESnrCU/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "source": "CGTN",
+     "region": "中国（官方）"
     },
     {
-     "title": "Avalache in Indian Kashmir buries Himalaya village",
-     "link": "https://www.france24.com/en/avalache-in-indian-kashmir-buries-himalaya-village",
-     "source": "France 24",
-     "region": "法国"
-    },
-    {
-     "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-     "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Science",
-     "region": "英国"
-    },
-    {
-     "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
-     "link": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
-     "source": "The Guardian",
-     "region": "英国"
-    },
-    {
-     "title": "India Kashmir avalanche death toll rises to 72, and 10 missing",
-     "link": "https://www.channelnewsasia.com/asia/india-kashmir-avalanche-death-toll-rises-72-and-10-missing-6746121",
-     "source": "CNA",
-     "region": "新加坡"
-    },
-    {
-     "title": "Avalanches kill dozens in the Indian Himalayas",
-     "link": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
-     "source": "NPR",
-     "region": "美国"
-    },
-    {
-     "title": "Avalanches kill 72 in Indian-administered Kashmir as troops battle storm",
-     "link": "https://www.scmp.com/news/asia/south-asia/article/3380100/avalanches-kill-72-indian-administered-kashmir-troops-battle-storm",
-     "source": "SCMP",
-     "region": "香港"
-    }
-   ]
-  },
-  {
-   "title": "US, Israel launch new strikes on Iran",
-   "summary": "Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf in retaliation. DW has more.",
-   "link": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-rdf",
-   "source": "DW",
-   "region": "德国",
-   "field": "国际",
-   "date": "2027-01-02T04:57+00:00",
-   "nSources": 5,
-   "regions": [
-    "乌克兰",
-    "卡塔尔",
-    "印度",
-    "德国",
-    "法国",
-    "英国"
-   ],
-   "score": 14.0,
-   "coverage": [
-    {
-     "title": "US, Israel launch wave of strikes against Iran, renewing war in Middle East",
+     "title": "US, Israel strike Iran as Tehran retaliates, reigniting Middle East war",
      "link": "https://kyivindependent.com/trump-announces-new-us-strikes-on-iran-threatens-to-destroy-energy-infrastructure/",
      "source": "Kyiv Independent",
      "region": "乌克兰"
     },
     {
-     "title": "US, Israel launch new strikes on Iran",
-     "link": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-rdf",
-     "source": "DW",
-     "region": "德国"
+     "title": "China condemns US-Israel strikes on Iran as Middle East air and oil traffic stall",
+     "link": "https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike",
+     "source": "SCMP",
+     "region": "香港"
     },
     {
-     "title": "Iran war live: Trump’s US, Israel launch attacks on Iran; IRGC hits back",
-     "link": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
-     "source": "Al Jazeera",
-     "region": "卡塔尔"
-    },
-    {
-     "title": "US and Israel launch strikes on Iran, Tehran responds with missiles",
-     "link": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
+     "title": "US and Israel launch new strikes on Iran as Tehran fires back",
+     "link": "https://www.france24.com/en/video/20270102-us-and-israel-launch-new-strikes-on-iran-as-tehran-fires-back",
      "source": "France 24",
      "region": "法国"
     },
     {
-     "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
-     "link": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
-     "source": "The Guardian",
+     "title": "U.S.-Israel attacks raise question over fate of Iran’s new supreme leader",
+     "link": "https://www.thehindu.com/news/international/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader/article71882518.ece",
+     "source": "The Hindu",
+     "region": "印度"
+    },
+    {
+     "title": "CNA Now: Iran retaliates against renewed US-Israeli strikes as regional fallout widens",
+     "link": "https://www.channelnewsasia.com/world/us-iran-strikes-middle-east-live-6746586",
+     "source": "CNA",
+     "region": "新加坡"
+    },
+    {
+     "title": "The U.S. and Israel launch new joint strikes against Iran on Saturday",
+     "link": "http://www.africanews.com/2027/01/02/the-us-and-israel-launch-new-joint-strikes-against-iran-on-saturday/",
+     "source": "Africanews",
+     "region": "非洲"
+    },
+    {
+     "title": "Iran's Supreme Leader targeted in fresh attacks, US President says",
+     "link": "https://www.abc.net.au/news/2027-01-02/us-israel-attack-on-iran-targets-supreme-leader/107551406",
+     "source": "ABC Australia",
+     "region": "澳大利亚"
+    },
+    {
+     "title": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
+     "link": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss",
+     "source": "Al Jazeera",
+     "region": "卡塔尔"
+    },
+    {
+     "title": "Iran retaliates after US, Israel launch new strikes",
+     "link": "https://www.dw.com/en/iran-retaliates-after-us-israel-launch-new-strikes/live-80333504?maca=en-rss-en-all-1573-rdf",
+     "source": "DW",
+     "region": "德国"
+    },
+    {
+     "title": "US and Israel launch strikes against Iran to reignite Middle East conflict",
+     "link": "https://www.ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56",
+     "source": "Financial Times",
      "region": "英国"
     },
     {
-     "title": "U.S.-Israel strikes on Iran LIVE updates: Trump says U.S. struck Iran in missile, aerial and drone attack; IRGC says attacked targets in Israel, Kuwait, Saudi Arabia, Qatar, UAE",
-     "link": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece",
+     "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+     "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+     "source": "CNBC",
+     "region": "美国"
+    },
+    {
+     "title": "Fate of Iran’s supreme leader remains unclear as Tehran retaliates for US-Israeli attacks – live",
+     "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+     "source": "The Guardian",
+     "region": "英国"
+    }
+   ]
+  },
+  {
+   "title": "World reacts to renewed US-Israeli attacks on Iran",
+   "summary": "Countries from around the world are calling for restraint as new US-Israeli attacks have triggered an Iranian response.",
+   "link": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
+   "source": "Al Jazeera",
+   "region": "卡塔尔",
+   "field": "国际",
+   "date": "2027-01-02T13:06+00:00",
+   "nSources": 8,
+   "regions": [
+    "南美",
+    "卡塔尔",
+    "印度",
+    "法国",
+    "澳大利亚",
+    "美国",
+    "英国",
+    "韩国",
+    "香港"
+   ],
+   "score": 21.5,
+   "coverage": [
+    {
+     "title": "The U.S. and Israel have launched new strikes against Iran",
+     "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+     "source": "NPR",
+     "region": "美国"
+    },
+    {
+     "title": "U.S., Israel launch fresh strikes against Iran days after U.S. attack on Cuba",
+     "link": "https://en.yna.co.kr/view/AEN20270102001100315",
+     "source": "Yonhap",
+     "region": "韩国"
+    },
+    {
+     "title": "US and Israel relaunch campaign against Iran and target key leaders",
+     "link": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran",
+     "source": "France 24",
+     "region": "法国"
+    },
+    {
+     "title": "What we know about the latest US-Israel strikes against Iran",
+     "link": "https://www.abc.net.au/news/2027-01-02/us-israel-strikes-against-iran-what-we-know-why-now/107551172",
+     "source": "ABC Australia",
+     "region": "澳大利亚"
+    },
+    {
+     "title": "What we know so far about US and Israel’s fresh strikes on Iran",
+     "link": "https://www.scmp.com/news/china/diplomacy/article/3380110/what-we-know-so-far-about-us-and-israels-fresh-strikes-iran",
+     "source": "SCMP",
+     "region": "香港"
+    },
+    {
+     "title": "US and Israel launch new wave of strikes on Iran, targeting supreme leader",
+     "link": "https://en.mercopress.com/2027/01/02/us-and-israel-launch-new-wave-of-strikes-on-iran-targeting-supreme-leader?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "source": "MercoPress",
+     "region": "南美"
+    },
+    {
+     "title": "World reacts to renewed US-Israeli attacks on Iran",
+     "link": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
+     "source": "Al Jazeera",
+     "region": "卡塔尔"
+    },
+    {
+     "title": "U.S.-Israeli strikes rekindle Iran war: What we know so far",
+     "link": "https://www.thehindu.com/news/international/us-israel-attack-iran-trump-khamenei-january-2-key-updates/article71882829.ece",
      "source": "The Hindu",
      "region": "印度"
+    },
+    {
+     "title": "Why Trump’s renewed attack on Iran’s leadership is a huge gamble",
+     "link": "https://www.theguardian.com/world/2027/jan/02/trump-renewed-attack-iran-top-brass-huge-gamble",
+     "source": "The Guardian",
+     "region": "英国"
+    }
+   ]
+  },
+  {
+   "title": "Trump pins legacy on revival of Iran war",
+   "summary": "US president defies public opposition to conflict with sweeping new offensive days before Democrats take power on Capitol Hill",
+   "link": "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "region": "英国",
+   "field": "国际",
+   "date": "2027-01-02T08:32+00:00",
+   "nSources": 7,
+   "regions": [
+    "中国（官方）",
+    "卡塔尔",
+    "印度",
+    "新加坡",
+    "澳大利亚",
+    "英国"
+   ],
+   "score": 16.0,
+   "coverage": [
+    {
+     "title": "Trump announces new US military strikes against Iran",
+     "link": "https://news.cgtn.com/news/2027-01-02/Trump-announces-new-US-military-strikes-against-Iran-1TmPtpSOsCI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
+     "source": "CGTN",
+     "region": "中国（官方）"
+    },
+    {
+     "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+     "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "region": "英国"
+    },
+    {
+     "title": "Trump’s renewed Iran attack sets up clash with Democratic Congress",
+     "link": "https://www.thehindu.com/news/international/trumps-renewed-iran-attack-sets-up-clash-with-democratic-congress/article71882538.ece",
+     "source": "The Hindu",
+     "region": "印度"
+    },
+    {
+     "title": "Trump pins legacy on revival of Iran war",
+     "link": "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "region": "英国"
+    },
+    {
+     "title": "Donald Trump doubles down on the war that cost him Congress",
+     "link": "https://www.channelnewsasia.com/world/donald-trump-iran-war-israel-congress-midterms-6746506",
+     "source": "CNA",
+     "region": "新加坡"
+    },
+    {
+     "title": "Trump delivered a lethal message to Iran in defiance of new Congress",
+     "link": "https://www.abc.net.au/news/2027-01-02/the-message-behind-trump-s-strike-on-iran/107551248",
+     "source": "ABC Australia",
+     "region": "澳大利亚"
+    },
+    {
+     "title": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss",
+     "source": "Al Jazeera",
+     "region": "卡塔尔"
+    }
+   ]
+  },
+  {
+   "title": "GBU-43: What is the 'mother of all bombs' used in Iran?",
+   "summary": "Weighing nearly 10 tonnes and capable of causing widespread destruction within a 150-metre radius, the GBU-43 is the largest non-nuclear bomb in the US arsenal. Developed in the early 2000s, the weapon was dropped on an Iranian island on Saturday, marking only its second use in c",
+   "link": "https://www.france24.com/en/middle-east/20270102-gbu-43-what-is-the-mother-of-all-bombs-used-in-iran",
+   "source": "France 24",
+   "region": "法国",
+   "field": "国际",
+   "date": "2027-01-02T12:31+00:00",
+   "nSources": 6,
+   "regions": [
+    "卡塔尔",
+    "印度",
+    "新加坡",
+    "法国",
+    "英国",
+    "香港"
+   ],
+   "score": 15.0,
+   "coverage": [
+    {
+     "title": "A look at ‘mother of all bombs’ that U.S. Military says it used against Iran",
+     "link": "https://www.thehindu.com/news/international/a-look-at-mother-of-all-bombs-that-us-military-says-it-used-against-iran/article71882658.ece",
+     "source": "The Hindu",
+     "region": "印度"
+    },
+    {
+     "title": "A look at the ‘mother of all bombs’ that the US military says it used against Iran",
+     "link": "https://www.channelnewsasia.com/world/us-iran-war-mother-all-bombs-gbu-43-massive-ordnance-6746551",
+     "source": "CNA",
+     "region": "新加坡"
+    },
+    {
+     "title": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
+     "source": "Al Jazeera",
+     "region": "卡塔尔"
+    },
+    {
+     "title": "GBU-43: What is the 'mother of all bombs' used in Iran?",
+     "link": "https://www.france24.com/en/middle-east/20270102-gbu-43-what-is-the-mother-of-all-bombs-used-in-iran",
+     "source": "France 24",
+     "region": "法国"
+    },
+    {
+     "title": "What is the ‘mother of all bombs’? US unleashes massive weapon over Iranian island",
+     "link": "https://www.scmp.com/news/china/military/article/3380128/what-mother-all-bombs-us-unleashes-massive-weapon-over-iranian-island",
+     "source": "SCMP",
+     "region": "香港"
+    },
+    {
+     "title": "What we know about US and Israel's latest strikes on Iran",
+     "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "region": "英国"
     }
    ]
   },
@@ -236,135 +355,22 @@
    ]
   },
   {
-   "title": "US and Israel launch new strikes on Iran",
-   "summary": "US President Donald Trump says the attack on Iran is not finished by a long shot.",
-   "link": "https://news.cgtn.com/news/2027-01-02/news-1TmMHESnrCU/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-   "source": "CGTN",
-   "region": "中国（官方）",
+   "title": "Family killed as Israeli strikes on Gaza continue",
+   "summary": "Israeli strikes killed at least 14 people in Gaza, including seven from one family and a 4-year-old, health officials have said. A protest for Gaza took place in Istanbul with tens of thousands in attendance.",
+   "link": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf",
+   "source": "DW",
+   "region": "德国",
    "field": "国际",
-   "date": "2027-01-02T02:47+00:00",
-   "nSources": 5,
+   "date": "2027-01-02T12:59+00:00",
+   "nSources": 4,
    "regions": [
-    "中国（官方）",
-    "卡塔尔",
-    "德国",
-    "新加坡",
-    "澳大利亚"
-   ],
-   "score": 12.5,
-   "coverage": [
-    {
-     "title": "US, Israel launch strikes on Iran, Trump and Israeli military say",
-     "link": "https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-all-1573-rdf",
-     "source": "DW",
-     "region": "德国"
-    },
-    {
-     "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
-     "link": "https://www.channelnewsasia.com/world/us-israel-new-military-strikes-against-iran-6746186",
-     "source": "CNA",
-     "region": "新加坡"
-    },
-    {
-     "title": "US and Israel launch new strikes on Iran",
-     "link": "https://news.cgtn.com/news/2027-01-02/news-1TmMHESnrCU/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-     "source": "CGTN",
-     "region": "中国（官方）"
-    },
-    {
-     "title": "Live: Trump says Iran strikes 'not over', Eisenkot warns of lengthy operation",
-     "link": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
-     "source": "ABC Australia",
-     "region": "澳大利亚"
-    },
-    {
-     "title": "Iran fires missiles after new joint US-Israeli attack",
-     "link": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
-     "source": "Al Jazeera",
-     "region": "卡塔尔"
-    }
-   ]
-  },
-  {
-   "title": "Trump announces new US military strikes against Iran",
-   "summary": "Trump announces new US military strikes against Iran",
-   "link": "https://news.cgtn.com/news/2027-01-02/Trump-announces-new-US-military-strikes-against-Iran-1TmPtpSOsCI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-   "source": "CGTN",
-   "region": "中国（官方）",
-   "field": "国际",
-   "date": "2027-01-02T01:47+00:00",
-   "nSources": 5,
-   "regions": [
-    "中国（官方）",
-    "印度",
-    "新加坡",
-    "美国",
-    "英国"
-   ],
-   "score": 12.5,
-   "coverage": [
-    {
-     "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
-     "link": "https://www.thehindu.com/news/international/trump-says-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/article71878970.ece",
-     "source": "The Hindu",
-     "region": "印度"
-    },
-    {
-     "title": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
-     "link": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
-     "source": "Financial Times",
-     "region": "英国"
-    },
-    {
-     "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
-     "link": "https://www.channelnewsasia.com/world/trump-says-nothing-imminent-iran-strikes-tehran-seeks-regional-talks-6746091",
-     "source": "CNA",
-     "region": "新加坡"
-    },
-    {
-     "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
-     "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
-     "source": "CNBC",
-     "region": "美国"
-    },
-    {
-     "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
-     "link": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
-     "source": "The Guardian",
-     "region": "英国"
-    },
-    {
-     "title": "Trump announces new US military strikes against Iran",
-     "link": "https://news.cgtn.com/news/2027-01-02/Trump-announces-new-US-military-strikes-against-Iran-1TmPtpSOsCI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-     "source": "CGTN",
-     "region": "中国（官方）"
-    }
-   ]
-  },
-  {
-   "title": "14 killed in Israeli strikes on Gaza",
-   "summary": "Israeli strikes have killed at least 14 Palestinians in Gaza, including children and the son of a local mayor, with the death toll potentially rising as further strikes are reported across the enclave. The killings have continued despite the change of government in Israel, with G",
-   "link": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
-   "source": "France 24",
-   "region": "法国",
-   "field": "国际",
-   "date": "2027-01-01T22:20+00:00",
-   "nSources": 5,
-   "regions": [
-    "印度",
     "德国",
     "新加坡",
     "法国",
-    "英国"
+    "香港"
    ],
-   "score": 12.5,
+   "score": 10.0,
    "coverage": [
-    {
-     "title": "14 killed in Israeli strikes on Gaza",
-     "link": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
-     "source": "France 24",
-     "region": "法国"
-    },
     {
      "title": "Family killed as Israeli strikes on Gaza continue",
      "link": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf",
@@ -372,248 +378,257 @@
      "region": "德国"
     },
     {
-     "title": "Israeli strikes kill at least 18 in Gaza, highest daily toll under Eisenkot",
-     "link": "https://www.thehindu.com/news/international/israeli-strikes-in-gaza-kill-13-including-two-children-rescue-services/article71879624.ece",
-     "source": "The Hindu",
-     "region": "印度"
+     "title": "Gaza deaths under Israel’s new government pass 100 after deadly strikes",
+     "link": "https://www.scmp.com/news/world/middle-east/article/3380114/gaza-deaths-under-israels-new-government-pass-100-after-deadly-strikes",
+     "source": "SCMP",
+     "region": "香港"
     },
     {
-     "title": "Israeli strikes in Gaza kill at least 20 Palestinians",
-     "link": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
-     "source": "The Guardian",
-     "region": "英国"
+     "title": "Nearly 100 people killed in US and Israeli strikes in Iran Saturday",
+     "link": "https://www.france24.com/en/nearly-100-people-killed-in-us-and-israeli-strikes-in-iran-saturday",
+     "source": "France 24",
+     "region": "法国"
     },
     {
-     "title": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot",
-     "link": "https://www.channelnewsasia.com/world/israeli-strikes-in-gaza-kill-20-in-highest-daily-toll-under-eisenkot-6746051",
+     "title": "Trump restarts Iran war with massive strikes, says leader may have been killed",
+     "link": "https://www.channelnewsasia.com/world/us-israel-strikes-iran-leader-killed-6746776",
      "source": "CNA",
      "region": "新加坡"
-    },
-    {
-     "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-     "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "region": "英国"
     }
    ]
   },
   {
-   "title": "Trump says US and Israel have resumed strikes on Iran",
-   "summary": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
-   "source": "Al Jazeera",
-   "region": "卡塔尔",
+   "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
+   "summary": "Britain withdraws staff from Tehran and Israeli military on high alert amid flurry of diplomatic activity Donald Trump reportedly met with top national security advisers on Friday to discuss options for new military strikes on Iran, the Wall Street Journal reported , as a flurry ",
+   "link": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+   "source": "The Guardian",
+   "region": "英国",
    "field": "国际",
-   "date": "2027-01-02T05:36+00:00",
+   "date": "2027-01-02T11:15+00:00",
    "nSources": 4,
    "regions": [
-    "卡塔尔",
-    "印度",
-    "澳大利亚",
+    "新加坡",
+    "美国",
+    "英国",
     "香港"
    ],
    "score": 10.0,
    "coverage": [
     {
-     "title": "Trump says US and Israel have resumed strikes on Iran",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
-     "source": "Al Jazeera",
-     "region": "卡塔尔"
+     "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
+     "link": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+     "source": "The Guardian",
+     "region": "英国"
     },
     {
-     "title": "What we know about the latest US-Israel strikes against Iran",
-     "link": "https://www.abc.net.au/news/2027-01-02/us-israel-strikes-against-iran-what-we-know-why-now/107551172",
-     "source": "ABC Australia",
-     "region": "澳大利亚"
+     "title": "Escalation ‘upended outlook’: oil surges, bitcoin tumbles after fresh US strikes on Iran",
+     "link": "https://www.scmp.com/economy/china-economy/article/3380113/escalation-upended-outlook-oil-surges-bitcoin-tumbles-after-fresh-us-strikes-iran",
+     "source": "SCMP",
+     "region": "香港"
     },
     {
-     "title": "Eisenkot says Iran strikes target nuclear capacity, seek long-term change",
-     "link": "https://www.thehindu.com/news/international/eisenkot-says-iran-strikes-target-nuclear-capacity-seek-long-term-change/article71882530.ece",
-     "source": "The Hindu",
-     "region": "印度"
+     "title": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+     "link": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
+     "source": "CNBC",
+     "region": "美国"
     },
     {
-     "title": "What we know so far about US and Israel’s fresh strikes on Iran",
-     "link": "https://www.scmp.com/news/china/diplomacy/article/3380110/what-we-know-so-far-about-us-and-israels-fresh-strikes-iran",
+     "title": "Oil price seen surging towards US$100 after US attacks on Iran",
+     "link": "https://www.channelnewsasia.com/world/us-attacks-iran-oil-prices-pressure-6746456",
+     "source": "CNA",
+     "region": "新加坡"
+    }
+   ]
+  },
+  {
+   "title": "Kashmir avalanches kill at least 72 people",
+   "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
+   "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Science",
+   "region": "英国",
+   "field": "国际",
+   "date": "2027-01-02T01:41+00:00",
+   "nSources": 4,
+   "regions": [
+    "美国",
+    "英国",
+    "香港"
+   ],
+   "score": 8.5,
+   "coverage": [
+    {
+     "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+     "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Science",
+     "region": "英国"
+    },
+    {
+     "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+     "link": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+     "source": "The Guardian",
+     "region": "英国"
+    },
+    {
+     "title": "Avalanches kill dozens in the Indian Himalayas",
+     "link": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
+     "source": "NPR",
+     "region": "美国"
+    },
+    {
+     "title": "Avalanches kill 72 in Indian-administered Kashmir as troops battle storm",
+     "link": "https://www.scmp.com/news/asia/south-asia/article/3380100/avalanches-kill-72-indian-administered-kashmir-troops-battle-storm",
      "source": "SCMP",
      "region": "香港"
     }
    ]
   },
   {
-   "title": "Storm Eric brings snow and ice for parts of the UK",
-   "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.",
-   "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Science",
+   "title": "Benitez appointed as Ipswich boss",
+   "summary": "Rafael Benitez is appointed the new manager of Ipswich Town on a deal until the summer of 2029.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
    "region": "英国",
-   "field": "气候环境",
-   "date": "2027-01-02T03:28+00:00",
-   "nSources": 4,
+   "field": "体育",
+   "date": "2027-01-02T12:48+00:00",
+   "nSources": 3,
    "regions": [
     "卡塔尔",
-    "德国",
-    "法国",
+    "新加坡",
     "英国"
    ],
-   "score": 10.0,
+   "score": 7.5,
    "coverage": [
     {
-     "title": "France hit with travel disruptions as Storm Eric leaves half a million without power",
-     "link": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow",
-     "source": "France 24",
-     "region": "法国"
+     "title": "Struggling Ipswich turn to Benitez as Spaniard makes Premier League return",
+     "link": "https://www.channelnewsasia.com/sport/struggling-ipswich-turn-benitez-spaniard-makes-premier-league-return-6746756",
+     "source": "CNA",
+     "region": "新加坡"
     },
     {
-     "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
-     "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Science",
-     "region": "英国"
-    },
-    {
-     "title": "Storm Eric disrupts New Year travel, cuts power across France",
-     "link": "https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519?maca=en-rss-en-all-1573-rdf",
-     "source": "DW",
-     "region": "德国"
-    },
-    {
-     "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
-     "link": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+     "title": "Rafael Benitez appointed relegation-threatened Ipswich Town’s new manager",
+     "link": "https://www.aljazeera.com/sports/2027/1/2/rafael-benitez-ipswich-town-new-manager-relegation-premier-league?traffic_source=rss",
      "source": "Al Jazeera",
      "region": "卡塔尔"
+    },
+    {
+     "title": "Benitez appointed as Ipswich boss",
+     "link": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "region": "英国"
     }
    ]
   },
   {
-   "title": "Unifil begins final year in Lebanon",
-   "summary": "December 31 marked the end of the nearly 50-year mandate of the UN peacekeeping force in southern Lebanon, known as UNIFIL. The force, made up of around 7,500 peacekeepers from 45 countries, now has 12 months to gradually draw down and withdraw from the area, where it has been de",
-   "link": "https://www.france24.com/en/unifil-begins-final-year-in-lebanon",
-   "source": "France 24",
-   "region": "法国",
+   "title": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
+   "summary": "British leader reiterated need for ‘meaningful diplomacy’ and ‘restraint’ in call with US president, No 10 says US and Israel attack Iran – latest updates Full report Andy Burnham attempted to persuade Donald Trump to consider “alternatives” to attacking Iran during a telephone c",
+   "link": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+   "source": "The Guardian",
+   "region": "英国",
    "field": "国际",
-   "date": "2027-01-01T20:18+00:00",
-   "nSources": 4,
+   "date": "2027-01-02T12:46+00:00",
+   "nSources": 3,
    "regions": [
     "卡塔尔",
     "印度",
-    "德国",
-    "法国"
+    "英国"
    ],
-   "score": 10.0,
+   "score": 7.5,
    "coverage": [
     {
-     "title": "Unifil begins final year in Lebanon",
-     "link": "https://www.france24.com/en/unifil-begins-final-year-in-lebanon",
-     "source": "France 24",
-     "region": "法国"
+     "title": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
+     "link": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "region": "英国"
     },
     {
-     "title": "UN force begins ‘orderly’ withdrawal from Lebanon",
-     "link": "https://www.thehindu.com/news/international/un-force-begins-orderly-withdrawal-from-lebanon/article71881411.ece",
+     "title": "U.S. allies, including Saudi Arabia, urged restraint before renewed strikes on Iran",
+     "link": "https://www.thehindu.com/news/international/us-allies-urged-restraint-before-strikes-on-iran/article71882521.ece",
      "source": "The Hindu",
      "region": "印度"
     },
     {
-     "title": "UN peacekeepers begin withdrawal from Lebanon amid security tensions",
-     "link": "https://www.dw.com/en/un-peacekeepers-begin-withdrawal-from-lebanon-amid-security-tensions/a-80332302?maca=en-rss-en-all-1573-rdf",
-     "source": "DW",
-     "region": "德国"
-    },
-    {
-     "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
-     "link": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+     "title": "Trump says ‘easier to defeat Iran than do a deal’ – but what would it take?",
+     "link": "https://www.aljazeera.com/news/2027/1/2/trump-says-easier-to-defeat-iran-than-do-a-deal-but-what-would-it-take?traffic_source=rss",
      "source": "Al Jazeera",
      "region": "卡塔尔"
+    },
+    {
+     "title": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
+     "link": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+     "source": "The Guardian",
+     "region": "英国"
     }
    ]
   },
   {
-   "title": "US raises tariffs on Canadian vehicles, auto parts",
-   "summary": "Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement.",
-   "link": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-rdf",
+   "title": "India news: Modi calls for de-escalation amid renewed Iran war",
+   "summary": "PM Narendra Modi called for restrain as a conflict in the Middle East could raise energy costs, threaten millions of migrant workers and hit key export industries in one of the world's largest economies.",
+   "link": "https://www.dw.com/en/india-news-modi-calls-for-de-escalation-amid-renewed-iran-war/live-80334337?maca=en-rss-en-all-1573-rdf",
    "source": "DW",
    "region": "德国",
    "field": "经济",
-   "date": "2027-01-01T15:07+00:00",
-   "nSources": 4,
+   "date": "2027-01-02T12:33+00:00",
+   "nSources": 3,
    "regions": [
-    "印度",
     "德国",
-    "法国",
+    "新加坡",
     "英国"
    ],
-   "score": 10.0,
+   "score": 7.5,
    "coverage": [
     {
-     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-     "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "region": "英国"
+     "title": "India news: Modi calls for de-escalation amid renewed Iran war",
+     "link": "https://www.dw.com/en/india-news-modi-calls-for-de-escalation-amid-renewed-iran-war/live-80334337?maca=en-rss-en-all-1573-rdf",
+     "source": "DW",
+     "region": "德国"
     },
     {
-     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-     "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "title": "Middle East conflict could tip world closer to recession, economist warns",
+     "link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
      "source": "BBC Business",
      "region": "英国"
     },
     {
-     "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
-     "link": "https://www.thehindu.com/news/international/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/article71878826.ece",
-     "source": "The Hindu",
-     "region": "印度"
-    },
-    {
-     "title": "US raises tariffs on Canadian vehicles, auto parts",
-     "link": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-rdf",
-     "source": "DW",
-     "region": "德国"
-    },
-    {
-     "title": "Trump escalates trade war with Canada over vehicle tariffs",
-     "link": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs",
-     "source": "France 24",
-     "region": "法国"
+     "title": "Middle East ports order vessels to leave after Iran threats",
+     "link": "https://www.channelnewsasia.com/world/us-iran-war-middle-east-ports-oil-6746771",
+     "source": "CNA",
+     "region": "新加坡"
     }
    ]
   },
   {
-   "title": "Crans Montana: Swiss bar fire remembered one year on",
-   "summary": "One year after a devastating fire killed 41 people at a ski bar in Switzerland, victims' families are gathering today for a ceremony to remember their loved ones. Most of those who died were teenagers and young adults celebrating the New Year. While authorities initially promised",
-   "link": "https://www.france24.com/en/crans-montana-swiss-bar-fire-remembered-one-year-on",
-   "source": "France 24",
-   "region": "法国",
-   "field": "气候环境",
-   "date": "2027-01-01T15:21+00:00",
-   "nSources": 4,
+   "title": "New wave of US-Iran strikes disrupts air travel across Middle East",
+   "summary": "Gulf and global airlines have delayed and cancelled flights to, from and within the region.",
+   "link": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
+   "source": "Al Jazeera",
+   "region": "卡塔尔",
+   "field": "国际",
+   "date": "2027-01-02T11:41+00:00",
+   "nSources": 3,
    "regions": [
-    "德国",
-    "法国",
-    "英国"
+    "卡塔尔",
+    "新加坡",
+    "美国"
    ],
-   "score": 8.5,
+   "score": 7.5,
    "coverage": [
     {
-     "title": "Crans Montana: Swiss bar fire remembered one year on",
-     "link": "https://www.france24.com/en/crans-montana-swiss-bar-fire-remembered-one-year-on",
-     "source": "France 24",
-     "region": "法国"
+     "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+     "link": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+     "source": "CNBC",
+     "region": "美国"
     },
     {
-     "title": "Switzerland remembers Crans-Montana bar fire victims 1 year on",
-     "link": "https://www.dw.com/en/switzerland-remembers-crans-montana-bar-fire-victims-1-year-on/a-80330454?maca=en-rss-en-all-1573-rdf",
-     "source": "DW",
-     "region": "德国"
+     "title": "New wave of US-Iran strikes disrupts air travel across Middle East",
+     "link": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
+     "source": "Al Jazeera",
+     "region": "卡塔尔"
     },
     {
-     "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
-     "link": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "region": "英国"
-    },
-    {
-     "title": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
-     "link": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
-     "source": "The Guardian",
-     "region": "英国"
+     "title": "Air travel chaos spreads in Middle East after renewed US-Iran hostilities",
+     "link": "https://www.channelnewsasia.com/world/us-iran-strikes-air-travel-chaos-middle-east-6746746",
+     "source": "CNA",
+     "region": "新加坡"
     }
    ]
   }
@@ -621,182 +636,74 @@
  "fields": {
   "国际": [
    {
-    "title": "US and Israel launch strikes on Iran",
-    "summary": "The United States and Israel have launched major new strikes against Iran, and Tehran says it has responded.",
-    "link": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran",
-    "source": "France 24",
-    "region": "法国",
+    "title": "Iran’s top security official vows retaliation",
+    "summary": "‘We will strike them so hard’, Iran’s top security official vows an unprecedented response to US-Israeli strikes.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss",
+    "source": "Al Jazeera",
+    "region": "卡塔尔",
     "field": "国际",
-    "date": "2027-01-02T05:22+00:00",
+    "date": "2027-01-02T11:38+00:00",
     "nSources": 3,
     "regions": [
-     "法国",
+     "卡塔尔",
      "美国",
-     "韩国"
+     "非洲"
     ],
     "score": 7.5,
     "coverage": [
      {
-      "title": "The U.S. and Israel have launched new strikes against Iran",
-      "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
-      "source": "NPR",
+      "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+      "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+      "source": "CNBC",
       "region": "美国"
      },
      {
-      "title": "S. Korea to hold meeting on nationals' safety amid U.S.-Israeli strikes on Iran",
-      "link": "https://en.yna.co.kr/view/AEN20270102000900315",
-      "source": "Yonhap",
-      "region": "韩国"
+      "title": "Iran promises “historic” response to US-Israeli attack",
+      "link": "http://www.africanews.com/2027/01/02/iran-promises-historic-response-to-us-israeli-attack/",
+      "source": "Africanews",
+      "region": "非洲"
      },
      {
-      "title": "US and Israel launch strikes on Iran",
-      "link": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran",
-      "source": "France 24",
-      "region": "法国"
-     }
-    ]
-   },
-   {
-    "title": "US and Israel attack Iran again: What we know so far",
-    "summary": "Israel reportedly tried to kill Iran's supreme leader as Tehran fires missiles and Gulf states brace for attacks.",
-    "link": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
-    "source": "Al Jazeera",
-    "region": "卡塔尔",
-    "field": "国际",
-    "date": "2027-01-02T04:41+00:00",
-    "nSources": 3,
-    "regions": [
-     "卡塔尔",
-     "法国",
-     "香港"
-    ],
-    "score": 7.5,
-    "coverage": [
-     {
-      "title": "US and Israel strike Iran, targeting nuclear site and supreme leader",
-      "link": "https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike",
-      "source": "SCMP",
-      "region": "香港"
-     },
-     {
-      "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
-      "source": "Al Jazeera",
-      "region": "卡塔尔"
-     },
-     {
-      "title": "Live: The US and Israel strike Iran with 'mother of all bombs', Tehran responds",
-      "link": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
-      "source": "France 24",
-      "region": "法国"
-     }
-    ]
-   },
-   {
-    "title": "US-Israel strikes target Iran’s supreme leader and other officials",
-    "summary": "Iran’s former chief nuclear negotiator Saeed Jalili is killed in renewed US-Israeli attack.",
-    "link": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
-    "source": "Al Jazeera",
-    "region": "卡塔尔",
-    "field": "国际",
-    "date": "2027-01-02T04:10+00:00",
-    "nSources": 3,
-    "regions": [
-     "卡塔尔",
-     "印度",
-     "英国"
-    ],
-    "score": 7.5,
-    "coverage": [
-     {
-      "title": "US and Israel launch new strikes on Iran as Middle East war reignites",
-      "link": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
-      "source": "Financial Times",
-      "region": "英国"
-     },
-     {
-      "title": "Trump’s renewed Iran attack sets up clash with Democratic Congress",
-      "link": "https://www.thehindu.com/news/international/trumps-renewed-iran-attack-sets-up-clash-with-democratic-congress/article71882538.ece",
-      "source": "The Hindu",
-      "region": "印度"
-     },
-     {
-      "title": "US-Israel strikes target Iran’s supreme leader and other officials",
-      "link": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
+      "title": "Iran’s top security official vows retaliation",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss",
       "source": "Al Jazeera",
       "region": "卡塔尔"
      }
     ]
    },
    {
-    "title": "Inside Havana shipyard targeted by US strikes",
-    "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
-    "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "region": "英国",
+    "title": "Ukraine-Russia New Year truce ends amid fears of renewed missile strikes",
+    "summary": "Russia and Ukraine traded accusations of ceasefire violations after a New Year truce came to an end, with Kyiv saying on Saturday that Russian strikes killed 16 people, including a child. Moscow also said its enemy committed thousands of violations during the ceasefire. For many ",
+    "link": "https://www.scmp.com/news/world/europe/article/3380111/ukraine-russia-new-year-truce-ends-amid-fears-renewed-missile-strikes",
+    "source": "SCMP",
+    "region": "香港",
     "field": "国际",
-    "date": "2027-01-02T03:55+00:00",
+    "date": "2027-01-02T05:53+00:00",
     "nSources": 3,
     "regions": [
-     "印度",
-     "英国",
+     "俄罗斯（独立媒体）",
+     "法国",
      "香港"
     ],
     "score": 7.5,
     "coverage": [
      {
-      "title": "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence",
-      "link": "https://www.thehindu.com/news/international/cuba-signals-potential-for-dialogue-after-us-strikes-as-havana-sees-increased-military-presence/article71878850.ece",
-      "source": "The Hindu",
-      "region": "印度"
+      "title": "The U.S. military has recorded no long-range strikes during Russia and Ukraine’s New Year’s truce, but Kyiv says Russian attacks have still killed six civilians",
+      "link": "https://meduza.io/en/feature/2027/01/01/the-u-s-military-has-recorded-no-long-range-strikes-during-russia-and-ukraine-s-new-year-s-truce-but-kyiv-says-russian-attacks-have-still-killed-six-civilians",
+      "source": "Meduza",
+      "region": "俄罗斯（独立媒体）"
      },
      {
-      "title": "Inside Havana shipyard targeted by US strikes",
-      "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "region": "英国"
-     },
-     {
-      "title": "Cuba rejects US threat claims over bombed Havana shipyard drones",
-      "link": "https://www.scmp.com/news/world/united-states-canada/article/3380104/cuba-rejects-us-threat-claims-over-bombed-havana-shipyard-drones",
-      "source": "SCMP",
-      "region": "香港"
-     }
-    ]
-   },
-   {
-    "title": "Uk enforces \"smoke-free generation\" law",
-    "summary": "The UK has become the first country in Europe to introduce a generational ban on tobacco sales, as a new law comes into force. Anyone born on or after January 1, 2009 will never be legally allowed to buy cigarettes under government plans to create a smoke-free generation. The Tob",
-    "link": "https://www.france24.com/en/uk-enforces-smoke-free-generation-law",
-    "source": "France 24",
-    "region": "法国",
-    "field": "国际",
-    "date": "2027-01-01T22:43+00:00",
-    "nSources": 3,
-    "regions": [
-     "印度",
-     "法国",
-     "澳大利亚"
-    ],
-    "score": 7.5,
-    "coverage": [
-     {
-      "title": "Britain enacts groundbreaking law to create a smoke-free generation",
-      "link": "https://www.thehindu.com/news/international/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation/article71878935.ece",
-      "source": "The Hindu",
-      "region": "印度"
-     },
-     {
-      "title": "Uk enforces \"smoke-free generation\" law",
-      "link": "https://www.france24.com/en/uk-enforces-smoke-free-generation-law",
+      "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+      "link": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
       "source": "France 24",
       "region": "法国"
      },
      {
-      "title": "UK enacts groundbreaking law to create smoke-free generation",
-      "link": "https://www.abc.net.au/news/2027-01-02/uk-generational-tobacco-cigarette-smoking-ban-explained/107551084",
-      "source": "ABC Australia",
-      "region": "澳大利亚"
+      "title": "Ukraine-Russia New Year truce ends amid fears of renewed missile strikes",
+      "link": "https://www.scmp.com/news/world/europe/article/3380111/ukraine-russia-new-year-truce-ends-amid-fears-renewed-missile-strikes",
+      "source": "SCMP",
+      "region": "香港"
      }
     ]
    },
@@ -837,173 +744,218 @@
     ]
    },
    {
-    "title": "India news: US-Israel strikes on Iran raise concerns for India",
-    "summary": "A conflict in the Middle East could raise energy costs, threaten millions of migrant workers and hit key export industries in one of the world's largest economies. DW has more.",
-    "link": "https://www.dw.com/en/india-news-us-israel-strikes-on-iran-raise-concerns-for-india/live-80334337?maca=en-rss-en-all-1573-rdf",
-    "source": "DW",
-    "region": "德国",
-    "field": "国际",
-    "date": "2027-01-02T05:35+00:00",
-    "nSources": 2,
-    "regions": [
-     "印度",
-     "德国",
-     "英国"
-    ],
-    "score": 6.5,
-    "coverage": [
-     {
-      "title": "U.S.-Israel attacks raise question over fate of Iran’s new supreme leader",
-      "link": "https://www.thehindu.com/news/international/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader/article71882518.ece",
-      "source": "The Hindu",
-      "region": "印度"
-     },
-     {
-      "title": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks",
-      "link": "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb",
-      "source": "The Guardian",
-      "region": "英国"
-     },
-     {
-      "title": "India news: US-Israel strikes on Iran raise concerns for India",
-      "link": "https://www.dw.com/en/india-news-us-israel-strikes-on-iran-raise-concerns-for-india/live-80334337?maca=en-rss-en-all-1573-rdf",
-      "source": "DW",
-      "region": "德国"
-     }
-    ]
-   },
-   {
-    "title": "6 killed in Bangladesh clashes after Hasina’s failed bid to return",
-    "summary": "Security officials in central Bangladesh opened fire on the supporters of deposed prime minister Sheikh Hasina, leaving at least six people dead and 20 others injured, officials and local media reports said on Saturday. The latest violence took place late on Friday at Tungipara i",
-    "link": "https://www.scmp.com/news/asia/south-asia/article/3380105/6-killed-bangladesh-clashes-after-hasinas-failed-bid-return",
-    "source": "SCMP",
-    "region": "香港",
-    "field": "国际",
-    "date": "2027-01-02T04:32+00:00",
-    "nSources": 2,
-    "regions": [
-     "印度",
-     "香港"
-    ],
-    "score": 5.0,
-    "coverage": [
-     {
-      "title": "Ties with India will be reset this year, says Bangladesh PM in New Year wish to PM Modi",
-      "link": "https://www.thehindu.com/news/international/bangladesh-pm-tarique-rahman-calls-for-reset-in-ties-with-india-amid-tensions-over-sheikh-hasinas-return/article71880062.ece",
-      "source": "The Hindu",
-      "region": "印度"
-     },
-     {
-      "title": "6 killed in Bangladesh clashes after Hasina’s failed bid to return",
-      "link": "https://www.scmp.com/news/asia/south-asia/article/3380105/6-killed-bangladesh-clashes-after-hasinas-failed-bid-return",
-      "source": "SCMP",
-      "region": "香港"
-     }
-    ]
-   }
-  ],
-  "健康": [
-   {
-    "title": "Several injured after truck explodes in New York",
-    "summary": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+    "title": "How Trump calculated it was time to launch strikes against Iran again",
+    "summary": "Trump enters 'lame duck' era of his presidency - bringing an anticlimactic end to his last two years in the White House.",
+    "link": "https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again?traffic_source=rss",
     "source": "Al Jazeera",
     "region": "卡塔尔",
-    "field": "健康",
-    "date": "2027-01-02T01:47+00:00",
-    "nSources": 3,
+    "field": "国际",
+    "date": "2027-01-02T13:15+00:00",
+    "nSources": 2,
     "regions": [
      "卡塔尔",
      "印度",
      "英国"
     ],
-    "score": 7.5,
+    "score": 6.5,
     "coverage": [
      {
-      "title": "Truck explosion in New York City injures eight people",
-      "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "region": "英国"
+      "title": "Trump cites threat of chemical weapons and aerosolised fentanyl in justifying new Iran strikes",
+      "link": "https://www.thehindu.com/news/international/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes/article71882729.ece",
+      "source": "The Hindu",
+      "region": "印度"
      },
      {
-      "title": "Manhattan explosion linked to makeshift stove on truck injures eight",
-      "link": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
-      "source": "The Guardian",
-      "region": "英国"
-     },
-     {
-      "title": "Several injured after truck explodes in New York",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+      "title": "How Trump calculated it was time to launch strikes against Iran again",
+      "link": "https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again?traffic_source=rss",
       "source": "Al Jazeera",
       "region": "卡塔尔"
      },
      {
-      "title": "Makeshift stove in truck causes blast in New York, eight injured",
-      "link": "https://www.thehindu.com/news/international/makeshift-stove-in-truck-causes-blast-in-new-york-eight-injured/article71882528.ece",
-      "source": "The Hindu",
-      "region": "印度"
+      "title": "White House intelligence release offers little to back Trump justification for Iran attack",
+      "link": "https://www.theguardian.com/us-news/2027/jan/02/white-house-intelligence-release-trump-attack-iran",
+      "source": "The Guardian",
+      "region": "英国"
      }
     ]
    },
    {
-    "title": "JetBlue plane slides partially off Florida runway after nose gear failure",
-    "summary": "Passengers used slides to get off plane at Fort Lauderdale-Hollywood international airport A JetBlue plane slid partially off a Florida airport runway on Friday after landing with a nose gear failure, authorities said. Passengers aboard the Airbus A320 used slides to get off the ",
-    "link": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
-    "source": "The Guardian",
+    "title": "Saeed Jalili: The death of the ‘living martyr’",
+    "summary": "For six years Jalili served as Iran’s chief nuclear negotiator and defended the country’s enrichment rights and ruled out concessions; during this period, tensions rose between Iran and the West; the West piled sanctions on Iran, while Tehran expanded its nuclear enrichment.",
+    "link": "https://www.thehindu.com/news/international/saeed-jalili-the-death-of-the-living-martyr/article71883488.ece",
+    "source": "The Hindu",
+    "region": "印度",
+    "field": "国际",
+    "date": "2027-01-02T12:55+00:00",
+    "nSources": 2,
+    "regions": [
+     "卡塔尔",
+     "印度"
+    ],
+    "score": 5.0,
+    "coverage": [
+     {
+      "title": "Iran says ex-nuclear negotiator Saeed Jalili killed in U.S.-Israel strikes",
+      "link": "https://www.thehindu.com/news/international/iran-says-ex-nuclear-negotiator-saeed-jalili-killed-in-us-israel-strikes/article71882589.ece",
+      "source": "The Hindu",
+      "region": "印度"
+     },
+     {
+      "title": "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
+      "link": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss",
+      "source": "Al Jazeera",
+      "region": "卡塔尔"
+     }
+    ]
+   },
+   {
+    "title": "Trump gambles against battle-hardened Iran",
+    "summary": "Regime has become more dogmatic and militaristic since the killing of the late supreme leader",
+    "link": "https://www.ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1",
+    "source": "Financial Times",
     "region": "英国",
-    "field": "健康",
-    "date": "2027-01-02T00:45+00:00",
-    "nSources": 1,
+    "field": "国际",
+    "date": "2027-01-02T12:53+00:00",
+    "nSources": 2,
     "regions": [
      "印度",
      "英国"
     ],
-    "score": 4.0,
+    "score": 5.0,
     "coverage": [
      {
-      "title": "JetBlue plane slides partially off Florida runway after nose gear failure",
-      "link": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
-      "source": "The Guardian",
+      "title": "Trump gambles against battle-hardened Iran",
+      "link": "https://www.ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1",
+      "source": "Financial Times",
       "region": "英国"
      },
      {
-      "title": "Five taken to hospital after JetBlue plane slides off Florida runway after landing gear failure",
-      "link": "https://www.thehindu.com/news/international/five-taken-to-hospital-after-jetblue-plane-slides-off-florida-runway-after-landing-gear-failure/article71882500.ece",
+      "title": "Iran's supreme leader Mojtaba Khamenei targeted, Israeli Army confirms",
+      "link": "https://www.thehindu.com/news/international/irans-supreme-leader-mojtaba-khamenei-targeted-us-israel-strikes-army-assessment/article71883341.ece",
       "source": "The Hindu",
       "region": "印度"
      }
     ]
    },
    {
-    "title": "Occupancy at Queen Mary Hospital hits capacity as Hong Kong enters peak winter flu season",
-    "summary": "Bed occupancy at Queen Mary Hospital has hit capacity as Hong Kong enters its peak winter flu season, with elderly patients making up a large proportion of those being admitted for influenza or related complications. Professor Ivan Hung Fan-ngai, chair professor of infectious dis",
-    "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3380108/occupancy-queen-mary-hospital-hits-capacity-hong-kong-enters-peak-winter-flu-season",
-    "source": "SCMP",
-    "region": "香港",
-    "field": "健康",
-    "date": "2027-01-02T04:51+00:00",
-    "nSources": 1,
+    "title": "Iranian drone debris kills 12 in Saudi Arabia",
+    "summary": "The debris struck workshops for furniture and household materials, causing material damage",
+    "link": "https://www.thehindu.com/news/international/iranian-drone-debris-in-saudi-arabia-casualties/article71883547.ece",
+    "source": "The Hindu",
+    "region": "印度",
+    "field": "国际",
+    "date": "2027-01-02T12:50+00:00",
+    "nSources": 2,
     "regions": [
-     "香港"
+     "印度",
+     "法国"
     ],
-    "score": 2.5,
+    "score": 5.0,
     "coverage": [
      {
-      "title": "Occupancy at Queen Mary Hospital hits capacity as Hong Kong enters peak winter flu season",
-      "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3380108/occupancy-queen-mary-hospital-hits-capacity-hong-kong-enters-peak-winter-flu-season",
-      "source": "SCMP",
-      "region": "香港"
+      "title": "UAE condemns 'unprovoked Iranian agression' after missile debris kills one",
+      "link": "https://www.france24.com/en/uae-condemns-unprovoked-iranian-agression-after-missile-debris-kills-one",
+      "source": "France 24",
+      "region": "法国"
+     },
+     {
+      "title": "Iranian drone debris kills 12 in Saudi Arabia",
+      "link": "https://www.thehindu.com/news/international/iranian-drone-debris-in-saudi-arabia-casualties/article71883547.ece",
+      "source": "The Hindu",
+      "region": "印度"
      }
     ]
    },
    {
-    "title": "How much screen time is too much for seniors? It’s not just about the hours",
-    "summary": "Digital devices can help seniors stay connected and maintain their independence. But when screen time comes at the expense of physical activity, social interaction or other pursuits, it may take a toll on their health, experts tell CNA.",
-    "link": "https://www.channelnewsasia.com/singapore/seniors-screen-time-mobile-device-hours-6709311",
+    "title": "Trump’s Iran strikes deepen rift with western allies",
+    "summary": "European and Asian leaders call for restraint as they brace for renewed disruption to shipping and a fresh energy price shock",
+    "link": "https://www.ft.com/content/bd11f3ce-65b6-4442-9604-65edcbbde3c9?syn-25a6b1a6=1",
+    "source": "Financial Times",
+    "region": "英国",
+    "field": "国际",
+    "date": "2027-01-02T12:15+00:00",
+    "nSources": 2,
+    "regions": [
+     "英国",
+     "韩国"
+    ],
+    "score": 5.0,
+    "coverage": [
+     {
+      "title": "S. Korea to hold meeting on nationals' safety amid U.S.-Israeli strikes on Iran",
+      "link": "https://en.yna.co.kr/view/AEN20270102000900315",
+      "source": "Yonhap",
+      "region": "韩国"
+     },
+     {
+      "title": "Trump’s Iran strikes deepen rift with western allies",
+      "link": "https://www.ft.com/content/bd11f3ce-65b6-4442-9604-65edcbbde3c9?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "region": "英国"
+     }
+    ]
+   }
+  ],
+  "体育": [
+   {
+    "title": "24-year-old Brazilian footballer Arthur Sales dies after training injury",
+    "summary": "Brazilian soccer player Arthur Sales has died after sustaining a serious injury in training nearly two weeks ago, his South African club Mamelodi Sundowns and the Brazilian soccer confederation said Friday.",
+    "link": "http://www.africanews.com/2027/01/02/24-year-old-brazilian-footballer-arthur-sales-dies-after-training-injury/",
+    "source": "Africanews",
+    "region": "非洲",
+    "field": "体育",
+    "date": "2027-01-02T09:30+00:00",
+    "nSources": 2,
+    "regions": [
+     "英国",
+     "非洲"
+    ],
+    "score": 5.0,
+    "coverage": [
+     {
+      "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "region": "英国"
+     },
+     {
+      "title": "24-year-old Brazilian footballer Arthur Sales dies after training injury",
+      "link": "http://www.africanews.com/2027/01/02/24-year-old-brazilian-footballer-arthur-sales-dies-after-training-injury/",
+      "source": "Africanews",
+      "region": "非洲"
+     }
+    ]
+   },
+   {
+    "title": "Stratford on Sale move, motherhood & Lions hopes",
+    "summary": "England's 2025 Women's Rugby World Cup winning captain Zoe Stratford tells BBC Sport about joining Sale Sharks, adapting to motherhood and her British & Irish Lions tour hopes.",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/videos/c804459vneneo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "region": "英国",
+    "field": "体育",
+    "date": "2027-01-02T12:03+00:00",
+    "nSources": 1,
+    "regions": [
+     "英国"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Babysitters & nappy-changing owner - England captain's rugby return",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ck30gy7z12m9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "region": "英国"
+     }
+    ]
+   },
+   {
+    "title": "Striker's death another blow overshadowing breakthrough success for African champions Sundowns",
+    "summary": "",
+    "link": "https://www.channelnewsasia.com/sport/strikers-death-another-blow-overshadowing-breakthrough-success-african-champions-sundowns-6746766",
     "source": "CNA",
     "region": "新加坡",
-    "field": "健康",
-    "date": "2027-01-01T22:00+00:00",
+    "field": "体育",
+    "date": "2027-01-02T12:02+00:00",
     "nSources": 1,
     "regions": [
      "新加坡"
@@ -1011,59 +963,154 @@
     "score": 2.5,
     "coverage": [
      {
-      "title": "How much screen time is too much for seniors? It’s not just about the hours",
-      "link": "https://www.channelnewsasia.com/singapore/seniors-screen-time-mobile-device-hours-6709311",
+      "title": "Striker's death another blow overshadowing breakthrough success for African champions Sundowns",
+      "link": "https://www.channelnewsasia.com/sport/strikers-death-another-blow-overshadowing-breakthrough-success-african-champions-sundowns-6746766",
       "source": "CNA",
       "region": "新加坡"
      }
     ]
    },
    {
-    "title": "Over 1,300 fines issued for possession of alternative smoking products since ban",
-    "summary": "Hong Kong health authorities have issued more than 1,300 fixed penalty notices for the illegal possession of alternative smoking products, including vape pods and heat sticks, since a ban took effect in April last year. The Tobacco and Alcohol Control Office said on Friday that i",
-    "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3380047/more-1300-fined-possessing-alternative-smoking-products-ban",
-    "source": "SCMP",
-    "region": "香港",
-    "field": "健康",
-    "date": "2027-01-01T07:58+00:00",
+    "title": "Ipswich reject Forest's bid for defender Davis",
+    "summary": "Ipswich Town reject Nottingham Forest's bid of more than £20m for defender Leif Davis.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c52ee3v8wdxgo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "region": "英国",
+    "field": "体育",
+    "date": "2027-01-02T11:11+00:00",
     "nSources": 1,
     "regions": [
-     "香港"
+     "英国"
     ],
     "score": 2.5,
     "coverage": [
      {
-      "title": "Over 1,300 fines issued for possession of alternative smoking products since ban",
-      "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3380047/more-1300-fined-possessing-alternative-smoking-products-ban",
-      "source": "SCMP",
-      "region": "香港"
+      "title": "Ipswich reject Forest's bid for defender Davis",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c52ee3v8wdxgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "region": "英国"
      }
     ]
    },
    {
-    "title": "飲食與情緒的科學：吃對東西真的能讓我們更開心嗎？",
-    "summary": "我們的大腦和腸道之間有著深刻的連結——那麼，正確的食物能否促進我們的心理健康呢？",
-    "link": "https://www.bbc.com/zhongwen/articles/c9gkkg3n2z54o/trad?at_medium=RSS&at_campaign=rss",
-    "source": "BBC 中文",
-    "region": "中文",
-    "field": "健康",
-    "date": "2027-01-01T01:33+00:00",
+    "title": "Brighton vs Manchester United LIVE: Premier League",
+    "summary": "Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
+    "link": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss",
+    "source": "Al Jazeera",
+    "region": "卡塔尔",
+    "field": "体育",
+    "date": "2027-01-02T09:32+00:00",
     "nSources": 1,
     "regions": [
-     "中文"
+     "卡塔尔"
     ],
     "score": 2.5,
     "coverage": [
      {
-      "title": "飲食與情緒的科學：吃對東西真的能讓我們更開心嗎？",
-      "link": "https://www.bbc.com/zhongwen/articles/c9gkkg3n2z54o/trad?at_medium=RSS&at_campaign=rss",
-      "source": "BBC 中文",
-      "region": "中文"
+      "title": "Brighton vs Manchester United LIVE: Premier League",
+      "link": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss",
+      "source": "Al Jazeera",
+      "region": "卡塔尔"
+     }
+    ]
+   },
+   {
+    "title": "'He is encouraged to ask to leave' - the disruption when clubs target your star player",
+    "summary": "Tony Pulis explains how everyone is unsettled at your club when other teams target your key players in January, even if you don't want to sell.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "region": "英国",
+    "field": "体育",
+    "date": "2027-01-02T09:26+00:00",
+    "nSources": 1,
+    "regions": [
+     "英国"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "'He is encouraged to ask to leave' - the disruption when clubs target your star player",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "region": "英国"
+     }
+    ]
+   },
+   {
+    "title": "January transfer window 2027: Targets, clubs, dates and more",
+    "summary": "Al Jazeera Sport breaks down the key details of the winter transfer window in the 2026–27 football season.",
+    "link": "https://www.aljazeera.com/sports/2027/1/2/january-transfer-window-football-player-target-signing-dates?traffic_source=rss",
+    "source": "Al Jazeera",
+    "region": "卡塔尔",
+    "field": "体育",
+    "date": "2027-01-02T08:10+00:00",
+    "nSources": 1,
+    "regions": [
+     "卡塔尔"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "January transfer window 2027: Targets, clubs, dates and more",
+      "link": "https://www.aljazeera.com/sports/2027/1/2/january-transfer-window-football-player-target-signing-dates?traffic_source=rss",
+      "source": "Al Jazeera",
+      "region": "卡塔尔"
+     }
+    ]
+   },
+   {
+    "title": "Sabalenka aims for ‘more control’ of emotions with Federer’s ex-coach",
+    "summary": "Belarusian world number three Sabalenka is preparing to defend her title at the WTA 500 Brisbane International.",
+    "link": "https://www.aljazeera.com/sports/2027/1/2/sabalenka-brisbane-international-federer-former-coach?traffic_source=rss",
+    "source": "Al Jazeera",
+    "region": "卡塔尔",
+    "field": "体育",
+    "date": "2027-01-02T08:03+00:00",
+    "nSources": 1,
+    "regions": [
+     "卡塔尔"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Sabalenka aims for ‘more control’ of emotions with Federer’s ex-coach",
+      "link": "https://www.aljazeera.com/sports/2027/1/2/sabalenka-brisbane-international-federer-former-coach?traffic_source=rss",
+      "source": "Al Jazeera",
+      "region": "卡塔尔"
      }
     ]
    }
   ],
   "气候环境": [
+   {
+    "title": "Storm Eric disrupts New Year travel, cuts power across France",
+    "summary": "Forecasters have warned of strong winds, heavy rain and snow in France. Train services ⁠have been severely disrupted, and hundreds of thousands of households were left without electricity.",
+    "link": "https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519?maca=en-rss-en-all-1573-rdf",
+    "source": "DW",
+    "region": "德国",
+    "field": "气候环境",
+    "date": "2027-01-02T08:33+00:00",
+    "nSources": 2,
+    "regions": [
+     "德国",
+     "法国"
+    ],
+    "score": 5.0,
+    "coverage": [
+     {
+      "title": "Storm Eric disrupts New Year travel, cuts power across France",
+      "link": "https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "region": "德国"
+     },
+     {
+      "title": "Storm Eric: 13 French departments on orange alert, 350,000 households still without power",
+      "link": "https://www.france24.com/en/france/20270102-storm-eric-france-lifts-red-flood-alerts-as-heavy-rain-and-snow-persist",
+      "source": "France 24",
+      "region": "法国"
+     }
+    ]
+   },
    {
     "title": "Kenyans welcome 2027 with fireworks, hopes for better year",
     "summary": "As celebrations unfolded across Nairobi, the new year offered Kenyans an opportunity to put the difficulties of the past behind them and embrace fresh possibilities, with hopes for personal fulfilment, economic recovery and a more prosperous future.",
@@ -1072,25 +1119,18 @@
     "region": "非洲",
     "field": "气候环境",
     "date": "2027-01-01T17:09+00:00",
-    "nSources": 3,
+    "nSources": 2,
     "regions": [
      "印度",
-     "英国",
      "非洲"
     ],
-    "score": 7.5,
+    "score": 5.0,
     "coverage": [
      {
       "title": "Kenyans welcome 2027 with fireworks, hopes for better year",
       "link": "http://www.africanews.com/2027/01/01/kenyans-welcome-2027-with-fireworks-hopes-for-better-year/",
       "source": "Africanews",
       "region": "非洲"
-     },
-     {
-      "title": "In pictures: World rings in new year with spectacular celebrations",
-      "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "region": "英国"
      },
      {
       "title": "New Year celebrations Highlights: World welcomes 2027 with hopes and reflection",
@@ -1101,101 +1141,80 @@
     ]
    },
    {
-    "title": "California hit by flash floods on New Year’s Day",
-    "summary": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
-    "source": "Al Jazeera",
-    "region": "卡塔尔",
+    "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+    "summary": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.",
+    "link": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC",
+    "region": "英国",
     "field": "气候环境",
-    "date": "2027-01-02T01:07+00:00",
+    "date": "2027-01-01T15:21+00:00",
     "nSources": 2,
     "regions": [
-     "卡塔尔",
-     "德国"
-    ],
-    "score": 5.0,
-    "coverage": [
-     {
-      "title": "Severe storm washes out New Year celebrations across California",
-      "link": "https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176?maca=en-rss-en-all-1573-rdf",
-      "source": "DW",
-      "region": "德国"
-     },
-     {
-      "title": "California hit by flash floods on New Year’s Day",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
-      "source": "Al Jazeera",
-      "region": "卡塔尔"
-     }
-    ]
-   },
-   {
-    "title": "Rainstorm postpones California's Rose Bowl game",
-    "summary": "One of the most famous college American football games, the Rose Bowl, has been postponed for the first time in its history due to torrential rain in California.",
-    "link": "https://www.abc.net.au/news/2027-01-02/rose-bowl-football-postponed-rainstorm-southern-california/107551014",
-    "source": "ABC Australia",
-    "region": "澳大利亚",
-    "field": "气候环境",
-    "date": "2027-01-01T21:48+00:00",
-    "nSources": 2,
-    "regions": [
-     "澳大利亚",
      "英国"
     ],
-    "score": 5.0,
+    "score": 3.5,
     "coverage": [
      {
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+      "link": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "region": "英国"
      },
      {
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "region": "英国"
-     },
-     {
-      "title": "Rainstorm postpones California's Rose Bowl game",
-      "link": "https://www.abc.net.au/news/2027-01-02/rose-bowl-football-postponed-rainstorm-southern-california/107551014",
-      "source": "ABC Australia",
-      "region": "澳大利亚"
-     }
-    ]
-   },
-   {
-    "title": "Powerful storm batters California",
-    "summary": "The New Year has begun in California with heavy rain and blizzard conditions in the mountains, as another powerful winter storm batters the state. Torrential downpours have flooded streets and triggered mudslides across southern California, with Los Angeles residents bracing for ",
-    "link": "https://www.france24.com/en/powerful-storm-batters-california",
-    "source": "France 24",
-    "region": "法国",
-    "field": "气候环境",
-    "date": "2027-01-01T19:29+00:00",
-    "nSources": 2,
-    "regions": [
-     "法国",
-     "英国"
-    ],
-    "score": 5.0,
-    "coverage": [
-     {
-      "title": "Powerful storm batters California",
-      "link": "https://www.france24.com/en/powerful-storm-batters-california",
-      "source": "France 24",
-      "region": "法国"
-     },
-     {
-      "title": "California starts new year drenched by powerful winter storm",
-      "link": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
+      "title": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
+      "link": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
       "source": "The Guardian",
       "region": "英国"
      }
     ]
    },
    {
-    "title": "Perth hits 43C as extreme heatwave grips WA and northern Australia",
-    "summary": "Weather bureau warns of possible flash flooding as tropical lows develop off Queensland coast Get our breaking news email , free app or daily news podcast Perth is sweltering through its hottest day of the summer so far, with temperatures exceeding 43C and heatwave warnings in pl",
+    "title": "One year after Maduro’s ouster, Venezuela faces an uncertain future",
+    "summary": "A nation-wide campaing called \"Venezuela reborn\" is being promoted by the government shortly after the earthquake. But it has extended to the government's economic plan for the country.",
+    "link": "http://www.africanews.com/2027/01/02/one-year-after-maduros-ouster-venezuela-faces-an-uncertain-future/",
+    "source": "Africanews",
+    "region": "非洲",
+    "field": "气候环境",
+    "date": "2027-01-02T13:06+00:00",
+    "nSources": 1,
+    "regions": [
+     "非洲"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "One year after Maduro’s ouster, Venezuela faces an uncertain future",
+      "link": "http://www.africanews.com/2027/01/02/one-year-after-maduros-ouster-venezuela-faces-an-uncertain-future/",
+      "source": "Africanews",
+      "region": "非洲"
+     }
+    ]
+   },
+   {
+    "title": "Storm Eric brings snow and ice for parts of the UK",
+    "summary": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
+    "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Science",
+    "region": "英国",
+    "field": "气候环境",
+    "date": "2027-01-02T11:21+00:00",
+    "nSources": 1,
+    "regions": [
+     "英国"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
+      "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "region": "英国"
+     }
+    ]
+   },
+   {
+    "title": "Perth temperature exceeds 44C as extreme heatwave grips WA and northern Australia",
+    "summary": "Weather bureau warns of possible flash flooding as tropical lows develop off Queensland coast Get our breaking news email , free app or daily news podcast Perth is sweltering through its hottest day of the summer so far, with temperatures exceeding 44C and heatwave warnings in pl",
     "link": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
     "source": "The Guardian",
     "region": "英国",
@@ -1208,10 +1227,32 @@
     "score": 2.5,
     "coverage": [
      {
-      "title": "Perth hits 43C as extreme heatwave grips WA and northern Australia",
+      "title": "Perth temperature exceeds 44C as extreme heatwave grips WA and northern Australia",
       "link": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
       "source": "The Guardian",
       "region": "英国"
+     }
+    ]
+   },
+   {
+    "title": "Severe storm washes out New Year celebrations across California",
+    "summary": "A powerful storm battered California, triggering flash floods, mudslides, power outages and heavy snowfall. The extreme weather has also forced the unprecedented postponement of the Rose Bowl Game and its annual parade.",
+    "link": "https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176?maca=en-rss-en-all-1573-rdf",
+    "source": "DW",
+    "region": "德国",
+    "field": "气候环境",
+    "date": "2027-01-01T22:38+00:00",
+    "nSources": 1,
+    "regions": [
+     "德国"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Severe storm washes out New Year celebrations across California",
+      "link": "https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176?maca=en-rss-en-all-1573-rdf",
+      "source": "DW",
+      "region": "德国"
      }
     ]
    },
@@ -1234,368 +1275,6 @@
       "link": "https://www.scmp.com/news/china/science/article/3380038/166-degrees-celsius-antarctica-ben-hortons-alarming-return-coldest-continent",
       "source": "SCMP",
       "region": "香港"
-     }
-    ]
-   },
-   {
-    "title": "New year storm hits California",
-    "summary": "Flood alerts remain in place across southern California due to a winter storm that has lasted several days",
-    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
-    "source": "Al Jazeera",
-    "region": "卡塔尔",
-    "field": "气候环境",
-    "date": "2027-01-01T21:46+00:00",
-    "nSources": 1,
-    "regions": [
-     "卡塔尔"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "New year storm hits California",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
-      "source": "Al Jazeera",
-      "region": "卡塔尔"
-     }
-    ]
-   },
-   {
-    "title": "Could you be entitled to a £100 energy payment?",
-    "summary": "Up to 20 million households in England will get a £100 payment to help with their energy bills this month. From January, a typical energy bill is will rise by 26%. Therefore many people will still feel worse off despite the payment.",
-    "link": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "region": "英国",
-    "field": "气候环境",
-    "date": "2027-01-01T10:43+00:00",
-    "nSources": 1,
-    "regions": [
-     "英国"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Could you be entitled to a £100 energy payment?",
-      "link": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "region": "英国"
-     }
-    ]
-   }
-  ],
-  "文化": [
-   {
-    "title": "New Year's Eve: How the world ushered in 2027",
-    "summary": "From the Pacific islands to New York's Times Square, people around the world bid farewell to 2026 and welcomed 2027. Look back at the celebrations as they unfolded with DW's coverage from around the globe.",
-    "link": "https://www.dw.com/en/new-year-s-eve-how-the-world-ushered-in-2027/live-80324032?maca=en-rss-en-all-1573-rdf",
-    "source": "DW",
-    "region": "德国",
-    "field": "文化",
-    "date": "2027-01-01T11:43+00:00",
-    "nSources": 3,
-    "regions": [
-     "中国（官方）",
-     "德国",
-     "法国"
-    ],
-    "score": 7.5,
-    "coverage": [
-     {
-      "title": "Crowds gather at Tiananmen Square for 2027's first flag-raising",
-      "link": "https://news.cgtn.com/news/2027-01-01/Crowds-gather-at-Tiananmen-Square-for-2027-s-first-flag-raising-1TlBANUtJeM/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-      "source": "CGTN",
-      "region": "中国（官方）"
-     },
-     {
-      "title": "The world ushers in 2027 with fireworks and festivities",
-      "link": "https://www.france24.com/en/video/20270101-the-world-ushers-in-2027-with-fireworks-and-festivities",
-      "source": "France 24",
-      "region": "法国"
-     },
-     {
-      "title": "New Year's Eve: How the world ushered in 2027",
-      "link": "https://www.dw.com/en/new-year-s-eve-how-the-world-ushered-in-2027/live-80324032?maca=en-rss-en-all-1573-rdf",
-      "source": "DW",
-      "region": "德国"
-     }
-    ]
-   },
-   {
-    "title": "The Who to release first new album since 2019, says guitarist Pete Townshend",
-    "summary": "The 81-year-old musician revealed that the legendary British rock band has signed a new record deal, with a collection of songs due for delivery in late spring 2027.",
-    "link": "https://www.channelnewsasia.com/lifestyle/entertainment/who-new-album-2027-pete-townshend-6746246",
-    "source": "CNA",
-    "region": "新加坡",
-    "field": "文化",
-    "date": "2027-01-01T23:58+00:00",
-    "nSources": 1,
-    "regions": [
-     "新加坡"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "The Who to release first new album since 2019, says guitarist Pete Townshend",
-      "link": "https://www.channelnewsasia.com/lifestyle/entertainment/who-new-album-2027-pete-townshend-6746246",
-      "source": "CNA",
-      "region": "新加坡"
-     }
-    ]
-   },
-   {
-    "title": "Donated ultrasound a family legacy in action for Adelaide wildlife",
-    "summary": "Pretzel is an orphaned koala joey with pneumonia, but his weekly check-ups are being boosted by having a state-of-the-art ultrasound available at an Adelaide wildlife clinic.",
-    "link": "https://www.abc.net.au/news/2027-01-02/family-donates-ultrasound-to-adelaide-wildlife-clinic/107546902",
-    "source": "ABC Australia",
-    "region": "澳大利亚",
-    "field": "文化",
-    "date": "2027-01-01T20:43+00:00",
-    "nSources": 1,
-    "regions": [
-     "澳大利亚"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Donated ultrasound a family legacy in action for Adelaide wildlife",
-      "link": "https://www.abc.net.au/news/2027-01-02/family-donates-ultrasound-to-adelaide-wildlife-clinic/107546902",
-      "source": "ABC Australia",
-      "region": "澳大利亚"
-     }
-    ]
-   },
-   {
-    "title": "The linguistic finesse of a sentence that changed Irish and UK history for ever",
-    "summary": "New book highlights intense diplomacy and personalities behind declaration that drew line under Troubles The sentence had 52 words, with numerous sub-clauses, and is now largely forgotten despite saving lives and reshaping the history of Ireland and the United Kingdom. It was tuc",
-    "link": "https://www.theguardian.com/uk-news/2027/jan/01/linguistic-finesse-sentence-that-changed-irish-uk-history-for-ever",
-    "source": "The Guardian",
-    "region": "英国",
-    "field": "文化",
-    "date": "2027-01-01T10:00+00:00",
-    "nSources": 1,
-    "regions": [
-     "英国"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "The linguistic finesse of a sentence that changed Irish and UK history for ever",
-      "link": "https://www.theguardian.com/uk-news/2027/jan/01/linguistic-finesse-sentence-that-changed-irish-uk-history-for-ever",
-      "source": "The Guardian",
-      "region": "英国"
-     }
-    ]
-   },
-   {
-    "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-    "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
-    "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC",
-    "region": "英国",
-    "field": "文化",
-    "date": "2027-01-01T01:08+00:00",
-    "nSources": 1,
-    "regions": [
-     "英国"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-      "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "region": "英国"
-     }
-    ]
-   }
-  ],
-  "体育": [
-   {
-    "title": "Davis joins Warriors as Green moves to Wizards in blockbuster deal",
-    "summary": "Ten-time NBA All-Star Anthony Davis moves to the Golden State Warriors from the Washington Wizards as part of a trade that includes four-time NBA champion Draymond Green.",
-    "link": "https://www.bbc.co.uk/sport/basketball/articles/cwz00d4850kmo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "region": "英国",
-    "field": "体育",
-    "date": "2027-01-01T22:08+00:00",
-    "nSources": 2,
-    "regions": [
-     "新加坡",
-     "英国"
-    ],
-    "score": 5.0,
-    "coverage": [
-     {
-      "title": "Davis joins Warriors as Green moves to Wizards in blockbuster deal",
-      "link": "https://www.bbc.co.uk/sport/basketball/articles/cwz00d4850kmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "region": "英国"
-     },
-     {
-      "title": "NBA-Davis says he fits Warriors style perfectly after blockbuster trade",
-      "link": "https://www.channelnewsasia.com/sport/nba-davis-says-he-fits-warriors-style-perfectly-after-blockbuster-trade-6746176",
-      "source": "CNA",
-      "region": "新加坡"
-     }
-    ]
-   },
-   {
-    "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
-    "summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "region": "英国",
-    "field": "体育",
-    "date": "2027-01-01T19:08+00:00",
-    "nSources": 2,
-    "regions": [
-     "新加坡",
-     "英国"
-    ],
-    "score": 5.0,
-    "coverage": [
-     {
-      "title": "Sundowns’ Brazilian forward Sales dies after training-ground injury",
-      "link": "https://www.channelnewsasia.com/sport/sundowns-brazilian-forward-sales-dies-after-training-ground-injury-6746016",
-      "source": "CNA",
-      "region": "新加坡"
-     },
-     {
-      "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "region": "英国"
-     }
-    ]
-   },
-   {
-    "title": "Carlton and AFL pay tribute to legend John Nicholls",
-    "summary": "Legendary Carlton footballer John Nicholls, labelled by the club as its greatest ever player, has died aged 87.",
-    "link": "https://www.abc.net.au/news/2027-01-02/carlton-football-great-john-nicholls-dies-aged-87/107551368",
-    "source": "ABC Australia",
-    "region": "澳大利亚",
-    "field": "体育",
-    "date": "2027-01-02T04:50+00:00",
-    "nSources": 1,
-    "regions": [
-     "澳大利亚"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Carlton and AFL pay tribute to legend John Nicholls",
-      "link": "https://www.abc.net.au/news/2027-01-02/carlton-football-great-john-nicholls-dies-aged-87/107551368",
-      "source": "ABC Australia",
-      "region": "澳大利亚"
-     }
-    ]
-   },
-   {
-    "title": "NBL focused on wellbeing after foul-mouthed tirade at ref on New Year's Eve",
-    "summary": "The wellbeing of players, coaches and referees, following an abusive moment in the NBL on New Year's Eve, is the main focus for the league's CEO.",
-    "link": "https://www.abc.net.au/news/2027-01-02/nbl-cel-david-stevenson-cairns-taipans-coach-adam-forde/107551294",
-    "source": "ABC Australia",
-    "region": "澳大利亚",
-    "field": "体育",
-    "date": "2027-01-02T04:01+00:00",
-    "nSources": 1,
-    "regions": [
-     "澳大利亚"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "NBL focused on wellbeing after foul-mouthed tirade at ref on New Year's Eve",
-      "link": "https://www.abc.net.au/news/2027-01-02/nbl-cel-david-stevenson-cairns-taipans-coach-adam-forde/107551294",
-      "source": "ABC Australia",
-      "region": "澳大利亚"
-     }
-    ]
-   },
-   {
-    "title": "Key laws in Hong Kong that will take effect or be scrutinised by Legco in 2027",
-    "summary": "As 2027 begins, Hong Kong will see several significant new laws take effect, including enforcement against notorious unregistered subdivided flats that have long plagued the city, and subsidiary legislation to accelerate the Northern Metropolis megaproject. The Legislative Counci",
-    "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3380101/key-laws-hong-kong-will-take-effect-or-be-scrutinised-legco-2027",
-    "source": "SCMP",
-    "region": "香港",
-    "field": "体育",
-    "date": "2027-01-02T04:00+00:00",
-    "nSources": 1,
-    "regions": [
-     "香港"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "2027 is shaping up as a pivotal year for Hong Kong politics: 5 things to watch",
-      "link": "https://www.scmp.com/news/hong-kong/politics/article/3379996/2027-shaping-pivotal-year-hong-kong-politics-5-things-watch",
-      "source": "SCMP",
-      "region": "香港"
-     }
-    ]
-   },
-   {
-    "title": "Data centre satellites are shaping up to be the next space race",
-    "summary": "As tech companies face increasing pushback on building data centres on land, they are looking to space for the solution: orbital data centres.",
-    "link": "https://www.abc.net.au/news/2027-01-02/space-orbital-satellite-data-centres-google-spacex/107400488",
-    "source": "ABC Australia",
-    "region": "澳大利亚",
-    "field": "体育",
-    "date": "2027-01-02T03:40+00:00",
-    "nSources": 1,
-    "regions": [
-     "澳大利亚"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Data centre satellites are shaping up to be the next space race",
-      "link": "https://www.abc.net.au/news/2027-01-02/space-orbital-satellite-data-centres-google-spacex/107400488",
-      "source": "ABC Australia",
-      "region": "澳大利亚"
-     }
-    ]
-   },
-   {
-    "title": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
-    "summary": "Man United seek to build on consecutive EPL wins when they travel to Brighton, who are eyeing a surprise title bid.",
-    "link": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
-    "source": "Al Jazeera",
-    "region": "卡塔尔",
-    "field": "体育",
-    "date": "2027-01-02T02:43+00:00",
-    "nSources": 1,
-    "regions": [
-     "卡塔尔"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
-      "link": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
-      "source": "Al Jazeera",
-      "region": "卡塔尔"
-     }
-    ]
-   },
-   {
-    "title": "Littler to face Humphries in huge semi-final clash",
-    "summary": "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
-    "link": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "region": "英国",
-    "field": "体育",
-    "date": "2027-01-02T00:03+00:00",
-    "nSources": 1,
-    "regions": [
-     "英国"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "Littler to face Humphries in huge semi-final clash",
-      "link": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "region": "英国"
      }
     ]
    }
@@ -1631,60 +1310,46 @@
     ]
    },
    {
-    "title": "Hakeem Jeffries calls for pause of advanced AI models",
-    "summary": "Incoming US House speaker tells FT that the priority should be the ‘safety of the American people and humanity’",
-    "link": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "region": "英国",
+    "title": "U.S. restricts China's access to AI chips following Nvidia scandal",
+    "summary": "A review by Reuters of corporate records showed Chinese chipmakers were relying heavily on foreign machinery and technical expertise, exposing a vulnerability in Beijing’s semiconductor self-sufficiency drive",
+    "link": "https://www.thehindu.com/news/international/us-restricts-chinas-access-to-ai-chips-following-nvidia-scandal/article71882798.ece",
+    "source": "The Hindu",
+    "region": "印度",
     "field": "科技",
-    "date": "2027-01-01T18:34+00:00",
-    "nSources": 2,
+    "date": "2027-01-02T06:50+00:00",
+    "nSources": 1,
     "regions": [
-     "新加坡",
-     "英国"
+     "印度"
     ],
-    "score": 5.0,
+    "score": 2.5,
     "coverage": [
      {
-      "title": "Hakeem Jeffries calls for pause of advanced AI models",
-      "link": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "region": "英国"
-     },
-     {
-      "title": "Incoming US House speaker Jeffries urges AI pause, FT reports",
-      "link": "https://www.channelnewsasia.com/business/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-6746061",
-      "source": "CNA",
-      "region": "新加坡"
+      "title": "U.S. restricts China's access to AI chips following Nvidia scandal",
+      "link": "https://www.thehindu.com/news/international/us-restricts-chinas-access-to-ai-chips-following-nvidia-scandal/article71882798.ece",
+      "source": "The Hindu",
+      "region": "印度"
      }
     ]
    },
    {
-    "title": "China calls on AI developers to ‘control extreme risks’",
-    "summary": "Beijing publishes draft of its first comprehensive law governing the technology",
-    "link": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "region": "英国",
+    "title": "China’s robotics industry eyes its ‘ChatGPT moment’ in 2027 as AI breakthroughs accelerate",
+    "summary": "For years, China’s robotics industry has wondered when its “ChatGPT moment” would arrive – the point when the underlying technology reaches a level of maturity that it triggers widespread societal adoption and generates economic value, similar to what OpenAI’s flagship AI chatbot",
+    "link": "https://www.scmp.com/tech/tech-trends/article/3380030/chinas-robotics-industry-eyes-its-chatgpt-moment-2027-ai-breakthroughs-accelerate",
+    "source": "SCMP",
+    "region": "香港",
     "field": "科技",
-    "date": "2027-01-01T10:09+00:00",
-    "nSources": 2,
+    "date": "2027-01-02T06:00+00:00",
+    "nSources": 1,
     "regions": [
-     "中国（官方）",
-     "英国"
+     "香港"
     ],
-    "score": 5.0,
+    "score": 2.5,
     "coverage": [
      {
-      "title": "China calls on AI developers to ‘control extreme risks’",
-      "link": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "region": "英国"
-     },
-     {
-      "title": "China unveils landmark AI law draft",
-      "link": "https://news.cgtn.com/news/2027-01-01/China-unveils-landmark-AI-law-draft-1Tlp8sZKAcE/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=World",
-      "source": "CGTN",
-      "region": "中国（官方）"
+      "title": "China’s robotics industry eyes its ‘ChatGPT moment’ in 2027 as AI breakthroughs accelerate",
+      "link": "https://www.scmp.com/tech/tech-trends/article/3380030/chinas-robotics-industry-eyes-its-chatgpt-moment-2027-ai-breakthroughs-accelerate",
+      "source": "SCMP",
+      "region": "香港"
      }
     ]
    },
@@ -1755,28 +1420,6 @@
     ]
    },
    {
-    "title": "Top headlines in major S. Korean newspapers",
-    "summary": "SEOUL, Jan. 2 (Yonhap) -- The following are the top headlines in major South Kor...",
-    "link": "https://en.yna.co.kr/view/AEN20270102000500315",
-    "source": "Yonhap",
-    "region": "韩国",
-    "field": "科技",
-    "date": "2027-01-02T01:15+00:00",
-    "nSources": 1,
-    "regions": [
-     "韩国"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "(URGENT) S. Korea's monthly exports hit US$141.3 bln in Dec.",
-      "link": "https://en.yna.co.kr/view/AEN20270101000800320",
-      "source": "Yonhap",
-      "region": "韩国"
-     }
-    ]
-   },
-   {
     "title": "Fake reviews can sound more human than human. Here's how to spot them",
     "summary": "Generative AI models can produce persuasive reviews in seconds. They can add enthusiasm, everyday language and even spelling mistakes. The familiar signs of a human voice no longer guarantee that it is based on a human experience.",
     "link": "https://www.abc.net.au/news/2027-01-02/bots-are-writing-5-star-reviews-how-to-spot-the-fakes/107547752",
@@ -1797,38 +1440,31 @@
       "region": "澳大利亚"
      }
     ]
+   },
+   {
+    "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the mo",
+    "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "source": "The Verge",
+    "region": "美国",
+    "field": "科技",
+    "date": "2027-01-01T21:08+00:00",
+    "nSources": 1,
+    "regions": [
+     "美国"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge",
+      "region": "美国"
+     }
+    ]
    }
   ],
   "经济": [
-   {
-    "title": "China vows countermeasures over U.S. law banning Chinese cars",
-    "summary": "U.S. automakers have strongly backed ‌the legislation, saying Chinese competitors could capture significant market share and threaten American manufacturing jobs",
-    "link": "https://www.thehindu.com/news/international/china-vows-countermeasures-over-us-law-banning-chinese-cars/article71879122.ece",
-    "source": "The Hindu",
-    "region": "印度",
-    "field": "经济",
-    "date": "2027-01-01T16:38+00:00",
-    "nSources": 2,
-    "regions": [
-     "印度",
-     "新加坡"
-    ],
-    "score": 5.0,
-    "coverage": [
-     {
-      "title": "China vows countermeasures over U.S. law banning Chinese cars",
-      "link": "https://www.thehindu.com/news/international/china-vows-countermeasures-over-us-law-banning-chinese-cars/article71879122.ece",
-      "source": "The Hindu",
-      "region": "印度"
-     },
-     {
-      "title": "BYD ends 2026 as Brazil's fourth-largest automaker, nearly doubling market share",
-      "link": "https://www.channelnewsasia.com/business/byd-ends-2026-brazils-fourth-largest-automaker-nearly-doubling-market-share-6746021",
-      "source": "CNA",
-      "region": "新加坡"
-     }
-    ]
-   },
    {
     "title": "EU ban on Russian LNG imports comes into effect",
     "summary": "The EU has taken significant steps to reduce its longstanding dependence on Russian pipeline gas and sap Moscow's war chest since it invaded Ukraine in February 2022",
@@ -1859,13 +1495,57 @@
     ]
    },
    {
+    "title": "Bank of England faces biggest credibility test among G7 central banks, former officials warn",
+    "summary": "Four ex-policymakers voice concerns over UK’s record on tackling inflation amid forecasts it could reach 5% next year Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027 The Bank of England is facing the biggest challenge to its credibility ",
+    "link": "https://www.theguardian.com/business/2027/jan/02/bank-of-england-g7-inflation",
+    "source": "The Guardian",
+    "region": "英国",
+    "field": "经济",
+    "date": "2027-01-02T13:00+00:00",
+    "nSources": 1,
+    "regions": [
+     "英国"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Bank of England faces biggest credibility test among G7 central banks, former officials warn",
+      "link": "https://www.theguardian.com/business/2027/jan/02/bank-of-england-g7-inflation",
+      "source": "The Guardian",
+      "region": "英国"
+     }
+    ]
+   },
+   {
+    "title": "Dignity Kitchen appeals for help finding staff new jobs ahead of Hong Kong closure",
+    "summary": "A Singapore-based social enterprise restaurant has announced it will close its Hong Kong branch at the end of this month, issuing an urgent appeal for employers to hire its 46 staff members, most of whom have disabilities. Announcing the January 31 closure on Saturday, Dignity Ki",
+    "link": "https://www.scmp.com/news/hong-kong/society/article/3380130/dignity-kitchen-appeals-help-finding-staff-new-jobs-ahead-hong-kong-closure",
+    "source": "SCMP",
+    "region": "香港",
+    "field": "经济",
+    "date": "2027-01-02T12:59+00:00",
+    "nSources": 1,
+    "regions": [
+     "香港"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Dignity Kitchen appeals for help finding staff new jobs ahead of Hong Kong closure",
+      "link": "https://www.scmp.com/news/hong-kong/society/article/3380130/dignity-kitchen-appeals-help-finding-staff-new-jobs-ahead-hong-kong-closure",
+      "source": "SCMP",
+      "region": "香港"
+     }
+    ]
+   },
+   {
     "title": "Why is the GI amendment Bill in focus amid EU trade talks | Explained",
     "summary": "What does a Geographical Indication protect? What are the major changes proposed to the 1999 Act? Why does the Bill matter to the India–EU GI negotiations? How will India recognise and protect European GIs? How can Indian GIs get protection in European markets? What happened duri",
     "link": "https://www.thehindu.com/business/why-is-the-gi-amendment-bill-in-focus-amid-eu-trade-talks/article71882646.ece",
     "source": "The Hindu",
     "region": "印度",
     "field": "经济",
-    "date": "2027-01-02T05:07+00:00",
+    "date": "2027-01-02T11:46+00:00",
     "nSources": 1,
     "regions": [
      "印度"
@@ -1881,13 +1561,13 @@
     ]
    },
    {
-    "title": "Lessons from the manager of a giant active mutual fund",
-    "summary": "Takeaways for investors from a 40-year career as a star stockpicker at Fidelity",
-    "link": "https://www.ft.com/content/9fe6abb6-2076-48ef-8f33-291b4ed7fa6e",
-    "source": "Financial Times",
+    "title": "Republicans controlled Congress – but Trump’s leadership vacuum led to chaos",
+    "summary": "‘We did some good things, made the tax cuts permanent, but in the end, I give us a D,’ congressman Don Bacon says When Donald Trump returned to the White House, Congress’s Republican majorities appeared primed to work hand-in-hand with him on realizing a rightwing remake of the U",
+    "link": "https://www.theguardian.com/us-news/2027/jan/02/trump-republicans-leadership",
+    "source": "The Guardian",
     "region": "英国",
     "field": "经济",
-    "date": "2027-01-02T05:00+00:00",
+    "date": "2027-01-02T11:00+00:00",
     "nSources": 1,
     "regions": [
      "英国"
@@ -1895,21 +1575,21 @@
     "score": 2.5,
     "coverage": [
      {
-      "title": "Lessons from the manager of a giant active mutual fund",
-      "link": "https://www.ft.com/content/9fe6abb6-2076-48ef-8f33-291b4ed7fa6e",
-      "source": "Financial Times",
+      "title": "Republicans controlled Congress – but Trump’s leadership vacuum led to chaos",
+      "link": "https://www.theguardian.com/us-news/2027/jan/02/trump-republicans-leadership",
+      "source": "The Guardian",
       "region": "英国"
      }
     ]
    },
    {
-    "title": "Trump’s $12bn critical minerals scheme struggles to land import deals",
-    "summary": "Project Vault has had limited impact on metals markets despite worry over strategic supplies",
-    "link": "https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1",
-    "source": "Financial Times",
+    "title": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+    "summary": "UN framework aims to generate billions of dollars a year for poor and vulnerable communities hit by the climate crisis A global tax treaty that could force fossil fuel companies to pay for their damage to the climate is being held up by rows over existing tax arrangements among l",
+    "link": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
+    "source": "The Guardian",
     "region": "英国",
     "field": "经济",
-    "date": "2027-01-02T05:00+00:00",
+    "date": "2027-01-02T08:00+00:00",
     "nSources": 1,
     "regions": [
      "英国"
@@ -1917,81 +1597,178 @@
     "score": 2.5,
     "coverage": [
      {
-      "title": "Trump’s $12bn critical minerals scheme struggles to land import deals",
-      "link": "https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1",
-      "source": "Financial Times",
+      "title": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+      "link": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
+      "source": "The Guardian",
       "region": "英国"
      }
     ]
    },
    {
-    "title": "Western brands confront new reality in China",
-    "summary": "Multinationals grapple with rising domestic competition, a sluggish economy and far more discerning customers",
-    "link": "https://www.ft.com/content/c063dd3b-804a-4a0e-bfba-290677cf3e12?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "region": "英国",
+    "title": "China’s car industry braces for perilous 2027 with no demand spark in sight",
+    "summary": "China’s car market, battered by narrowing government support and weak consumer interest, will remain stuck in a vicious cycle this year as price competition appears inevitable, according to industry officials and analysts. Deliveries of electric vehicles (EVs) and petrol vehicles",
+    "link": "https://www.scmp.com/business/china-evs/article/3380064/chinas-car-industry-braces-perilous-2027-no-demand-spark-sight",
+    "source": "SCMP",
+    "region": "香港",
     "field": "经济",
-    "date": "2027-01-02T05:00+00:00",
+    "date": "2027-01-02T08:00+00:00",
     "nSources": 1,
     "regions": [
+     "香港"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "China’s car industry braces for perilous 2027 with no demand spark in sight",
+      "link": "https://www.scmp.com/business/china-evs/article/3380064/chinas-car-industry-braces-perilous-2027-no-demand-spark-sight",
+      "source": "SCMP",
+      "region": "香港"
+     }
+    ]
+   },
+   {
+    "title": "Domain experts: How industry experience can help you land your dream AI job",
+    "summary": "AI startups are hiring for industry know-how, not just engineering skills.",
+    "link": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+    "source": "CNBC",
+    "region": "美国",
+    "field": "经济",
+    "date": "2027-01-02T05:01+00:00",
+    "nSources": 1,
+    "regions": [
+     "美国"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Domain experts: How industry experience can help you land your dream AI job",
+      "link": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+      "source": "CNBC",
+      "region": "美国"
+     }
+    ]
+   }
+  ],
+  "健康": [
+   {
+    "title": "JetBlue plane slides partially off Florida runway after nose gear failure",
+    "summary": "Passengers used slides to get off plane at Fort Lauderdale-Hollywood international airport A JetBlue plane slid partially off a Florida airport runway on Friday after landing with a nose gear failure, authorities said. Passengers aboard the Airbus A320 used slides to get off the ",
+    "link": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
+    "source": "The Guardian",
+    "region": "英国",
+    "field": "健康",
+    "date": "2027-01-02T00:45+00:00",
+    "nSources": 1,
+    "regions": [
+     "印度",
      "英国"
     ],
-    "score": 2.5,
+    "score": 4.0,
     "coverage": [
      {
-      "title": "Western brands confront new reality in China",
-      "link": "https://www.ft.com/content/c063dd3b-804a-4a0e-bfba-290677cf3e12?syn-25a6b1a6=1",
-      "source": "Financial Times",
+      "title": "JetBlue plane slides partially off Florida runway after nose gear failure",
+      "link": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
+      "source": "The Guardian",
       "region": "英国"
+     },
+     {
+      "title": "Five taken to hospital after JetBlue plane slides off Florida runway after landing gear failure",
+      "link": "https://www.thehindu.com/news/international/five-taken-to-hospital-after-jetblue-plane-slides-off-florida-runway-after-landing-gear-failure/article71882500.ece",
+      "source": "The Hindu",
+      "region": "印度"
      }
     ]
    },
    {
-    "title": "N. Korean leader makes most public appearances in 12 years in 2026",
-    "summary": "SEOUL, Jan. 1 (Yonhap) -- North Korean leader Kim Jong-un wrapped up 2026 with a...",
-    "link": "https://en.yna.co.kr/view/AEN20270101002400315",
-    "source": "Yonhap",
-    "region": "韩国",
-    "field": "经济",
-    "date": "2027-01-02T00:46+00:00",
+    "title": "Medical drones aim to speed up healthcare in Uganda’s lake Victoria islands",
+    "summary": "Medical drones are bringing new hope to Uganda’s remote island communities, cutting delays in transporting laboratory samples and essential medical supplies.",
+    "link": "http://www.africanews.com/2027/01/02/medical-drones-aim-to-speed-up-healthcare-in-ugandas-lake-victoria-islands/",
+    "source": "Africanews",
+    "region": "非洲",
+    "field": "健康",
+    "date": "2027-01-02T08:29+00:00",
     "nSources": 1,
     "regions": [
-     "韩国"
+     "非洲"
     ],
     "score": 2.5,
     "coverage": [
      {
-      "title": "(LEAD) Lee vows to address economic polarization in New Year's address",
-      "link": "https://en.yna.co.kr/view/AEN20261231007751315",
-      "source": "Yonhap",
-      "region": "韩国"
+      "title": "Medical drones aim to speed up healthcare in Uganda’s lake Victoria islands",
+      "link": "http://www.africanews.com/2027/01/02/medical-drones-aim-to-speed-up-healthcare-in-ugandas-lake-victoria-islands/",
+      "source": "Africanews",
+      "region": "非洲"
      }
     ]
    },
    {
-    "title": "Explosions rock Tehran and other Iranian cities",
-    "summary": "Oil price has risen in anticipation of a fresh US assault on Islamic republic",
-    "link": "https://www.ft.com/content/35958543-a1cf-46c5-8b5b-dd7d15cee158?syn-25a6b1a6=1",
-    "source": "Financial Times",
-    "region": "英国",
-    "field": "经济",
-    "date": "2027-01-01T23:02+00:00",
+    "title": "Indian-origin nurse stabbed to death at Canadian hospital, patient charged with murder",
+    "summary": "The suspect, identified as 45-year-old Michael Lavergne of Ottawa, has been charged with second-degree murder, robbery and uttering threats in connection with Datta’s death",
+    "link": "https://www.thehindu.com/news/international/indian-origin-nurse-stabbed-to-death-at-canadian-hospital-patient-charged-with-murder/article71882732.ece",
+    "source": "The Hindu",
+    "region": "印度",
+    "field": "健康",
+    "date": "2027-01-02T07:48+00:00",
     "nSources": 1,
     "regions": [
-     "英国"
+     "印度"
     ],
     "score": 2.5,
     "coverage": [
      {
-      "title": "Explosions rock Tehran and other Iranian cities",
-      "link": "https://www.ft.com/content/35958543-a1cf-46c5-8b5b-dd7d15cee158?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "region": "英国"
+      "title": "Indian-origin nurse stabbed to death at Canadian hospital, patient charged with murder",
+      "link": "https://www.thehindu.com/news/international/indian-origin-nurse-stabbed-to-death-at-canadian-hospital-patient-charged-with-murder/article71882732.ece",
+      "source": "The Hindu",
+      "region": "印度"
+     }
+    ]
+   },
+   {
+    "title": "Occupancy at Queen Mary Hospital hits capacity as Hong Kong enters peak winter flu season",
+    "summary": "Bed occupancy at Queen Mary Hospital has hit capacity as Hong Kong enters its peak winter flu season, with elderly patients making up a large proportion of those being admitted for influenza or related complications. Professor Ivan Hung Fan-ngai, chair professor of infectious dis",
+    "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3380108/occupancy-queen-mary-hospital-hits-capacity-hong-kong-enters-peak-winter-flu-season",
+    "source": "SCMP",
+    "region": "香港",
+    "field": "健康",
+    "date": "2027-01-02T04:51+00:00",
+    "nSources": 1,
+    "regions": [
+     "香港"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Occupancy at Queen Mary Hospital hits capacity as Hong Kong enters peak winter flu season",
+      "link": "https://www.scmp.com/news/hong-kong/health-environment/article/3380108/occupancy-queen-mary-hospital-hits-capacity-hong-kong-enters-peak-winter-flu-season",
+      "source": "SCMP",
+      "region": "香港"
      }
     ]
    }
   ],
   "科学": [
+   {
+    "title": "Sydney rock oyster has new competition in Queensland",
+    "summary": "Queensland has found an alternative to the Sydney rock oyster -- a native species that loves the heat.",
+    "link": "https://www.abc.net.au/news/2027-01-02/qld-sunshine-oyster-launched-for-queensland/107551262",
+    "source": "ABC Australia",
+    "region": "澳大利亚",
+    "field": "科学",
+    "date": "2027-01-02T06:14+00:00",
+    "nSources": 1,
+    "regions": [
+     "澳大利亚"
+    ],
+    "score": 2.5,
+    "coverage": [
+     {
+      "title": "Sydney rock oyster has new competition in Queensland",
+      "link": "https://www.abc.net.au/news/2027-01-02/qld-sunshine-oyster-launched-for-queensland/107551262",
+      "source": "ABC Australia",
+      "region": "澳大利亚"
+     }
+    ]
+   },
    {
     "title": "A natural molecule could help you lose weight without losing the joy of eating",
     "summary": "Researchers have uncovered a previously unknown appetite-regulating system that could lead to weight-loss drugs with fewer side effects than Ozempic and Wegovy. A naturally occurring peptide called BRP3 helped obese mice lose 10% of their body weight in just two weeks without mak",
@@ -2033,28 +1810,6 @@
       "link": "https://www.scmp.com/news/hong-kong/education/article/3380091/blonde-and-barbie-parents-demands-shape-preschool-english-teacher-hiring",
       "source": "SCMP",
       "region": "香港"
-     }
-    ]
-   },
-   {
-    "title": "What causes deja vu? Why your brain makes you feel like you’ve been here before",
-    "summary": "This spooky feeling is challenging to study, but scientists have found some notable patterns.",
-    "link": "https://www.channelnewsasia.com/lifestyle/wellness/deja-vu-causes-6730296",
-    "source": "CNA",
-    "region": "新加坡",
-    "field": "科学",
-    "date": "2027-01-01T23:05+00:00",
-    "nSources": 1,
-    "regions": [
-     "新加坡"
-    ],
-    "score": 2.5,
-    "coverage": [
-     {
-      "title": "What causes deja vu? Why your brain makes you feel like you’ve been here before",
-      "link": "https://www.channelnewsasia.com/lifestyle/wellness/deja-vu-causes-6730296",
-      "source": "CNA",
-      "region": "新加坡"
      }
     ]
    },
@@ -2123,26 +1878,28 @@
       "region": "科学期刊"
      }
     ]
-   },
+   }
+  ],
+  "文化": [
    {
-    "title": "Luxury rebound? Western brands face challenges from local peers, changing consumer habits",
-    "summary": "At the basement level of China World Mall, a luxury hub in downtown Beijing, hoardings cover the future store for Los Angeles yoga apparel brand Alo Yoga. The large space became vacant three months ago, following the closure of three adjacent luxury boutiques, Givenchy, Maison Ma",
-    "link": "https://www.scmp.com/business/article/3378792/luxury-rebound-western-brands-face-challenges-local-peers-changing-consumer-habits",
-    "source": "SCMP",
-    "region": "香港",
-    "field": "科学",
+    "title": "The linguistic finesse of a sentence that changed Irish and UK history for ever",
+    "summary": "New book highlights intense diplomacy and personalities behind declaration that drew line under Troubles The sentence had 52 words, with numerous sub-clauses, and is now largely forgotten despite saving lives and reshaping the history of Ireland and the United Kingdom. It was tuc",
+    "link": "https://www.theguardian.com/uk-news/2027/jan/01/linguistic-finesse-sentence-that-changed-irish-uk-history-for-ever",
+    "source": "The Guardian",
+    "region": "英国",
+    "field": "文化",
     "date": "2027-01-01T10:00+00:00",
     "nSources": 1,
     "regions": [
-     "香港"
+     "英国"
     ],
     "score": 2.5,
     "coverage": [
      {
-      "title": "Luxury rebound? Western brands face challenges from local peers, changing consumer habits",
-      "link": "https://www.scmp.com/business/article/3378792/luxury-rebound-western-brands-face-challenges-local-peers-changing-consumer-habits",
-      "source": "SCMP",
-      "region": "香港"
+      "title": "The linguistic finesse of a sentence that changed Irish and UK history for ever",
+      "link": "https://www.theguardian.com/uk-news/2027/jan/01/linguistic-finesse-sentence-that-changed-irish-uk-history-for-ever",
+      "source": "The Guardian",
+      "region": "英国"
      }
     ]
    }
@@ -2150,179 +1907,188 @@
  },
  "elsewhere": [
   {
-   "title": "US and Israel attack Iran again: What we know so far",
-   "summary": "Israel reportedly tried to kill Iran's supreme leader as Tehran fires missiles and Gulf states brace for attacks.",
-   "link": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+   "title": "Iran’s top security official vows retaliation",
+   "summary": "‘We will strike them so hard’, Iran’s top security official vows an unprecedented response to US-Israeli strikes.",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss",
    "source": "Al Jazeera",
    "region": "卡塔尔",
    "field": "国际",
-   "date": "2027-01-02T04:41+00:00",
+   "date": "2027-01-02T11:38+00:00",
    "nSources": 3,
    "regions": [
     "卡塔尔",
-    "法国",
-    "香港"
-   ],
-   "score": 7.5,
-   "coverage": [
-    {
-     "title": "US and Israel strike Iran, targeting nuclear site and supreme leader",
-     "link": "https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike",
-     "source": "SCMP",
-     "region": "香港"
-    },
-    {
-     "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
-     "source": "Al Jazeera",
-     "region": "卡塔尔"
-    },
-    {
-     "title": "Live: The US and Israel strike Iran with 'mother of all bombs', Tehran responds",
-     "link": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
-     "source": "France 24",
-     "region": "法国"
-    }
-   ]
-  },
-  {
-   "title": "US-Israel strikes target Iran’s supreme leader and other officials",
-   "summary": "Iran’s former chief nuclear negotiator Saeed Jalili is killed in renewed US-Israeli attack.",
-   "link": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
-   "source": "Al Jazeera",
-   "region": "卡塔尔",
-   "field": "国际",
-   "date": "2027-01-02T04:10+00:00",
-   "nSources": 3,
-   "regions": [
-    "卡塔尔",
-    "印度",
-    "英国"
-   ],
-   "score": 7.5,
-   "coverage": [
-    {
-     "title": "US and Israel launch new strikes on Iran as Middle East war reignites",
-     "link": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
-     "source": "Financial Times",
-     "region": "英国"
-    },
-    {
-     "title": "Trump’s renewed Iran attack sets up clash with Democratic Congress",
-     "link": "https://www.thehindu.com/news/international/trumps-renewed-iran-attack-sets-up-clash-with-democratic-congress/article71882538.ece",
-     "source": "The Hindu",
-     "region": "印度"
-    },
-    {
-     "title": "US-Israel strikes target Iran’s supreme leader and other officials",
-     "link": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
-     "source": "Al Jazeera",
-     "region": "卡塔尔"
-    }
-   ]
-  },
-  {
-   "title": "Several injured after truck explodes in New York",
-   "summary": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
-   "source": "Al Jazeera",
-   "region": "卡塔尔",
-   "field": "健康",
-   "date": "2027-01-02T01:47+00:00",
-   "nSources": 3,
-   "regions": [
-    "卡塔尔",
-    "印度",
-    "英国"
-   ],
-   "score": 7.5,
-   "coverage": [
-    {
-     "title": "Truck explosion in New York City injures eight people",
-     "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "region": "英国"
-    },
-    {
-     "title": "Manhattan explosion linked to makeshift stove on truck injures eight",
-     "link": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
-     "source": "The Guardian",
-     "region": "英国"
-    },
-    {
-     "title": "Several injured after truck explodes in New York",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
-     "source": "Al Jazeera",
-     "region": "卡塔尔"
-    },
-    {
-     "title": "Makeshift stove in truck causes blast in New York, eight injured",
-     "link": "https://www.thehindu.com/news/international/makeshift-stove-in-truck-causes-blast-in-new-york-eight-injured/article71882528.ece",
-     "source": "The Hindu",
-     "region": "印度"
-    }
-   ]
-  },
-  {
-   "title": "Kenyans welcome 2027 with fireworks, hopes for better year",
-   "summary": "As celebrations unfolded across Nairobi, the new year offered Kenyans an opportunity to put the difficulties of the past behind them and embrace fresh possibilities, with hopes for personal fulfilment, economic recovery and a more prosperous future.",
-   "link": "http://www.africanews.com/2027/01/01/kenyans-welcome-2027-with-fireworks-hopes-for-better-year/",
-   "source": "Africanews",
-   "region": "非洲",
-   "field": "气候环境",
-   "date": "2027-01-01T17:09+00:00",
-   "nSources": 3,
-   "regions": [
-    "印度",
-    "英国",
+    "美国",
     "非洲"
    ],
    "score": 7.5,
    "coverage": [
     {
-     "title": "Kenyans welcome 2027 with fireworks, hopes for better year",
-     "link": "http://www.africanews.com/2027/01/01/kenyans-welcome-2027-with-fireworks-hopes-for-better-year/",
+     "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+     "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+     "source": "CNBC",
+     "region": "美国"
+    },
+    {
+     "title": "Iran promises “historic” response to US-Israeli attack",
+     "link": "http://www.africanews.com/2027/01/02/iran-promises-historic-response-to-us-israeli-attack/",
      "source": "Africanews",
      "region": "非洲"
     },
     {
-     "title": "In pictures: World rings in new year with spectacular celebrations",
-     "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "region": "英国"
+     "title": "Iran’s top security official vows retaliation",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss",
+     "source": "Al Jazeera",
+     "region": "卡塔尔"
+    }
+   ]
+  },
+  {
+   "title": "How Trump calculated it was time to launch strikes against Iran again",
+   "summary": "Trump enters 'lame duck' era of his presidency - bringing an anticlimactic end to his last two years in the White House.",
+   "link": "https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again?traffic_source=rss",
+   "source": "Al Jazeera",
+   "region": "卡塔尔",
+   "field": "国际",
+   "date": "2027-01-02T13:15+00:00",
+   "nSources": 2,
+   "regions": [
+    "卡塔尔",
+    "印度",
+    "英国"
+   ],
+   "score": 6.5,
+   "coverage": [
+    {
+     "title": "Trump cites threat of chemical weapons and aerosolised fentanyl in justifying new Iran strikes",
+     "link": "https://www.thehindu.com/news/international/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes/article71882729.ece",
+     "source": "The Hindu",
+     "region": "印度"
     },
     {
-     "title": "New Year celebrations Highlights: World welcomes 2027 with hopes and reflection",
-     "link": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+     "title": "How Trump calculated it was time to launch strikes against Iran again",
+     "link": "https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again?traffic_source=rss",
+     "source": "Al Jazeera",
+     "region": "卡塔尔"
+    },
+    {
+     "title": "White House intelligence release offers little to back Trump justification for Iran attack",
+     "link": "https://www.theguardian.com/us-news/2027/jan/02/white-house-intelligence-release-trump-attack-iran",
+     "source": "The Guardian",
+     "region": "英国"
+    }
+   ]
+  },
+  {
+   "title": "Saeed Jalili: The death of the ‘living martyr’",
+   "summary": "For six years Jalili served as Iran’s chief nuclear negotiator and defended the country’s enrichment rights and ruled out concessions; during this period, tensions rose between Iran and the West; the West piled sanctions on Iran, while Tehran expanded its nuclear enrichment.",
+   "link": "https://www.thehindu.com/news/international/saeed-jalili-the-death-of-the-living-martyr/article71883488.ece",
+   "source": "The Hindu",
+   "region": "印度",
+   "field": "国际",
+   "date": "2027-01-02T12:55+00:00",
+   "nSources": 2,
+   "regions": [
+    "卡塔尔",
+    "印度"
+   ],
+   "score": 5.0,
+   "coverage": [
+    {
+     "title": "Iran says ex-nuclear negotiator Saeed Jalili killed in U.S.-Israel strikes",
+     "link": "https://www.thehindu.com/news/international/iran-says-ex-nuclear-negotiator-saeed-jalili-killed-in-us-israel-strikes/article71882589.ece",
+     "source": "The Hindu",
+     "region": "印度"
+    },
+    {
+     "title": "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
+     "link": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss",
+     "source": "Al Jazeera",
+     "region": "卡塔尔"
+    }
+   ]
+  },
+  {
+   "title": "Iranian drone debris kills 12 in Saudi Arabia",
+   "summary": "The debris struck workshops for furniture and household materials, causing material damage",
+   "link": "https://www.thehindu.com/news/international/iranian-drone-debris-in-saudi-arabia-casualties/article71883547.ece",
+   "source": "The Hindu",
+   "region": "印度",
+   "field": "国际",
+   "date": "2027-01-02T12:50+00:00",
+   "nSources": 2,
+   "regions": [
+    "印度",
+    "法国"
+   ],
+   "score": 5.0,
+   "coverage": [
+    {
+     "title": "UAE condemns 'unprovoked Iranian agression' after missile debris kills one",
+     "link": "https://www.france24.com/en/uae-condemns-unprovoked-iranian-agression-after-missile-debris-kills-one",
+     "source": "France 24",
+     "region": "法国"
+    },
+    {
+     "title": "Iranian drone debris kills 12 in Saudi Arabia",
+     "link": "https://www.thehindu.com/news/international/iranian-drone-debris-in-saudi-arabia-casualties/article71883547.ece",
      "source": "The Hindu",
      "region": "印度"
     }
    ]
   },
   {
-   "title": "California hit by flash floods on New Year’s Day",
-   "summary": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+   "title": "Colombia’s president says strike on drug trafficking group kills 31",
+   "summary": "President Abelardo De la Espriella says a drug trafficking group in the northern La Guajira department was targeted.",
+   "link": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
    "source": "Al Jazeera",
    "region": "卡塔尔",
-   "field": "气候环境",
-   "date": "2027-01-02T01:07+00:00",
+   "field": "国际",
+   "date": "2027-01-02T09:48+00:00",
    "nSources": 2,
    "regions": [
     "卡塔尔",
-    "德国"
+    "香港"
    ],
    "score": 5.0,
    "coverage": [
     {
-     "title": "Severe storm washes out New Year celebrations across California",
-     "link": "https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176?maca=en-rss-en-all-1573-rdf",
-     "source": "DW",
-     "region": "德国"
+     "title": "33 dead in Colombia as military air strike hits traffickers, rebels bomb base",
+     "link": "https://www.scmp.com/news/world/americas/article/3380115/33-dead-colombia-military-air-strike-hits-traffickers-rebels-bomb-base",
+     "source": "SCMP",
+     "region": "香港"
     },
     {
-     "title": "California hit by flash floods on New Year’s Day",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+     "title": "Colombia’s president says strike on drug trafficking group kills 31",
+     "link": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
+     "source": "Al Jazeera",
+     "region": "卡塔尔"
+    }
+   ]
+  },
+  {
+   "title": "Man charged with murdering woman at Adelaide unit",
+   "summary": "Police say a man has been arrested and charged with murder after a domestic incident in the early hours of Saturday morning.",
+   "link": "https://www.abc.net.au/news/2027-01-02/emergency-services-called-to-hope-valley-incident/107551154",
+   "source": "ABC Australia",
+   "region": "澳大利亚",
+   "field": "国际",
+   "date": "2027-01-02T08:37+00:00",
+   "nSources": 2,
+   "regions": [
+    "卡塔尔",
+    "澳大利亚"
+   ],
+   "score": 5.0,
+   "coverage": [
+    {
+     "title": "Man charged with murdering woman at Adelaide unit",
+     "link": "https://www.abc.net.au/news/2027-01-02/emergency-services-called-to-hope-valley-incident/107551154",
+     "source": "ABC Australia",
+     "region": "澳大利亚"
+    },
+    {
+     "title": "Iranians take to streets in show of defiance following US-Israel strikes",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iranians-take-to-streets-in-show-of-defiance-following-us-israel-strikes?traffic_source=rss",
      "source": "Al Jazeera",
      "region": "卡塔尔"
     }
@@ -2358,66 +2124,60 @@
    ]
   },
   {
-   "title": "Rainstorm postpones California's Rose Bowl game",
-   "summary": "One of the most famous college American football games, the Rose Bowl, has been postponed for the first time in its history due to torrential rain in California.",
-   "link": "https://www.abc.net.au/news/2027-01-02/rose-bowl-football-postponed-rainstorm-southern-california/107551014",
-   "source": "ABC Australia",
-   "region": "澳大利亚",
-   "field": "气候环境",
-   "date": "2027-01-01T21:48+00:00",
-   "nSources": 2,
-   "regions": [
-    "澳大利亚",
-    "英国"
-   ],
-   "score": 5.0,
-   "coverage": [
-    {
-     "title": "California's Rose Parade postponed for first time ever over relentless storm",
-     "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "region": "英国"
-    },
-    {
-     "title": "California's Rose Parade postponed for first time ever over relentless storm",
-     "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Science",
-     "region": "英国"
-    },
-    {
-     "title": "Rainstorm postpones California's Rose Bowl game",
-     "link": "https://www.abc.net.au/news/2027-01-02/rose-bowl-football-postponed-rainstorm-southern-california/107551014",
-     "source": "ABC Australia",
-     "region": "澳大利亚"
-    }
-   ]
-  },
-  {
-   "title": "China vows countermeasures over U.S. law banning Chinese cars",
-   "summary": "U.S. automakers have strongly backed ‌the legislation, saying Chinese competitors could capture significant market share and threaten American manufacturing jobs",
-   "link": "https://www.thehindu.com/news/international/china-vows-countermeasures-over-us-law-banning-chinese-cars/article71879122.ece",
+   "title": "UN force begins ‘orderly’ withdrawal from Lebanon",
+   "summary": "Its withdrawal was sought by Israel and the United States, but France campaigned for an extension of some of its missions until 2027, which was approved in December by the UN Security Council",
+   "link": "https://www.thehindu.com/news/international/un-force-begins-orderly-withdrawal-from-lebanon/article71881411.ece",
    "source": "The Hindu",
    "region": "印度",
-   "field": "经济",
-   "date": "2027-01-01T16:38+00:00",
+   "field": "国际",
+   "date": "2027-01-01T18:44+00:00",
    "nSources": 2,
    "regions": [
     "印度",
-    "新加坡"
+    "德国"
    ],
    "score": 5.0,
    "coverage": [
     {
-     "title": "China vows countermeasures over U.S. law banning Chinese cars",
-     "link": "https://www.thehindu.com/news/international/china-vows-countermeasures-over-us-law-banning-chinese-cars/article71879122.ece",
+     "title": "UN force begins ‘orderly’ withdrawal from Lebanon",
+     "link": "https://www.thehindu.com/news/international/un-force-begins-orderly-withdrawal-from-lebanon/article71881411.ece",
      "source": "The Hindu",
      "region": "印度"
     },
     {
-     "title": "BYD ends 2026 as Brazil's fourth-largest automaker, nearly doubling market share",
-     "link": "https://www.channelnewsasia.com/business/byd-ends-2026-brazils-fourth-largest-automaker-nearly-doubling-market-share-6746021",
-     "source": "CNA",
-     "region": "新加坡"
+     "title": "UN peacekeepers begin withdrawal from Lebanon amid security tensions",
+     "link": "https://www.dw.com/en/un-peacekeepers-begin-withdrawal-from-lebanon-amid-security-tensions/a-80332302?maca=en-rss-en-all-1573-rdf",
+     "source": "DW",
+     "region": "德国"
+    }
+   ]
+  },
+  {
+   "title": "Kenyans welcome 2027 with fireworks, hopes for better year",
+   "summary": "As celebrations unfolded across Nairobi, the new year offered Kenyans an opportunity to put the difficulties of the past behind them and embrace fresh possibilities, with hopes for personal fulfilment, economic recovery and a more prosperous future.",
+   "link": "http://www.africanews.com/2027/01/01/kenyans-welcome-2027-with-fireworks-hopes-for-better-year/",
+   "source": "Africanews",
+   "region": "非洲",
+   "field": "气候环境",
+   "date": "2027-01-01T17:09+00:00",
+   "nSources": 2,
+   "regions": [
+    "印度",
+    "非洲"
+   ],
+   "score": 5.0,
+   "coverage": [
+    {
+     "title": "Kenyans welcome 2027 with fireworks, hopes for better year",
+     "link": "http://www.africanews.com/2027/01/01/kenyans-welcome-2027-with-fireworks-hopes-for-better-year/",
+     "source": "Africanews",
+     "region": "非洲"
+    },
+    {
+     "title": "New Year celebrations Highlights: World welcomes 2027 with hopes and reflection",
+     "link": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+     "source": "The Hindu",
+     "region": "印度"
     }
    ]
   },
@@ -2449,38 +2209,207 @@
      "region": "中国（官方）"
     }
    ]
-  },
-  {
-   "title": "EU ban on Russian LNG imports comes into effect",
-   "summary": "The EU has taken significant steps to reduce its longstanding dependence on Russian pipeline gas and sap Moscow's war chest since it invaded Ukraine in February 2022",
-   "link": "https://www.thehindu.com/news/international/eu-ban-on-russian-lng-imports-comes-into-effect/article71880752.ece",
-   "source": "The Hindu",
-   "region": "印度",
-   "field": "经济",
-   "date": "2027-01-01T14:31+00:00",
-   "nSources": 2,
-   "regions": [
-    "乌克兰",
-    "印度"
-   ],
-   "score": 5.0,
-   "coverage": [
-    {
-     "title": "Russia loses largest LNG market as EU ban takes effect",
-     "link": "https://kyivindependent.com/russia-loses-largest-lng-market-as-eu-ban-takes-effect/",
-     "source": "Kyiv Independent",
-     "region": "乌克兰"
-    },
-    {
-     "title": "EU ban on Russian LNG imports comes into effect",
-     "link": "https://www.thehindu.com/news/international/eu-ban-on-russian-lng-imports-comes-into-effect/article71880752.ece",
-     "source": "The Hindu",
-     "region": "印度"
-    }
-   ]
   }
  ],
  "chinese": [
+  {
+   "title": "以军指正打击纳坦兹铀浓缩设施 伊朗通报伊斯法罕和福尔多核设施遭袭",
+   "summary": "以色列军方周六表示，目前正针对位于纳坦兹地区的伊朗最大铀浓缩设施发动大规模打击。以军称，自上次与伊朗的冲突——当时纳坦兹设施在以色列的打击下遭到严重破坏——以来，伊朗一直在“秘密进行重建工作，并试图恢复该设施的铀浓缩能力”。以军表示，有关此次打击行动的更多细节将在稍后公布。",
+   "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20270102-%E4%BB%A5%E5%86%9B%E6%8C%87%E6%AD%A3%E6%89%93%E5%87%BB%E7%BA%B3%E5%9D%A6%E5%85%B9%E9%93%80%E6%B5%93%E7%BC%A9%E8%AE%BE%E6%96%BD-%E4%BC%8A%E6%9C%97%E9%80%9A%E6%8A%A5%E4%BC%8A%E6%96%AF%E6%B3%95%E7%BD%95%E5%92%8C%E7%A6%8F%E5%B0%94%E5%A4%9A%E6%A0%B8%E8%AE%BE%E6%96%BD%E9%81%AD%E8%A2%AD",
+   "source": "RFI 中文",
+   "region": "中文",
+   "field": "国际",
+   "date": "2027-01-02T11:49+00:00",
+   "nSources": 1,
+   "regions": [
+    "中文"
+   ],
+   "score": 2.5,
+   "coverage": [
+    {
+     "title": "以军指正打击纳坦兹铀浓缩设施 伊朗通报伊斯法罕和福尔多核设施遭袭",
+     "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20270102-%E4%BB%A5%E5%86%9B%E6%8C%87%E6%AD%A3%E6%89%93%E5%87%BB%E7%BA%B3%E5%9D%A6%E5%85%B9%E9%93%80%E6%B5%93%E7%BC%A9%E8%AE%BE%E6%96%BD-%E4%BC%8A%E6%9C%97%E9%80%9A%E6%8A%A5%E4%BC%8A%E6%96%AF%E6%B3%95%E7%BD%95%E5%92%8C%E7%A6%8F%E5%B0%94%E5%A4%9A%E6%A0%B8%E8%AE%BE%E6%96%BD%E9%81%AD%E8%A2%AD",
+     "source": "RFI 中文",
+     "region": "中文"
+    }
+   ]
+  },
+  {
+   "title": "赖清德新年讲话：台湾人民有权过一种崇尚自由、民主和人权的生活方式",
+   "summary": "各位听友新年好，法国全国性大报在2027年出版的第一期报纸的头版头条关注的重点各不相同，《美国民主党人能阻止特朗普吗？》是左派解放报的大标题，指出美国去年11月举行的中期选举产生的新一届国会多数派将于本周日正式就职。面对一位明确表示将频繁动用否决权的总统，民主党人正在寻求应对策略。",
+   "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20270102-%E8%B5%96%E6%B8%85%E5%BE%B7%E6%96%B0%E5%B9%B4%E8%AE%B2%E8%AF%9D-%E5%8F%B0%E6%B9%BE%E4%BA%BA%E6%B0%91%E6%9C%89%E6%9D%83%E8%BF%87%E4%B8%80%E7%A7%8D%E5%B4%87%E5%B0%9A%E8%87%AA%E7%94%B1-%E6%B0%91%E4%B8%BB%E5%92%8C%E4%BA%BA%E6%9D%83%E7%9A%84%E7%94%9F%E6%B4%BB%E6%96%B9%E5%BC%8F",
+   "source": "RFI 中文",
+   "region": "中文",
+   "field": "国际",
+   "date": "2027-01-02T10:50+00:00",
+   "nSources": 1,
+   "regions": [
+    "中文"
+   ],
+   "score": 2.5,
+   "coverage": [
+    {
+     "title": "赖清德新年讲话：台湾人民有权过一种崇尚自由、民主和人权的生活方式",
+     "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20270102-%E8%B5%96%E6%B8%85%E5%BE%B7%E6%96%B0%E5%B9%B4%E8%AE%B2%E8%AF%9D-%E5%8F%B0%E6%B9%BE%E4%BA%BA%E6%B0%91%E6%9C%89%E6%9D%83%E8%BF%87%E4%B8%80%E7%A7%8D%E5%B4%87%E5%B0%9A%E8%87%AA%E7%94%B1-%E6%B0%91%E4%B8%BB%E5%92%8C%E4%BA%BA%E6%9D%83%E7%9A%84%E7%94%9F%E6%B4%BB%E6%96%B9%E5%BC%8F",
+     "source": "RFI 中文",
+     "region": "中文"
+    }
+   ]
+  },
+  {
+   "title": "中国女律师被指以“美人计”接近美国外交官，当事人否认从事间谍活动",
+   "summary": "美国司法部正在调查一名中国籍女律师，怀疑她受中国情报部门指使，通过与美国驻北京外交官发展亲密关系，试图获取情报。不过，这名女律师公开否认自己是间谍，强调从未为了情报目的与任何人发展恋爱关系。",
+   "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20270102-%E4%B8%AD%E5%9B%BD%E5%A5%B3%E5%BE%8B%E5%B8%88%E8%A2%AB%E6%8C%87%E4%BB%A5-%E7%BE%8E%E4%BA%BA%E8%AE%A1-%E6%8E%A5%E8%BF%91%E7%BE%8E%E5%9B%BD%E5%A4%96%E4%BA%A4%E5%AE%98%EF%BC%8C%E5%BD%93%E4%BA%8B%E4%BA%BA%E5%90%A6%E8%AE%A4%E4%BB%8E%E4%BA%8B%E9%97%B4%E8%B0%8D%E6%B4%BB%E5%8A%A8",
+   "source": "RFI 中文",
+   "region": "中文",
+   "field": "国际",
+   "date": "2027-01-02T10:49+00:00",
+   "nSources": 1,
+   "regions": [
+    "中文"
+   ],
+   "score": 2.5,
+   "coverage": [
+    {
+     "title": "中国女律师被指以“美人计”接近美国外交官，当事人否认从事间谍活动",
+     "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20270102-%E4%B8%AD%E5%9B%BD%E5%A5%B3%E5%BE%8B%E5%B8%88%E8%A2%AB%E6%8C%87%E4%BB%A5-%E7%BE%8E%E4%BA%BA%E8%AE%A1-%E6%8E%A5%E8%BF%91%E7%BE%8E%E5%9B%BD%E5%A4%96%E4%BA%A4%E5%AE%98%EF%BC%8C%E5%BD%93%E4%BA%8B%E4%BA%BA%E5%90%A6%E8%AE%A4%E4%BB%8E%E4%BA%8B%E9%97%B4%E8%B0%8D%E6%B4%BB%E5%8A%A8",
+     "source": "RFI 中文",
+     "region": "中文"
+    }
+   ]
+  },
+  {
+   "title": "亚裔美国人民权史分水岭：一位厨师之死掀起美国与欧洲多座城市「停止仇恨亚裔」游行",
+   "summary": "2026年12月美国纽约华裔厨师梁杰财（Jacky Liang）在返家途中遭三名美国未成年青少年围殴致死，再度引爆全美与欧洲、加拿大各地的「停止仇恨亚裔」抗议与悼念浪潮。在美国有超过 100 座城市出现悼念与反亚裔暴力集会，在英国则爆发近年规模最大的反亚裔仇恨和平集会与游行，超过1.2万上走上街头。同样的诉求也在网上热议，微博上网友怎么看待此议题？",
+   "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E5%BE%AE%E8%A8%80%E5%BE%AE%E8%AF%AD/20270102-%E4%BA%9A%E8%A3%94%E7%BE%8E%E5%9B%BD%E4%BA%BA%E6%B0%91%E6%9D%83%E5%8F%B2%E5%88%86%E6%B0%B4%E5%B2%AD-%E4%B8%80%E4%BD%8D%E5%8E%A8%E5%B8%88%E4%B9%8B%E6%AD%BB%E6%8E%80%E8%B5%B7%E7%BE%8E%E5%9B%BD%E4%B8%8E%E6%AC%A7%E6%B4%B2%E5%A4%9A%E5%BA%A7%E5%9F%8E%E5%B8%82-%E5%81%9C%E6%AD%A2%E4%BB%87%E6%81%A8%E4%BA%9A%E8%A3%94-%E6%B8%B8%E8%A1%8C",
+   "source": "RFI 中文",
+   "region": "中文",
+   "field": "国际",
+   "date": "2027-01-02T10:45+00:00",
+   "nSources": 1,
+   "regions": [
+    "中文"
+   ],
+   "score": 2.5,
+   "coverage": [
+    {
+     "title": "亚裔美国人民权史分水岭：一位厨师之死掀起美国与欧洲多座城市「停止仇恨亚裔」游行",
+     "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E5%BE%AE%E8%A8%80%E5%BE%AE%E8%AF%AD/20270102-%E4%BA%9A%E8%A3%94%E7%BE%8E%E5%9B%BD%E4%BA%BA%E6%B0%91%E6%9D%83%E5%8F%B2%E5%88%86%E6%B0%B4%E5%B2%AD-%E4%B8%80%E4%BD%8D%E5%8E%A8%E5%B8%88%E4%B9%8B%E6%AD%BB%E6%8E%80%E8%B5%B7%E7%BE%8E%E5%9B%BD%E4%B8%8E%E6%AC%A7%E6%B4%B2%E5%A4%9A%E5%BA%A7%E5%9F%8E%E5%B8%82-%E5%81%9C%E6%AD%A2%E4%BB%87%E6%81%A8%E4%BA%9A%E8%A3%94-%E6%B8%B8%E8%A1%8C",
+     "source": "RFI 中文",
+     "region": "中文"
+    }
+   ]
+  },
+  {
+   "title": "伊朗前首席核谈判代表贾利利等要员在美以袭击中身亡",
+   "summary": "据该国媒体报导，伊朗前首席核谈判代表赛义德·贾利利（Saeed Jalili）和伊朗最高国家安全委员会副秘书阿里·巴盖里（Ali Bagheri）在袭击中丧生。",
+   "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20270102-%E4%BC%8A%E6%9C%97%E5%89%8D%E9%A6%96%E5%B8%AD%E6%A0%B8%E8%B0%88%E5%88%A4%E4%BB%A3%E8%A1%A8%E8%B4%BE%E5%88%A9%E5%88%A9%E7%AD%89%E8%A6%81%E5%91%98%E5%AE%98%E5%AE%A3%E5%9C%A8%E7%BE%8E%E4%BB%A5%E8%A2%AD%E5%87%BB%E4%B8%AD%E8%BA%AB%E4%BA%A1",
+   "source": "RFI 中文",
+   "region": "中文",
+   "field": "国际",
+   "date": "2027-01-02T10:43+00:00",
+   "nSources": 1,
+   "regions": [
+    "中文"
+   ],
+   "score": 2.5,
+   "coverage": [
+    {
+     "title": "伊朗前首席核谈判代表贾利利等要员在美以袭击中身亡",
+     "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20270102-%E4%BC%8A%E6%9C%97%E5%89%8D%E9%A6%96%E5%B8%AD%E6%A0%B8%E8%B0%88%E5%88%A4%E4%BB%A3%E8%A1%A8%E8%B4%BE%E5%88%A9%E5%88%A9%E7%AD%89%E8%A6%81%E5%91%98%E5%AE%98%E5%AE%A3%E5%9C%A8%E7%BE%8E%E4%BB%A5%E8%A2%AD%E5%87%BB%E4%B8%AD%E8%BA%AB%E4%BA%A1",
+     "source": "RFI 中文",
+     "region": "中文"
+    }
+   ]
+  },
+  {
+   "title": "伊朗最高领袖社媒账号发帖引用经文 未提空袭或穆杰塔巴状况",
+   "summary": "周六，伊朗最高领袖穆杰塔巴·哈梅内伊（Mojtaba Khamenei）的官方媒体渠道发布了《古兰经》中援引神圣胜利的经文。这是自以军证实在针对伊朗第二大城市马什哈德的夜间空袭中将其列为目标以来，该渠道发布的首条内容。",
+   "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20270102-%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E7%A4%BE%E5%AA%92%E8%B4%A6%E5%8F%B7%E5%8F%91%E5%B8%96%E5%BC%95%E7%94%A8%E7%BB%8F%E6%96%87-%E6%9C%AA%E6%8F%90%E7%A9%BA%E8%A2%AD%E6%88%96%E7%A9%86%E6%9D%B0%E5%A1%94%E5%B7%B4%E7%8A%B6%E5%86%B5",
+   "source": "RFI 中文",
+   "region": "中文",
+   "field": "国际",
+   "date": "2027-01-02T09:59+00:00",
+   "nSources": 1,
+   "regions": [
+    "中文"
+   ],
+   "score": 2.5,
+   "coverage": [
+    {
+     "title": "伊朗最高领袖社媒账号发帖引用经文 未提空袭或穆杰塔巴状况",
+     "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20270102-%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E7%A4%BE%E5%AA%92%E8%B4%A6%E5%8F%B7%E5%8F%91%E5%B8%96%E5%BC%95%E7%94%A8%E7%BB%8F%E6%96%87-%E6%9C%AA%E6%8F%90%E7%A9%BA%E8%A2%AD%E6%88%96%E7%A9%86%E6%9D%B0%E5%A1%94%E5%B7%B4%E7%8A%B6%E5%86%B5",
+     "source": "RFI 中文",
+     "region": "中文"
+    }
+   ]
+  },
+  {
+   "title": "台湾副总统萧美琴罕见访问奥地利 展开“文化外交”之旅",
+   "summary": "台湾副总统萧美琴本周在外交部长林佳龙的陪同下访问了奥地利，并于周六（1月2号）上午返回台北。对于台湾如此高级别的领导人而言，此次欧洲之行实属罕见。",
+   "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20270102-%E5%8F%B0%E6%B9%BE%E5%89%AF%E6%80%BB%E7%BB%9F%E8%90%A7%E7%BE%8E%E7%90%B4%E7%BD%95%E8%A7%81%E8%AE%BF%E9%97%AE%E5%A5%A5%E5%9C%B0%E5%88%A9-%E5%B1%95%E5%BC%80-%E6%96%87%E5%8C%96%E5%A4%96%E4%BA%A4-%E4%B9%8B%E6%97%85",
+   "source": "RFI 中文",
+   "region": "中文",
+   "field": "国际",
+   "date": "2027-01-02T09:40+00:00",
+   "nSources": 1,
+   "regions": [
+    "中文"
+   ],
+   "score": 2.5,
+   "coverage": [
+    {
+     "title": "台湾副总统萧美琴罕见访问奥地利 展开“文化外交”之旅",
+     "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20270102-%E5%8F%B0%E6%B9%BE%E5%89%AF%E6%80%BB%E7%BB%9F%E8%90%A7%E7%BE%8E%E7%90%B4%E7%BD%95%E8%A7%81%E8%AE%BF%E9%97%AE%E5%A5%A5%E5%9C%B0%E5%88%A9-%E5%B1%95%E5%BC%80-%E6%96%87%E5%8C%96%E5%A4%96%E4%BA%A4-%E4%B9%8B%E6%97%85",
+     "source": "RFI 中文",
+     "region": "中文"
+    }
+   ]
+  },
+  {
+   "title": "以军证实对伊朗最高领袖穆杰塔巴实施打击：效果在核查中",
+   "summary": "以色列国防军发言人德弗林（Effie Defrin）准将证实，以军在昨夜对伊朗城市马什哈德发动的一次打击中，试图暗杀伊朗最高领袖穆杰塔巴·哈梅内伊（Mojtaba Khamenei）。他表示，此次袭击的效果尚在核查之中。",
+   "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20270102-%E4%BB%A5%E5%86%9B%E8%AF%81%E5%AE%9E%E5%AF%B9%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E5%AE%9E%E6%96%BD%E6%89%93%E5%87%BB-%E6%95%88%E6%9E%9C%E4%BB%8D%E5%9C%A8%E6%A0%B8%E6%9F%A5%E4%B8%AD",
+   "source": "RFI 中文",
+   "region": "中文",
+   "field": "国际",
+   "date": "2027-01-02T09:23+00:00",
+   "nSources": 1,
+   "regions": [
+    "中文"
+   ],
+   "score": 2.5,
+   "coverage": [
+    {
+     "title": "以军证实对伊朗最高领袖穆杰塔巴实施打击：效果在核查中",
+     "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20270102-%E4%BB%A5%E5%86%9B%E8%AF%81%E5%AE%9E%E5%AF%B9%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E5%AE%9E%E6%96%BD%E6%89%93%E5%87%BB-%E6%95%88%E6%9E%9C%E4%BB%8D%E5%9C%A8%E6%A0%B8%E6%9F%A5%E4%B8%AD",
+     "source": "RFI 中文",
+     "region": "中文"
+    }
+   ]
+  },
+  {
+   "title": "美国和以色列再次轰炸伊朗 动用“炸弹之母”",
+   "summary": "美国和以色列于周五（1月1号）晚间对伊朗发动了新的空袭行动，伊朗随后对中东各地的目标进行了报复性空袭，结束了几个月的相对平静局面。",
+   "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20270102-%E7%BE%8E%E5%9B%BD%E5%92%8C%E4%BB%A5%E8%89%B2%E5%88%97%E5%86%8D%E6%AC%A1%E8%BD%B0%E7%82%B8%E4%BC%8A%E6%9C%97-%E5%8A%A8%E7%94%A8-%E7%82%B8%E5%BC%B9%E4%B9%8B%E6%AF%8D",
+   "source": "RFI 中文",
+   "region": "中文",
+   "field": "国际",
+   "date": "2027-01-02T08:27+00:00",
+   "nSources": 1,
+   "regions": [
+    "中文"
+   ],
+   "score": 2.5,
+   "coverage": [
+    {
+     "title": "美国和以色列再次轰炸伊朗 动用“炸弹之母”",
+     "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20270102-%E7%BE%8E%E5%9B%BD%E5%92%8C%E4%BB%A5%E8%89%B2%E5%88%97%E5%86%8D%E6%AC%A1%E8%BD%B0%E7%82%B8%E4%BC%8A%E6%9C%97-%E5%8A%A8%E7%94%A8-%E7%82%B8%E5%BC%B9%E4%B9%8B%E6%AF%8D",
+     "source": "RFI 中文",
+     "region": "中文"
+    }
+   ]
+  },
   {
    "title": "美國和以色列再度攻擊伊朗：中東戰火重燃，目前已知什麼？",
    "summary": "美國和以色列再度對伊朗發動大規模攻擊，美軍稱此次動用了據報是其威力最大的非核武器。伊朗誓言反擊，多個中東國家也面臨導彈威脅。",
@@ -2499,204 +2428,6 @@
      "title": "美國和以色列再度攻擊伊朗：中東戰火重燃，目前已知什麼？",
      "link": "https://www.bbc.com/zhongwen/articles/cmr44zdnqpe2o/trad?at_medium=RSS&at_campaign=rss",
      "source": "BBC 中文",
-     "region": "中文"
-    }
-   ]
-  },
-  {
-   "title": "特朗普重燃伊朗戰火，與國會的政治較量一觸即發",
-   "summary": "BBC駐北美記者安東尼·澤克爾分析指出，就在民主黨接掌美國國會前幾天，特朗普對古巴和伊朗發動了大規模軍事行動。",
-   "link": "https://www.bbc.com/zhongwen/articles/c6eqqg1xl7nwo/trad?at_medium=RSS&at_campaign=rss",
-   "source": "BBC 中文",
-   "region": "中文",
-   "field": "国际",
-   "date": "2027-01-02T04:07+00:00",
-   "nSources": 1,
-   "regions": [
-    "中文"
-   ],
-   "score": 2.5,
-   "coverage": [
-    {
-     "title": "特朗普重燃伊朗戰火，與國會的政治較量一觸即發",
-     "link": "https://www.bbc.com/zhongwen/articles/c6eqqg1xl7nwo/trad?at_medium=RSS&at_campaign=rss",
-     "source": "BBC 中文",
-     "region": "中文"
-    }
-   ]
-  },
-  {
-   "title": "美國以色列大規模攻擊伊朗 哈梅內伊下落未明特朗普稱或已身亡",
-   "summary": "美國和以色列對伊朗發動新一輪大規模軍事攻擊，特朗普稱軍事行動遠未結束。伊朗已展開反擊，多個中東國家受到波及。",
-   "link": "https://www.bbc.com/zhongwen/articles/crz99y1j12y5o/trad?at_medium=RSS&at_campaign=rss",
-   "source": "BBC 中文",
-   "region": "中文",
-   "field": "国际",
-   "date": "2027-01-02T03:35+00:00",
-   "nSources": 1,
-   "regions": [
-    "中文"
-   ],
-   "score": 2.5,
-   "coverage": [
-    {
-     "title": "美國以色列大規模攻擊伊朗 哈梅內伊下落未明特朗普稱或已身亡",
-     "link": "https://www.bbc.com/zhongwen/articles/crz99y1j12y5o/trad?at_medium=RSS&at_campaign=rss",
-     "source": "BBC 中文",
-     "region": "中文"
-    }
-   ]
-  },
-  {
-   "title": "中国电动飞机取得的突破，震动了全球航空业",
-   "summary": "法国世界报指出，11月14日，中国商飞（Comac）研发的CE-25A纯电动客机首次完成载人飞行。中国电动飞机取得的突破震动了全球航空业，但中国电动飞机的商业前景仍然有限。",
-   "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20270101-%E4%B8%AD%E5%9B%BD%E7%94%B5%E5%8A%A8%E9%A3%9E%E6%9C%BA%E5%8F%96%E5%BE%97%E7%9A%84%E7%AA%81%E7%A0%B4%EF%BC%8C%E9%9C%87%E5%8A%A8%E4%BA%86%E5%85%A8%E7%90%83%E8%88%AA%E7%A9%BA%E4%B8%9A",
-   "source": "RFI 中文",
-   "region": "中文",
-   "field": "国际",
-   "date": "2027-01-01T23:01+00:00",
-   "nSources": 1,
-   "regions": [
-    "中文"
-   ],
-   "score": 2.5,
-   "coverage": [
-    {
-     "title": "中国电动飞机取得的突破，震动了全球航空业",
-     "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20270101-%E4%B8%AD%E5%9B%BD%E7%94%B5%E5%8A%A8%E9%A3%9E%E6%9C%BA%E5%8F%96%E5%BE%97%E7%9A%84%E7%AA%81%E7%A0%B4%EF%BC%8C%E9%9C%87%E5%8A%A8%E4%BA%86%E5%85%A8%E7%90%83%E8%88%AA%E7%A9%BA%E4%B8%9A",
-     "source": "RFI 中文",
-     "region": "中文"
-    }
-   ]
-  },
-  {
-   "title": "印控克什米尔雪崩死亡人数升至72人，救援工作面临重重困难",
-   "summary": "印度军方称，印控克什米尔地区一处遭雪崩袭击的偏远村庄积雪深厚、气温严寒，给救援工作带来困难。法新社周五（1月1日）援引警方声明报道，喜马拉雅山区古雷兹山谷雪崩造成的死亡人数已升至72人，另有10人失踪。此前官方的数据是雪崩已造成至少65人死亡。",
-   "link": "https://www.rfi.fr/cn/%E7%A4%BE%E4%BC%9A/20270101-%E5%8D%B0%E6%8E%A7%E5%85%8B%E4%BB%80%E7%B1%B3%E5%B0%94%E9%9B%AA%E5%B4%A9%E6%AD%BB%E4%BA%A1%E4%BA%BA%E6%95%B0%E5%8D%87%E8%87%B372%E4%BA%BA",
-   "source": "RFI 中文",
-   "region": "中文",
-   "field": "国际",
-   "date": "2027-01-01T22:49+00:00",
-   "nSources": 1,
-   "regions": [
-    "中文"
-   ],
-   "score": 2.5,
-   "coverage": [
-    {
-     "title": "印控克什米尔雪崩死亡人数升至72人，救援工作面临重重困难",
-     "link": "https://www.rfi.fr/cn/%E7%A4%BE%E4%BC%9A/20270101-%E5%8D%B0%E6%8E%A7%E5%85%8B%E4%BB%80%E7%B1%B3%E5%B0%94%E9%9B%AA%E5%B4%A9%E6%AD%BB%E4%BA%A1%E4%BA%BA%E6%95%B0%E5%8D%87%E8%87%B372%E4%BA%BA",
-     "source": "RFI 中文",
-     "region": "中文"
-    }
-   ]
-  },
-  {
-   "title": "美国情报部门：古巴和尼加拉瓜依赖中国提供无人机技术",
-   "summary": "美国周五公布的一份解密情报报告表示，古巴在发展军用无人机系统方面，主要依赖中国。",
-   "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20270101-%E7%BE%8E%E5%9B%BD%E6%83%85%E6%8A%A5%E9%83%A8%E9%97%A8-%E5%8F%A4%E5%B7%B4%E5%92%8C%E5%B0%BC%E5%8A%A0%E6%8B%89%E7%93%9C%E4%BE%9D%E8%B5%96%E4%B8%AD%E5%9B%BD%E6%8F%90%E4%BE%9B%E6%97%A0%E4%BA%BA%E6%9C%BA%E6%8A%80%E6%9C%AF",
-   "source": "RFI 中文",
-   "region": "中文",
-   "field": "国际",
-   "date": "2027-01-01T22:31+00:00",
-   "nSources": 1,
-   "regions": [
-    "中文"
-   ],
-   "score": 2.5,
-   "coverage": [
-    {
-     "title": "美国情报部门：古巴和尼加拉瓜依赖中国提供无人机技术",
-     "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20270101-%E7%BE%8E%E5%9B%BD%E6%83%85%E6%8A%A5%E9%83%A8%E9%97%A8-%E5%8F%A4%E5%B7%B4%E5%92%8C%E5%B0%BC%E5%8A%A0%E6%8B%89%E7%93%9C%E4%BE%9D%E8%B5%96%E4%B8%AD%E5%9B%BD%E6%8F%90%E4%BE%9B%E6%97%A0%E4%BA%BA%E6%9C%BA%E6%8A%80%E6%9C%AF",
-     "source": "RFI 中文",
-     "region": "中文"
-    }
-   ]
-  },
-  {
-   "title": "为防非洲猪瘟传染 今年元旦起台湾禁用厨馀养猪",
-   "summary": "台湾的台中去年爆发首例非洲猪瘟案例后，政府逐步让厨馀养猪退场，并将于2027年年元旦起全面禁止厨馀养猪，如果违规使用厨馀首次最高可裁罚100万元台币。",
-   "link": "https://www.rfi.fr/cn/%E7%94%9F%E6%80%81/20270101-%E4%B8%BA%E9%98%B2%E9%9D%9E%E6%B4%B2%E7%8C%AA%E7%98%9F%E4%BC%A0%E6%9F%93-%E4%BB%8A%E5%B9%B4%E5%85%83%E6%97%A6%E8%B5%B7%E5%8F%B0%E6%B9%BE%E7%A6%81%E7%94%A8%E5%8E%A8%E9%A6%80%E5%85%BB%E7%8C%AA",
-   "source": "RFI 中文",
-   "region": "中文",
-   "field": "国际",
-   "date": "2027-01-01T21:46+00:00",
-   "nSources": 1,
-   "regions": [
-    "中文"
-   ],
-   "score": 2.5,
-   "coverage": [
-    {
-     "title": "为防非洲猪瘟传染 今年元旦起台湾禁用厨馀养猪",
-     "link": "https://www.rfi.fr/cn/%E7%94%9F%E6%80%81/20270101-%E4%B8%BA%E9%98%B2%E9%9D%9E%E6%B4%B2%E7%8C%AA%E7%98%9F%E4%BC%A0%E6%9F%93-%E4%BB%8A%E5%B9%B4%E5%85%83%E6%97%A6%E8%B5%B7%E5%8F%B0%E6%B9%BE%E7%A6%81%E7%94%A8%E5%8E%A8%E9%A6%80%E5%85%BB%E7%8C%AA",
-     "source": "RFI 中文",
-     "region": "中文"
-    }
-   ]
-  },
-  {
-   "title": "电车热销推动法国汽车市场2026年恢复增长，中国品牌表现亮眼",
-   "summary": "在经历多年下滑后，法国汽车市场于2026年恢复增长，电动汽车成为推动销量回升的主要动力，中国汽车品牌也表现突出。2026年，法国新车注册量超过170万辆，较2025年增长6.55%。在连续多年下滑后，整体汽车市场终于恢复增长，主要受到个人消费者购车需求的推动。不过，随着2027年到来，汽车行业正面临“高度不确定”的前景。",
-   "link": "https://www.rfi.fr/cn/%E7%A4%BE%E4%BC%9A/20270101-%E7%94%B5%E8%BD%A6%E7%83%AD%E9%94%80%E6%8E%A8%E5%8A%A8%E6%B3%95%E5%9B%BD%E6%B1%BD%E8%BD%A6%E5%B8%82%E5%9C%BA2026%E5%B9%B4%E6%81%A2%E5%A4%8D%E5%A2%9E%E9%95%BF%EF%BC%8C%E4%B8%AD%E5%9B%BD%E5%93%81%E7%89%8C%E8%A1%A8%E7%8E%B0%E4%BA%AE%E7%9C%BC",
-   "source": "RFI 中文",
-   "region": "中文",
-   "field": "国际",
-   "date": "2027-01-01T20:32+00:00",
-   "nSources": 1,
-   "regions": [
-    "中文"
-   ],
-   "score": 2.5,
-   "coverage": [
-    {
-     "title": "电车热销推动法国汽车市场2026年恢复增长，中国品牌表现亮眼",
-     "link": "https://www.rfi.fr/cn/%E7%A4%BE%E4%BC%9A/20270101-%E7%94%B5%E8%BD%A6%E7%83%AD%E9%94%80%E6%8E%A8%E5%8A%A8%E6%B3%95%E5%9B%BD%E6%B1%BD%E8%BD%A6%E5%B8%82%E5%9C%BA2026%E5%B9%B4%E6%81%A2%E5%A4%8D%E5%A2%9E%E9%95%BF%EF%BC%8C%E4%B8%AD%E5%9B%BD%E5%93%81%E7%89%8C%E8%A1%A8%E7%8E%B0%E4%BA%AE%E7%9C%BC",
-     "source": "RFI 中文",
-     "region": "中文"
-    }
-   ]
-  },
-  {
-   "title": "巴黎警方下令：新年开学期间禁止在部分高中和大学附近举行未经申报的集会",
-   "summary": "根据巴黎警察局周四公布的两项行政命令，自1月4日学校开学起至1月8日，巴黎市内20所高中和15处大学校区周边将禁止举行任何未经申报的集会。行政命令明确，禁令适用范围包括“学校建筑面向公共道路的外部区域”，以及“与该区域相邻的公共道路”。",
-   "link": "https://www.rfi.fr/cn/%E7%A4%BE%E4%BC%9A/20270101-%E5%B7%B4%E9%BB%8E%E8%AD%A6%E6%96%B9%E4%B8%8B%E4%BB%A4-%E6%96%B0%E5%B9%B4%E5%BC%80%E5%AD%A6%E6%9C%9F%E9%97%B4%E7%A6%81%E6%AD%A2%E5%9C%A8%E9%83%A8%E5%88%86%E9%AB%98%E4%B8%AD%E5%92%8C%E5%A4%A7%E5%AD%A6%E9%99%84%E8%BF%91%E4%B8%BE%E8%A1%8C%E6%9C%AA%E7%BB%8F%E7%94%B3%E6%8A%A5%E7%9A%84%E9%9B%86%E4%BC%9A",
-   "source": "RFI 中文",
-   "region": "中文",
-   "field": "国际",
-   "date": "2027-01-01T20:32+00:00",
-   "nSources": 1,
-   "regions": [
-    "中文"
-   ],
-   "score": 2.5,
-   "coverage": [
-    {
-     "title": "巴黎警方下令：新年开学期间禁止在部分高中和大学附近举行未经申报的集会",
-     "link": "https://www.rfi.fr/cn/%E7%A4%BE%E4%BC%9A/20270101-%E5%B7%B4%E9%BB%8E%E8%AD%A6%E6%96%B9%E4%B8%8B%E4%BB%A4-%E6%96%B0%E5%B9%B4%E5%BC%80%E5%AD%A6%E6%9C%9F%E9%97%B4%E7%A6%81%E6%AD%A2%E5%9C%A8%E9%83%A8%E5%88%86%E9%AB%98%E4%B8%AD%E5%92%8C%E5%A4%A7%E5%AD%A6%E9%99%84%E8%BF%91%E4%B8%BE%E8%A1%8C%E6%9C%AA%E7%BB%8F%E7%94%B3%E6%8A%A5%E7%9A%84%E9%9B%86%E4%BC%9A",
-     "source": "RFI 中文",
-     "region": "中文"
-    }
-   ]
-  },
-  {
-   "title": "以色列空袭加沙致至少20人死亡，为新总理上任以来最严重单日伤亡",
-   "summary": "巴勒斯坦官员表示，以色列周五（1月1日）对加沙地带发动空袭，造成至少20人死亡。这是以色列总理加迪·艾森科特去年12月10日上任以来，加沙单日死亡人数最多的一次。",
-   "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20270101-%E4%BB%A5%E8%89%B2%E5%88%97%E7%A9%BA%E8%A2%AD%E5%8A%A0%E6%B2%99%E8%87%B4%E8%87%B3%E5%B0%9120%E4%BA%BA%E6%AD%BB%E4%BA%A1%EF%BC%8C%E4%B8%BA%E6%96%B0%E6%80%BB%E7%90%86%E4%B8%8A%E4%BB%BB%E4%BB%A5%E6%9D%A5%E6%9C%80%E4%B8%A5%E9%87%8D%E5%8D%95%E6%97%A5%E4%BC%A4%E4%BA%A1",
-   "source": "RFI 中文",
-   "region": "中文",
-   "field": "国际",
-   "date": "2027-01-01T19:47+00:00",
-   "nSources": 1,
-   "regions": [
-    "中文"
-   ],
-   "score": 2.5,
-   "coverage": [
-    {
-     "title": "以色列空袭加沙致至少20人死亡，为新总理上任以来最严重单日伤亡",
-     "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20270101-%E4%BB%A5%E8%89%B2%E5%88%97%E7%A9%BA%E8%A2%AD%E5%8A%A0%E6%B2%99%E8%87%B4%E8%87%B3%E5%B0%9120%E4%BA%BA%E6%AD%BB%E4%BA%A1%EF%BC%8C%E4%B8%BA%E6%96%B0%E6%80%BB%E7%90%86%E4%B8%8A%E4%BB%BB%E4%BB%A5%E6%9D%A5%E6%9C%80%E4%B8%A5%E9%87%8D%E5%8D%95%E6%97%A5%E4%BC%A4%E4%BA%A1",
-     "source": "RFI 中文",
      "region": "中文"
     }
    ]
@@ -2837,8 +2568,8 @@
   }
  ],
  "counts": {
-  "headlines": 485,
-  "stories": 331
+  "headlines": 479,
+  "stories": 325
  },
  "errors": [
   "Times of Israel: HTTPError"
